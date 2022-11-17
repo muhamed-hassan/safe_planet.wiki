@@ -1,0 +1,16 @@
+Think about architectural components as lego cubes whether they're within the same network range (1 system boundaries) or between multiple networks (multiple systems)
+
+App (Rest API service): hexagonal
+Data storages (relational or non relational): cylinder
+Message broker (activemq, rabbitmq, kafka, ...): horizontal cylinder
+Load balancer
+Proxy
+
+Add refs for each component from wiki
+
+Justification identifies terrorists (thieves) which resides inside the industry worldwide when they try to misuse those components on the cost of human lives without using the theories which get acquired from universities worldwide.
+
+Those terrorists (thieves) are building fucken toys which are the opposite of all the theories which get taught via universities that are supported by governments (civilization) worldwide.
+Which means waste of resources in both human and money level.
+
+Our last hope in our children in the future, maybe 100 years or so, when those ignorant fuggets got vanished via security authorities (UN elite special forces) worldwide. 
