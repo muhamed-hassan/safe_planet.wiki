@@ -1,10 +1,13 @@
-Think about architectural components as lego cubes whether they're within the same network range (1 system boundaries) or between multiple networks (multiple systems)
+### Think about architectural components as [lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundaries) or between multiple networks (multiple systems)
 
-App (Rest API service): hexagonal
-Data storages (relational or non relational): cylinder
-Message broker (activemq, rabbitmq, kafka, ...): horizontal cylinder
-Load balancer
-Proxy
+***
+
+### Common components: 
+* App (Rest API service): hexagonal
+* Data storages (relational or non-relational databases): cylinder
+* Message broker (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
+* Load balancer
+* Proxy
 
 Add refs for each component from wiki
 
