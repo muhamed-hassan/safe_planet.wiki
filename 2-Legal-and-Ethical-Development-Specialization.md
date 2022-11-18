@@ -1,4 +1,4 @@
-#### Followed Pattern to Define a Developer: Programming Language | Development Framework | Seniority Level
+#### Followed pattern to define a developer: `Programming Language` | `Development Framework` | `Seniority Level`
 
 ***
 
