@@ -1,1 +1,9 @@
-TODO
+# Tools to start over lovely bare metal strong 💪 hardware:
+
+* [Virtualization Technology](https://www.vmware.com/mena.html)
+
+* [Linux](https://en.wikipedia.org/wiki/Linux) with multiple flavors, you can pick up `Ubuntu Server LTS 64 bits version` 😍
+
+* Runtime: which will contain the deployable package that will be executable later and will be able to serve requests 
+
+* Deployable package: this part is variable over time, and the **System admin** will need to move this one from his/her local laptop after building the latest package locally using specific commands, then moving it via `ssh` to the target environment over a certain VM
