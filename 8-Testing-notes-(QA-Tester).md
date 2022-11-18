@@ -1,0 +1,1 @@
+# Shall start testing by the end of each sprint upon deployment to testing-environment to verify the correctness of agreed deliverables periodically using the frontend channels whether it is a web UI OR a mobile UI as a final end user.
