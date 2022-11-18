@@ -5,5 +5,5 @@
 ***
 
 # Plan:
-* Bare metal bloody hell strong hardware according to a certain plan of the platform that will be developed AKA automated using information technology theories which are taught via universities worldwide not just a bull shit made via fugget terrorists in the industry worldwide
+* Bare metal bloody hell strong 💪 hardware according to a certain plan of the platform that will be developed AKA automated using information technology theories which are taught via universities worldwide not just a bull shit made via fugget terrorists in the industry worldwide
 * Some tools depending on the planned environment type and deployment plan whether it'll be manual or automated 
