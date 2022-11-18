@@ -1,0 +1,1 @@
+# Upon initiating a new company and after stabilization as well, don't be afraid to consult professors from different specializations to get the necessary theories for your use cases upon need.
