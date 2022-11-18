@@ -1,6 +1,6 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* [Virtualization Technology](https://www.vmware.com/mena.html)
+* [Virtualization Technology](https://www.vmware.com/mena.html): vmware
 
 * [Linux](https://en.wikipedia.org/wiki/Linux) with multiple flavors, you can pick up `Ubuntu Server LTS 64 bits version` 😍
 
