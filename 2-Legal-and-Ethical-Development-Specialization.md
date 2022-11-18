@@ -1,4 +1,6 @@
-### Followed Pattern to Define a Developer: Programming Language | Development Framework | Seniority Level
+#### Followed Pattern to Define a Developer: Programming Language | Development Framework | Seniority Level
+
+***
 
 ### [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) (with [Spring-Boot](https://spring.io/projects/spring-boot) as a Framework) Developer [[backend](https://en.wikipedia.org/wiki/Distributed_computing)] => Junior or Senior
 
