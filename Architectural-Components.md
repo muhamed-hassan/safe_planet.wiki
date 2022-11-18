@@ -4,7 +4,7 @@
 
 ### Common components: 
 * App ([Rest API service](https://en.wikipedia.org/wiki/Representational_state_transfer)): hexagonal
-* Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): cylinder
+* Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): vertical cylinder
 * [Message broker](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
 * [Load balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing))
 * [Proxy](https://en.wikipedia.org/wiki/Proxy_server)
