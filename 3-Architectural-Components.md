@@ -17,7 +17,7 @@ Those terrorists (thieves) are building fucken toys which are the opposite of al
 
 Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces 🦇) worldwide. 
 
-Sample of GUARDIANS
+**Sample of GUARDIANS**
 ![guardians](https://github.com/muhamed-hassan/safe_planet/blob/master/docs/guardians.jpg)
 
 ***
