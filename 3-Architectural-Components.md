@@ -16,3 +16,26 @@ Justification identifies terrorists (thieves) which resides inside the industry 
 Those terrorists (thieves) are building fucken toys which are the opposite of all the theories which get taught via universities worldwide that are supported by governments (civilization) worldwide, Which means waste of resources in both human and money level.
 
 Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces 🦇) worldwide. 
+
+***
+
+Do not use horizontal scaling in `testing-environment`, just 1 replica is enough which means saving some money like power consumption (electricity bill) and others not on the cost of human lives as those fugget terrorists (thieves) in the industry do. We postpone this step till `production-environment` for high availability and stability and others.
+
+**Hint:** vertical scaling for those components should planned first, because there is a difference between testing and production environments.
+
+Example upon need and Justified use cases:
+
+### Planned components in `testing-environment` before diagraming [TODO...]
+Frontend (Web and mobile)
+Proxy
+APP-1, APP-2, ..., APP-N
+MB-1, ..., MB-N
+DS-1, ..., DS-N
+
+Sample connectors between those components.
+
+Where App is defined as REST API service.
+
+Where MB is defined as Message broker from a certain type according to a certain use case.
+
+Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
