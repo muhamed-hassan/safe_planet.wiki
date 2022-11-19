@@ -17,6 +17,9 @@ Those terrorists (thieves) are building fucken toys which are the opposite of al
 
 Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces 🦇) worldwide. 
 
+Sample of GUARDIANS
+![guardians](https://github.com/muhamed-hassan/safe_planet/blob/master/docs/guardians.jpg)
+
 ***
 
 Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing-environment`, just 1 replica is enough which means saving some money like power consumption (electricity bill) and others not on the cost of human lives as those fugget terrorists (thieves) in the industry do. We postpone this step till `production-environment` for high availability and stability and others.
