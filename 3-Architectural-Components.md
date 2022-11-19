@@ -21,7 +21,9 @@ Our last hope in our children in the future, maybe 100 years later or so, when t
 
 Do not use horizontal scaling in `testing-environment`, just 1 replica is enough which means saving some money like power consumption (electricity bill) and others not on the cost of human lives as those fugget terrorists (thieves) in the industry do. We postpone this step till `production-environment` for high availability and stability and others.
 
-**Hint:** vertical scaling for those components should planned first, because there is a difference between testing and production environments.
+**Hint:** vertical scaling for those components should be planned first, because there is a difference between testing and production environments, also be aware that `production-environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be replicated from `testing-environment` to the newly constructed `production-environment`, then the Testers (QA Stuff) have to do a `regression test` round to double check its usability and stability.
+
+**Timing matters to reduce the bills based on science which get acquired from universities worldwide not as those fugget terrorists (thieves) in the industry do on the cost of the human lives.**
 
 Example upon need and Justified use cases:
 
