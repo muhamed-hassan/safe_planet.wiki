@@ -27,18 +27,18 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ***
 
-Example upon need and Justified use cases:
+### Example upon need and Justified use cases:
 
 ### Planned components in `testing-environment` before diagraming [TODO...]
-Frontend (Web and mobile)
-Proxy
-APP-1, APP-2, ..., APP-N
-MB-1, ..., MB-N
-DS-1, ..., DS-N
+* Frontend (Web and mobile)
+* Proxy
+* APP-1, APP-2, ..., APP-N
+* MB-1, ..., MB-N
+* DS-1, ..., DS-N
 
 Sample connectors between those components.
 
-Where App is defined as REST API service.
+Where App is defined as REST API service(s).
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
@@ -46,19 +46,19 @@ Where DS is defined as data storage and it could be either relational or non rel
 
 ***
 
-Example upon need and Justified use cases:
+### Example upon need and Justified use cases:
 
 ### Planned components in `production-environment` before diagraming [TODO...]
-Frontend (Web and mobile)
-Proxy
-Load Balancer (Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first)
-APP-1, APP-2, ..., APP-N
-MB-1, ..., MB-N
-DS-1, ..., DS-N
+* Frontend (Web and mobile)
+* Proxy
+* Load Balancer (Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first)
+* APP-1, APP-2, ..., APP-N
+* MB-1, ..., MB-N
+* DS-1, ..., DS-N
 
 Sample connectors between those components.
 
-Where App is defined as REST API service.
+Where App is defined as REST API service(s).
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
