@@ -15,4 +15,4 @@ Justification identifies terrorists (thieves) which resides inside the industry 
 
 Those terrorists (thieves) are building fucken toys which are the opposite of all the theories which get taught via universities worldwide that are supported by governments (civilization) worldwide, Which means waste of resources in both human and money level.
 
-Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces) worldwide. 
+Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces 🦇) worldwide. 
