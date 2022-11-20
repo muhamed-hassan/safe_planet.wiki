@@ -12,9 +12,9 @@ Full access to everything
 ***
 # System Admins [Linux Based]:
 * Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
-* Access to components whether it has interface for integration (REST-API) or not as scheduled jobs 
-* Access to web-frontend components made of JavaScript
-* Access to mobile-frontend apps made of Java with Android SDK
+* Access to components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
+* Access to web-frontend components which are made of JavaScript with React
+* Access to mobile-frontend apps which are made of Java with Android SDK
 * If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
 * **Hint:** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
