@@ -15,6 +15,7 @@ Full access to everything
 * Access to components whether it has interface for integration (REST-API) or not as scheduled jobs 
 * Access to web-frontend components made of JavaScript
 * Access to mobile-frontend apps made of Java with Android SDK
+* If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
 
 ***
 # DevOps Engineers [Linux Based]: [in progress ...]
