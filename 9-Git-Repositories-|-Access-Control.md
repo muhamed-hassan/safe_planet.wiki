@@ -18,7 +18,9 @@ Full access to everything
 * If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
 
 ***
-# DevOps Engineers [Linux Based]: [in progress ...]
+# DevOps Engineers [Linux Based]:
+* Access to Jenkins config files which are responsible of CI/CD pipeline, if `deployment automation model is adopted` 
+* If **automated deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment  
 
 ***
 # UI/UX Designer:
