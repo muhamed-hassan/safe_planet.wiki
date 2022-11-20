@@ -11,7 +11,7 @@ Full access to everything
 
 ***
 # System Admins [Linux Based]:
-* Access to data-storage deployment scripts (schema initialization and structure filling periodically)
+* Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
 * Access to components whether it has interface for integration (REST-API) or not as scheduled jobs 
 * Access to web-frontend components made of JavaScript
 * Access to mobile-frontend apps made of Java with Android SDK
