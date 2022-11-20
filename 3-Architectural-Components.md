@@ -53,6 +53,8 @@ Where DS is defined as data storage and it could be either relational or non rel
 
 ### Example upon need and Justified use cases:
 
+### Be aware that `production-environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be **replicated** from `testing-environment` to the newly constructed `production-environment`, then the Testers (QA Stuff) have to do a regression test round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
+
 ### Planned components in `production-environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
