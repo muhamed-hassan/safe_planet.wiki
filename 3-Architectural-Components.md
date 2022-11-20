@@ -3,7 +3,7 @@
 ***
 
 ### Common components: 
-* App ([Rest API service](https://en.wikipedia.org/wiki/Representational_state_transfer)): hexagonal
+* App ([Rest API service](https://en.wikipedia.org/wiki/Representational_state_transfer))[Has interface for integration with components within the same system boundary or other systems via certain techniques, just plan mate, and avoid waste]: hexagonal
 * App (Scheduled Jobs): `if you have enough theoretical background, then you can utilize this component to generate necessary analytics from large data volumes if needed and other techniques to save disk storage and separate data-read from data-write with minimal possible cost`
 * Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): vertical cylinder
 * [Message broker](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
