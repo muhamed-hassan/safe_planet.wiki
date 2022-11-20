@@ -20,6 +20,8 @@
 
 3. Central banks which are controlling the money worldwide and other sub-banks because they're subject to the governing systems, hence no need for other fucken toys (terrorists AKA mafia) who call themselves payment providers or money transfer companies or any other bullshit
 
+4. Ride-sharing systems (taxis) shall be subject as well to governing systems later as it represents a type of public transportation and governed electronically from the drivers POV to stabilize their life as mentioned before and keep the rights of riders as well **[lives saving]**
+
 
 
 
