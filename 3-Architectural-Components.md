@@ -32,6 +32,8 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ### Example upon need and Justified use cases:
 
+### Deconstruct the `testing-environment` upon moving and stabilization in `production_environment` and going live, the bare metal of `testing_environment` should be cleaned and maintained for future projects after that.
+
 ### Planned components in `testing-environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
