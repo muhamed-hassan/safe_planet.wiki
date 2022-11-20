@@ -1,7 +1,5 @@
-TODO ...
-
 # Java Architect:
-Full access to everything 
+Full access to everything for auditing purposes and measuring the variance with the plan upon need
 
 ***
 # Developers:
