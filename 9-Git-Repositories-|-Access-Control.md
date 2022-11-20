@@ -18,5 +18,6 @@ Full access to everything
 # DevOps Engineers [Linux Based]: [in progress ...]
 
 ***
-# UI/UX Designer: [in progress ...]
+# UI/UX Designer:
+#### Planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion
 
