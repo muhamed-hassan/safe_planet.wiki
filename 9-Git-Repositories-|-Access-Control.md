@@ -19,5 +19,5 @@ Full access to everything
 
 ***
 # UI/UX Designer:
-#### Planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion
+#### Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
 
