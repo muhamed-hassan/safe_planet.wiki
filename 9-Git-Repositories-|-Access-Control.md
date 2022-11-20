@@ -16,11 +16,13 @@ Full access to everything
 * Access to web-frontend components made of JavaScript
 * Access to mobile-frontend apps made of Java with Android SDK
 * If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
+* **Hint:** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
-# DevOps Engineers [Linux Based]:
-* Access to Jenkins config files which are responsible of CI/CD pipeline, if `deployment automation model is adopted` 
-* If **automated deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment  
+# DevOps Engineers [Linux Based]: `if deployment automation model is adopted`
+* Access to Jenkins config files which are responsible of CI/CD pipeline
+* If **containerization model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment  
+* **Hint:** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
 # UI/UX Designer:
