@@ -26,7 +26,7 @@ I doubt if those fagot terrorists have legal existence like licenses or so. Also
 ***
 
 # Enhancement:
-* Replace payment_device_frontend with a tech in pos frontend machine (Web frontend) with a qr code to do the banking tx directly between the shop and the customer
+* Replace payment_device_frontend with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a qr code to do the banking tx directly between the shop and the customer
 * Feature in banking_mobile_app to scan the qr code and do the tx, then notify the pos (Web frontend) upon successful tx
 
 Add wiki about embedding info in qr code, then reading it
