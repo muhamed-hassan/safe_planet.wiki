@@ -5,3 +5,4 @@
 5. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 6. [Virtualization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Manual-Deployment)
 7. [Virtualization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Automated-Deployment)
+8. [Containerization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Manual-Deployment)
