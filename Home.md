@@ -14,7 +14,7 @@
 
 ***
 
-fagot terrorists (thieves) understand this kind of java backend development companies regarding enterprise information systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in science which means they're sluts fagot terrorists at the end.
+`fagot terrorists (thieves) understand this kind of java backend development companies regarding enterprise information systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in science which means they're sluts fagot terrorists at the end.`
 
 ***
 
