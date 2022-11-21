@@ -7,3 +7,4 @@
 7. [Virtualization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Automated-Deployment)
 8. [Containerization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Manual-Deployment)
 9. [Containerization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Automated-Deployment)
+10. [Git Repositories | Access Control](https://github.com/muhamed-hassan/safe_planet/wiki/Git-Repositories-%7C-Access-Control)
