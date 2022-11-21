@@ -1,0 +1,12 @@
+## Newcomers shall have:
+* An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
+* Clean Windows OS based laptop with min specs as this: `16 G of RAM | i7 CPU | 250 G SSD` from `Internal IT Unit` ready to start working effectively 
+
+***
+
+## Newcomers shall have exposure to the KB (Knowledge base) of the system under construction to know information about:
+* Planned and designed Architecture
+* Some useful diagrams, (LAZY TERRORISTS DONT SHOW THERE INITIAL INTENT)
+* CI/CD plan and design if deployment automation is adopted
+* Git repositories access according to his/her title
+* Tools to install to start work
