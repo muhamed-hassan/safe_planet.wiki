@@ -1,13 +1,3 @@
-# Base theories from universities worldwide regardless of suggested references: 
-
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
-
-* [Linux](https://en.wikipedia.org/wiki/Linux)
-
-* [Information Security](https://en.wikipedia.org/wiki/Information_security)
-
-***
-
 # Hint: for the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.
 
 ***
