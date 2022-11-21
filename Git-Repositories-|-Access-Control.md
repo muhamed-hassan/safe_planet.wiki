@@ -1,6 +1,8 @@
 # Java Architect:
 Full access to everything for auditing purposes and measuring the variance with the plan upon need
 
+**VERY IMPORTANT:** MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
+
 ***
 # Developers:
 * [Java backend] => Junior or Senior: `Access to components whether it has interface for integration (REST-API) or not as scheduled jobs` 
