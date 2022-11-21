@@ -2,7 +2,7 @@
 
 ***
 
-# Those governmental services shall get investigated first because it affects the country underlying infrastructure:
+# Those governmental services shall get investigated first because it affects a country underlying infrastructure:
 
 1. [Telecom providers](https://en.wikipedia.org/wiki/Telecommunications) => It's like services from postal offices 
 
