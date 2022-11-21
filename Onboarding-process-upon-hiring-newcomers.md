@@ -8,5 +8,5 @@
 * Planned and designed Architecture
 * Some useful diagrams, (LAZY TERRORISTS DONT SHOW THERE INITIAL INTENT)
 * CI/CD plan and design if deployment automation is adopted
-* Git repositories access according to his/her title
+* Access control according to his/her title like (Git repositories, Jira, ...)
 * Tools to install to start work
