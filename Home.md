@@ -22,6 +22,31 @@
 
 4. Ride-sharing systems (taxis) shall be subject as well to governing systems later as it represents a type of public transportation and governed electronically from the drivers POV to stabilize their life as mentioned before and keep the rights of riders as well **[lives saving]**
 
+***
+
+fagot terrorists (thieves) understand this kind of java backend development companies regarding enterprise information systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in science which means they're sluts fagot terrorists at the end.
+
+***
+
+# Fighting terrorism plan: ✊️
+Build, stabilize, then route the traffic to end users and cut the water (stolen services via those terrorists that they use to terrify the surrounding society by their doings).
+Finally those fagots will vanished without a single drop of blood.
+I doubt if those fagot terrorists have legal existence like licenses or so. Also the paid taxes from them are dust , it doesn't make any sense,  just a waste of resources from all types. How the fuck they do their doings and still???
+
+***
+
+# Enhancement:
+* Replace payment_device_frontend with a tech in pos frontend machine (Web frontend) with a qr code to do the banking tx directly between the shop and the customer
+* Feature in banking_mobile_app to scan the qr code and do the tx, then notify the pos (Web frontend) upon successful tx
+
+Add wiki about embedding info in qr code, then reading it
+
+* Utilities bills (electricity, water, gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web frontend or a mobile frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
+
+* Paying telecom fees via governmental channels as Web frontend or mobile frontend
+
+Hint: ministry of information technology should be accountable for this shit in front of judicial system where governmental entities are punished for this kind of terrorism because it should have fagot terrorists to give some sort of licenses for those fagot terrorists in the industry to cause a damage to the society in that way. 
+
 
 
 
