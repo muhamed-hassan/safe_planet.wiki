@@ -9,4 +9,4 @@
 9. [Containerization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Automated-Deployment)
 10. [Git Repositories | Access Control](https://github.com/muhamed-hassan/safe_planet/wiki/Git-Repositories-%7C-Access-Control)
 11. [Testing notes (QA Tester)](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-12. [Daily Standups](https://github.com/muhamed-hassan/safe_planet/wiki/Daily-Standup)
+12. [Daily Standups](https://github.com/muhamed-hassan/safe_planet/wiki/Daily-Standups)
