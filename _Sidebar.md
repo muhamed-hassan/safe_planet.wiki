@@ -1,4 +1,5 @@
 1. [Overview](https://github.com/muhamed-hassan/safe_planet/wiki/Overview)
 2. [University Role](https://github.com/muhamed-hassan/safe_planet/wiki/University-Role)
 3. [Architectural Components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
-4. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+4. [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+5. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
