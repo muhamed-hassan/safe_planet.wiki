@@ -3,3 +3,4 @@
 3. [Architectural Components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 4. [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 5. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+6. [Virtualization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Manual-Deployment)
