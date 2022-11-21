@@ -6,7 +6,7 @@
 
 ## Newcomers shall have exposure to the KB (Knowledge base) of the system under construction to know information about:
 * Planned and designed Architecture
-* Some useful diagrams, (LAZY TERRORISTS DONT SHOW THEIR INITIAL INTENT)
+* Some other useful diagrams, (LAZY TERRORISTS DONT SHOW THEIR INITIAL INTENT)
 * CI/CD plan and design if deployment automation is adopted
 * Access control according to his/her title like (Git repositories, Jira, ...)
 * Tools to install to start work
