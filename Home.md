@@ -1,5 +1,7 @@
 # Hint: for the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.
 
+# Hint: Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, and others ...
+
 ***
 
 # Those governmental services shall get investigated first because it affects a country underlying infrastructure:
