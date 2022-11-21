@@ -21,6 +21,8 @@
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
+* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+
 ***
 
 ### Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries)
