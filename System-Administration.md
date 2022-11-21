@@ -16,6 +16,6 @@
 
 * `Junior System Admins [Linux Based]` are responsible for periodical manual deployment at the end of each sprint if virtualization model is adopted
 
-* `Senior DevOps Engineers [Linux Based]` are responsible for planning the CI/CD pipeline if automated deployment model is adopted and mentoring `Junior DevOps Engineers [Linux Based]`
+* `Senior DevOps Engineers [Linux Based]` are responsible for planning the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if automated deployment model is adopted and mentoring `Junior DevOps Engineers [Linux Based]`
 
-* `Junior DevOps Engineers [Linux Based]` are responsible for implementing the CI/CD pipeline if automated deployment model is adopted
+* `Junior DevOps Engineers [Linux Based]` are responsible for implementing the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if automated deployment model is adopted
