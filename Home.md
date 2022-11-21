@@ -26,14 +26,18 @@ I doubt if those fagot terrorists have legal existence like licenses or so. Also
 ***
 
 # Enhancement:
-* Replace payment_device_frontend with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a qr code to do the banking tx directly between the shop and the customer
-* Feature in banking_mobile_app to scan the qr code and do the tx, then notify the pos (Web frontend) upon successful tx
+
+* Replace `payment_device_frontend` with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a qr code to do the banking payment transaction directly between the shop and the customer
+
+* Feature in `banking_mobile_app` to scan the qr code and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) (Web frontend) upon successful payment transaction
 
 Add wiki about embedding info in qr code, then reading it
 
 * Utilities bills (electricity, water, gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web frontend or a mobile frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
 * Paying telecom fees via governmental channels as Web frontend or mobile frontend
+
+***
 
 **Hint:** ministry of information technology should be accountable for this shit in front of judicial system where governmental entities are punished for this kind of terrorism because it should have fagot terrorists to give some sort of licenses for those fagot terrorists in the industry to cause a damage to the society in that way. 
 
