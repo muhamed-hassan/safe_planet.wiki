@@ -1,3 +1,27 @@
+# Base theories from universities worldwide regardless of suggested references: 
+
+* [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+
+* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+
+* [Linux](https://en.wikipedia.org/wiki/Linux)
+
+* [Information Security](https://en.wikipedia.org/wiki/Information_security)
+
+* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+
+* [Database Systems](https://en.wikipedia.org/wiki/Database)
+
+* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+
+* [Digital design (circuits design)](https://en.wikipedia.org/wiki/Digital_electronics)
+
+* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+
+* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+
+***
+
 ### Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries)
 
 ***
