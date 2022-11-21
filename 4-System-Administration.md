@@ -7,3 +7,13 @@
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
 ***
+
+# Roles:
+
+* Senior System Admins [Linux Based] are responsible to construct the underlying infrastructure to host the platform/solution effectively on a bare metal hardware upon finalizing the design given via the Java Architect and mentoring Junior System Admins [Linux Based]  
+
+* Junior System Admins [Linux Based] are responsible for periodical manual deployment at the end of each sprint
+
+* Senior DevOps Engineers [Linux Based] are responsible for planning the CI/CD pipeline and mentoring Junior DevOps Engineers [Linux Based]
+
+* Junior DevOps Engineers [Linux Based] are responsible for implementing the CI/CD pipeline 
