@@ -52,6 +52,7 @@
 
 ***
 ***
+***
 
 # Roles:
 
@@ -59,26 +60,33 @@
 * adding new features to the system under construction and 
 * doing code review to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
 * mentoring `Junior Java Developers [Backend]`  
+***
 
 `Junior Java Developers [Backend]` are responsible of:
 *  adding new features to the system under construction 
+***
 
 `Senior JavaScript Developers [Web Frontend]` are responsible of:
 * adding new features to the system under construction and 
 * doing code review to other `Senior JavaScript Developers [Web Frontend]` and `Junior JavaScript Developers [Web Frontend]` beside 
 * mentoring `Junior JavaScript Developers [Web Frontend]`  
+***
 
 `Junior JavaScript Developers [Web Frontend]` are responsible of: 
 * adding new features to the system under construction
+***
 
 `Senior Java Developers [Mobile Frontend]` are responsible of:
 * adding new features to the system under construction and 
 * doing code review to other `Senior Java Developers [Mobile Frontend]` and `Junior Java Developers [Mobile Frontend]` beside 
 * mentoring `Junior Java Developers [Mobile Frontend]`  
+***
 
 `Junior Java Developers [Mobile Frontend]` are responsible of: 
 * adding new features to the system under construction
+***
 
+***
 ***
 ***
 
