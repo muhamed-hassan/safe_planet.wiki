@@ -33,7 +33,7 @@ I doubt if those fagot terrorists have legal existence like licenses or so. Also
 
 * Feature in `banking_mobile_app` to scan the [QR CODE](https://en.wikipedia.org/wiki/QR_code) and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) (Web frontend) upon successful payment transaction
 
-**Hint:** [QR CODE](https://en.wikipedia.org/wiki/QR_code): Can embed info in it, then reading it later upon need in a certain use case, think of it as a lego cube to solve a problem
+**Hint:** [QR CODE](https://en.wikipedia.org/wiki/QR_code) Can embed info in it, then reading it later upon need in a certain use case, think of it as a lego cube to solve a problem
 
 * Utilities bills (electricity, water, gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web frontend or a mobile frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
