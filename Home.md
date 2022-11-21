@@ -27,11 +27,11 @@ I doubt if those fagot terrorists have legal existence like licenses or so. Also
 
 # Enhancement:
 
-* Replace `payment_device_frontend` with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a qr code to do the banking payment transaction directly between the shop and the customer
+* Replace `payment_device_frontend` with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a [QR CODE](https://en.wikipedia.org/wiki/QR_code) to do the banking payment transaction directly between the shop and the customer
 
-* Feature in `banking_mobile_app` to scan the qr code and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) (Web frontend) upon successful payment transaction
+* Feature in `banking_mobile_app` to scan the [QR CODE](https://en.wikipedia.org/wiki/QR_code) and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) (Web frontend) upon successful payment transaction
 
-Add wiki about embedding info in qr code, then reading it
+**Hint:** [QR CODE](https://en.wikipedia.org/wiki/QR_code): Can embed info in it, then reading it later upon need in a certain use case, think of it as a lego cube to solve a problem
 
 * Utilities bills (electricity, water, gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web frontend or a mobile frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
