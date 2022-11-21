@@ -1,3 +1,7 @@
+## Prerequisites to start clean mate: [Legal/Ethical Corporation Model](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend)
+
+## Life Wisdom: GARBAGE IN => GARBAGE OUT
+
 ## Newcomers shall have:
 * An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
 * Clean Windows OS based laptop with min specs as this: `16 G of RAM | i7 CPU | 250 G SSD` from `Internal IT Unit` ready to start working effectively 
