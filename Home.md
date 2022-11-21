@@ -25,7 +25,7 @@ I doubt if those fagot terrorists have legal existence like licenses or so. Also
 
 ***
 
-# Enhancement:
+# Enhancements:
 
 * Replace `payment_device_frontend` with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine (Web frontend) with a [QR CODE](https://en.wikipedia.org/wiki/QR_code) to do the banking payment transaction directly between the shop and the customer
 
