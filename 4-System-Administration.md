@@ -10,10 +10,10 @@
 
 # Roles:
 
-* Senior System Admins [Linux Based] are responsible to construct the underlying infrastructure to host the platform/solution effectively on a bare metal hardware upon finalizing the design given via the Java Architect and mentoring Junior System Admins [Linux Based]  
+* `Senior System Admins [Linux Based]` are responsible to construct the underlying infrastructure to host the platform/solution effectively on a bare metal hardware upon finalizing the design given via the `Java Architect` and mentoring `Junior System Admins [Linux Based]`  
 
-* Junior System Admins [Linux Based] are responsible for periodical manual deployment at the end of each sprint
+* `Junior System Admins [Linux Based]` are responsible for periodical manual deployment at the end of each sprint if virtualization model is adopted
 
-* Senior DevOps Engineers [Linux Based] are responsible for planning the CI/CD pipeline and mentoring Junior DevOps Engineers [Linux Based]
+* `Senior DevOps Engineers [Linux Based]` are responsible for planning the CI/CD pipeline if automated deployment model is adopted and mentoring `Junior DevOps Engineers [Linux Based]`
 
-* Junior DevOps Engineers [Linux Based] are responsible for implementing the CI/CD pipeline 
+* `Junior DevOps Engineers [Linux Based]` are responsible for implementing the CI/CD pipeline if automated deployment model is adopted
