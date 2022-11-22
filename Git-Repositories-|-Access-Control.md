@@ -6,7 +6,7 @@ Full access to everything for auditing purposes and measuring the variance with 
 ***
 # Developers:
 * [Java backend] => Junior or Senior: `Access to components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot` 
-* [JavaScript] web-frontend => Junior or Senior: `Access to web-frontend components made of JavaScript`
+* [JavaScript] web-frontend => Junior or Senior: `Access to web-frontend components made of JavaScript with React`
 * [Java] mobile-frontend => Junior or Senior: `Access to mobile-frontend apps made of Java with Android SDK`
 
 ***
