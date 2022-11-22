@@ -19,7 +19,7 @@
 `For Camouflage and diversion purposes:
 Build a new project with a cover as much as you can, stabilize (well design and architecture), verify via QA, then suddenly at 00.00 route the traffic and announce in public channels the take over of those services to government`
 
-`Thieves of country's infrastructure are the first priority to start manual-enterprise-information-systems effectively`
+`Thieves of country's infrastructure are the first priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
 
 `Evaporate the target, don't leave tails. ✊️`
 
