@@ -2,6 +2,8 @@
 
 ## Life Wisdom: GARBAGE IN => GARBAGE OUT
 
+## Hint: Evaporate the existing unstable structures, it's dust AKA waste of human lives and money. It's known as terror targets. identify => vanish 
+
 ***
 ***
 ***
