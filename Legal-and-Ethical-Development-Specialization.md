@@ -8,8 +8,6 @@
 
 * [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
-* [Database Systems](https://en.wikipedia.org/wiki/Database)
-
 * [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
@@ -17,6 +15,8 @@
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+
+* [Database Systems](https://en.wikipedia.org/wiki/Database)
 
 ## JavaScript Frontend Web Developers (Junior | Senior)
 
