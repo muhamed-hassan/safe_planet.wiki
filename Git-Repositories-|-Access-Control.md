@@ -1,3 +1,7 @@
+# `VERY IMPORTANT`: Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live documentation and be used later upon need under the supervision of the CTO and Java Architect. Also note that another unit (Department) should be responsible for giving the Access control (Permission) to those titles which is called the `Internal IT Unit`
+
+***
+
 # Java Architect:
 Full access to everything for auditing purposes and measuring the variance with the plan upon need
 
