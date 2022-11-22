@@ -2,6 +2,8 @@
 
 **Hint:** `Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...`
 
+`LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
+
 ***
 
 # Those governmental services shall get investigated first because it affects a country underlying infrastructure:
