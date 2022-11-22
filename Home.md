@@ -14,6 +14,15 @@
 
 4. Ride-sharing systems (taxis) shall be subject as well to governing systems later as it represents a type of public transportation and governed electronically from the drivers POV to stabilize their life as mentioned before and keep the rights of riders as well **[lives saving]**
 
+`For Camouflage and diversion purposes:
+Build, stabilize, verify, then suddenly at 00.00 route the traffic and announce in public channels the take over of those services to government`
+
+`Thieves of country's infrastructure are the first priority to start manual-enterprise-information-systems effectively`
+
+`Evaporate the target, don't leave tails. ✊️`
+
+For fun, enjoy with this book: [The art of war "sun tzu"](https://www.amazon.com/Art-War-Sun-Tzu/dp/1599869772)
+
 ***
 
 `fagot terrorists (thieves) understand this kind of java backend development companies regarding enterprise information systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in science which means they're sluts fagot terrorists at the end.`
