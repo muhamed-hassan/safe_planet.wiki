@@ -15,7 +15,7 @@
 4. Ride-sharing systems (taxis) shall be subject as well to governing systems later as it represents a type of public transportation and governed electronically from the drivers POV to stabilize their life as mentioned before and keep the rights of riders as well **[lives saving]**
 
 `For Camouflage and diversion purposes:
-Build, stabilize, verify, then suddenly at 00.00 route the traffic and announce in public channels the take over of those services to government`
+Build a new project with a cover as much as you can, stabilize (well design and architecture), verify via QA, then suddenly at 00.00 route the traffic and announce in public channels the take over of those services to government`
 
 `Thieves of country's infrastructure are the first priority to start manual-enterprise-information-systems effectively`
 
