@@ -15,6 +15,7 @@ Product Owner (type x) AND Java Architect (type y)
 v
 
 Senior System Admins (Linux Based) AND Junior System Admins (Linux Based)
+
 `If automation model is applied:` Senior DevOps Engineer (Linux Based) AND Junior DevOps Engineer (Linux Based)
 
 |
