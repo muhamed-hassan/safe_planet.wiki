@@ -11,3 +11,4 @@
 11. [Testing notes (QA Tester)](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 12. [Daily Standups](https://github.com/muhamed-hassan/safe_planet/wiki/Daily-Standups)
 13. [Onboarding process upon hiring newcomers](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers)
+14. [Jira Tickets Flow](https://github.com/muhamed-hassan/safe_planet/wiki/Jira-%7C-Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
