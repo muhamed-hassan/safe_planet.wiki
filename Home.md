@@ -1,3 +1,8 @@
+# Allah (The GOD of this universe) gives us the brain to think and reasoning about everything to make our lives better and gives us 2 options whether to be a believer by your doings to benefit yourself and the  surrounding society in a good way to go to heaven after your death or vice versa as a mother fucker thieve terrorist disbeliever savage dog who goes to hell after his/her death before wiping out the universe after judgment day, its your choice mate 😇
+
+***
+***
+
 # Funny real sad facts:
 
 * `For the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
@@ -11,7 +16,6 @@
 `LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
 `Life wisdom:` always start clean on a stable ground with deterministic final state to stabilise and launch.
-
 
 ***
 
