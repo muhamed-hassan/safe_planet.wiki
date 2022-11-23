@@ -10,6 +10,9 @@
 
 `LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
+`Life wisdom:` always start clean on a stable ground with deterministic final state to stabilise and launch.
+
+
 ***
 
 # Those governmental services shall get investigated first because it affects a country underlying infrastructure:
