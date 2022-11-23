@@ -1,11 +1,22 @@
-# `VERY IMPORTANT`: Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live documentation and be used later upon need under the supervision of the CTO and Java Architect. Also note that another unit (Department) should be responsible for giving the Access control (Permission) to those titles which is called the `Internal IT Unit`
+# `VERY IMPORTANT`: 
+* Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live documentation and be used later upon need under the supervision of the CTO and Java Architect. Also note that another unit (Department) should be responsible for giving the Access control (Permission) to those titles which is called the `Internal IT Unit`
+
+* MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
+
+***
+# Business Analyst:
+* Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
+
+***
+# UI/UX Designer:
+* Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
 
 ***
 
 # Java Architect:
 Full access to everything for auditing purposes and measuring the variance with the plan upon need
 
-**VERY IMPORTANT:** MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
+
 
 ***
 # Developers:
@@ -28,7 +39,5 @@ Full access to everything for auditing purposes and measuring the variance with 
 * If **containerization model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
 * **Hint:** `Jenkinsfile` and `Docker` and `Kubernetes` configurations shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
-***
-# UI/UX Designer:
-* Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
+
 
