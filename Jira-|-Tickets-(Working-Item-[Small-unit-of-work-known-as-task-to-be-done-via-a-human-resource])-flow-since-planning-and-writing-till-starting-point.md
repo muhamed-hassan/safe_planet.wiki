@@ -54,3 +54,5 @@ Legal/Ethical work buffer: ticket by ticket to avoid burning out the human resou
 Code review request occurs during the standup as well like previous case (state: in review). Assignee is changed to the reviewer person. More details...
 
 Append ui/ux output to frontend tickets 
+
+https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/
