@@ -1,8 +1,10 @@
-**Hint:** `for the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
+# Funny real sad facts:
 
-**Hint:** `Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...`
+* `for the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
 
-**Hint:** `Ignorant Cow boys style 🥚🍾🤠 in automating manual-enterprise-information-system is by having a chicken 🐔 who produces golden eggs proportional with time by having a bull shit called fixed product called generic dynamic product who doesn't fit their needs or makes their lives easier => some sort of absence of the universities theories worldwide is a terror negative affect to our societies globally.`
+* `Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...`
+
+* `Ignorant Cow boys style 🥚🍾🤠 in automating manual-enterprise-information-system is by having a chicken 🐔 who produces golden eggs proportional with time by having a bull shit called fixed product called generic dynamic product who doesn't fit their needs or makes their lives easier => some sort of absence of the universities theories worldwide is a terror negative affect to our societies globally.`
 
 `LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
