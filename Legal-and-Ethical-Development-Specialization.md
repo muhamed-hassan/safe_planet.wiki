@@ -84,6 +84,7 @@
 
 `Senior Java Developers [Mobile Frontend]` are responsible of:
 * adding new features to the system under construction and 
+* [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting mobile-frontend-component to backend components and structuring the app without mentioning details, also mention to him/her that this is a presentation concern which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Mobile Frontend]` and `Junior Java Developers [Mobile Frontend]` beside 
 * mentoring `Junior Java Developers [Mobile Frontend]` 
  
