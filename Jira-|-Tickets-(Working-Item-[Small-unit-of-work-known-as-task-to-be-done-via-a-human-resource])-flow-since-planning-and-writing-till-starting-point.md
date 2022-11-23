@@ -2,6 +2,8 @@ TODO ...
 
 Add wikis here as well later
 
+Configure Jira and Git to maintain development history (Commits and PRs) before start working on tickets using `jira_ticket_number` 
+
 Business Analyst 
 
 |
