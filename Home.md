@@ -1,4 +1,4 @@
-# Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better and gives us 2 options whether to be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death or vice versa as a mother fucker thieve terrorist hypocrite disbeliever savage dog who goes to hell after his/her death before wiping out the universe after judgment day, its your choice mate 😇
+# Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better and gives us 2 options whether to be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death or vice versa as a mother fucker thieve terrorist hypocrite disbeliever savage dog who goes to hell 🔥 after his/her death before wiping out the universe after judgment day, its your choice mate 😇
 
 ***
 ***
