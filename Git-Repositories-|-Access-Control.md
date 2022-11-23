@@ -14,9 +14,7 @@
 ***
 
 # Java Architect:
-Full access to everything for auditing purposes and measuring the variance with the plan upon need
-
-
+* Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
 
 ***
 # Developers:
