@@ -1,10 +1,12 @@
 # Funny real sad facts:
 
-* `for the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
+* `For the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
 
 * `Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...`
 
 * `Ignorant Cow boys style 🥚🍾🤠 in automating manual-enterprise-information-system is by having a chicken 🐔 who produces golden eggs proportional with time by having a bull shit called fixed product called generic dynamic product who doesn't fit their needs or makes their lives easier => some sort of absence of the universities theories worldwide is a terror negative affect to our societies globally.`
+
+* `Existing bull shit 🤮🤢 can be used to got lessons for the future to initiate a bloody hell strong productive 💪 corporation which provides automation to large fucken high loads manual-enterprise-information-systems via universities theories worldwide. It's like experimenting something multiple times on lab rats 🐁 to get something authentic 👌 proven useful to the society 😊`
 
 `LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
