@@ -106,9 +106,6 @@ Negative Scenario: Ticket will be reopened back to Developers based on a certain
 ***
 ***
 
-Paper based then e-diagram it
-
-
 Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
 Mention: periodical demos to client at the end of each sprint via the product owner on the testing environment before moving to production upon completion and double checking the full demo on production as well with tea and biscuits 😀
