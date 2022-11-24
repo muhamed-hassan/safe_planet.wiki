@@ -34,9 +34,28 @@ v
 
 ***
 
-Senior System Admins (Linux Based) AND Junior System Admins (Linux Based)
+Then the `next state` can be started which is implementing the tickets from Technical type which done previously via the `Java Architect`.
 
-`If automation model is applied:` Senior DevOps Engineer (Linux Based) AND Junior DevOps Engineer (Linux Based)
+**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+
+Implementers: 
+* Senior System Admins (Linux Based)
+* `If automation model is applied:` Senior DevOps Engineers (Linux Based)
+* Senior Java Developers [Backend]
+* Senior JavaScript Developers [Web-Frontend]
+* Senior Java Developers [Mobile-Frontend]
+
+Happy Scenario:
+
+* **The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+
+* **The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to `Java Architect` for auditing**
+
+* **The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the auditing process via the `Java Architect`**
+
+* **The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Java Architect`**
+
+* **The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`**
 
 |
 
