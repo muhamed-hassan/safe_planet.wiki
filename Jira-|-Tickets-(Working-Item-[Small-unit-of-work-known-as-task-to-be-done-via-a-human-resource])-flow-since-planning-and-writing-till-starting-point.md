@@ -87,6 +87,8 @@ v   |
 
 Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. Hint: To avoid burning out those human resources, they shall start working at the end of each sprint, so they can see a done tickets to start working on, to avoid wasting their time.
 
+`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow, just check the below instructions
+
 At the end of the sprint, when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
 
 The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
