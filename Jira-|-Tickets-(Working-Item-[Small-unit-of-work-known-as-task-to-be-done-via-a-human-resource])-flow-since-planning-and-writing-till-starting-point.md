@@ -26,7 +26,7 @@ v
 
 Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing-environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
 
-The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)
+**The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)**
 
 |
 
