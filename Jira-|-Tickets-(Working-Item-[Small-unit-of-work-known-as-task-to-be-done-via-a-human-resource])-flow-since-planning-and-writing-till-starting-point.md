@@ -43,15 +43,15 @@ Implementers:
 
 Happy Scenario:
 
-* **The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+* The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
-* **The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to `Java Architect` for auditing**
+* The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to `Java Architect` for auditing
 
-* **The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the auditing process via the `Java Architect`**
+* The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the auditing process via the `Java Architect`
 
-* **The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Java Architect`**
+* The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Java Architect`
 
-* **The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`**
+* The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`
 
 Negative Scenario: just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
 
@@ -67,15 +67,15 @@ Then the `next state` can be started which is adding features via the `Developer
 
 Happy Scenario:
 
-* **The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+* The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
-* **The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`**
+* The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
-* **The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the reviewing process via the `Senior Developer`**
+* The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the reviewing process via the `Senior Developer`
 
-* **The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Senior Developer` according to his/her specialization**
+* The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Senior Developer` according to his/her specialization
 
-* **The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`**
+* The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 Negative Scenario: just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
 
@@ -93,9 +93,9 @@ At the end of the sprint, when the `Scrum Master (Team Lead)` found done tickets
 
 Happy Scenario:
 
-* **The ticket state is [In Test](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+* The ticket state is [In Test](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
-* **The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`**
+* The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
 
 Negative Scenario: Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))]
 
