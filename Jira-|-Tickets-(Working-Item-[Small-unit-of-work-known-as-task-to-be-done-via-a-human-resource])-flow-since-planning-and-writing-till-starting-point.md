@@ -89,12 +89,21 @@ v   |
 
 ***
 
-Then the `next state` can be started which is testing the done features via the Testers (QA Stuff). Hint: To avoid burning out those human resources, they shall start working at the end of each sprint, so they can see a done tickets to start working on, to avoid wasting their time.
+Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. Hint: To avoid burning out those human resources, they shall start working at the end of each sprint, so they can see a done tickets to start working on, to avoid wasting their time.
 
 At the end of the sprint, when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
 
+**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+
+Happy Scenario:
+
+* **The ticket state is [In Test](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+
+* **The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`**
+
 Testers (QA Stuff) [NOTE: ticket will be reopened back to Developers based on a certain flow: https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)]
 
+***
 
 Paper based then e-diagram it
 
