@@ -104,10 +104,10 @@ Negative Scenario: Ticket will be reopened back to Developers based on a certain
 
 Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
-Mention: periodical demos to client at the end of each sprint via the product owner on the testing environment before moving to production upon completion and double checking the full demo on production as well with tea and biscuits 😀
+Periodical demos to the client at the end of each sprint via the `Product Owner` on the `testing-environment` before moving to production upon completion and double checking the full demo on `production-environment` as well with tea and biscuits 😀
 
-Legal/Ethical work buffer: ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end, and be focused not energy drained
+`Legal/Ethical work buffer:` Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained
 
-Code review request occurs during the standup as well like previous case (state: in review). Assignee is changed to the reviewer person.
+Code review request occurs during the daily standups as well like previous case (state: in review). Assignee is changed to the reviewer person.
 
-Attach `UI/UX Designer` output to the frontend tickets 
+Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels
