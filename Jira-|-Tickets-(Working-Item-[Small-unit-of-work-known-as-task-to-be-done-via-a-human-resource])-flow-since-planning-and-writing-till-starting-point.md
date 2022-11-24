@@ -57,9 +57,13 @@ Happy Scenario:
 
 * **The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`**
 
+Negative Scenario: just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
+
 |
 
 v
+
+***
 
 Developers (TODO: add more details later)
 
