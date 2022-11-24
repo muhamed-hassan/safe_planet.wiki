@@ -2,19 +2,35 @@ TODO ...
 
 Add wikis here as well later
 
+Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
+
 Configure Jira and Git to maintain development history (Commits and PRs) before start working on tickets using `jira_ticket_number` 
 
-Business Analyst 
+***
+
+`Business Analyst:` Starting analysis and doing necessary diagrams, then store the result periodically in a specific Git repository to maintain the project's history for future's live documentation.  
 
 |
 
 v
 
-Product Owner (type x) AND Java Architect (type y)
+***
+
+Then the `next state` can be started which is start making the wireframes and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live documentation.
 
 |
 
 v
+
+***
+
+Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing-environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
+
+|
+
+v
+
+***
 
 Senior System Admins (Linux Based) AND Junior System Admins (Linux Based)
 
