@@ -101,7 +101,7 @@ Happy Scenario:
 
 * **The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`**
 
-Testers (QA Stuff) [NOTE: ticket will be reopened back to Developers based on a certain flow: https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)]
+Testers (QA Stuff) [NOTE: ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))]
 
 ***
 
