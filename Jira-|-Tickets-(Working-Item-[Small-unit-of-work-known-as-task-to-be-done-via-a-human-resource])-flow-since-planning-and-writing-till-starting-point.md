@@ -1,7 +1,3 @@
-TODO ...
-
-Add wikis here as well later
-
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
 Configure Jira and Git to maintain development history (Commits and PRs) before start working on tickets using `jira_ticket_number` 
