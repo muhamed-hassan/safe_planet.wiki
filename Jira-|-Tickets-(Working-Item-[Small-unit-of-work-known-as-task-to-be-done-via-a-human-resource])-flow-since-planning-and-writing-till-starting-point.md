@@ -65,7 +65,23 @@ v
 
 ***
 
-Developers (TODO: add more details later)
+Then the `next state` can be started which is adding features via the `Developers` from the 3 different specializations.
+
+**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+
+Happy Scenario:
+
+* **The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it**
+
+* **The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to `Java Architect` for auditing**
+
+* **The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the auditing process via the `Java Architect`**
+
+* **The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Java Architect`**
+
+* **The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`**
+
+Negative Scenario: just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
 
 |   ^
 
