@@ -22,7 +22,7 @@ v
 
 Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing-environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
 
-**The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)**
+The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)
 
 |
 
@@ -32,7 +32,7 @@ v
 
 Then the `next state` can be started which is implementing the tickets from Technical type which done previously via the `Java Architect`.
 
-**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
 
 Implementers: 
 * Senior System Admins (Linux Based)
@@ -63,7 +63,7 @@ v
 
 Then the `next state` can be started which is adding features via the `Developers` from the 3 different specializations.
 
-**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
 
 Happy Scenario:
 
@@ -89,7 +89,7 @@ Then the `next state` can be started which is testing the done features via the 
 
 At the end of the sprint, when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
 
-**The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning**
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
 
 Happy Scenario:
 
