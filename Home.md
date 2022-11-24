@@ -13,9 +13,11 @@
 
 * `Existing bull shit 🤮🤢 can be used to got lessons for the future to initiate a bloody hell strong productive 💪 corporation which provides automation to large fucken high loads manual-enterprise-information-systems via universities theories worldwide. It's like experimenting something multiple times on lab rats 🐁 to get something authentic 👌 proven useful to the society 😊`
 
+* `Ignorant Cow boy style 🥚🍾🤠 turns universities educated people into data entry employees which is a terror action and they shall be punished by justice due to this illegal doing, because they force those universities educated people to wipe the theoretical knowledge without reusing it to produce something useful for themselves and for the society. 🐔Chicken-🥚egg model is a terror model and is not a replacement to a 💪handcraft model (for full control and waste elimination, keep it simple stupid and clean) based on the theoretical knowledge which get acquired from the universities worldwide.`
+
 `LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
-`Life wisdom:` always start clean on a stable ground with deterministic final state to stabilise and launch.
+`Life wisdom:` always start clean on a stable ground with deterministic final state to stabilize and launch.
 
 ***
 
