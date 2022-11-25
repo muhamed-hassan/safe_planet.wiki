@@ -44,14 +44,12 @@ For fun, enjoy with this book: [The art of war "sun tzu"](https://www.amazon.com
 
 ***
 
-`fagot terrorists (thieves) understand this kind of java backend development companies regarding enterprise information systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in science which means they're sluts fagot terrorists at the end.`
+`Fagot terrorists (thieves) understand this kind of java-backend-development-companies regarding enterprise-information-systems as consumer products like producing milk bottles from cows in the farm till final buyer. Also those thieves plants poisoned thoughts and they're people's manipulators because they mix public and private companies naming which who have no existence in the science which means they're sluts fagot terrorists at the end.`
 
 ***
 
 # Fighting terrorism plan: ✊️
-Build, stabilize, then route the traffic to end users and cut the water (stolen services via those terrorists that they use to terrify the surrounding society by their doings).
-Finally those fagots will vanished without a single drop of blood.
-I doubt if those fagot terrorists have legal existence like licenses or so. Also the paid taxes from them are dust , it doesn't make any sense,  just a waste of resources from all types. How the fuck they do their doings and still???
+Build, stabilize, then route the traffic to end users and cut the water (stolen services via those terrorists that they use to terrify the surrounding society by their doings). Finally those fagots will be vanished without a single drop of blood. I doubt if those fagot terrorists have legal existence like licenses or so. Also the paid taxes from them are dust, it doesn't make any sense, just a waste of resources from all types. How the fuck they do their doings and still???
 
 ***
 
