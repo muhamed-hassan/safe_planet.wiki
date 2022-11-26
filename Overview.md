@@ -12,6 +12,6 @@
 
 # Bird's eye:
 
-* `LOCAL-DEV` [iterative development cycles to the next environment] => 
+* `LOCAL` [iterative development cycles to the next environment] => 
 * `TESTING` [one shot to the next environment] (Eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment) => 
 * `PRODUCTION` (Lazy constructed upon completion from the previous environment) /NULL
