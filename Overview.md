@@ -1,6 +1,6 @@
 # Environment types:
-* [Virtualization](https://en.wikipedia.org/wiki/Virtualization) model whether deployment is manual via [System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) at the end of each sprint from `master` branch from SCM server or automated via [DevOps Engineer [Linux Based]](https://en.wikipedia.org/wiki/DevOps) using set of tools according to a certain plan
-* [Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model whether deployment is manual via [System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) at the end of each sprint from `master` branch from SCM server or automated via [DevOps Engineer [Linux Based]](https://en.wikipedia.org/wiki/DevOps) using set of tools according to a certain plan
+* [Virtualization](https://en.wikipedia.org/wiki/Virtualization) model whether deployment is manual via [System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) at the end of each sprint from `master` branch from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via [DevOps Engineer [Linux Based]](https://en.wikipedia.org/wiki/DevOps) using set of tools according to a certain plan
+* [Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model whether deployment is manual via [System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) at the end of each sprint from `master` branch from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via [DevOps Engineer [Linux Based]](https://en.wikipedia.org/wiki/DevOps) using set of tools according to a certain plan
 
 ***
 
