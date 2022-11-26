@@ -42,6 +42,8 @@
 * [Kubernetes LTS 64 bits - Configure Docker-Desktop to use it after installation](https://www.docker.com/products/docker-desktop/) upon need
 * [Jenkins LTS 64 bits - Windows 64 bits class](https://www.jenkins.io/download/)
 
+***
+
 `Use IDE's plugins upon need to get more functionality`
 
 ***
