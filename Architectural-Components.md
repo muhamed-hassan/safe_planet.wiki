@@ -51,26 +51,26 @@ Justification identifies terrorists (thieves) which resides inside the industry 
 
 Those terrorists (thieves) are building fucken toys which are the opposite of all the theories which get taught via universities worldwide that are supported by governments (civilization) worldwide, Which means waste of resources in both human and money level.
 
-Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fugget terrorists got vanished via security authorities (UN elite special forces 🦇 **[BLACK-OPS]**) worldwide. 
+Our last hope in our children in the future, maybe 100 years later or so, when those ignorant fagot terrorists got vanished via security authorities (UN elite special forces 🦇 **[BLACK-OPS]**) worldwide. 
 
 **Sample of GUARDIANS**
 ![guardians](https://github.com/muhamed-hassan/safe_planet/blob/master/docs/guardians.jpg)
 
 ***
 
-Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing-environment`, just 1 replica is enough which means saving some money like power consumption (electricity bill) and others not on the cost of human lives as those fugget terrorists (thieves) in the industry do. We postpone this step till `production-environment` for high availability and stability and others.
+Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`, just 1 replica is enough which means saving some money like power consumption (electricity bill) and others not on the cost of human lives as those fagot terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others.
 
-**Hint:** [vertical scaling](https://en.wikipedia.org/wiki/Scalability#Vertical_or_scale_up) for those components should be planned first, because there is a difference between testing and production environments, also be aware that `production-environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be replicated from `testing-environment` to the newly constructed `production-environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
+**Hint:** [vertical scaling](https://en.wikipedia.org/wiki/Scalability#Vertical_or_scale_up) for those components should be planned first, because there is a difference between testing and production environments, also be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be replicated from `testing environment` to the newly constructed `production environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
 
-**Timing matters to reduce the bills based on science which get acquired from universities worldwide not as those fugget terrorists (thieves) in the industry do on the cost of the human lives.**
+**Timing matters to reduce the bills based on science which get acquired from universities worldwide not as those fagot terrorists (thieves) in the industry do on the cost of the human lives.**
 
 ***
 
 ### Example upon need and Justified use cases:
 
-### Deconstruct the `testing-environment` upon moving and stabilization in `production_environment` and going live, the bare metal of `testing_environment` should be cleaned and maintained for future projects after that.
+### Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
 
-### Planned components in `testing-environment` before diagraming [TODO...]
+### Planned components in `testing environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N
@@ -89,9 +89,9 @@ Where DS is defined as data storage and it could be either relational or non rel
 
 ### Example upon need and Justified use cases:
 
-### Be aware that `production-environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be **replicated** from `testing-environment` to the newly constructed `production-environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
+### Be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be **replicated** from `testing environment` to the newly constructed `production environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
 
-### Planned components in `production-environment` before diagraming [TODO...]
+### Planned components in `production environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
 * Load Balancer (Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first)
