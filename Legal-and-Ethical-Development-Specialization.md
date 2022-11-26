@@ -54,6 +54,12 @@
 ***
 ***
 
+# `Min Laptop Specs: (16 G of RAM, i7 CPU, 250 G SSD), Clean Windows OS based`
+
+***
+***
+***
+
 # Roles:
 
 `Senior Java Developers [Backend]` are responsible of:
