@@ -20,7 +20,7 @@ v
 
 ***
 
-Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing-environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
+Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
 
 The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)
 
@@ -106,7 +106,7 @@ Negative Scenario: Ticket will be reopened back to Developers based on a certain
 
 Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
-Periodical demos to the client at the end of each sprint via the `Product Owner` on the `testing-environment` before moving to production upon completion and double checking the full demo on `production-environment` as well with tea and biscuits 😀
+Periodical demos to the client at the end of each sprint via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀
 
 `Legal/Ethical work buffer:` Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained
 
