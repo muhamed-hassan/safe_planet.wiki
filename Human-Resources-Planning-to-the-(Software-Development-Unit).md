@@ -2,7 +2,7 @@
 
 ***
 
-`Only biological types 🚻 who are subject to the science📚 ([biology](https://en.wikipedia.org/wiki/Biology)🧠🦷👁🧬🧫🩸🐜🐝🦠🌿🍁🍂) given in the [universities](https://en.wikipedia.org/wiki/University) worldwide are allowed male ♂️ and female ♀️, because it is not a sex shop 🏩💒☠️💨🏳️‍🌈😈🏴‍☠️🗿🚬🍾🎭💩☄️🌪🔥 (harmful affect to the society which is judged by the law in the court because it is the root cause to severe sexual diseases [AIDS, Gonorrhea, Scabies, Syphilis,  ... etc]) who have other kinds of exotic types which are not subject to [biology](https://en.wikipedia.org/wiki/Biology). Take care and keep safe distance 🛡 to avoid infection from those other types 🚫⛔️⚠️🛑`
+Only biological types 🚻 who are subject to the science📚 ([biology](https://en.wikipedia.org/wiki/Biology)🧠🦷👁🧬🧫🩸🐜🐝🦠🌿🍁🍂) given in the [universities](https://en.wikipedia.org/wiki/University) worldwide are allowed male ♂️ and female ♀️, because it is not a sex shop 🏩💒☠️💨🏳️‍🌈😈🏴‍☠️🗿🚬🍾🎭💩☄️🌪🔥 (harmful affect to the society which is judged by the law in the court because it is the root cause to severe sexual diseases [AIDS, Gonorrhea, Scabies, Syphilis,  ... etc]) who have other kinds of exotic types which are not subject to [biology](https://en.wikipedia.org/wiki/Biology). Take care and keep safe distance 🛡 to avoid infection from those other types 🚫⛔️⚠️🛑
 
 ***
 
