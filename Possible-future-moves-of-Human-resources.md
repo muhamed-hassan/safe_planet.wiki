@@ -3,6 +3,8 @@
 `Quality over years of experience in selection criteria and mutual acceptance.`
 
 ***
+***
+***
 
 `CTO => Can be moved to => Board of Management`
 
@@ -26,18 +28,18 @@
 
 `Senior JavaScript Developer [Web Frontend] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Junior Java Developer [Mobile Frontend] => Can be moved to => Min 10
+`Junior Java Developer [Mobile Frontend] => Can be moved to => Senior Java Developer [Mobile Frontend] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Senior Java Developer [Mobile Frontend] => Can be moved to => Min 10
+`Senior Java Developer [Mobile Frontend] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Junior Tester [QA] => Can be moved to => Min 10
+`Junior Tester [QA] => Can be moved to => Senior Tester [QA] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Senior Tester [QA] => Can be moved to => Min 10
+`Senior Tester [QA] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Junior System Admin [Linux Based] => Can be moved to => Min 10
+`Junior System Admin [Linux Based] => Can be moved to => Senior System Admin [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Senior System Admin [Linux Based] => Can be moved to => Min 10
+`Senior System Admin [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Junior DevOps Engineer [Linux Based] => Can be moved to => Min 10
+`Junior DevOps Engineer [Linux Based] => Can be moved to => Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-Senior DevOps Engineer [Linux Based] => Can be moved to => Min 10
+`Senior DevOps Engineer [Linux Based] => Can be moved to => Can be moved to => CTO => Can be moved to => Board of Management`
