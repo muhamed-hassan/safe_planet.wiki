@@ -16,3 +16,4 @@
 16. [Legal and Ethical Aspects of Contracts](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-aspects-of-contracts)
 17. [Maintenance Deals: (new contracts after delivery) to avoid wasting the money of the clients and burning out the human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients)
 18. [Human Resources Planning to the (Software Development Unit)](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit))
+19. [Possible future moves of Human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources)
