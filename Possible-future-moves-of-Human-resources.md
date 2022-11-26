@@ -40,6 +40,6 @@
 
 * `Senior System Admin [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-`Junior DevOps Engineer [Linux Based] => Can be moved to => Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
+* `Junior DevOps Engineer [Linux Based] => Can be moved to => Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
-`Senior DevOps Engineer [Linux Based] => Can be moved to => Can be moved to => CTO => Can be moved to => Board of Management`
+* `Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
