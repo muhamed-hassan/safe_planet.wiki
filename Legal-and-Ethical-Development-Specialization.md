@@ -123,7 +123,7 @@
 ***
 ***
 
-# Necessary tools in `local-dev environment` for developers:
+# Necessary tools in `local environment` for developers:
 
 ## Backend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [max 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://spring.io/projects/spring-boot))
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
