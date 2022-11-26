@@ -1,5 +1,11 @@
 # Finite lifetime till the wiping out of the universe created via GOD (Allah) => Project by Project
 
+***
+
+Only biological types 🚻 who are subject to the science📚 (biology🧠🦷👁🧬🧫🩸🐜🐝🦠🌿🍁🍂) given in the universities worldwide are allowed male ♂️ and female ♀️, because it is not a sex shop 🏩💒☠️💨🏳️‍🌈😈🏴‍☠️🗿🚬🍾🎭💩☄️🌪🔥 (harmful affect to the society which is judged by the law in the court because it is the root cause to severe sexual diseases [AIDS, Gonorrhea, Scabies, Syphilis,  ... etc]) who have other kinds of exotic types which are not subject to biology. Take care and keep safe distance 🛡 to avoid infection from those other types 🚫⛔️⚠️🛑
+
+***
+
 ### Capacity: 1 Project
 
 ### Followed Pattern: Human-Resource-Type | Human-Resource-Count
