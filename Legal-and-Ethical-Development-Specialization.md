@@ -119,7 +119,7 @@
 
 # Necessary tools in `local-dev environment` for developers:
 
-## Backend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [max 11 for some decades till the cow boys toys get investigated and vanished], Spring-boot)
+## Backend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [max 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://spring.io/projects/spring-boot))
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
@@ -127,7 +127,7 @@
 * Connectors with other things (DBs, Message Brokers) but not apps, shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of computer's resources consumption (CPU, RAM, Disk and Network IO)
 * Connectors with backend apps shall be with an http-client that calls a mocked JSON file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
-## Web Frontend ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), React)
+## Web Frontend ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://reactjs.org/))
 * [Nodejs LTS 64 bits - Windows 64 bits class](https://nodejs.org/en/download/)
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
@@ -135,7 +135,7 @@
 * [Git - Windows 64 bits class](https://git-scm.com/downloads) (master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git-server)
 * Connectors with backend apps shall be with an http-client that calls a mocked JSON file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
-## Mobile Frontend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [max 11 for some decades till the cow boys toys get investigated and vanished], Android SDK)
+## Mobile Frontend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [max 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
