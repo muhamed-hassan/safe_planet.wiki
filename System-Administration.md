@@ -19,3 +19,15 @@
 * `Senior DevOps Engineers [Linux Based]` are responsible for planning the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if automated deployment model is adopted and mentoring `Junior DevOps Engineers [Linux Based]`
 
 * `Junior DevOps Engineers [Linux Based]` are responsible for implementing the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if automated deployment model is adopted
+
+***
+***
+***
+
+# Necessary tools in `local environment` for `Systems Admins [Linux Based]`
+
+...
+
+# Necessary tools in `local environment` for `DevOps Engineers [Linux Based]`
+
+...
