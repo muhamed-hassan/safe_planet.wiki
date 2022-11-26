@@ -4,4 +4,4 @@ Almost all of the `Mother fuckers thieves terrorists` in the industry worldwide 
 
 Those thieves don't think about the future, they just have toys and they polish the tomatoes UI because they're savage people and don't even use the theories from universities worldwide
 
-When university educated people punish those terrorists (thieves 🤐🤠😈👻🧔‍♀️🐷🐀🐞🍾🌈🎰🏳️‍🌈🎭🤖🩲👙🚫⚠️⛔️👎) by justice ⚖️ later, they might use closed electricity circuit to give them infinite electrical shocks 🔌🔋🧲⚗️🧫💉⚰️ to avoid wasting energy 😇 due to the darkness of their damage affect on our societies worldwide
+When university educated people punish those terrorists `thieves 🤐🤠😈👻🧔‍♀️🐷🐀🐞🍾🌈🎰🏳️‍🌈🎭🤖🩲👙🚫⚠️⛔️👎` by justice ⚖️ later, they might use closed electricity circuit to give them infinite electrical shocks 🔌🔋🧲⚗️🧫💉⚰️ to avoid wasting energy 😇 due to the darkness of their damage affect on our societies worldwide
