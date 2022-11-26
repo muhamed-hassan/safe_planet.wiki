@@ -148,4 +148,6 @@
 * [Git - Windows 64 bits class](https://git-scm.com/downloads) (master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with git-server)
 * Connectors with backend apps shall be with an http client that calls a mocked [JSON](https://en.wikipedia.org/wiki/JSON) file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
+***
+
 `Use IDE's plugins upon need to get more functionality`
