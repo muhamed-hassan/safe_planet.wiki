@@ -25,6 +25,12 @@
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
+* [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+
+* [Essence of Computer Programming](https://en.wikipedia.org/wiki/Computer_programming)
+
+* [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
+
 ***
 
 ### Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries)
