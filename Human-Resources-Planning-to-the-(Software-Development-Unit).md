@@ -1,8 +1,10 @@
-finite Lifetime till the wiping out of the universe created via GOD (Allah) => Project by Project
+# Finite lifetime till the wiping out of the universe created via GOD (Allah) => Project by Project
 
-Capacity: 1 Project
+### Capacity: 1 Project
 
-Followed Pattern: Human-Resource-Type | Human-Resource-Count
+### Followed Pattern: Human-Resource-Type | Human-Resource-Count
+
+***
 
 * CTO/Engineering Manager/Head Of Software Development => 1
 * Business Analyst => 1
@@ -22,7 +24,8 @@ Followed Pattern: Human-Resource-Type | Human-Resource-Count
 * Junior System Admin [Linux Based] => Min 10
 * Senior System Admin [Linux Based] => Min 10
 
+***
 
-If automated deployment is adopted, then we need to have the below human resources as well:
+### If automated deployment is adopted, then we need to have the below human resources as well:
 * Junior DevOps Engineer [Linux Based] => Min 10
 * Senior DevOps Engineer [Linux Based] => Min 10
