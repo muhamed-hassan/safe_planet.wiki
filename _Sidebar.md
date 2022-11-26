@@ -13,4 +13,5 @@
 13. [Onboarding process upon hiring newcomers](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers)
 14. [Jira Tickets Flow](https://github.com/muhamed-hassan/safe_planet/wiki/Jira-%7C-Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
 15. [Mandatory: Code freeze stage upon manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment)
-16. [Maintenance deals: (new contracts after delivery) to avoid wasting the money of the clients and burning out the human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients)
+16. [Legal and Ethical Aspects of Contracts](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-aspects-of-contracts)
+17. [Maintenance deals: (new contracts after delivery) to avoid wasting the money of the clients and burning out the human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients)
