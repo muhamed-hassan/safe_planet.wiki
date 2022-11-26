@@ -33,7 +33,7 @@
 * [Git - Windows 64 bits class](https://git-scm.com/downloads) (master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with git-server)
 * [VMware LTS 64 bits - Windows 64 bits class](https://www.vmware.com/mena.html) upon need
 * [Docker LTS 64 bits - Windows 64 bits class](https://www.docker.com/products/docker-desktop/) upon need
-* [Kubernetes LTS 64 bits - Configure Docker-Desktop to use it after installation](https://www.docker.com/products/docker-desktop/) class upon need
+* [Kubernetes LTS 64 bits - Configure Docker-Desktop to use it after installation](https://www.docker.com/products/docker-desktop/) upon need
 
 # Necessary tools in `local environment` for `DevOps Engineers [Linux Based]`
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download) (master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with git-server)
