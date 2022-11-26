@@ -58,7 +58,7 @@
 
 `Senior Java Developers [Backend]` are responsible of:
 * adding new features to the system under construction and 
-* [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting components and structuring the component's layers and
+* [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting components with other backend components or others like (DBs, Message Brokers, ...) `(NOTE: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)` and structuring the component's layers and
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
 * mentoring `Junior Java Developers [Backend]`  
 
