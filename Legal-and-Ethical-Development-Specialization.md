@@ -123,7 +123,7 @@
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
-* Git (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git server)
+* [Git - Windows 64 bits class](https://git-scm.com/downloads) (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git server)
 * Connectors with other things (DBs, Message Brokers) but not apps, shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of computer's resources consumption (CPU, RAM, Disk and Network IO)
 * Connectors with backend apps shall be with an http-client that calls a mocked JSON file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
@@ -132,14 +132,14 @@
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
 * Chrome (master developer tools)
-* Git (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git-server)
+* [Git - Windows 64 bits class](https://git-scm.com/downloads) (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git-server)
 * Connectors with backend apps shall be with an http-client that calls a mocked JSON file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
 ## Mobile Frontend (Java [max 11 for some decades till the cow boys toys get investigated and vanished], Android SDK)
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
-* Git (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git server)
+* [Git - Windows 64 bits class](https://git-scm.com/downloads) (master terminal to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure ssh for connectivity with git server)
 * Connectors with backend apps shall be with an http client that calls a mocked JSON file to mimic the interface integration contract, then it shall be replaced with backend apps configs later. Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid
 
 `Use IDE's plugins upon need to get more functionality`
