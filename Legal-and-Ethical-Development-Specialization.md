@@ -60,7 +60,7 @@
 * adding new features to the system under construction and 
 * [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting components with other backend components or others like (DBs, Message Brokers, ...) `(NOTE: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)` and structuring the component's layers and
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
-* mentoring `Junior Java Developers [Backend]`  
+* [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Backend]`  
 
 ***
 
@@ -73,7 +73,7 @@
 * adding new features to the system under construction and 
 * [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting web-frontend-component to backend components and structuring the web-frontend-component's layers without mentioning details, also mention to him/her that this is a presentation concern which means that raw data came from backend `(NOTE: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`, then he/she has to sort it here upon need to distribute the CPU load
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior JavaScript Developers [Web Frontend]` and `Junior JavaScript Developers [Web Frontend]` beside 
-* mentoring `Junior JavaScript Developers [Web Frontend]`
+* [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior JavaScript Developers [Web Frontend]`
   
 ***
 
@@ -86,7 +86,7 @@
 * adding new features to the system under construction and 
 * [Hint: Those are technical design tasks done via the Java Architect and implemented via this human resource] connecting mobile-frontend-component to backend components and structuring the mobile-frontend-component's layers without mentioning details, also mention to him/her that this is a presentation concern which means that raw data came from backend `(NOTE: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`, then he/she has to sort it here upon need to distribute the CPU load
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Mobile Frontend]` and `Junior Java Developers [Mobile Frontend]` beside 
-* mentoring `Junior Java Developers [Mobile Frontend]` 
+* [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Mobile Frontend]` 
  
 ***
 
