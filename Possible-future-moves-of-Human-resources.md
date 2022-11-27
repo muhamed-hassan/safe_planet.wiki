@@ -6,7 +6,7 @@
 
 `Quality over years of experience in selection criteria and mutual acceptance.`
 
-`Physical and mental strength comes from education under the supervision of a governing system of a country which stabilizes people's lives using various ways not from ignorance as those savage thieves do. They're too weak because they're terrorists who do illegal and unethical things like having illegal sexual relationships, drinking alcoholic drinks, drug lords and weapons dealers in black market`
+`Physical and mental strength comes from education under the supervision of a governing system of a country which stabilizes people's lives using various ways not from ignorance as those savage thieves do. They're too weak because they're licentious thieves terrorists who do illegal and unethical things like having illegal sexual relationships, drinking alcoholic drinks, drug lords and weapons dealers in black market`
 
 ***
 ***
