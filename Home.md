@@ -1,11 +1,11 @@
-# Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better and gives us 2 options whether to be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death or vice versa as a mother fucker thieve terrorist hypocrite disbeliever savage dog who goes to hell 🔥 after his/her death before wiping out the universe after judgment day, its your choice mate 😇
+# Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better and gives us 2 options whether to be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death or vice versa as a mother fucker licentious thieve terrorist hypocrite disbeliever savage dog who goes to hell 🔥 after his/her death before wiping out the universe after judgment day, its your choice mate 😇
 
 ***
 ***
 
 # Funny real sad facts:
 
-* `For the future, may be in the next 100 years or so due to the terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
+* `For the future, may be in the next 100 years or so due to the licentious thieves terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.`
 
 * `Terrorists (Thieves) do not keep clear work history (Jira, Git, ...) and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...`
 
@@ -21,7 +21,7 @@
 
 `Life wisdom:` always start clean on a stable ground with deterministic final state to stabilize and launch.
 
-`Battle of good and evil is finite till the judgment day, but we as believers in Allah (GOD of universe) understands how to use to civilization to fight this kind of terrorism by using the proper governmental channels - University education will win the war over those terrorists (Cow boys) at the end`
+`Battle of good and evil is finite till the judgment day, but we as believers in Allah (GOD of universe) understands how to use to civilization to fight this kind of terrorism by using the proper governmental channels - University education will win the war over those licentious thieves terrorists (Cow boys) at the end`
 
 ***
 
@@ -51,7 +51,7 @@ Fun little stories, enjoy with this book: [The Art Of War "Sun Tzu"](https://www
 ***
 
 # Fighting terrorism plan: ✊️
-Build, stabilize, then route the traffic to end users and cut the water (stolen services via those terrorists that they use to terrify the surrounding society by their doings). Finally those fagots will be vanished without a single drop of blood. I doubt if those fagot terrorists have legal existence like licenses or so. Also the paid taxes from them are dust, it doesn't make any sense, just a waste of resources from all types. How the fuck they do their doings and still???
+Build, stabilize, then route the traffic to end users and cut the water (stolen services via those licentious thieves terrorists that they use to terrify the surrounding society by their doings). Finally those fagots will be vanished without a single drop of blood. I doubt if those fagot licentious thieves terrorists have legal existence like licenses or so. Also the paid taxes from them are dust, it doesn't make any sense, just a waste of resources from all types. How the fuck they do their doings and still???
 
 ***
 
