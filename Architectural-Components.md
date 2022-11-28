@@ -73,7 +73,7 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 ### Planned components in `testing environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
-* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N
+* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
 * MB_1, .., MB_N
 * DS_1, .., DS_N
 
@@ -94,12 +94,14 @@ Where DS is defined as data storage and it could be either relational or non rel
 ### Planned components in `production environment` before diagraming [TODO...]
 * Frontend (Web and mobile)
 * Proxy
-* Load Balancer (Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first)
-* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N
+* LB_1, .., LB_2
+* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
 * MB_1, .., MB_N
 * DS_1, .., DS_N
 
 Sample connectors between those components.
+
+Where LB is defined as Load Balancer => Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first.
 
 Where App is defined as REST API service(s).
 
