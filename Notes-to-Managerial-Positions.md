@@ -15,3 +15,7 @@ Science (acquired via a mixture of physical and mental strength) always win beca
 ***
 
 # Sample of the bloody hell strongest 💪 leaders (science + wisdom + justice + ultimate physical and mental strength) over history: [Omar Ibn El khatab](https://en.wikipedia.org/wiki/Umar). 
+
+***
+
+Managerial positions inside the `Software Development Unit` are CTO and Scrum Master (Team Lead)
