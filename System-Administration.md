@@ -12,7 +12,7 @@
 
 ***
 
-# `Min Laptop Specs: (32 G of RAM, i7 CPU, 250 G SSD), Clean Windows OS based`
+# `Clean Laptop (Windows OS based) with minimum specs: 32 G of RAM, i7 CPU, 250 G SSD`
 
 ***
 
