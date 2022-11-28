@@ -74,8 +74,8 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 * Frontend (Web and mobile)
 * Proxy
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N
-* MB-x_1, .., MB-x_N, MB-y_1, .., MB-y_N
-* DS-x_1, .., DS-x_N, DS-y_1, .., DS-y_N
+* MB_1, .., MB_N
+* DS_1, .., DS_N
 
 Sample connectors between those components.
 
@@ -96,8 +96,8 @@ Where DS is defined as data storage and it could be either relational or non rel
 * Proxy
 * Load Balancer (Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first)
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N
-* MB-x_1, .., MB-x_N, MB-y_1, .., MB-y_N
-* DS-x_1, .., DS-x_N, DS-y_1, .., DS-y_N
+* MB_1, .., MB_N
+* DS_1, .., DS_N
 
 Sample connectors between those components.
 
