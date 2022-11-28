@@ -1,1 +1,17 @@
-TODO ...
+Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.
+
+***
+
+Source as a Reference [We don't memorize it mate 😇]: Quran
+
+`So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allah. Indeed, Allah loves those who rely [upon Him].` [Sura Aal-i-Imraan - Aya 159]
+
+***
+
+Learned wisdom: Don't be a savage person who has slavery attitude in managing people like using micro-management.
+
+Science (acquired via a mixture of physical and mental strength) always win because it always solves the complex problems of our world.
+
+***
+
+# Sample of the bloody hell strongest 💪 leaders (science + wisdom + justice + ultimate physical and mental strength) over history: [Omar Ibn El khatab](https://en.wikipedia.org/wiki/Umar). 
