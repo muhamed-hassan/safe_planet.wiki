@@ -54,7 +54,7 @@
 ***
 ***
 
-# `Clean Laptop (Windows OS based) with minimum specs: 16 G of RAM, i7 CPU and 250 G SSD`
+# `Clean Laptop (Windows OS based) with minimum specs: 16 G RAM, i7 CPU and 250 G SSD`
 
 ***
 ***
