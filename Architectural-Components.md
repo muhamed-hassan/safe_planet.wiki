@@ -1,5 +1,5 @@
 # Base theories from universities worldwide regardless of suggested references: 
-## Mandatory prerequisites for effective Java Architect, beside consultation from universities worldwide upon need based on the needed use cases
+## Mandatory prerequisites for effective `Java Architect`, beside consultation from universities worldwide upon need based on the needed use cases
 
 * [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
 
