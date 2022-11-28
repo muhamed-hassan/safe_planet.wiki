@@ -7,3 +7,13 @@
 * Runtime: which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available 
 
 * Deployable package: this part is variable over time, and the **Junior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the SCM server using specific commands, then moving it via `ssh` to the target environment over a certain VM
+
+***
+
+## Runtime of developed applications: 
+
+* Backend: [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
+
+* Web Frontend: [Nodejs](https://en.wikipedia.org/wiki/Node.js)
+
+* Mobile Frontend: [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
