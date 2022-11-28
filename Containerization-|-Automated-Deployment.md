@@ -6,3 +6,12 @@
 
 * Build Server with [Jenkins](https://www.jenkins.io/) installed: [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline should be planned and built via a **Senior DevOps Engineer [Linux Based]** for effective stable delivery according to a certain plan to the target environment like upon merging with `master-branch` a verified stable `feature-branch`
 
+***
+
+## Runtime of developed applications: 
+
+* Backend: [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
+
+* Web Frontend: [Nodejs](https://en.wikipedia.org/wiki/Node.js)
+
+* Mobile Frontend: [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
