@@ -12,8 +12,8 @@
 
 ## Runtime of developed applications: 
 
-* Backend (Java, Sprint-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
+* Backend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [Sprint-Boot](https://spring.io/projects/spring-boot)): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
 
-* Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
+* Web Frontend ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://reactjs.org/)): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
 
-* Mobile Frontend (Java, Android SDK): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
+* Mobile Frontend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [Android SDK](https://developer.android.com/studio)): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
