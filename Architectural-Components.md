@@ -38,11 +38,11 @@
 ***
 
 ### Common components: 
-* App ([Rest API service](https://en.wikipedia.org/wiki/Representational_state_transfer)), `[Hint: Has interface for integration with components within the same system boundary or other systems via certain techniques, just plan mate 😇 and avoid waste in resources (human factors are outside of the formula, use science to decrease the cost of the paid bills as much as you can later)]`: hexagonal
+* App ([Rest API services](https://en.wikipedia.org/wiki/Representational_state_transfer)), `[Hint: Has interface for integration with components within the same system boundary or other systems via certain techniques, just plan mate 😇 and avoid waste in resources (human factors are outside of the formula, use science to decrease the cost of the paid bills as much as you can later)]`: hexagonal
 * App (Scheduled Jobs), `[Hint: Replication is NOT ALLOWED with this component, just 1 replica fits the business need besides it is effective and efficient 👌]`: If you have enough theoretical background, then you can utilize this component to generate necessary analytics from large data volumes if needed and other techniques to save disk storage and separate data-read from data-write with minimal possible cost - just use it in another time like 00.00 where there is no live traffic from the end users on the system to do the data-read and data-write on the data storage, OR send emails to end users, preparing reports asynchronously (Example: accept report request via frontend channels => Mark the report status as 'in progress' => Prepare it asynchronously at another time, Mark the report status as 'completed' as the report status is changed => then the user can read the raw data using frontend channels => then format the report according to a suitable user experience [determined via the UI/UX Designer]) or other use cases [just use your bloody hell brain 🧠 sweet heart 😘]
 * Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): vertical cylinder
-* [Message broker](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
-* [Load balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing))
+* [Message brokers](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
+* [Load balancers](https://en.wikipedia.org/wiki/Load_balancing_(computing))
 * [Proxy](https://en.wikipedia.org/wiki/Proxy_server)
 
 ***
