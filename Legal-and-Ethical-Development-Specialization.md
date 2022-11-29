@@ -148,7 +148,7 @@
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
 * [Git - Windows 64 bits class](https://git-scm.com/downloads) (master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with git-server)
-* Connectors with backend apps shall be with an http client that calls a mocked [JSON](https://en.wikipedia.org/wiki/JSON) file `(Hint: Represents a data  exchange model)` to mimic the interface integration contract `(Hint: Data types per language in a bits representation shall be known in advance to do the proper mapping upon integration)`, then it shall be replaced with backend apps configs later. 
+* Connectors with backend apps shall be with an http-client that calls a mocked [JSON](https://en.wikipedia.org/wiki/JSON) file `(Hint: Represents a data  exchange model)` to mimic the interface integration contract `(Hint: Data types per language in a bits representation shall be known in advance to do the proper mapping upon integration)`, then it shall be replaced with backend apps configs later. 
 * Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid via [environment profiling technique](https://github.com/muhamed-hassan/safe_planet#planned-environments-profiles-for-effective-delivery)
 
 ***
