@@ -38,8 +38,8 @@
 ***
 
 ### Common components: 
-* [App - REST API services (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-services)): hexagonal
-* [App - Scheduled Jobs (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Jobs))
+* [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-services)): hexagonal
+* [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Jobs))
 * Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): vertical cylinder
 * [Message brokers](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
 * [Load balancers](https://en.wikipedia.org/wiki/Load_balancing_(computing))
