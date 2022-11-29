@@ -97,7 +97,7 @@ Where DS is defined as data storage and it could be either relational or non rel
 
 Sample connectors between those components.
 
-Where LB is defined as Load Balancer => Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first.
+Where LB is defined as Load Balancer => Useful with replication upon the usage of horizontal-scaling. Works in front of APPS of same type, so plan the design well first.
 
 Where APP is defined as a REST API service OR a Scheduled Job.
 
