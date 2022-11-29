@@ -77,7 +77,7 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 Sample connectors between those components.
 
-Where APP is defined as REST API service(s).
+Where APP is defined as a REST API service OR a Scheduled Job.
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
@@ -99,7 +99,7 @@ Sample connectors between those components.
 
 Where LB is defined as Load Balancer => Useful with replication AKA needed component - Works in front of APPS of same type - so plan the design well first.
 
-Where APP is defined as REST API service(s).
+Where APP is defined as a REST API service OR a Scheduled Job.
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
