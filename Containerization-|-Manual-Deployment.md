@@ -2,7 +2,7 @@
 
 * [Master Brain](https://kubernetes.io/): Kubernetes
 
-* [Containerization Runtime (Wrapper around deployable package)](https://www.docker.com/): Docker
+* [Containerization Runtime (Wrapper around deployable package)](https://www.docker.com/): Docker (mini-vm for saving costs no more, don't over-think it)
 
 * Deployable package: This part is variable over time, and the **Senior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the SCM server using specific commands and the final outcome will be a `docker image`, then he/she has to move this image to the target environment where `Kubernetes` resides 😜 then run the container from this image in a healthy available state
 
