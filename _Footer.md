@@ -1,1 +1,0 @@
-**Hint:** Ministry of information technology should be accountable for this shit in front of judicial system where governmental entities are punished for this kind of terrorism because it should have fagot terrorists to give some sort of licenses for those fagot terrorists in the industry to cause a damage to the society in that way.
