@@ -9,6 +9,12 @@
 `Physical and mental strength comes from education under the supervision of a governing system of a country which stabilizes people's lives using various ways not from ignorance as those savage thieves do. They're too weak because they're licentious thieves terrorists who do illegal and unethical things like having illegal sexual relationships, drinking alcoholic drinks, drug lords and weapons dealers in black market`
 
 ***
+
+Source as a Reference [We don't memorize it mate 😇]: Quran
+
+`(124) And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind."` [Sura Taa-Haa - Aya 124]
+
+***
 ***
 ***
 
