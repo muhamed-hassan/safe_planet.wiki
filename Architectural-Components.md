@@ -68,7 +68,7 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ### Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
 
-### Planned components in `testing environment` before diagraming [TODO...]
+### Planned components in `testing environment`
 * Frontend (Web and mobile)
 * Proxy
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
@@ -87,7 +87,7 @@ Where DS is defined as data storage and it could be either relational or non rel
 
 ### Be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be **replicated** from `testing environment` to the newly constructed `production environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
 
-### Planned components in `production environment` before diagraming [TODO...]
+### Planned components in `production environment`
 * Frontend (Web and mobile)
 * Proxy
 * LB_1, .., LB_2
