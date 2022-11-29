@@ -66,8 +66,6 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ***
 
-### Example upon need and Justified use cases:
-
 ### Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
 
 ### Planned components in `testing environment` before diagraming [TODO...]
@@ -86,8 +84,6 @@ Where MB is defined as Message broker from a certain type according to a certain
 Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
 
 ***
-
-### Example upon need and Justified use cases:
 
 ### Be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). At this moment the successful developed verified software shall be **replicated** from `testing environment` to the newly constructed `production environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
 
