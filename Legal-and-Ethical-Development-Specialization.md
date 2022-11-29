@@ -51,19 +51,13 @@
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 ***
-***
-***
 
 # `Clean Laptop (Windows OS based) with minimum specs of 16 G RAM, i7 CPU and 250 G SSD`
 
 ***
-***
-***
 
 `3 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society`
 
-***
-***
 ***
 
 # Roles:
