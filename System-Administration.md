@@ -16,6 +16,10 @@
 
 ***
 
+`2 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society`
+
+***
+
 # Roles:
 
 * `Senior System Admins [Linux Based]` are responsible to construct the underlying infrastructure to host the platform/solution effectively on a bare metal hardware upon finalizing the design given via the `Java Architect` and responsible for periodical manual deployment at the end of each sprint if containerization model is adopted and mentoring `Junior System Admins [Linux Based]`  
