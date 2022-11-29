@@ -8,7 +8,7 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 ***
 
-Learned wisdom: Don't be a savage person who has slavery attitude in managing people like using micro-management.
+Learned wisdom: Don't be a savage person who has slavery attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
 
 Science (acquired via a mixture of physical and mental strength) always win because it always solves the complex problems of our world.
 
