@@ -15,3 +15,12 @@
 * Web Frontend ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://reactjs.org/)): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
 
 * Mobile Frontend ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)), [Android SDK](https://developer.android.com/studio)): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
+
+***
+
+## Hints upon Docker usage in different environments:
+
+* Use base image wisely (based on less size and effectiveness like reviews and its robustness in different environments) when writing `Dockerfile` because it affects on the image building time (transmitting fucken bloody hell a lot of packets over the network)
+
+* Read a bit in image layers to optimize the image as much as you can (less layers is better)
+
