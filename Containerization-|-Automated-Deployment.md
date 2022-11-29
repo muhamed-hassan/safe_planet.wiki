@@ -20,7 +20,7 @@
 
 ## Hints upon Docker usage in different environments:
 
-* Use base image wisely (based on less size and effectiveness like reviews and its robustness in different environments) when writing `Dockerfile` because it affects on the image building time (transmitting fucken bloody hell a lot of packets over the network)
+* Use base image wisely (based on less size and effectiveness like reviews and its robustness in different environments) when writing `Dockerfile` because it affects on the image building time AKA transmitting fucken bloody hell a lot of packets over the network
 
 * Read a bit in image layers to optimize the image as much as you can (less layers is better)
 
