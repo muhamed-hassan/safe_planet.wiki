@@ -9,3 +9,5 @@ If you have enough theoretical background, then you can utilize this component t
 **Example:** Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
 
 **Example:** Accept report request via frontend channels => Mark the report status as `in progress` => Prepare it asynchronously at another time, Mark the report status as `completed` as the report status is changed => then the user can read the raw data using frontend channels => then format the report according to a suitable user experience [determined via the UI/UX Designer]
+
+**Usage:** 1 component per business function. Just follow [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle). Keep it always clean and follow [KISS](https://en.wikipedia.org/wiki/KISS_principle).
