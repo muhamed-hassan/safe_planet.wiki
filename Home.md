@@ -27,9 +27,9 @@
 
 # Those governmental services shall get investigated first because it affects a country underlying infrastructure:
 
-1. [Telecom providers](https://en.wikipedia.org/wiki/Telecommunications) => It's like services from postal offices AKA unification and usable end users channels unlike existing shitty stuff 💩 🏳️‍🌈 🚽 
+1. [Telecom providers](https://en.wikipedia.org/wiki/Telecommunications) => It's like services from postal offices AKA unification and usable end users channels like WEB UI and MOBILE UI interfaces for end users, unlike existing shitty stuff 💩 🏳️‍🌈 🚽 
 
-2. [Internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) => It's like services from postal offices AKA unification and usable end users channels unlike existing shitty stuff 💩 🏳️‍🌈 🚽
+2. [Internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) => It's like services from postal offices AKA unification and usable end users channels like WEB UI and MOBILE UI interfaces for end users, unlike existing shitty stuff 💩 🏳️‍🌈 🚽
 
 3. Central banks which are controlling the money worldwide and other sub-banks because they're subject to the governing systems, hence no need for other fucken toys (terrorists AKA mafia 🏴‍☠️) who call themselves payment providers or money transfer companies or any other bullshit. Why they don't use banks as end users because it should fulfill their services like (Online shopping, loans, investments, ...)? Are they terrorists who are doing money laundry or other kinds of dirty businesses? ...
 
