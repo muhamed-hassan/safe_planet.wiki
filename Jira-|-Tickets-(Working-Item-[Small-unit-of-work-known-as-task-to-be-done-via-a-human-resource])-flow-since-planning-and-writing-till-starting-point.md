@@ -113,3 +113,8 @@ Periodical demos to the client at the end of each sprint via the `Product Owner`
 Code review request occurs during the daily standups as well like previous case (state: in review). Assignee is changed to the reviewer person.
 
 Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels
+
+***
+***
+
+### Mixture of single and parallel processing will be effective and efficient as applied in this [agile flow](https://www.linkedin.com/pulse/effective-delivery-civilized-educated-people-avoid-fights-hassan/). Just check your [human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit)) before start doing anything to avoid any loss AKA 0% loss which is not allowed by the way.
