@@ -17,4 +17,4 @@ Load on the system is defined by the number of users who hits the system to do t
 
 Upon a need for horizontal scaling, a maintenance contract shall be made to avoid draining the client with a lot of fucken bills. Just do upon intervention if there is a need from outside using the `Admin dashboard`.
 
-Note that the contract monetary value is not connected with time of maintenance. Just notify and justify to the client upon need to stabilize the system over the long run as much as you can and get the most of it with time as a stable satisfiable service for end users.
+Note that the contract monetary value is not connected with time of maintenance. Just notify and justify to the client upon need to stabilize the system over the long run as much as you can to get the most of it with time as a stable satisfiable service for end users.
