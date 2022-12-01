@@ -19,16 +19,16 @@ Only biological types 🚻 who are subject to science📚 ([biology](https://en.
 * `Scrum Master (Team Lead)` => 1
 * `Project Manager` => 1
 * `Java Architect` => 1
-* `Junior Java Developer [Backend]` => Min 10
-* `Senior Java Developer [Backend]` => Min 10
-* `Junior JavaScript Developer [Web Frontend]` => Min 10
-* `Senior JavaScript Developer [Web Frontend]` => Min 10
-* `Junior Java Developer [Mobile Frontend]` => Min 10
-* `Senior Java Developer [Mobile Frontend]` => Min 10
-* `Junior Tester [QA]` => Min 10
-* `Senior Tester [QA]` => Min 10
-* `Junior System Admin [Linux Based]` => Min 10
-* `Senior System Admin [Linux Based]` => Min 10
+* `Junior Java Developer [Backend]` => 5
+* `Senior Java Developer [Backend]` => 5
+* `Junior JavaScript Developer [Web Frontend]` => 5
+* `Senior JavaScript Developer [Web Frontend]` => 5
+* `Junior Java Developer [Mobile Frontend]` => 5
+* `Senior Java Developer [Mobile Frontend]` => 5
+* `Junior Tester [QA]` => 5
+* `Senior Tester [QA]` => 5
+* `Junior System Admin [Linux Based]` => 5
+* `Senior System Admin [Linux Based]` => 5
 
 ***
 
