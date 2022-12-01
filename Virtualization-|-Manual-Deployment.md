@@ -2,7 +2,7 @@
 
 * [Virtualization Technology](https://www.vmware.com/mena.html): VMware
 
-* [Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros, you can pick up `Ubuntu Server LTS 64 bits version` 😍 to construct a [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine)
+* [Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros, you can pick up `Ubuntu Server LTS 64 bits version` 😍 to construct up and running  [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine)
 
 * Runtime: Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available 
 
