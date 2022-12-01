@@ -1,8 +1,8 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* [Master Brain](https://kubernetes.io/): Kubernetes
+* Master Brain: [`Kubernetes`](https://kubernetes.io/)
 
-* [Containerization Runtime (Wrapper around deployable package)](https://www.docker.com/): Docker (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
+* Containerization Runtime (Wrapper around deployable package): [`Docker`](https://www.docker.com/) (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
 
 * Runtime: Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
 
