@@ -1,6 +1,6 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* [Virtualization Technology](https://www.vmware.com/mena.html): VMware
+* Virtualization Technology: [`VMware`](https://www.vmware.com/mena.html)
 
 * [Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros, you can pick up [`Ubuntu Server LTS 64 bits version`](https://ubuntu.com/download/server) 😍 to construct up and running  [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine)
 
