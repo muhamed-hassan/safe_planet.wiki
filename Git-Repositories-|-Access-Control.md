@@ -3,6 +3,8 @@
 
 * MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
 
+* [Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) 
+
 ***
 # Business Analyst:
 * Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
