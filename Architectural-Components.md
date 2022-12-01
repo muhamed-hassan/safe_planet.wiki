@@ -71,9 +71,9 @@ Do not use [horizontal scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 ### Planned components in `testing environment`:
 * Frontend (WEB and MOBILE)
 * Proxy
-* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
-* MB_1, .., MB_N
-* DS_1, .., DS_N
+* APP-x, APP-y, ...
+* MB-x, MB-y, ...
+* DS-x, DS-y, ...
 
 Sample connectors between those components.
 
@@ -90,10 +90,10 @@ Where DS is defined as data storage and it could be either relational or non rel
 ### Planned components in `production environment`:
 * Frontend (WEB and MOBILE)
 * Proxy
-* LB_1, .., LB_2
+* LB_1, LB_2, ...
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
-* MB_1, .., MB_N
-* DS_1, .., DS_N
+* MB-x, MB-y, ...
+* DS-x, DS-y, ...
 
 Sample connectors between those components.
 
