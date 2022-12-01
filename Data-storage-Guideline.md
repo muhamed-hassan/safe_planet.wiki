@@ -1,0 +1,3 @@
+Data storages are divided into [relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases.
+
+It's recommended to install the DB-Server-App (Example: MySQL Server Community Edition) inside a Linux [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [Ubuntu Server LTS 64 bits version](https://ubuntu.com/download/server) installation
