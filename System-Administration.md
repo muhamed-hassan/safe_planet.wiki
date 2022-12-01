@@ -58,7 +58,7 @@ System administration tools (VMware, Docker, Kubernetes, Jenkins) and their asso
 
 ***
 
-**Hint:** Do not use all things in the world to make something, it's not a fucken magical show. Just do a plan with the available resources on the table, then start apply using science not a fucken magical show. Choose wisely. There is no 1 magical solution which fits all world problems. The presentation which I just wrote depicts the evolvement of VMs into Containers but this doesn't less rate the value of VMs (Regardless of this evolvement, we still can have an added value using VMs). Always think wisely and take enough time to know the possible outcomes which results from you way of thinks. Which means don't be a fucken sheep 🐑.
+**Hint:** Do not use all things in the world to make something, it's not a fucken magical show. Just do a plan with the available resources on the table, then start apply using science not a fucken magical show. Choose wisely. There is no 1 magical solution which fits all world problems. The presentation which I just wrote depicts the evolvement of VMs into Containers but this doesn't less rate the value of VMs (Regardless of this evolvement, we still can have an added value using VMs). Always think wisely and take enough time to know the possible outcomes which results from your way of thinking. Which means don't be a fucken sheep 🐑.
 
 **Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.**
 
