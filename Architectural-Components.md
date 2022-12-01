@@ -38,12 +38,12 @@
 ***
 
 ### Common components: 
+* [Proxy](https://en.wikipedia.org/wiki/Proxy_server)
+* [Load balancers](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
 * [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): hexagonal
 * [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 * Data storages ([relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases): vertical cylinder
 * [Message brokers](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
-* [Load balancers](https://en.wikipedia.org/wiki/Load_balancing_(computing))
-* [Proxy](https://en.wikipedia.org/wiki/Proxy_server)
 
 ***
 
