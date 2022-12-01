@@ -38,7 +38,7 @@
 ***
 
 ### Common components: 
-* [Proxy](https://en.wikipedia.org/wiki/Proxy_server)
+* [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancers](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
 * [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): hexagonal
 * [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
