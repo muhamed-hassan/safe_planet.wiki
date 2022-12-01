@@ -43,7 +43,7 @@
 * [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): hexagonal
 * [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 * [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline): vertical cylinder
-* [Message broker](https://en.wikipedia.org/wiki/Message_broker) (ActiveMQ, RabbitMQ, Kafka, ...): horizontal cylinder
+* [Message broker](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline): horizontal cylinder
 
 ***
 
