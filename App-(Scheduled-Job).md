@@ -2,7 +2,7 @@ If you have enough theoretical background, then you can utilize this component t
 
 ***
 
-**Hint:** Replication is NOT ALLOWED with this component, just 1 replica fits the business need besides it is effective and efficient 👌, so we conclude from that this component type is not subject to horizontal-scaling 
+**Hint:** Replication is NOT ALLOWED with this component. Just 1 replica fits the business need besides it is effective and efficient 👌, so we conclude from that this component type is not subject to horizontal-scaling 
 
 **Hint:** Saving disk storage 💰 like manual discarding of paper archives after 10 years or so, according to Business need and rules after getting the necessary analytics from them, so you will avoid wasting land space 🥳 by installing more servers and brining a country's infrastructure down 💣💥🌋☢️☣️ by consuming a bloody hell electricity [just use your bloody hell brain 🧠 sweet heart 😘]
 
