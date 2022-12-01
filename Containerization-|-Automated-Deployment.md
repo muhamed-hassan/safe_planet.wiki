@@ -2,7 +2,7 @@
 
 * [Master Brain](https://kubernetes.io/): Kubernetes
 
-* [Containerization Runtime (Wrapper around deployable package)](https://www.docker.com/): Docker (mini-vm for saving costs no more, don't over-think it)
+* [Containerization Runtime (Wrapper around deployable package)](https://www.docker.com/): Docker (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
 
 * Runtime: Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
 
