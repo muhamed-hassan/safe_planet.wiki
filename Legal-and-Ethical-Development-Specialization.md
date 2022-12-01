@@ -154,3 +154,7 @@
 ***
 
 `Use IDE's plugins upon need to get more functionality`
+
+***
+
+`Don't be afraid if you're a newcomer to the industry, the University education is enough. Which means the programming constructs you had learned so far is enough to produce a fully working useful software`
