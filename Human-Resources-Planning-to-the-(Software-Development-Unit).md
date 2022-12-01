@@ -33,5 +33,5 @@ Only biological types 🚻 who are subject to science📚 ([biology](https://en.
 ***
 
 ### If automated deployment is adopted, then we need to have the below human resources as well:
-* `Junior DevOps Engineer [Linux Based]` => Min 10
-* `Senior DevOps Engineer [Linux Based]` => Min 10
+* `Junior DevOps Engineer [Linux Based]` => 5
+* `Senior DevOps Engineer [Linux Based]` => 5
