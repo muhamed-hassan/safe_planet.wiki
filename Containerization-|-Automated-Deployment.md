@@ -1,12 +1,12 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* Master Brain: [`Kubernetes`](https://kubernetes.io/)
+* **Master Brain:** [`Kubernetes`](https://kubernetes.io/)
 
-* Containerization Runtime (Wrapper around deployable package): [`Docker`](https://www.docker.com/) (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
+* **Containerization Runtime (Wrapper around deployable package):** [`Docker`](https://www.docker.com/) (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
 
-* Runtime: Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
+* **Runtime:** Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
 
-* Build Server with [Jenkins](https://www.jenkins.io/) installed: [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline should be planned and built via a **Senior DevOps Engineer [Linux Based]** for effective stable delivery according to a certain plan to the target environment like upon merging with `master-branch` a verified stable `feature-branch`
+* **Build Server with [Jenkins](https://www.jenkins.io/) installed:** [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline should be planned and built via a **Senior DevOps Engineer [Linux Based]** for effective stable delivery according to a certain plan to the target environment like upon merging with `master-branch` a verified stable `feature-branch`
 
 ***
 
