@@ -1,12 +1,12 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* Master Brain: [`Kubernetes`](https://kubernetes.io/)
+* **Master Brain:** [`Kubernetes`](https://kubernetes.io/)
 
-* Containerization Runtime (Wrapper around deployable package): [`Docker`](https://www.docker.com/) (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
+* **Containerization Runtime (Wrapper around deployable package):** [`Docker`](https://www.docker.com/) (mini-vm for saving costs no more, don't over-think it) to construct an up and running [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
 
-* Runtime: Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
+* **Runtime:** Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available
 
-* Deployable package: This part is variable over time, and the **Senior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the SCM server using specific commands and the final outcome will be a `docker image`, then he/she has to move this image to the target environment where `Kubernetes` resides 😜 then run the container from this image in a healthy available state
+* **Deployable package:** This part is variable over time, and the **Senior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the SCM server using specific commands and the final outcome will be a `docker image`, then he/she has to move this image to the target environment where `Kubernetes` resides 😜 then run the container from this image in a healthy available state
 
 ***
 
