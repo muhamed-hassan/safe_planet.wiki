@@ -101,6 +101,7 @@ Abstract Example:
 * Proxy
 * LB_1, LB_2, ...
 * APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
+* APP-x, APP-y, ...
 * MB-x, MB-y, ...
 * DS-x, DS-y, ...
 
@@ -108,7 +109,7 @@ Draw connectors between those components according to your plan.
 
 Where LB is defined as Load Balancer.
 
-Where APP is defined as a REST API service OR a Scheduled Job.
+Where APP is defined as a REST API service ([2 - n] Replicas) OR a Scheduled Job (1 Replica - check the notes regarding this type) according to a certain use case.
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
