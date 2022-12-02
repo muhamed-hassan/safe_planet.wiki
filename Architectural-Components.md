@@ -37,6 +37,12 @@
 
 ***
 
+### Recommended diagramming software: [Visio](https://www.microsoft.com/en-ww/microsoft-365/visio/flowchart-software)
+
+### To students for playing: You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers (A0 size) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products) 
+
+***
+
 ### Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
