@@ -90,7 +90,7 @@ Where MB is defined as Message broker from a certain type according to a certain
 Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
 
 Abstract Example:
-![Corporate Network  Testing Environment](https://user-images.githubusercontent.com/17825804/205249599-9d74b67b-8ad7-4c1c-9b2f-5ef7b434e06d.jpg)
+![Testing Environment](https://user-images.githubusercontent.com/17825804/205350037-c66c188c-c54f-44a6-beb9-0341595bf7a9.png)
 
 ***
 
