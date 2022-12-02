@@ -113,3 +113,6 @@ Where APP is defined as a REST API service OR a Scheduled Job.
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
 Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
+
+Abstract Example:
+![Corporate Network  Production Environment](https://user-images.githubusercontent.com/17825804/205256277-ddd8eceb-3c51-4f54-847f-a5d3f96f4a88.jpg)
