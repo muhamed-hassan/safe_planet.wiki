@@ -18,4 +18,6 @@ In case of cash shortage, choose installments payment method upon availability.
 
 **Disk Storage Type:** [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) Vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
 
-**Life Wisdom:** Use your fucken resources like CASH wisely, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
+***
+
+**Life Wisdom:** `Use your fucken resources like CASH wisely, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.`
