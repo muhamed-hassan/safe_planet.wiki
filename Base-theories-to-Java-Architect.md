@@ -1,0 +1,29 @@
+* [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+
+* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+
+* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+
+* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
+
+* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+
+* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+
+* [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+
+* [Database Systems](https://en.wikipedia.org/wiki/Database)
+
+* [Linux](https://en.wikipedia.org/wiki/Linux)
+
+* [Information Security](https://en.wikipedia.org/wiki/Information_security)
+
+* [Digital design (circuits design)](https://en.wikipedia.org/wiki/Digital_electronics)
+
+* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
+
+* [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+
+* [Essence of Computer Programming](https://en.wikipedia.org/wiki/Computer_programming)
+
+* [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
