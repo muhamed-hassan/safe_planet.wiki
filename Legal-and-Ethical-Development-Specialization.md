@@ -158,3 +158,11 @@
 ***
 
 `Don't be afraid if you're a newcomer to the industry, the University education is enough. Which means the programming constructs you had learned so far is enough to produce a fully working useful software`
+
+***
+
+# Life Wisdom: GARBAGE IN => GARBAGE OUT 👌
+
+**`Hint:`** Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency (Example: maven dependency considered as a usage of an external library)
+
+**`Hint:`** Too much unnecessary code and libraries affects the app (up and running process at the OS level) stability.
