@@ -4,6 +4,10 @@
 
 ***
 
+# `Clean Laptop (Windows OS based) with minimum specs of 32 G RAM, i7 CPU and 250 G SSD`
+
+***
+
 ### Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [Lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries)
 
 ***
