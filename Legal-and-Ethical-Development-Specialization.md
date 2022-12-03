@@ -79,9 +79,9 @@
 ***
 ***
 
-# Necessary tools in `local environment` for developers:
+## Necessary tools in `local environment` for developers:
 
-## `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
+### `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
@@ -90,7 +90,7 @@
 * Connectors with backend apps shall be with an http-client that calls a mocked [JSON](https://en.wikipedia.org/wiki/JSON) file `(Hint: Represents a data  exchange model)` to mimic the interface integration contract `(Hint: Data types per language in a bits representation shall be known in advance to do the proper mapping upon integration)`, then it shall be replaced with backend apps configs later.
 * Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid via [environment profiling technique](https://github.com/muhamed-hassan/safe_planet#planned-environments-profiles-for-effective-delivery)
 
-## `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
+### `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
 * [Nodejs LTS 64 bits - Windows 64 bits class](https://nodejs.org/en/download/)
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
@@ -99,7 +99,7 @@
 * Connectors with backend apps shall be with an http-client that calls a mocked [JSON](https://en.wikipedia.org/wiki/JSON) file `(Hint: Represents a data  exchange model)` to mimic the interface integration contract `(Hint: Data types per language in a bits representation shall be known in advance to do the proper mapping upon integration)`, then it shall be replaced with backend apps configs later. 
 * Hint: backend apps configs shall be tested locally first using Postman before usage to make sure they're valid via [environment profiling technique](https://github.com/muhamed-hassan/safe_planet#planned-environments-profiles-for-effective-delivery)
 
-## `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
+### `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
 * [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
 * [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/)
