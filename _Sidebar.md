@@ -3,9 +3,11 @@
 3. [Architectural Components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 4. [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 5. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-6. [Virtualization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Manual-Deployment)
+6. [Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment)
+7. [Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment)
+
 7. [Virtualization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Automated-Deployment)
-8. [Containerization | Manual Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Manual-Deployment)
+
 9. [Containerization | Automated Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Automated-Deployment)
 10. [Git Repositories | Access Control](https://github.com/muhamed-hassan/safe_planet/wiki/Git-Repositories-%7C-Access-Control)
 11. [Testing notes (QA Tester)](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
