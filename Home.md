@@ -21,7 +21,7 @@
 
 `Life wisdom:` always start clean on a stable ground with deterministic final state to stabilize and launch.
 
-`Battle of good and evil is finite till the judgment day, but we as believers in Allah (GOD of universe) understands how to use to civilization to fight this kind of terrorism by using the proper governmental channels - University education will win the war over those licentious thieves terrorists (Cow boys) at the end`
+`Battle of good and evil is finite till the judgment day, but we as believers in Allah (GOD of universe) understands how to use to civilization to fight this kind of terrorism by using the proper governmental channels - University/Vocational education will win the war over those licentious thieves terrorists at the end because they know the essence of this life and what comes after by our doings via Allah (GOD the creator of this Universe)`
 
 ***
 
