@@ -121,4 +121,4 @@
 
 **`Hint:`** Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency (Example: maven dependency considered as a usage of an external library)
 
-**`Hint:`** Too much unnecessary code and libraries affects the app (up and running process at the OS level) stability.
+**`Hint:`** Too much unnecessary code and libraries affects the app (up and running process at the OS level - [Example](https://en.wikipedia.org/wiki/Process_(computing)#:~:text=In%20computing%2C%20a%20process%20is,by%20one%20or%20many%20threads.)) stability.
