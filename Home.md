@@ -17,7 +17,7 @@
 
 * `Moving away from universities theories worldwide as the case now and inventing terror toys is the root cause of legalized unemployment (disorder in the governing systems besides waste in human lives and money) around the globe. The universities grads shall be able to do the work manually as they taught them in the university without turning them into data entry employees even if automation of a manual system is used. Consulting universities professors worldwide periodically upon need to solve certain use cases is mandatory not like current Cow boys 🥚🍾🤠 who are making toys and polishing the tomatoes UI besides spreading extremism around the globe by exotic cultures which are refused by science which exists in the university.` 
 
-`LIFE WISDOME TO TERRORISTS:` Slavery era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
+`LIFE WISDOME TO TERRORISTS:` [Slavery](https://en.wikipedia.org/wiki/Slavery) era is gone AKA vanished via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
 `Life wisdom:` always start clean on a stable ground with deterministic final state to stabilize and launch.
 
