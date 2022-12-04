@@ -7,16 +7,16 @@
 
 ***
 # Business Analyst:
-* Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
+Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
 
 ***
 # UI/UX Designer:
-* Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
+Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
 
 ***
 
 # Java Architect:
-* Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
+Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
 
 ***
 # Developers `[with 3 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society]`:
