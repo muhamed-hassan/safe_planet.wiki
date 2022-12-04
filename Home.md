@@ -63,9 +63,9 @@ Build, stabilize, then route the traffic to end users and cut the water (stolen 
 
 **Hint:** [QR CODE](https://en.wikipedia.org/wiki/QR_code) Can embed info in it, then reading it later upon need in a certain use case, think of it as a lego cube to solve a problem
 
-* Utilities bills (electricity, water, gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web frontend or a mobile frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
+* Utilities bills (Electricity, Water, Gas, Internet, ...) life governmental services shall be paid via bank directly using either a Web-frontend or a Mobile-frontend instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
-* Paying telecom fees via governmental channels as Web frontend or mobile frontend
+* Paying telecom fees via governmental channels as Web-frontend or Mobile-frontend
 
 ***
 
