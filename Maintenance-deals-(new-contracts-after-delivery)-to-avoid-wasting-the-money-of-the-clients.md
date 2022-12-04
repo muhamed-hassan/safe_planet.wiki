@@ -6,7 +6,7 @@ Load on the system is defined by the number of users who hits the system to do t
 
 ***
 
-**Hint:**
+**`Hint:`**
 
 `Admin dashboard` shall be planned with the system under construction as well. Java Architect and CTO will be using it for yearly periodical check up to see if there is a need to do horizontal scaling or not based on the wisely collected analytics (number of users per service [functionality]. Just do business functions splitting wisely during the planning phase of the system under construction).
 
