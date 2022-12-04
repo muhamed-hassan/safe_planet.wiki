@@ -43,7 +43,7 @@ Access to mobile-frontend apps made of Java with Android SDK
 ***
 # DevOps Engineers [Linux Based]: if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
 * Access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD pipeline
-* If **containerization model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
+* If **[containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
 * **`Hint:`** `Jenkinsfile` and `Docker` and `Kubernetes` configurations shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 
