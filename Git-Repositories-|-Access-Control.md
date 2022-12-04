@@ -31,13 +31,13 @@
 * Access to web-frontend components which are made of JavaScript with React
 * Access to mobile-frontend apps which are made of Java with Android SDK
 * If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
-* **Hint:** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
+* **`Hint:`** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
 # DevOps Engineers [Linux Based]: `if deployment automation model is adopted`
 * Access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD pipeline
 * If **containerization model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
-* **Hint:** `Jenkinsfile` and `Docker` and `Kubernetes` configurations shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
+* **`Hint:`** `Jenkinsfile` and `Docker` and `Kubernetes` configurations shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 
 
