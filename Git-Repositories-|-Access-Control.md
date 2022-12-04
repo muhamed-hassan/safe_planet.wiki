@@ -37,7 +37,7 @@ Access to mobile-frontend apps made of Java with Android SDK
 * Access to components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
 * Access to web-frontend components which are made of JavaScript with React
 * Access to mobile-frontend apps which are made of Java with Android SDK
-* If **manual deployment model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
+* If **[manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) model is adopted with containerization**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
 * **`Hint:`** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
