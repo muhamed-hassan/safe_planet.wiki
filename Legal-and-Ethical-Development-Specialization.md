@@ -19,7 +19,8 @@
 # Roles:
 
 `Senior Java Developers [Backend]` are responsible of:
-* applying technical design tasks delivered to him/her via the Java Architect like connecting components with other backend components or others like (DBs, Message Brokers, ...) and structuring the component's layers. `(Hint: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`
+* applying technical design tasks delivered to him/her via the Java Architect like connecting components with other backend components or others like (DBs, Message Brokers, ...) and structuring the component's layers `(Hint: Organizing [code files](https://en.wikipedia.org/wiki/Java_class_file) in a good way following good mental model for following-up purposes and aligning with other teammates during the development phase)`. 
+* `(Hint: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Backend]`  
@@ -32,7 +33,7 @@
 ***
 
 `Senior JavaScript Developers [Web Frontend]` are responsible of:
-* applying technical design tasks delivered to him/her via the Java Architect like connecting web-frontend-component to backend components and structuring the web-frontend-component's layers without mentioning details, also mention to him/her that this is a presentation concern which means that raw data came from backend `(Hint: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`, then he/she has to sort it here upon need to distribute the CPU load
+* applying technical design tasks delivered to him/her via the Java Architect like connecting web-frontend-component to backend components and structuring the web-frontend-component's layers `(Hint: Organizing [code files](https://en.wikipedia.org/wiki/Java_class_file) in a good way following good mental model for following-up purposes and aligning with other teammates during the development phase)` without mentioning details, also mention to him/her that this is a presentation concern which means that raw data came from backend `(Hint: Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.)`, then he/she has to sort it here upon need to distribute the CPU load
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior JavaScript Developers [Web Frontend]` and `Junior JavaScript Developers [Web Frontend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior JavaScript Developers [Web Frontend]`
