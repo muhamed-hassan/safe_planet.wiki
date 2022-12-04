@@ -19,10 +19,17 @@ Access to planned wireframes and other resources like used images in web-fronten
 Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
 
 ***
+
 # Developers `[with 3 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society]`:
-* [Java] backend => Junior or Senior: `Access to components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot` 
-* [JavaScript] web-frontend => Junior or Senior: `Access to web-frontend components made of JavaScript with React`
-* [Java] mobile-frontend => Junior or Senior: `Access to mobile-frontend apps made of Java with Android SDK`
+
+## [Java Backend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Backend-Developers): 
+Access to components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot
+
+## [JavaScript Web-Frontend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Frontend-Web-Developers): 
+Access to web-frontend components made of JavaScript with React
+
+## [Java Mobile-Frontend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Frontend-Mobile-Developers): 
+Access to mobile-frontend apps made of Java with Android SDK
 
 ***
 # System Admins [Linux Based]:
