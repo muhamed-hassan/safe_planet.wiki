@@ -48,7 +48,7 @@
 
 ***
 
-System administration tools (VMware, Docker, Kubernetes, Jenkins) and their associated configurations shall be used/tested/verified locally before moving to a real traffic environment like `testing environment` or `production environment` and having a full control over them, then shut them down if they are not needed to avoid a lot of computer's resources consumption (CPU, RAM, Disk and Network IO)
+System administration tools ([VMware](https://www.vmware.com/mena.html), [Docker](https://www.docker.com), Kubernetes, Jenkins) and their associated configurations shall be used/tested/verified locally before moving to a real traffic environment like `testing environment` or `production environment` and having a full control over them, then shut them down if they are not needed to avoid a lot of computer's resources consumption (CPU, RAM, Disk and Network IO)
 
 ***
 
