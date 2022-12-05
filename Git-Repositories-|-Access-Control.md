@@ -26,17 +26,17 @@ Add architecture diagram here and have full access to everything for auditing pu
 Access to components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot
 
 ### JavaScript Web-Frontend Developers (Junior | Senior): 
-Access to web-frontend components made of JavaScript with React
+Access to web-frontend component made of JavaScript with React
 
 ### Java Mobile-Frontend Developers (Junior | Senior): 
-Access to mobile-frontend apps made of Java with Android SDK
+Access to mobile-frontend component made of Java with Android SDK
 
 ***
 # System Admins [Linux Based]:
 * Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
-* Access to components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
-* Access to web-frontend components which are made of JavaScript with React
-* Access to mobile-frontend apps which are made of Java with Android SDK
+* Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
+* Access to web-frontend component which are made of JavaScript with React
+* Access to mobile-frontend component which are made of Java with Android SDK
 * If **[manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) model is adopted with [containerization](https://en.wikipedia.org/wiki/Containerization_(computing))**, then he/she shall have access to used `Docker` and `Kubernetes` config files in target deployment environment 
 * **`Hint:`** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
