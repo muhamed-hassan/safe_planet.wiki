@@ -8,7 +8,7 @@ If you have enough theoretical background, then you can utilize this component t
 
 **Mail server:** Considered as another system outside your system's boundary. Think of it as another black box who has interface for integration
 
-**Example:** Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
+**Example:** Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs `Hint: TimeUnit.SECONDS.sleep(5)` between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
 
 **Example:** Accept report request via frontend channels => Mark the report status as `in progress` => Prepare it asynchronously at another time, Mark the report status as `completed` as the report status is changed => then the user can read the raw data using frontend channels => then format the report according to a suitable user experience [determined via the UI/UX Designer]
 
