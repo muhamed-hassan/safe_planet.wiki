@@ -12,7 +12,7 @@ IDENTIFY => VANISH ✊
 
 ## Newcomers shall have:
 * An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
-* Clean Laptop (Windows OS based) with Keyboard layout in English language only and minimum specs of 16 G RAM, i7 CPU and 250 G SSD from `Internal IT Unit` ready to start working effectively
+* Clean Laptop (Windows OS based) with Keyboard layout in English language only with specs based on the specialization from the `Internal IT Unit` ready to start working effectively
 * [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
 
 ***
