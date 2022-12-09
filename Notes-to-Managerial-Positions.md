@@ -14,7 +14,7 @@ Science (acquired via a mixture of physical and mental strength not in the dance
 
 ***
 
-# Sample of the bloody hell strongest 💪 leaders (science + wisdom + justice + ultimate physical and mental strength) over history 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
+# Sample of the bloody hell strongest 💪 leaders over history (Science + Wisdom + Justice + Ultimate physical and mental strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
 
 ***
 
