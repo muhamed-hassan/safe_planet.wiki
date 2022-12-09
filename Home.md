@@ -65,7 +65,7 @@ Build, stabilize, then route the traffic to end users and cut the water (stolen 
 
 * Utilities bills (Electricity, Water, Gas, Internet, ...) life governmental services shall be paid via bank directly using either a [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or a [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development) instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
-* Paying telecom fees via governmental channels as [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
+* Paying telecom fees (postpaid / prepaid) via governmental channels as [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
 
 ***
 
