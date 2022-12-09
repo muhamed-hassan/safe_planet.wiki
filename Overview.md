@@ -13,6 +13,6 @@
 
 # Bird's eye over software environment types:
 
-* `LOCAL` [Iterative development cycles to the next environment] => 
-* `TESTING` [One shot to the next environment] (Eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment) => 
-* `PRODUCTION` (Lazy constructed upon completion from the previous environment) /NULL
+* [`LOCAL`](https://github.com/muhamed-hassan/profiling/wiki/Usage#local-profile) [Iterative development cycles to the next environment] => 
+* [`TESTING`](https://github.com/muhamed-hassan/profiling/wiki/Usage#testing-profile) [One shot to the next environment] (Eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment) => 
+* [`PRODUCTION`](https://github.com/muhamed-hassan/profiling/wiki/Usage#production-profile) (Lazy constructed upon completion from the previous environment) /NULL
