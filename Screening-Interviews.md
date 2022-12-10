@@ -29,12 +29,12 @@
 ***
 
 `Senior JavaScript Developer [Web Frontend]` is responsible to interview the:
-* Junior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D)
+* Junior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
 
 ***
 
 `Senior Java Developer [Mobile Frontend]` is responsible to interview the:
-* Junior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D)
+* Junior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 
 ***
 
