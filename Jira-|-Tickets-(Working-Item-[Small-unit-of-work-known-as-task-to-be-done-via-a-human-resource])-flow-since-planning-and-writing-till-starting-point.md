@@ -85,11 +85,11 @@ v   |
 
 ***
 
-Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. Hint: To avoid burning out those human resources, they shall start working at the end of each sprint, so they can see a done tickets to start working on, to avoid wasting their time.
+Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. Hint: To avoid burning out those human resources, they shall start working at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), so they can see a done tickets to start working on, to avoid wasting their time.
 
 `Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow, just check the below instructions
 
-At the end of the sprint, when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
+At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
 
 The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
 
@@ -106,7 +106,7 @@ Negative Scenario: Ticket will be reopened back to Developers based on a certain
 
 Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
-Periodical demos to the client at the end of each sprint via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀
+Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀
 
 `Legal/Ethical work buffer:` Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained
 
