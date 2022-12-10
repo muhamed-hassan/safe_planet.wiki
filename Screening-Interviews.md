@@ -14,7 +14,7 @@
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
 * Senior [System Admin](https://en.wikipedia.org/wiki/System_administrator) [Linux Based]
-* Senior DevOps Engineer [Linux Based]
+* Senior DevOps Engineer [Linux Based] [**`Hint`**](https://en.wikipedia.org/wiki/CI/CD)
 
 ***
 
