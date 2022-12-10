@@ -29,7 +29,7 @@
 ***
 
 `Senior JavaScript Developer [Web Frontend]` is responsible to interview the:
-* Junior JavaScript Developer [Web Frontend]
+* Junior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D)
 
 ***
 
