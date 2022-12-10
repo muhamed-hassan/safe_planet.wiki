@@ -13,7 +13,7 @@
 * Senior JavaScript Developer [Web Frontend]
 * Senior Java Developer [Mobile Frontend]
 * Senior Tester [QA]
-* Senior System Admin [Linux Based]
+* Senior [System Admin](https://en.wikipedia.org/wiki/System_administrator) [Linux Based]
 * Senior DevOps Engineer [Linux Based]
 
 ***
@@ -43,6 +43,8 @@
 
 ***
 
+`Senior System Admin [Linux Based]` is responsible to interview the:
+* Junior System Admin [Linux Based]
 
-[System Admin](https://en.wikipedia.org/wiki/System_administrator) (juniors and seniors) => [Linux based]
+***
 
