@@ -12,7 +12,7 @@
 * Java Architect (highest and the most critical role in java backend development) 
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
-* Senior Tester [QA]
+* Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
 * Senior [System Admin](https://en.wikipedia.org/wiki/System_administrator) [Linux Based]
 * Senior DevOps Engineer [Linux Based]
 
