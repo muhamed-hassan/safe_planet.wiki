@@ -38,10 +38,11 @@
 
 ***
 
-Developer [(juniors and seniors) regardless of their specializations: 
-([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [backend](https://en.wikipedia.org/wiki/Distributed_computing) ([Spring Boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot)), [JavaScript](https://en.wikipedia.org/wiki/JavaScript) [web frontend](https://en.wikipedia.org/wiki/Front-end_web_development) ([React](https://en.wikipedia.org/wiki/React_(JavaScript_library))), [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [mobile frontend](https://en.wikipedia.org/wiki/Mobile_app_development) ([Android](https://en.wikipedia.org/wiki/Android_software_development))]
-[QA/Tester](https://en.wikipedia.org/wiki/Software_testing) (juniors and seniors)
+`Senior Tester [QA]` is responsible to interview the:
+* Junior Tester [QA]
+
+***
 
 
 [System Admin](https://en.wikipedia.org/wiki/System_administrator) (juniors and seniors) => [Linux based]
-[DevOps Engineer](https://en.wikipedia.org/wiki/DevOps) (juniors and seniors)  => [Linux based]
+
