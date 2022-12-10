@@ -8,11 +8,11 @@
 
 ***
 
-Shall start testing by the end of each sprint upon deployment to `testing environment` to verify the correctness of agreed deliverables periodically using the frontend channels UI (WEB | MOBILE) as a final end user.
+Shall start testing by the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) upon deployment to `testing environment` to verify the correctness of agreed deliverables periodically using the frontend channels UI (WEB | MOBILE) as a final end user.
 
 ***
 
-Upon detecting a malfunction upon testing from the UI (WEB | MOBILE) the finished tickets at the end of each sprint, the ticket shall reopened and assigned back to the UI (WEB | MOBILE) development team
+Upon detecting a malfunction upon testing from the UI (WEB | MOBILE) the finished tickets at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), the ticket shall reopened and assigned back to the UI (WEB | MOBILE) development team
 
 ***
 
