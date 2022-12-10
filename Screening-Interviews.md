@@ -34,7 +34,7 @@
 ***
 
 `Senior Java Developer [Mobile Frontend]` is responsible to interview the:
-* Junior Java Developer [Mobile Frontend]
+* Junior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D)
 
 ***
 
