@@ -6,7 +6,7 @@
 `CTO` is responsible to interview the:
 * [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner)
-* UI/UX Designer
+* UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
 * [Scrum Master](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) (Team Lead)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
 * Java Architect (highest and the most critical role in java backend development) 
