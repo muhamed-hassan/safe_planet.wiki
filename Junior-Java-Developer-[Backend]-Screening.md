@@ -1,5 +1,5 @@
-* What are the object oriented paradigm concepts and explain each one of them with an example? 
-* What are the difference between lists, sets, maps with an example? 
+* What are the [object oriented paradigm](https://en.wikipedia.org/wiki/Object-oriented_programming) concepts and explain each one of them with an example? 
+* What are the difference between [lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)), [sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type)), [maps](https://en.wikipedia.org/wiki/Associative_array) with an example? 
 * What is the difference between stack and heap in terms of memory allocation? 
 * What is the thread and it's different states? 
 * What is the difference between "one to one" and "one to many" relationships in relational databases with an example? 
