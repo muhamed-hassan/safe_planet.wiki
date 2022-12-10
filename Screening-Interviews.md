@@ -10,8 +10,8 @@
 * [Scrum Master](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) (Team Lead)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
 * Java Architect (highest and the most critical role in java backend development) 
-* Senior JavaScript Developer [Web Frontend]
-* Senior Java Developer [Mobile Frontend]
+* Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
+* Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
 * Senior Tester [QA]
 * Senior [System Admin](https://en.wikipedia.org/wiki/System_administrator) [Linux Based]
 * Senior DevOps Engineer [Linux Based]
