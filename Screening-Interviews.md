@@ -48,3 +48,8 @@
 
 ***
 
+`Senior DevOps Engineer [Linux Based]` is responsible to interview the:
+* Junior DevOps Engineer [Linux Based]
+
+
+
