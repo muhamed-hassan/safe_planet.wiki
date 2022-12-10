@@ -24,7 +24,7 @@
 ***
 
 `Senior Java Developer [Backend]` is responsible to interview the:
-* Junior Java Developer [Backend] 
+* Junior Java Developer [Backend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BBackend%5D-Screening)
 
 ***
 
