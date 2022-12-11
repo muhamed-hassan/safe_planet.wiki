@@ -5,7 +5,7 @@ Configure [Jira](https://en.wikipedia.org/wiki/Jira_(software)) and [Git](https:
 ***
 ***
 
-`Business Analyst:` Starting analysis and doing necessary diagrams, then store the result periodically in a specific Git repository to maintain the project's history for future's live documentation.  
+`Business Analyst:` Starting analysis and doing necessary diagrams, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).  
 
 |
 
@@ -13,7 +13,7 @@ v
 
 ***
 
-Then the `next state` can be started which is start making the wireframes and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live documentation.
+Then the `next state` can be started which is start making the wireframes and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
@@ -55,7 +55,7 @@ The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administrat
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`
 
 **Negative Scenario:**
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
+* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
@@ -80,7 +80,7 @@ The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administrat
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 **Negative Scenario:** 
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
+* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |   ^
 
