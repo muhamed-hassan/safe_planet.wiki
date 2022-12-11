@@ -49,11 +49,11 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ***
 
-### [Notes regarding `Testing Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22)
+# [Notes regarding `Testing Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22)
 
 ***
 
-### [Notes regarding `Production Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
+# [Notes regarding `Production Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
 
 
 
