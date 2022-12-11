@@ -1,8 +1,8 @@
-### Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
+Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
 
 ***
 
-### Planned components in `testing environment`:
+# Planned components in `testing environment`:
 * Frontend (WEB and MOBILE)
 * Proxy
 * APP-x, APP-y, ...
