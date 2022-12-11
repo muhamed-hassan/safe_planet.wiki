@@ -34,14 +34,14 @@ Then the `next state` can be started which is implementing the tickets from Tech
 
 The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
-Implementers: 
+**Implementers:**
 * Senior System Admins (Linux Based)
 * `If automation model is applied:` Senior DevOps Engineers (Linux Based)
 * Senior Java Developers [Backend]
 * Senior JavaScript Developers [Web-Frontend]
 * Senior Java Developers [Mobile-Frontend]
 
-Happy Scenario:
+**Happy Scenario:**
 
 * The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
@@ -53,7 +53,7 @@ Happy Scenario:
 
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`
 
-Negative Scenario: 
+**Negative Scenario:**
 * just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
 
 |
@@ -66,7 +66,7 @@ Then the `next state` can be started which is adding features via the `Developer
 
 The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
-Happy Scenario:
+**Happy Scenario:**
 
 * The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
@@ -78,7 +78,7 @@ Happy Scenario:
 
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
-Negative Scenario: 
+**Negative Scenario:** 
 * just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
 
 |   ^
@@ -95,13 +95,13 @@ At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sp
 
 The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
-Happy Scenario:
+**Happy Scenario:**
 
 * The ticket state is [In Test](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
 
 * The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
 
-Negative Scenario: 
+**Negative Scenario:**
 * Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
 ***
@@ -111,7 +111,7 @@ Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀.
 
-`Legal/Ethical work buffer:` 
+**`Legal/Ethical work buffer:`** 
 * Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
 
 Code review request occurs during the daily standups as well like previous case (state: in review). Assignee is changed to the reviewer person.
