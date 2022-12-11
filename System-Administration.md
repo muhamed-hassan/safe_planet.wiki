@@ -28,7 +28,6 @@
 
 ***
 ***
-***
 
 ## Necessary tools in `local environment` for `Systems Admins [Linux Based]`
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time - [Usage](https://code.visualstudio.com/docs/terminal/basics)]
