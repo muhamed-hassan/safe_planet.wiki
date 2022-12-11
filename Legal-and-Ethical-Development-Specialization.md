@@ -38,8 +38,7 @@
 
 ***
 
-`Junior Java Developers [Mobile Frontend]` are responsible of: 
-* adding new features to the system under construction
+`Junior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
 
