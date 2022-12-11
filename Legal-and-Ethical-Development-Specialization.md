@@ -54,11 +54,11 @@
 
 # Necessary tools in `local environment`:
 
-* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend) for `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
+* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend) for `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
 
-* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend) for `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
+* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend) for `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
 
-* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend) for `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
+* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend) for `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
 
 ***
 
