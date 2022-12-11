@@ -54,29 +54,11 @@
 
 # Necessary tools in `local environment`:
 
-### `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
-* [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
-* [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
-* [Postman - Windows 64 bits class](https://www.postman.com/downloads/) => To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
-* [Git - Windows 64 bits class](https://git-scm.com/downloads) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
-* Connectors with other things (DBs, Message Brokers, ...) but not apps, shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of computer's resources consumption ([CPU](https://en.wikipedia.org/wiki/Central_processing_unit), [RAM](https://en.wikipedia.org/wiki/Random-access_memory), [Disk](https://en.wikipedia.org/wiki/Hard_disk_drive) and [Network](https://en.wikipedia.org/wiki/Computer_network) IO)
-* Connectors with backend apps shall be with an http-client that is built locally based on the interface integration contract made of [JSON](https://en.wikipedia.org/wiki/JSON) `(Hint: JSON file represents a data exchange model. Besides data types per language in bits representation shall be known in advance to do the proper mapping upon implementation)`.
-* Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
+* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend) for `Backend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot))
 
-### `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
-* [Nodejs LTS 64 bits - Windows 64 bits class](https://nodejs.org/en/download/)
-* [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
-* [Postman - Windows 64 bits class](https://www.postman.com/downloads/) => To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
-* [Chrome](https://www.google.com/chrome/) ([master developer tools](https://developer.chrome.com/docs/devtools/))
-* [Git - Windows 64 bits class](https://git-scm.com/downloads) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
-* Connectors with backend apps shall be with an http-client that is built locally based on the interface integration contract made of [JSON](https://en.wikipedia.org/wiki/JSON) `(Hint: JSON file represents a data exchange model. Besides data types per language in bits representation shall be known in advance to do the proper mapping upon implementation)`.
+* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend) for `Web Frontend` ([JavaScript](https://en.wikipedia.org/wiki/JavaScript), [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)))
 
-### `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
-* [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/downloads/archive/)
-* [Intellij Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
-* [Postman - Windows 64 bits class](https://www.postman.com/downloads/) => To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
-* [Git - Windows 64 bits class](https://git-scm.com/downloads) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
-* Connectors with backend apps shall be with an http-client that is built locally based on the interface integration contract made of [JSON](https://en.wikipedia.org/wiki/JSON) `(Hint: JSON file represents a data exchange model. Besides data types per language in bits representation shall be known in advance to do the proper mapping upon implementation)`.
+* [Tools](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend) for `Mobile Frontend` ([Java](https://en.wikipedia.org/wiki/Java_(programming_language)) [MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished], [Android SDK](https://en.wikipedia.org/wiki/Android_software_development))
 
 ***
 
