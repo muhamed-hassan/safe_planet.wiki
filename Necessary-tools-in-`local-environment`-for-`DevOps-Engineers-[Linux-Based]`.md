@@ -1,0 +1,5 @@
+* [VS Code - Windows 64 bits class](https://code.visualstudio.com/download) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time - [Usage](https://code.visualstudio.com/docs/terminal/basics)]
+* [Git - Windows 64 bits class](https://git-scm.com/downloads) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
+* [Docker LTS 64 bits - Windows 64 bits class](https://www.docker.com/products/docker-desktop/) upon need
+* [Kubernetes LTS 64 bits - Configure Docker-Desktop to use it after installation](https://www.docker.com/products/docker-desktop/) upon need
+* [Jenkins LTS 64 bits - Windows 64 bits class](https://www.jenkins.io/download/)
