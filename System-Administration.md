@@ -18,11 +18,11 @@
 
 * `Senior System Admins [Linux Based]` are responsible to: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) 
 
-* `Junior System Admins [Linux Based]` are responsible for periodical [manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) if [virtualization](https://en.wikipedia.org/wiki/Virtualization) model is adopted
+* `Junior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-System-Admins-%5BLinux-Based%5D) 
 
-* `Senior DevOps Engineers [Linux Based]` are responsible for planning the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted and mentoring `Junior DevOps Engineers [Linux Based]`
+* `Senior DevOps Engineers [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-DevOps-Engineers-%5BLinux-Based%5D) 
 
-* `Junior DevOps Engineers [Linux Based]` are responsible for implementing the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
+* `Junior DevOps Engineers [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-DevOps-Engineers-%5BLinux-Based%5D) 
 
 ***
 ***
