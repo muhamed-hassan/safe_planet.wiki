@@ -1,6 +1,6 @@
 ### [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
-* applying technical design tasks delivered to him/her via the Java Architect like connecting web-frontend-component to backend components and structuring the web-frontend-component's layers without mentioning details, also mention to him/her that this is a [presentation concern](https://en.wikipedia.org/wiki/User_interface) which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
+* applying technical design tasks delivered to him/her via the `Java Architect` like connecting web-frontend-component to backend components and structuring the web-frontend-component's layers without mentioning details, also mention to him/her that this is a [presentation concern](https://en.wikipedia.org/wiki/User_interface) which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior JavaScript Developers [Web Frontend]` and `Junior JavaScript Developers [Web Frontend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior JavaScript Developers [Web Frontend]`
