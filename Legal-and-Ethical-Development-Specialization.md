@@ -46,11 +46,9 @@
 
 ### [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) (with [Android](https://en.wikipedia.org/wiki/Android_software_development) as a Framework) Developer [[mobile frontend](https://en.wikipedia.org/wiki/Mobile_app_development)] => Junior or Senior
 
-***
 
 ![Software_Development_Specialization.png](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
 
-***
 ***
 ***
 
