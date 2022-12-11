@@ -29,9 +29,11 @@
 ***
 ***
 
-* Necessary [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D) in `local environment` for `Systems Admins [Linux Based]`
+# Necessary tools in `local environment`:
 
-* Necessary [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60DevOps-Engineers-%5BLinux-Based%5D%60) in `local environment` for `DevOps Engineers [Linux Based]`
+* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D) for `Systems Admins [Linux Based]`
+
+* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60DevOps-Engineers-%5BLinux-Based%5D%60) for `DevOps Engineers [Linux Based]`
 
 ***
 
