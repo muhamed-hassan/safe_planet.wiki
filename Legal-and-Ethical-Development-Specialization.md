@@ -20,27 +20,17 @@
 
 # Roles:
 
-`Senior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BBackend%5D)
+* `Senior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BBackend%5D)
 
-***
+* `Junior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D)
 
-`Junior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D)
+* `Senior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-JavaScript-Developers-%5BWeb-Frontend%5D)
 
-***
+* `Junior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D)
 
-`Senior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-JavaScript-Developers-%5BWeb-Frontend%5D)
+* `Senior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BMobile-Frontend%5D)
 
-***
-
-`Junior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D)
-
-***
-
-`Senior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BMobile-Frontend%5D)
-
-***
-
-`Junior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BMobile-Frontend%5D)
+* `Junior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
 ***
