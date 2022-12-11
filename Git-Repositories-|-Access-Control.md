@@ -6,10 +6,13 @@
 * [Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) 
 
 ***
+***
+
 # Business Analyst:
 * Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
 
 ***
+
 # UI/UX Designer:
 * Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
 
@@ -32,6 +35,7 @@
 * Access to mobile-frontend component made of Java with Android SDK
 
 ***
+
 # System Admins [Linux Based]:
 * Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
@@ -42,6 +46,7 @@
 **`Hint:`** `Docker` and `Kubernetes` config files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
+
 # DevOps Engineers [Linux Based]: if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
 * Access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD pipeline
 * If **[containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
