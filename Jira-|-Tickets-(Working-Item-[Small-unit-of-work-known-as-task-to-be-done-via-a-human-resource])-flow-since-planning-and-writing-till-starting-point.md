@@ -1,6 +1,6 @@
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
-Configure [Jira](https://en.wikipedia.org/wiki/Jira_(software)) and [Git](https://en.wikipedia.org/wiki/Git) to maintain development history ([Commits](https://en.wikipedia.org/wiki/Commit_(version_control)) and [PRs](https://en.wikipedia.org/wiki/Fork_and_pull_model)) before start working on tickets using `jira_ticket_number` 
+Configure [Jira](https://en.wikipedia.org/wiki/Jira_(software)) and [Git](https://en.wikipedia.org/wiki/Git) to maintain development history ([Commits](https://en.wikipedia.org/wiki/Commit_(version_control)) and [PRs](https://en.wikipedia.org/wiki/Fork_and_pull_model)) before start working on tickets using `jira_ticket_number`. 
 
 ***
 
@@ -20,9 +20,9 @@ v
 
 ***
 
-Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend])
+Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via `Product Owner` (Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details) AND `Java Architect` (Technical type: like (as a sample and it'll be more detailed upon filling) tasks for `testing environment` skeleton which will be done via the Senior System Admins [Linux Based], CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend]).
 
-The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/)
+The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/).
 
 |
 
@@ -32,7 +32,7 @@ v
 
 Then the `next state` can be started which is implementing the tickets from Technical type which done previously via the `Java Architect`.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
 Implementers: 
 * Senior System Admins (Linux Based)
@@ -54,7 +54,7 @@ Happy Scenario:
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`
 
 Negative Scenario: 
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
+* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
 
 |
 
@@ -64,7 +64,7 @@ v
 
 Then the `next state` can be started which is adding features via the `Developers` from the 3 different specializations.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
 Happy Scenario:
 
@@ -79,7 +79,7 @@ Happy Scenario:
 * The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 Negative Scenario: 
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation
+* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live documentation.
 
 |   ^
 
@@ -89,11 +89,11 @@ v   |
 
 Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. Hint: To avoid burning out those human resources, they shall start working at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), so they can see a done tickets to start working on, to avoid wasting their time.
 
-`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow, just check the below instructions
+`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow, just check the below instructions.
 
-At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it 
+At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning
+The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
 
 Happy Scenario:
 
@@ -102,20 +102,21 @@ Happy Scenario:
 * The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
 
 Negative Scenario: 
-* Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
+* Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
 ***
 ***
 
 Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
-Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀
+Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀.
 
-`Legal/Ethical work buffer:` Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained
+`Legal/Ethical work buffer:` 
+* Ticket by ticket to avoid burning out the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
 
 Code review request occurs during the daily standups as well like previous case (state: in review). Assignee is changed to the reviewer person.
 
-Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels
+Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
 
 ***
 ***
