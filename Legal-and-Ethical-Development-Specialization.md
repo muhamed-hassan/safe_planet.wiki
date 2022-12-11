@@ -22,8 +22,7 @@
 
 ***
 
-`Junior Java Developers [Backend]` are responsible of:
-*  adding new features to the system under construction 
+`Junior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D)
 
 ***
 
