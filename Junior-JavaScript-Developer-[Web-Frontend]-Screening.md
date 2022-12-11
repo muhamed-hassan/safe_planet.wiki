@@ -2,6 +2,6 @@
 * What are the difference between [lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)), [sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type)), [maps](https://en.wikipedia.org/wiki/Associative_array) with an example? 
 * What is the difference between stack and heap in terms of [memory allocation](https://en.wikibooks.org/wiki/Memory_Management/Stacks_and_Heaps)? 
 * What is the [thread](https://en.wikipedia.org/wiki/Thread_(computing)) and it's different states? 
-* What are the different HTTP methods with an example of their optimal use cases? 
+* What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases?
 
 `For your information, this kind of interview should have pen and paper to visualize the understanding of those concepts in practice`
