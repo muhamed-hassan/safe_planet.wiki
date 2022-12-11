@@ -1,4 +1,5 @@
 ### [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
 * construct the underlying infrastructure to host the platform/solution/system effectively on a bare metal hardware upon finalizing the design given via the `Java Architect` and 
-* responsible for periodical [manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) if [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted and mentoring `Junior System Admins [Linux Based]`  
+* responsible for periodical [manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) if [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted and 
+* mentoring `Junior System Admins [Linux Based]`  
