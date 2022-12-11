@@ -30,8 +30,7 @@
 
 ***
 
-`Junior JavaScript Developers [Web Frontend]` are responsible of: 
-* adding new features to the system under construction
+`Junior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D)
 
 ***
 
