@@ -20,7 +20,7 @@ To students for playing: You can draw it on [papers](https://en.wikipedia.org/wi
 
 ***
 
-### Common components: 
+# Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
 * [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): hexagonal
