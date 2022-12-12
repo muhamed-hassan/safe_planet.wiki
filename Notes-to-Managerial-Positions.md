@@ -8,13 +8,13 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 ***
 
-Learned wisdom: Don't be a savage person who has [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
-
-Science (acquired via a mixture of physical and mental strength not in the dance clubs mate 😇) always win because it always solves the complex problems of our world.
+# Sample of the bloody hell strongest 💪 leaders over history (Science + Wisdom + Justice + Ultimate physical and mental strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
 
 ***
 
-# Sample of the bloody hell strongest 💪 leaders over history (Science + Wisdom + Justice + Ultimate physical and mental strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
+Learned wisdom: Don't be a savage person who has [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
+
+Science (acquired via a mixture of physical and mental strength not in the dance clubs mate 😇) always win because it always solves the complex problems of our world.
 
 ***
 
