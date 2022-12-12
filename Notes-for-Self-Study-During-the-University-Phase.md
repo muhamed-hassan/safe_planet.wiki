@@ -1,5 +1,7 @@
 # Recommendations for self study laptops
 
+***
+
 ## Models: [Dell](https://www.dell.com/en-us/shop/dell-laptops/sc/laptops), [HP](https://www.hp.com/us-en/shop/cat/laptops), [Lenovo](https://www.lenovo.com/eg/en/laptops/c/Laptops#type=TYPE_ATTR1)
 
 ## For Development Roles:
