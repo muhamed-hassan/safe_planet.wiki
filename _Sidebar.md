@@ -19,3 +19,4 @@
 19. [Notes to Managerial Positions](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-to-Managerial-Positions)
 20. [Notes for Self Study During the University Phase](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase)
 21. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
+22. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
