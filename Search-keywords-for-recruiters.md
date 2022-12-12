@@ -8,16 +8,28 @@
 
 * Java Developers [Mobile Frontend] => `Java`, `Mobile`
 
+* System Admins [Linux Based] => `System Admin`, `Linux`
+
+* DevOps Engineers [Linux Based] => `DevOps Engineer`
+
 ### Title (mental model):
 
-* Senior Java Developers [Backend]
+* Senior Java Developer [Backend]
 
-* Junior Java Developers [Backend]
+* Junior Java Developer [Backend]
 
-* Senior JavaScript Developers [Web Frontend]
+* Senior JavaScript Developer [Web Frontend]
 
-* Junior JavaScript Developers [Web Frontend]
+* Junior JavaScript Developer [Web Frontend]
 
-* Senior Java Developers [Mobile Frontend]
+* Senior Java Developer [Mobile Frontend]
 
-* Junior Java Developers [Mobile Frontend]
+* Junior Java Developer [Mobile Frontend]
+
+* Senior System Admin [Linux]
+
+* Junior System Admin [Linux]
+
+* Senior DevOps Engineer
+
+* Junior DevOps Engineer
