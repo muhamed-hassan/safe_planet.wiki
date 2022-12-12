@@ -2,6 +2,8 @@
 
 ### Search labels (mental model):
 
+* Java Architects => `Java`
+
 * Java Developers [Backend] => `Java`
 
 * JavaScript Developers [Web Frontend] => `JavaScript`, `Web`
@@ -13,6 +15,8 @@
 * DevOps Engineers [Linux Based] => `DevOps Engineer`
 
 ### Title (mental model):
+
+* Java Architect
 
 * Senior Java Developer [Backend]
 
