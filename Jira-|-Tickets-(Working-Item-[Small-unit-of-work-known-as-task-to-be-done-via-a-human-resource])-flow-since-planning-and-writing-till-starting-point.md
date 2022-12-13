@@ -22,7 +22,8 @@ v
 ***
 
 Then the `next state` can be started which is [Jira's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
-* `Product Owner`: Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details AND 
+* `Product Owner`: 
+  - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in Jira-tickets for more details AND 
 * `Java Architect`: Technical type => like tasks 
   - for `testing environment` skeleton which will be done via the Senior System Admins [Linux Based], 
   - CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], 
