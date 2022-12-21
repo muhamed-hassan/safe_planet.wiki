@@ -1,4 +1,4 @@
-* [Nodejs LTS 64 bits - Windows 64 bits class](https://nodejs.org/en/download/)
+* [Nodejs LTS - Windows Installer (.msi) 64 bits](https://nodejs.org/en/download/)
 * [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
 * To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
 * [Chrome](https://www.google.com/chrome/) ([master developer tools](https://developer.chrome.com/docs/devtools/))
