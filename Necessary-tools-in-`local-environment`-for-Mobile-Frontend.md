@@ -1,4 +1,4 @@
-* [JDK LTS 64 bits - Windows 64 bits class](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html#license-lightbox)
+* [JDK LTS 64 bits - Windows x64 Installer](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
 * [Eclipse IDE](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2020-12/R/eclipse-java-2020-12-R-win32-x86_64.zip)
 * [Postman - Windows 64 bits class](https://www.postman.com/downloads/) => To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
 * [Git - Windows 64 bits class](https://git-scm.com/downloads) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
