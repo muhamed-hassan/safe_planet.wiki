@@ -37,7 +37,7 @@
 
 ***
 
-`Use IDE's plugins upon need to get more functionality`
+[**`Hint:`**](https://en.wikipedia.org/wiki/Microkernel): Use IDE's plugins upon need to get more functionality.
 
 ***
 
