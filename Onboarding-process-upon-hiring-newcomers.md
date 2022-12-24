@@ -2,7 +2,7 @@
 
 ## `Life Wisdom`: GARBAGE IN => GARBAGE OUT 👌
 
-## `Hint`: Evaporate the existing unstable structures, it's dust AKA waste of human lives and money besides it threatens the existing governing systems that stabilizes our lives by law and other governmental services and order. It's known as terror targets. 
+## `Hint`: Evaporate the existing unstable structures. It's dust AKA waste of human lives and money besides it threatens the existing governing systems that stabilizes our lives by law and other governmental services and order. It's known as terror targets. 
 
 IDENTIFY => VANISH ✊
 
