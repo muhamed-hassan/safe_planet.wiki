@@ -1,6 +1,6 @@
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
-Configure [Jira](https://en.wikipedia.org/wiki/Jira_(software)) and [Git](https://en.wikipedia.org/wiki/Git) to maintain development history ([Commits](https://en.wikipedia.org/wiki/Commit_(version_control)) and [PRs](https://en.wikipedia.org/wiki/Fork_and_pull_model)) before start working on tickets using `jira_ticket_number`. 
+A specialized software made of [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) technologies to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes. 
 
 ***
 ***
