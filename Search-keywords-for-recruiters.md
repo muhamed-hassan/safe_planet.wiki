@@ -10,7 +10,7 @@
 
 * Java Developers [Mobile Frontend] => `Java`, `Mobile`
 
-* System Admins [Linux Based] => `System Admin`, `Linux`
+* System Admins [Linux Based] => `Linux`
 
 * DevOps Engineers [Linux Based] => `DevOps Engineer`
 
