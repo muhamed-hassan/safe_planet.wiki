@@ -9,7 +9,7 @@
 9. [Testing notes (QA Tester)](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 10. [Daily Standups](https://github.com/muhamed-hassan/safe_planet/wiki/Daily-Standups)
 11. [Onboarding process upon hiring newcomers](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers)
-12. [Jira Tickets Flow](https://github.com/muhamed-hassan/safe_planet/wiki/Jira-%7C-Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
+12. [Tickets Flow](https://github.com/muhamed-hassan/safe_planet/wiki/Jira-%7C-Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
 13. [Sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) 
 14. [Mandatory: Code freeze stage upon manual deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment)
 15. [Legal and Ethical Aspects of Contracts](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-aspects-of-contracts)
