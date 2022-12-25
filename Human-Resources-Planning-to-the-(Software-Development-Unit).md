@@ -10,6 +10,8 @@ Only biological types 🚻 who are subject to science📚 ([biology](https://en.
 
 ### Followed Pattern: Human-Resource-Type | Human-Resource-Count
 
+**`Hint:`** Project can not be started until the capacity is met. During the project's life time, the company can hire human resources if there is a retired stuff.
+
 ***
 
 * `CTO/Engineering Manager/Head Of Software Development` => 1
