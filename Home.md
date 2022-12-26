@@ -55,7 +55,7 @@ Fun little stories, enjoy with this book: [The Art Of War "Sun Tzu"](https://www
 ***
 
 # Fighting terrorism plan: ✊️
-Build, stabilize, then route the traffic to end users and cut the water (stolen services via those licentious thieves terrorists that they use to terrify the surrounding society by their doings). Finally those fagots will be vanished without a single drop of blood. I doubt if those fagot licentious thieves terrorists have legal existence like licenses or so. Also the paid taxes from them are dust, it doesn't make any sense, just a waste of resources from all types. How the fuck they do their doings and still???
+Build, stabilize, then route the traffic to end users and cut the water (stolen services via those licentious thieves terrorists that they use to terrify the surrounding society by their doings). Finally those fagots will be vanished without a single drop of blood. Those mother fuckers are not mature yet and not raised well due to their illegal families, Also they have a childish behavior and they have no control over themselves => JAIL or DEATH is their punishment. I doubt if those fagot licentious thieves terrorists have legal existence like licenses or so. Also the paid taxes from them are dust. It doesn't make any sense. Just a waste of resources from all types. How the fuck they do their doings and still???
 
 ***
 
