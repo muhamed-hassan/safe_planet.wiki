@@ -12,7 +12,7 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 ***
 
-Learned wisdom: Don't be a savage person who has [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
+Learned wisdom: Don't be a savage dog who has a [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
 
 Science (acquired via a mixture of physical and mental strength not in the dance clubs mate 😇) always win because it always solves the complex problems of our world.
 
