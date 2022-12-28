@@ -2,9 +2,11 @@
 
 * **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [`VMware`](https://www.vmware.com)
 
-* [Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros, you can pick up [`Ubuntu Server LTS 64 bits version`](https://ubuntu.com/download/server) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
+* [**Linux**](https://en.wikipedia.org/wiki/Linux) with multiple distros: 
+  - You can pick up [`Ubuntu Server LTS 64 bits version`](https://ubuntu.com/download/server) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
 
-* **Runtime:** Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available 
+* **Runtime:** 
+  - Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available 
 
 * **Deployable package:** `This part is variable over time`
   - the **Junior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server using specific commands, then 
