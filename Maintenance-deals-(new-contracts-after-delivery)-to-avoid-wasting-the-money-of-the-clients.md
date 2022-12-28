@@ -1,6 +1,10 @@
 `CTO` and `Java Architect` just do a periodical follow up with the finished projects to verify its stability with time. 
 
-Consider it yearly AKA proportional growth of the developed system like scalability and integration with other systems [more cubes to be added together whether within the same network (horizontal scaling to accept the traffic from more users) or with another networks (integration with another systems to do certain business activities AKA development work and its related activities till delivery)].
+***
+
+Consider it yearly AKA proportional growth of the developed system like scalability and integration with other systems:
+* more cubes to be added together whether within the same network (horizontal scaling to accept the traffic from more users) or 
+* with another networks (integration with another systems to do certain business activities AKA development work and its related activities till delivery).
 
 Periodical analytics as I described earlier via scheduled-job-component is useful to see the future (Mixture of basics of [math](https://en.wikipedia.org/wiki/Mathematics) and [statistics](https://en.wikipedia.org/wiki/Statistics)), so you can scale by time in the proper direction with less waste of resources.
 
