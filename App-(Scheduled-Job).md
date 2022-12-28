@@ -17,4 +17,6 @@ If you have enough theoretical background, then you can utilize this component t
 * Then the user can read the raw data using frontend channels => 
 * Then format the report according to a suitable user experience [determined via the UI/UX Designer]
 
+***
+
 **Usage:** 1 component per business function. Just follow [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle). Keep it always clean and follow [KISS](https://en.wikipedia.org/wiki/KISS_principle).
