@@ -4,7 +4,8 @@
 
 * [Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros, you can pick up [`Ubuntu Server LTS 64 bits version`](https://ubuntu.com/download/server) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
 
-* **Runtime:** Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available
+* **[Runtime:](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Automated-Deployment#runtime-of-developed-applications)** 
+  - Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available
 
 * **Build Server with [`Jenkins`](https://www.jenkins.io/) installed:** 
   - [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline should be planned and built via a **Senior DevOps Engineer [Linux Based]** for effective stable delivery according to a certain plan to the `testing environment` upon merging with `master-branch` a verified stable `feature-branch`
