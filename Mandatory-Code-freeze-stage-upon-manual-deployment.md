@@ -2,7 +2,7 @@
 
 ***
 
-A `code freeze period` shall begin which means `Merging PRs that passed the code-review to the master-branch is not allowed at this stage`, So the `Testers (QA Stuff)` can start their work effectively using the latest developed version (some people call it periodical release). It represents the completed working items AKA the total completed work represents in a collection of Jira tickets deployed to `testing environment` via the `Junior System Admins [Linux Based] if virtualization model is adopted` OR via the `Senior System Admins [Linux Based] if containerization model is adopted`.
+A `code freeze period` shall begin which means `Merging PRs that passed the code-review to the master-branch is not allowed at this stage`, So the `Testers (QA Stuff)` can start their work effectively using the latest developed version (some people call it periodical release). It represents the completed working items AKA the total completed work represents in a collection of tickets deployed to `testing environment` via the `Junior System Admins [Linux Based] if virtualization model is adopted` OR via the `Senior System Admins [Linux Based] if containerization model is adopted`.
 
 ***
 
