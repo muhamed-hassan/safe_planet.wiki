@@ -50,6 +50,8 @@ System administration tools ([VMware](https://www.vmware.com), [Docker](https://
 
 * It's recommended to read a bit about [Bash-Shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell)), [Yaml-File](https://en.wikipedia.org/wiki/YAML) and [Json-File](https://en.wikipedia.org/wiki/JSON).
 
+***
+
 **Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.**
 
 ***
