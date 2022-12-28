@@ -1,5 +1,5 @@
-* [Nodejs LTS - Windows Installer (.msi) 64 bits](https://nodejs.org/en/download/)
-* [VS Code - Windows 64 bits class](https://code.visualstudio.com/download)
+* [NodeJS](https://en.wikipedia.org/wiki/Node.js)
+* [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 * To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 * [Chrome](https://www.google.com/chrome/) ([master developer tools](https://developer.chrome.com/docs/devtools/))
 * [Git](https://en.wikipedia.org/wiki/Git) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time, don't use unnecessary commands, just what fits the need to get the job done, configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)]
