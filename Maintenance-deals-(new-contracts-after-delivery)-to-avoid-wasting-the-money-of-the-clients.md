@@ -16,10 +16,14 @@ Load on the system is defined by the number of users who hits the system to do t
 
 `Admin dashboard` shall be planned with the system under construction as well. Java Architect and CTO will be using it for yearly periodical check up to see if there is a need to do horizontal scaling or not based on the wisely collected analytics (number of users per service [functionality]. Just do business functions splitting wisely during the planning phase of the system under construction).
 
+***
+
 **Design:**
 1. APP (REST API Service): `1 replica` will do the job because only 2 users are using it yearly during the periodically check up (added in both `testing environment` and `production environment`)
 2. System actor type: user_admin
 3. Frontend Channel: WEB UI is enough
+
+***
 
 Upon a need for horizontal scaling, a maintenance contract shall be made to avoid draining the client with a lot of fucken bills. Just do upon intervention if there is a need from outside using the `Admin dashboard` as a guide for feasibility studies which you can use to take decisions later on this delivered stable black box.
 
