@@ -31,7 +31,7 @@ Then the `next state` can be started which is [Product's backlog](https://en.wik
   - filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], 
   - filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend].
 
-The ticket state is [OPEN](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/).
+The ticket state is **`OPEN`**.
 
 |
 
@@ -41,7 +41,7 @@ v
 
 Then the `next state` can be started which is implementing the tickets from Technical type which done previously via the `Java Architect`.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
+The ticket state is **`TO DO`** upon assigning.
 
 **Implementers:**
 * Senior System Admins (Linux Based)
@@ -52,18 +52,18 @@ The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administrat
 
 **Happy Scenario:**
 
-* The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
+* The ticket state is **`In Progress`** upon start working on it
 
-* The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to `Java Architect` for auditing
+* The ticket state is **`In Review`** and assign it to `Java Architect` for auditing
 
-* The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the auditing process via the `Java Architect`
+* The ticket state is **`Under review`** upon starting the auditing process via the `Java Architect`
 
-* The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Java Architect`
+* The ticket state is **`Approved`** upon approval via the `Java Architect`
 
-* The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Java Architect`
+* The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 **Negative Scenario:**
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+* just use your brain to think about it, you have the ticket's states to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
@@ -73,22 +73,22 @@ v
 
 Then the `next state` can be started which is adding features via the `Developers` from the 3 different specializations.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
+The ticket state is **`TO DO`** upon assigning.
 
 **Happy Scenario:**
 
-* The ticket state is [In Progress](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
+* The ticket state is **`In Progress`** upon start working on it
 
-* The ticket state is [In Review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
+* The ticket state is **`In Review`** and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
-* The ticket state is [Under review](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon starting the reviewing process via the `Senior Developer`
+* The ticket state is **`Under review`** upon starting the reviewing process via the `Senior Developer`
 
-* The ticket state is [Approved](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon approval via the `Senior Developer` according to his/her specialization
+* The ticket state is **`Approved`** upon approval via the `Senior Developer` according to his/her specialization
 
-* The ticket state is [Done](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
+* The ticket state is **`Done`** upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 **Negative Scenario:** 
-* just use your brain to think about it, you have the ticket's [states](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+* just use your brain to think about it, you have the ticket's states to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |   ^
 
@@ -104,13 +104,13 @@ Then the `next state` can be started which is testing the done features via the 
 
 At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it.
 
-The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon assigning.
+The ticket state is **`TO DO`** upon assigning.
 
 **Happy Scenario:**
 
-* The ticket state is [In Test](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon start working on it
+* The ticket state is **`In Test`** upon start working on it
 
-* The ticket state is [Completed](https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/) upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
+* The ticket state is **`Completed`** upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
 
 **Negative Scenario:**
 * Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
@@ -118,7 +118,7 @@ The ticket state is [TO DO](https://support.atlassian.com/jira-cloud-administrat
 ***
 ***
 
-Jira ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
+Ticket state to mark it as Completed at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea and biscuits 😀.
 
