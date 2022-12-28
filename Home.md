@@ -46,7 +46,7 @@ Build a new project with a cover as much as you can, stabilize (well design and 
 
 `Evaporate the target, don't leave tails. ✊️`
 
-Fun little stories, enjoy with this book: [The Art Of War "Sun Tzu"](https://www.amazon.com/Art-War-Sun-Tzu/dp/1599869772)
+Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https://www.amazon.com/Art-War-Sun-Tzu/dp/1599869772)
 
 ***
 
