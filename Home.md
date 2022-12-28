@@ -71,7 +71,7 @@ Build, stabilize, then route the traffic to end users and cut the water (**stole
 
 * Feature in `banking_mobile_app` to scan the [QR CODE](https://en.wikipedia.org/wiki/QR_code) and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) ([Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development)) upon successful payment transaction
 
-**`Hint:`** [QR CODE](https://en.wikipedia.org/wiki/QR_code) Can embed info in it, then reading it later upon need in a certain use case, think of it as a Lego cube to solve a problem
+  - [QR CODE](https://en.wikipedia.org/wiki/QR_code) Can embed info in it, then reading it later upon need in a certain use case, think of it as a Lego cube to solve a problem
 
 * Utilities bills (Electricity, Water, Gas, Internet, ...) life governmental services shall be paid via bank directly using either a [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or a [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development) instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
