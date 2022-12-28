@@ -1,4 +1,6 @@
-`Code Freeze Period:` 1 week after the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) so the assigned human resources can take a suitable amount of time to do the job.
+`Code Freeze Period:` 
+
+1 week after the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) so the assigned human resources can take a suitable amount of time to do the job.
 
 ***
 
