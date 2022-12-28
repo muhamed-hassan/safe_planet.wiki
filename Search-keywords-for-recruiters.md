@@ -12,7 +12,7 @@
 
 * System Admins [Linux Based] => `Linux`
 
-* DevOps Engineers [Linux Based] => `DevOps Engineer`
+* DevOps Engineers [Linux Based] => `DevOps`
 
 ***
 
