@@ -18,4 +18,4 @@ The UI (WEB | MOBILE) development team shall reassign the ticket to the backend 
 
 ***
 
-If a malfunction found via any reopened ticket, then upon resolving the issue the branch name should be like `feature-branch_jira-ticket-number_fix_[N]` where `N` is defined as a resolving issue number and it starts count from `1` till `N`.
+If a malfunction found via any reopened ticket, then upon resolving the issue the branch name should be like `feature-branch_ticket-number_fix_[N]` where `N` is defined as a resolving issue number and it starts count from `1` till `N`.
