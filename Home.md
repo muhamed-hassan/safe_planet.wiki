@@ -3,7 +3,7 @@
 ***
 ***
 
-# Funny real sad facts:
+# Funny real sad facts: 🤣
 
 * For the future, may be in the next 100 years or so due to the licentious thieves terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.
 
