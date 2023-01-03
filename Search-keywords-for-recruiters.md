@@ -1,4 +1,4 @@
-# Linkedin or a Hiring system connected to university:
+# [Linkedin](https://en.wikipedia.org/wiki/LinkedIn) or a Hiring system connected to university:
 
 ### Search labels (mental model):
 
@@ -13,6 +13,8 @@
 * System Admins [Linux Based] => `Linux`
 
 * DevOps Engineers [Linux Based] => `DevOps`
+
+* Business Analyst => `Business Analyst`
 
 ***
 
@@ -39,3 +41,5 @@
 * Senior DevOps Engineer
 
 * Junior DevOps Engineer
+
+* Business Analyst => `Business Analyst`
