@@ -24,6 +24,8 @@
 
 * Project Manager => `Project Manager`
 
+* CTO/Engineering Manager/Head Of Software Development => `CTO`
+
 ***
 
 ### Title (mental model):
@@ -59,3 +61,5 @@
 * Scrum Master (Team Lead)
 
 * Project Manager
+
+* CTO/Engineering Manager/Head Of Software Development
