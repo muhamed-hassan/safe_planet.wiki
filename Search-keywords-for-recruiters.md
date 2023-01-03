@@ -18,6 +18,8 @@
 
 * UI/UX Designer => `UI/UX Designer`
 
+* Product Owner => `Product Owner`
+
 ***
 
 ### Title (mental model):
@@ -47,3 +49,5 @@
 * Business Analyst
 
 * UI/UX Designer
+
+* Product Owner
