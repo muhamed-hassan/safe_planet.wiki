@@ -14,6 +14,8 @@
 
 * DevOps Engineers [Linux Based] => `DevOps`
 
+* Tester [QA] => `Tester`, `QA`
+
 * Business Analyst => `Business Analyst`
 
 * UI/UX Designer => `UI/UX Designer`
@@ -51,6 +53,10 @@
 * Senior DevOps Engineer
 
 * Junior DevOps Engineer
+
+* Junior Tester [QA]
+
+* Senior Tester [QA]
 
 * Business Analyst
 
