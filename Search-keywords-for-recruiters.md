@@ -42,4 +42,4 @@
 
 * Junior DevOps Engineer
 
-* Business Analyst => `Business Analyst`
+* Business Analyst
