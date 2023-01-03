@@ -20,6 +20,8 @@
 
 * Product Owner => `Product Owner`
 
+* Scrum Master (Team Lead) => `Scrum Master`, `Team Lead`
+
 ***
 
 ### Title (mental model):
@@ -51,3 +53,5 @@
 * UI/UX Designer
 
 * Product Owner
+
+* Scrum Master (Team Lead)
