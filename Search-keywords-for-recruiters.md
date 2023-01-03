@@ -22,6 +22,8 @@
 
 * Scrum Master (Team Lead) => `Scrum Master`, `Team Lead`
 
+* Project Manager => `Project Manager`
+
 ***
 
 ### Title (mental model):
@@ -55,3 +57,5 @@
 * Product Owner
 
 * Scrum Master (Team Lead)
+
+* Project Manager
