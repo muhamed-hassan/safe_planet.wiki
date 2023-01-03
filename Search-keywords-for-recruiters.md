@@ -16,6 +16,8 @@
 
 * Business Analyst => `Business Analyst`
 
+* UI/UX Designer => `UI/UX Designer`
+
 ***
 
 ### Title (mental model):
@@ -43,3 +45,5 @@
 * Junior DevOps Engineer
 
 * Business Analyst
+
+* UI/UX Designer
