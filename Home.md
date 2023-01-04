@@ -46,6 +46,8 @@
 * stabilize (well design and architecture), 
 * verify via QA, then suddenly at 00.00 route the traffic and announce in public channels the take over of those services to government
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `And prepare against them whatever you are able of power and of steeds of war by which you may terrify the enemy of Allah and your enemy and others besides them whom you do not know [but] whom Allah knows. And whatever you spend in the cause of Allah will be fully repaid to you, and you will not be wronged.` [Sura Al-Anfaal - Aya 60]
+
 ***
 
 `Thieves of country's infrastructure are the first priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
