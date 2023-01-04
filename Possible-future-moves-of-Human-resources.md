@@ -10,9 +10,7 @@
 
 ***
 
-Source as a Reference [We don't memorize it mate 😇]: Quran
-
-`(124) And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind."` [Sura Taa-Haa - Aya 124]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `(124) And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind."` [Sura Taa-Haa - Aya 124]
 
 ***
 ***
