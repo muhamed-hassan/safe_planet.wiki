@@ -2,9 +2,7 @@ Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning 
 
 ***
 
-Source as a Reference [We don't memorize it mate 😇]: Quran
-
-`So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allah. Indeed, Allah loves those who rely [upon Him].` [Sura Aal-i-Imraan - Aya 159]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allah. Indeed, Allah loves those who rely [upon Him].` [Sura Aal-i-Imraan - Aya 159]
 
 ***
 
