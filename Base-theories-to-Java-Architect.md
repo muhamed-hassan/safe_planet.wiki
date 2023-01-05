@@ -27,3 +27,5 @@
 * [Essence of Computer Programming](https://en.wikipedia.org/wiki/Computer_programming)
 
 * [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
+
+* [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
