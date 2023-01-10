@@ -21,7 +21,7 @@ v
 
 ***
 
-Then the `next state` can be started which is adding System Architecture plan via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+Then the `next state` can be started which is adding [System Architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
