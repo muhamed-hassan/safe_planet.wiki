@@ -52,6 +52,10 @@ System administration tools ([VMware](https://www.vmware.com), [Docker](https://
 
 ***
 
+### As a `Senior System Admin [Linux Based]` you need to contact the `CTO` after finalizing the `production environment`, so you can move the developed system to the end users using the support of a governmental service called [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) by having a publicly accessible URL via the [Internet](https://en.wikipedia.org/wiki/Internet).
+
+***
+
 **Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.**
 
 ***
