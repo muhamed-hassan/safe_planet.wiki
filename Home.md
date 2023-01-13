@@ -19,7 +19,7 @@
 
 * Thieves (Terrorists Magicians) have a business line called certification outside the scope of the university education where they put bull-shit 💩 in your brain without giving you the ability to do a useful work. Just be aware of their traps. You don't have to be certified in any thing in order to work. Just know the sciences origins from Universities worldwide to have the right knowledge. Don't fill your brain with shit 💩
 
-**LIFE WISDOME TO TERRORISTS:** [Slavery](https://en.wikipedia.org/wiki/Slavery) AKA dirty business is practiced via mother fuckers disbelievers terrorists and they were been vanished via security authorities universally since the creation via civilized societies where we have a governing system to punish those mother fuckers who are destroying our society by security authorities and the law 👌
+**LIFE WISDOME TO TERRORISTS:** [Slavery](https://en.wikipedia.org/wiki/Slavery) AKA dirty business is practiced via mother fuckers disbelievers terrorists and they were been vanished via security authorities universally since the creation via civilized societies where we have a [governing system](https://en.wikipedia.org/wiki/Government) to punish those mother fuckers who are destroying our society by security authorities and the law 👌
 
 ***
 
