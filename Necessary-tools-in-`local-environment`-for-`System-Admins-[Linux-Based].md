@@ -1,4 +1,4 @@
-* [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time - [Usage](https://code.visualstudio.com/docs/terminal/basics)]
+* [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) [master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time]
 * [Git](https://en.wikipedia.org/wiki/Git) 
   - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
   - don't use unnecessary commands, just what fits the need to get the job done. 
