@@ -4,6 +4,11 @@ Works for both HR and technical interview invitations.
 
 ***
 
+**Subject:** `<position name> interview invitation`
+
+**Body:**
+
+```
 Dear `<Candidate Name>`,
 
 Hope you're doing well.
@@ -17,6 +22,7 @@ Just let us know if you faced any troubles to attend the appointment, so we can 
 Best Regards,
 
 HR Team 
+```
 
 ***
 
