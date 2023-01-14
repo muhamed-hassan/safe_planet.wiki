@@ -1,0 +1,23 @@
+**Subject:** `<position name>`
+
+**Body:**
+
+```
+Dear Recruiter,
+
+Hope you are doing well.
+
+I'm sending my resume due to the vacancy post over `job source system` regarding the opportunity of a `<position name>`.
+
+Awaiting for your reply!
+
+Thanks,
+```
+
+***
+
+**Examples:**
+
+* `position name` => [reference to some titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
+
+* `job source system` => LinkedIn for instance till a hiring system connected with the legal universities is constructed 
