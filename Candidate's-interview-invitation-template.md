@@ -1,7 +1,5 @@
 Works for both HR and technical interview invitations.
 
-**[Reference](https://www.wikihow.com/Write-an-Email)**
-
 ***
 
 **Subject:** `<position name> interview invitation`
