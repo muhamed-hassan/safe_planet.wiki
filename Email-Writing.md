@@ -7,3 +7,5 @@
 ***
 
 **For HR Stuff:** [Candidate's interview invitation template](https://github.com/muhamed-hassan/safe_planet/wiki/Candidate's-interview-invitation-template)
+
+**For Job Seeker:** Job application submission template
