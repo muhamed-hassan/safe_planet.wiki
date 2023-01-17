@@ -11,12 +11,3 @@
 * Connectors with backend apps shall be with an http-client that is built locally based on the [interface integration contract](https://github.com/muhamed-hassan/system_integration_poc/wiki/Interface-integration-contract) made of [JSON](https://en.wikipedia.org/wiki/JSON) 
   - **`Hint:`** JSON file represents a data exchange model. Besides [data types](https://en.wikipedia.org/wiki/Data_type) per language in bits representation shall be known in advance to do the proper mapping upon implementation.
 
-***
-
-# Useful tutorials:
-
-* [JavaScript](https://www.w3schools.com/js/)
-
-* [Html](https://www.w3schools.com/html/) 
-
-* [Css](https://www.w3schools.com/css/)
