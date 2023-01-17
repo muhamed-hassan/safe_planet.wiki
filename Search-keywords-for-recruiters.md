@@ -2,7 +2,7 @@
 
 ### Search labels (mental model):
 
-* Java Architects => `Java`
+* Java Architect => `Java`
 
 * (Junior | Senior) Java Developers [Backend] => `Java`
 
@@ -14,7 +14,7 @@
 
 * (Junior | Senior) DevOps Engineers [Linux Based] => `DevOps`
 
-* (Junior | Senior) Tester [QA] => `Tester`, `QA`
+* (Junior | Senior) Testers [QA] => `Tester`, `QA`
 
 * Business Analyst => `Business Analyst`
 
