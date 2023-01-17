@@ -37,11 +37,11 @@
 
 **Followed pattern to define a developer: `Programming Language` | `Specialization` | `Seniority Level`**
 
-* [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) (with [Spring-Boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) as a Framework) Developer [Backend] => Junior or Senior
+* [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) Developer [Backend] => Junior or Senior
 
-* [JavaScript](https://en.wikipedia.org/wiki/JavaScript) (with [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) as a Framework) Developer [Web-Frontend] => Junior or Senior
+* [JavaScript](https://en.wikipedia.org/wiki/JavaScript) Developer [Web-Frontend] => Junior or Senior
 
-* [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) (with [Android](https://en.wikipedia.org/wiki/Android_software_development) as a Framework) Developer [Mobile-Frontend] => Junior or Senior
+* [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) Developer [Mobile-Frontend] => Junior or Senior
 
 
 ![Software_Development_Specialization.png](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
@@ -53,15 +53,15 @@
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend) for `Backend` 
   - [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) MIN 8 to be able to use Spring-Boot and MAX 11 for some decades till the cow boys toys get investigated and vanished, 
-  - [Spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot)
+  - with [Spring-Boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) as a Framework
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend) for `Web Frontend`
   - [JavaScript](https://en.wikipedia.org/wiki/JavaScript), 
-  - [React](https://en.wikipedia.org/wiki/React_(JavaScript_library))
+  - with [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) as a Framework
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend) for `Mobile Frontend`
   - [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) MIN 8 and MAX 11 for some decades till the cow boys toys get investigated and vanished, 
-  - [Android SDK](https://en.wikipedia.org/wiki/Android_software_development)
+  - with [Android](https://en.wikipedia.org/wiki/Android_software_development) as a Framework
 
 ***
 
