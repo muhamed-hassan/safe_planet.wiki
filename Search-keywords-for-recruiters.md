@@ -46,13 +46,13 @@
 
 * Junior Java Developer [Mobile Frontend]
 
-* Senior System Admin [Linux]
+* Senior System Admin [Linux Based]
 
-* Junior System Admin [Linux]
+* Junior System Admin [Linux Based]
 
-* Senior DevOps Engineer
+* Senior DevOps Engineer [Linux Based]
 
-* Junior DevOps Engineer
+* Junior DevOps Engineer [Linux Based]
 
 * Junior Tester [QA]
 
