@@ -10,7 +10,7 @@
 
 ***
 
-**Life wisdom:** Don't be a savage dog who has a [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
+**Life wisdom:** Don't be a savage dog 😡 🤓 💩 👿 who has a [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
 
 Science acquired via a **`mixture of physical and mental strength`** not in the dance clubs mate 😇 which always win because it solves the complex problems of our world till the vanishment occurrence of the judgment day.
 
