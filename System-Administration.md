@@ -1,8 +1,8 @@
 # Base theories from universities worldwide regardless of suggested references: 
 
-* [System Admins [Linux Based] (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Administration-Roles)
+* [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Administration-Roles)
 
-* [DevOps Engineers [Linux Based] (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Administration-Roles)
+* [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Administration-Roles)
 
 ***
 ***
