@@ -4,17 +4,17 @@
 
 * Java Architects => `Java`
 
-* Java Developers [Backend] => `Java`
+* (Junior | Senior) Java Developers [Backend] => `Java`
 
-* JavaScript Developers [Web Frontend] => `JavaScript`, `Web`
+* (Junior | Senior) JavaScript Developers [Web Frontend] => `JavaScript`, `Web`
 
-* Java Developers [Mobile Frontend] => `Java`, `Mobile`
+* (Junior | Senior) Java Developers [Mobile Frontend] => `Java`, `Mobile`
 
-* System Admins [Linux Based] => `Linux`
+* (Junior | Senior) System Admins [Linux Based] => `Linux`
 
-* DevOps Engineers [Linux Based] => `DevOps`
+* (Junior | Senior) DevOps Engineers [Linux Based] => `DevOps`
 
-* Tester [QA] => `Tester`, `QA`
+* (Junior | Senior) Tester [QA] => `Tester`, `QA`
 
 * Business Analyst => `Business Analyst`
 
