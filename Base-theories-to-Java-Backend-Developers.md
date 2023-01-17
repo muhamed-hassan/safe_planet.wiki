@@ -15,3 +15,5 @@
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 * [Database Systems](https://en.wikipedia.org/wiki/Database)
+
+* [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
