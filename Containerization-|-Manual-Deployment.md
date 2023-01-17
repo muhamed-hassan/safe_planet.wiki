@@ -1,8 +1,8 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* **Master Brain:** [`Kubernetes`](https://kubernetes.io/)
+* **Master Brain:** [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes)
 
-* **[Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) Runtime (Wrapper around deployable package):** [`Docker`](https://www.docker.com/) 
+* **[Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) Runtime (Wrapper around deployable package):** [Docker](https://en.wikipedia.org/wiki/Docker_(software)) 
   - Mini-vm for saving costs no more. Don't over-think it. To construct an up and running a [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
 
 * [**Runtime:**](https://github.com/muhamed-hassan/safe_planet/wiki/Containerization-%7C-Manual-Deployment#runtime-of-developed-applications) 
