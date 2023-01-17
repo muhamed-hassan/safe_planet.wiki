@@ -1,10 +1,10 @@
 # Base theories from universities worldwide regardless of suggested references: 
 
-* [Java Backend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Backend-Developers)
+* [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Backend-Developers)
 
-* [JavaScript Web-Frontend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Frontend-Web-Developers)
+* [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Frontend-Web-Developers)
 
-* [Java Mobile-Frontend Developers (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Frontend-Mobile-Developers)
+* [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Frontend-Mobile-Developers)
 
 ***
 ***
