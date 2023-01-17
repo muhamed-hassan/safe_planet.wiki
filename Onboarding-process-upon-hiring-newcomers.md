@@ -12,7 +12,7 @@
 
 ## Newcomers shall have:
 * An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
-* Clean Laptop (Windows OS based) with Keyboard layout in English language only with specs based on the specialization from the `Internal IT Unit` ready to start working effectively
+* Clean Laptop (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the specialization from the `Internal IT Unit` ready to start working effectively
 * [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
 
 ***
