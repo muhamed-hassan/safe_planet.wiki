@@ -1,6 +1,10 @@
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
-A specialized software made of [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) technologies to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes. [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
+***
+
+# Project is controlled/managed via a [Project manager](https://en.wikipedia.org/wiki/Project_manager) via a science called [project management](https://en.wikipedia.org/wiki/Project_management):
+
+A specialized software made of [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) technologies to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes.
 
 ***
 ***
