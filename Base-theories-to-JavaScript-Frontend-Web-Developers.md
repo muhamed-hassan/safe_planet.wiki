@@ -14,6 +14,8 @@
 
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
+* [Web-Frontend](https://en.wikipedia.org/wiki/Front-end_web_development)
+
 ***
 
 # Useful base starting from **Junior Level**:
