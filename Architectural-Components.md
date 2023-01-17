@@ -14,7 +14,7 @@ Think about [architectural components](https://en.wikipedia.org/wiki/Software_ar
 
 ***
 
-To students for playing: You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers (A0 size) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products) 
+**To students for playing:** You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers (A0 size) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products) 
 
 ***
 
