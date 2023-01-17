@@ -1,6 +1,6 @@
 # Base theories from universities worldwide regardless of suggested references: 
 
-* [Testers (QA) (Junior | Senior)](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Testers-(QA))
+* [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Testers-(QA))
 
 ***
 
