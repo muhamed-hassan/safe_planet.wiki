@@ -2,20 +2,28 @@ If you have enough theoretical background, then you can utilize this component t
 
 ***
 
-**`Hint:`** Replication is NOT ALLOWED with this component. Just 1 replica fits the business need besides it is effective and efficient 👌, so we conclude from that this component type is not subject to [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out)
+**`Hint:`** 
 
-**`Hint:`** Saving disk storage 💰 like manual discarding of paper archives after 10 years or so, according to Business need and rules after getting the necessary analytics from them, so you will avoid wasting land space 🥳 by installing more servers and brining a country's infrastructure down 💣💥🌋☢️☣️ by consuming a bloody hell electricity [just use your bloody hell brain 🧠 sweet heart 😘]
+* Replication is NOT ALLOWED with this component. Just 1 replica fits the business need besides it is effective and efficient 👌, so we conclude from that this component type is not subject to [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out)
+
+* Saving disk storage 💰 like manual discarding of paper archives after 10 years or so, according to Business need and rules after getting the necessary analytics from them, so you will avoid wasting land space 🥳 by installing more servers and brining a country's infrastructure down 💣💥🌋☢️☣️ by consuming a bloody hell electricity [just use your bloody hell brain 🧠 sweet heart 😘]
+
+***
 
 **[Mail server:](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)** Considered as another system outside your system's boundary. Think of it as another black box who has interface for integration
 
-**Example:** Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs `Hint: Thread.sleep(5000)` between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
+***
 
-**Example:** [Reporting and Analytics]
-* Accept report request via frontend channels => 
-* Mark the report status as `in progress` => 
-* Prepare it asynchronously at another time, Mark the report status as `completed` as the report status is changed => 
-* Then the user can read the raw data using frontend channels => 
-* Then format the report according to a suitable user experience [determined via the UI/UX Designer]
+**Examples:** 
+
+* Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs `Hint: Thread.sleep(5000)` between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
+
+* Reporting and Analytics
+  - Accept report request via frontend channels => 
+  - Mark the report status as `in progress` => 
+  - Prepare it asynchronously at another time, Mark the report status as `completed` as the report status is changed => 
+  - Then the user can read the raw data using frontend channels => 
+  - Then format the report according to a suitable user experience [determined via the UI/UX Designer]
 
 ***
 
