@@ -2,7 +2,7 @@
 
 * **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [VMware](https://en.wikipedia.org/wiki/VMware)
 
-* [**Linux**](https://en.wikipedia.org/wiki/Linux) with multiple distros: 
+* **[Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros**: 
   - You can pick up [Ubuntu Server LTS 64 bits version](https://en.wikipedia.org/wiki/Ubuntu) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
 
 * [**Runtime:**](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Manual-Deployment#runtime-of-developed-applications) 
