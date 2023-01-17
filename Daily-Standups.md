@@ -8,7 +8,7 @@
 
 ***
 
-Its recommended to held the Daily standups at the EOD to let the team aligned together regarding the software under construction besides solving the team's blockers and managing them wisely via an online meeting tool like ([MS-Teams](https://www.microsoft.com/en/microsoft-teams/group-chat-software), [Skype](https://www.skype.com/en/), [Zoom](https://zoom.us/), [Google meets](https://meet.google.com/), ...) for 1 hour max time slot.
+Its recommended to held the Daily standups at the [EOD](https://en.wikipedia.org/wiki/End_of_day) to let the team aligned together regarding the software under construction besides solving the team's blockers and managing them wisely via an online meeting tool like ([MS-Teams](https://www.microsoft.com/en/microsoft-teams/group-chat-software), [Skype](https://www.skype.com/en/), [Zoom](https://zoom.us/), [Google meets](https://meet.google.com/), ...) for 1 hour max time slot.
 
 Other stuff which didn't discussed shall be postponed to the next day.
 
