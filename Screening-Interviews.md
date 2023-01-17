@@ -8,7 +8,7 @@
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner)
 * UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
 * [Scrum Master](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) (Team Lead)
-* [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
+* [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
 * Java Architect (highest and the most critical role in java backend development) 
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
