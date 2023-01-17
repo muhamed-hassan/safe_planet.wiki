@@ -1,9 +1,9 @@
 # Tools to start over lovely bare metal strong 💪 hardware:
 
-* **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [`VMware`](https://www.vmware.com)
+* **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [VMware](https://en.wikipedia.org/wiki/VMware)
 
 * [**Linux**](https://en.wikipedia.org/wiki/Linux) with multiple distros: 
-  - You can pick up [`Ubuntu Server LTS 64 bits version`](https://en.wikipedia.org/wiki/Ubuntu) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
+  - You can pick up [Ubuntu Server LTS 64 bits version](https://en.wikipedia.org/wiki/Ubuntu) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
 
 * [**Runtime:**](https://github.com/muhamed-hassan/safe_planet/wiki/Virtualization-%7C-Manual-Deployment#runtime-of-developed-applications) 
   - Which will contain the deployable package that will be an executable later and will be able to serve requests upon being healthy available 
