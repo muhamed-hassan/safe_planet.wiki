@@ -11,4 +11,10 @@
 
 ***
 
-**`Nice to have a look a this` [JavaScript Tutorial](https://www.w3schools.com/js/).**
+# Useful tutorials:
+
+* [JavaScript](https://www.w3schools.com/js/)
+
+* [Html](https://www.w3schools.com/html/) 
+
+* [Css](https://www.w3schools.com/css/)
