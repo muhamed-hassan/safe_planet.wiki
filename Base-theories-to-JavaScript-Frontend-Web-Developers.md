@@ -13,3 +13,13 @@
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+
+***
+
+# Useful base starting from **Junior Level**:
+
+* [JavaScript](https://www.w3schools.com/js/)
+
+* [Html](https://www.w3schools.com/html/) 
+
+* [Css](https://www.w3schools.com/css/)
