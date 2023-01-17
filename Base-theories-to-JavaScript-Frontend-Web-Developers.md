@@ -18,7 +18,7 @@
 
 ***
 
-# Useful base starting from `Junior Level`:
+# Useful hands-on-experience starting from `Junior Level`:
 
 * [JavaScript](https://www.w3schools.com/js/)
 
