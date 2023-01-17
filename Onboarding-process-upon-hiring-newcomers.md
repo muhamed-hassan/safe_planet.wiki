@@ -21,5 +21,5 @@ IDENTIFY => VANISH ✊
 * Planned and designed Architecture
 * Some other useful diagrams (LAZY TERRORISTS DONT SHOW THEIR INITIAL INTENT)
 * CI/CD plan and design if deployment automation is adopted
-* Access control according to his/her title
+* Access control according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 * Tools to install to start work
