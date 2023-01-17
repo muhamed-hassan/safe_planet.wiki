@@ -25,18 +25,18 @@
 
 # Developers `[with 3 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society]`:
 
-### Java Backend Developers (Junior | Senior): 
+### (Junior | Senior) Java Developers [Backend]: 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot
 
-### JavaScript Web-Frontend Developers (Junior | Senior): 
+### (Junior | Senior) JavaScript Developers [Web-Frontend]: 
 * Access to web-frontend component made of JavaScript with React
 
-### Java Mobile-Frontend Developers (Junior | Senior): 
+### (Junior | Senior) Java Developers [Mobile-Frontend]: 
 * Access to mobile-frontend component made of Java with Android SDK
 
 ***
 
-# System Admins [Linux Based]:
+# (Junior | Senior) System Admins [Linux Based]:
 * Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
 * Access to web-frontend component which are made of JavaScript with React
@@ -47,7 +47,7 @@
 
 ***
 
-# DevOps Engineers [Linux Based]: if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
+# (Junior | Senior) DevOps Engineers [Linux Based]: if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
 * Access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD pipeline
 * If **[containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted**, then he/she shall have access to used `Docker` and `Kubernetes` configurations in target deployment environment  
 
