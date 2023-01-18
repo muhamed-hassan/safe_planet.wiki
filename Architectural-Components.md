@@ -10,7 +10,15 @@
 ***
 ***
 
-Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [Lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries)
+Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [Lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
+
+Entity has 1 planned network with 2 sub-networks:
+1. Internal System for employees [[Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) plays here].
+2. External System which externalize services for end users [[Sun technologies](https://en.wikipedia.org/wiki/Sun_Microsystems) plays here].
+
+Finally there an integration between those 2 systems to consider an entity is full automated, then there an integration between multiple entities.
+
+Think about [Lego cubes](https://en.wikipedia.org/wiki/Lego) for a sec mate 😇.
 
 ***
 
