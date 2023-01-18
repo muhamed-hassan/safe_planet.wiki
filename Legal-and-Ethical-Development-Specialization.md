@@ -35,7 +35,7 @@
 ***
 ***
 
-**Followed pattern to define a developer: `Seniority Level` | `Programming Language` | `Specialization`**
+**Followed pattern to define a developer: `Seniority Level` > `Programming Language` > `Specialization`**
 
 * (Junior or Senior) [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) Developer [Backend]
 
