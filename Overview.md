@@ -11,7 +11,7 @@
   - **client** (governmental or non like retails) as a separate legal entity who got finished software as a black-box regarding executable who runs over a stable production hardware environment beside future steady maintenance after delivery and 
   - **specialized software development company** as a separate legal entity who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
-  - [AMERICAN-COW-BOYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [AMERICAN-COW-BOYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤠
   - [BRITISH-HOOLIGANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
