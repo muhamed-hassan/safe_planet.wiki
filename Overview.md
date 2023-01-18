@@ -11,16 +11,16 @@
   - **client** (governmental or non like retails) as a separate legal entity who got finished software as a black-box regarding executable who runs over a stable production hardware environment beside future steady maintenance after delivery and 
   - **specialized software development company** as a separate legal entity who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
-  - AMERICAN-COW-BOYS 
-  - BRITISH-HOOLIGANS 
-  - ITALIAN-MAFIA 
-  - RUSSIAN-WAGNER-GROUP 
-  - JAPANESE-YAKOZA 
-  - MAD-SCIENTIST (like North Korea unstable nuclear program) 
-  - LESBIANS 
-  - GLOBAL-ISIS-MOTHER-FUCKERS 
-  - GAYS 
-  - SOUTH-AMERICA-DRUG-CARTELS 
+  - [AMERICAN-COW-BOYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [BRITISH-HOOLIGANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
+  - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
   - they memorize the wrong business rules besides sometimes they inventing it 😂, 
