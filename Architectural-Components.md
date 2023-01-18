@@ -10,6 +10,8 @@
 ***
 ***
 
+[Valuable reference](https://www.enterpriseintegrationpatterns.com/patterns/messaging/).
+
 Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [Lego cubes](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
 
 Entity has 1 planned network with 2 sub-networks:
