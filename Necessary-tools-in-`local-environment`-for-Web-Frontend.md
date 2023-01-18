@@ -3,7 +3,7 @@
 * [NodeJS](https://en.wikipedia.org/wiki/Node.js)
 * [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 * To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
-* [Master developer tools in Chrome](https://developer.chrome.com/docs/devtools/)
+* [Master developer tools in Chrome](https://en.wikipedia.org/wiki/Google_Chrome)
 * [Git](https://en.wikipedia.org/wiki/Git) 
   - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
   - don't use unnecessary commands, just what fits the need to get the job done.
