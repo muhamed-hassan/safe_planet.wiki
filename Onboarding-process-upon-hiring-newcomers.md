@@ -11,9 +11,13 @@
 ***
 
 ## Newcomers shall have:
+
 * An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
-* Clean Laptop (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the specialization from the `Internal IT Unit` ready to start working effectively
-* [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
+
+* Stuff from the `Internal IT Unit`:
+  - Clean Laptop (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) ready to start working effectively
+  - [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
+  - Access control according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 
 ***
 
@@ -21,5 +25,4 @@
 * Planned and designed Architecture
 * Some other useful diagrams (LAZY TERRORISTS DONT SHOW THEIR INITIAL INTENT)
 * CI/CD plan and design if deployment automation is adopted
-* Access control according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) via `Internal IT Unit`
 * Tools to install to start work according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
