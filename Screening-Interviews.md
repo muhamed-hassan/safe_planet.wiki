@@ -7,13 +7,13 @@
 * [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst) [**`Hint`**](https://en.wikipedia.org/wiki/Systems_analysis)
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner)
 * UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
-* [Scrum Master](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) (Team Lead)
+* [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
 * Java Architect (highest and the most critical role in java backend development) 
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
-* Senior [System Admin](https://en.wikipedia.org/wiki/System_administrator) [Linux Based] [**`Hint`**](https://en.wikipedia.org/wiki/Linux)
+* [Senior System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) [**`Hint`**](https://en.wikipedia.org/wiki/Linux)
 * Senior DevOps Engineer [Linux Based] [**`Hint`**](https://en.wikipedia.org/wiki/CI/CD)
 
 ***
