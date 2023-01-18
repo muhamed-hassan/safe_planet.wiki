@@ -1,4 +1,4 @@
-# Tools to start over lovely bare metal strong 💪 hardware:
+# Tools to start over lovely bare [metal strong](https://en.wikipedia.org/wiki/Bare_machine) 💪 hardware:
 
 * **Master Brain:** [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes)
 
