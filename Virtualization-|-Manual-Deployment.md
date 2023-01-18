@@ -1,4 +1,4 @@
-# Tools to start over lovely bare metal strong 💪 hardware:
+# Tools to start over lovely [bare metal](https://en.wikipedia.org/wiki/Bare_machine) strong 💪 hardware:
 
 * **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [VMware](https://en.wikipedia.org/wiki/VMware)
 
