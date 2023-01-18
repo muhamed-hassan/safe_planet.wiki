@@ -23,5 +23,5 @@
 # Bird's eye over software environment types:
 
 * [`LOCAL`](https://github.com/muhamed-hassan/profiling/wiki/Usage#local-profile) [[Iterative development](https://en.wikipedia.org/wiki/Iterative_and_incremental_development) cycles to the next environment] => 
-* [`TESTING`](https://github.com/muhamed-hassan/profiling/wiki/Usage#testing-profile) [One shot to the next environment via periodical deployment according to the plan] (Eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment) => 
+* [`TESTING`](https://github.com/muhamed-hassan/profiling/wiki/Usage#testing-profile) [One shot replicated to the next environment] (Eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment) => 
 * [`PRODUCTION`](https://github.com/muhamed-hassan/profiling/wiki/Usage#production-profile) (Lazy constructed upon completion from the previous environment) /NULL
