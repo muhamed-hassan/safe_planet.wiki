@@ -9,7 +9,7 @@
 * UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
-* Java Architect (highest and the most critical role in java backend development) 
+* Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
