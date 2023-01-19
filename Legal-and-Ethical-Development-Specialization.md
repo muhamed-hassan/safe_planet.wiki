@@ -1,6 +1,6 @@
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
 
-* [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Backend-Developers)
+* [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
 
 * [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Frontend-Web-Developers)
 
