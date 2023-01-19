@@ -2,7 +2,7 @@
 
 * [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
 
-* [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Frontend-Web-Developers)
+* [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
 
 * [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Frontend-Mobile-Developers)
 
