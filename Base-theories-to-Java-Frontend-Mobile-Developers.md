@@ -15,3 +15,9 @@
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
+
+***
+
+# Useful hands-on-experience starting from `Junior Level`:
+
+* [Java](https://github.com/muhamed-hassan/Foundation)
