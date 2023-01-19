@@ -14,4 +14,4 @@
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
-* ...
+* [Ubuntu](https://ubuntu.com/core/docs)
