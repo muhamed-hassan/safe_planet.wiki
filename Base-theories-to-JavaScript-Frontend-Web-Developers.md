@@ -18,6 +18,12 @@
 
 ***
 
+# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+
+* [React](https://reactjs.org/docs/getting-started.html)
+
+***
+
 # Useful hands-on-experience starting from `Junior Level`:
 
 * [JavaScript](https://www.w3schools.com/js/)
