@@ -59,7 +59,7 @@
 
 `Evaporate the target, don't leave tails. ✊️`
 
-Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https://www.amazon.com/Art-War-Sun-Tzu/dp/1599869772)
+Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https://en.wikipedia.org/wiki/The_Art_of_War)
 
 ***
 
