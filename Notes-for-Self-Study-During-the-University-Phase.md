@@ -14,9 +14,9 @@
 
 ***
 
-It's better to order online using their official website if you didn't find the proper specs for your needs in the local market via information technology malls or via their WEB frontend UI channel if any.
+Find the proper specs for your needs in the local market via information technology malls.
 
-In case of cash shortage, choose installments payment method upon availability.
+In case of cash shortage, choose **installments payment method** upon availability.
 
 **Disk Storage Type:** [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) Vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
 
