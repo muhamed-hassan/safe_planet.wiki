@@ -1,4 +1,4 @@
-# Base theories from universities worldwide regardless of suggested references: 
+# Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
 
 * [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Administration-Roles)
 
