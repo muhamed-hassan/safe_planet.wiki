@@ -17,3 +17,15 @@
 * [Database Systems](https://en.wikipedia.org/wiki/Database)
 
 * [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+
+***
+
+# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+
+* [Spring-Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
+
+***
+
+# Useful hands-on-experience starting from `Junior Level`:
+
+* [Java](https://github.com/muhamed-hassan/Foundation)
