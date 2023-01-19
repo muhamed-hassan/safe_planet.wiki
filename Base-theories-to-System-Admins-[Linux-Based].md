@@ -14,4 +14,7 @@
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
+* [vmware](https://www.vmware.com/support/pubs/)
+
 * [Ubuntu](https://ubuntu.com/core/docs)
+
