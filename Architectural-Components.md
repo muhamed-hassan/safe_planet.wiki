@@ -31,10 +31,13 @@ Think about [Lego cubes](https://en.wikipedia.org/wiki/Lego) for a sec mate 😇
 # Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
-* [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): hexagonal
+* [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): 
+  - [hexagonal](https://en.wikipedia.org/wiki/Hexagon)
 * [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
-* [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline): vertical cylinder
-* [Message broker](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline): horizontal cylinder
+* [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline): 
+  - vertical [cylinder](https://en.wikipedia.org/wiki/Cylinder)
+* [Message broker](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline): 
+  - horizontal [cylinder](https://en.wikipedia.org/wiki/Cylinder)
 
 ***
 
