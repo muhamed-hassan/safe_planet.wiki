@@ -7,7 +7,7 @@ Dear Recruiter,
 
 Hope you are doing well.
 
-I'm sending my resume due to the vacancy post over `job source system` regarding the opportunity of a `<position name>`.
+I'm sending my resume due to the vacancy post over `<job source system>` regarding the opportunity of a `<position name>`.
 
 Awaiting for your reply!
 
