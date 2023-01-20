@@ -14,6 +14,6 @@
 
 ***
 
-New message example:
+**New message example:**
 
 ![image](https://user-images.githubusercontent.com/17825804/213648834-a9f63ea3-a1cb-4997-87bd-631b329eca91.png)
