@@ -2,7 +2,11 @@
 
 ***
 
-Only biological types 🚻 who are subject to science📚 ([biology](https://en.wikipedia.org/wiki/Biology)🧠🦷👁🧬🧫🩸🐜🐝🦠🌿🍁🍂) given in the [universities](https://en.wikipedia.org/wiki/University) worldwide are allowed male ♂️ and female ♀️, because it is not a sex shop 🤐💩🤠😈👻🥴🐷🏩🐀🐞🍾🎰🚬🏳️‍🌈🎭👩‍❤️‍👩🩲🤖👨‍❤️‍👨👙🚫⚠️⛔️👎 (harmful affect to the society which is judged by the law in the court because it is the root cause to severe sexual diseases [[AIDS](https://en.wikipedia.org/wiki/HIV/AIDS), [Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis),  ... etc]) who have other kinds of exotic types which are not subject to [biology](https://en.wikipedia.org/wiki/Biology). Take care and keep safe distance 🛡 to avoid infection from those other alien types 🚫⛔️⚠️🛑
+Only allowed biological types male ♂️ and female ♀️ who are subject to science 📚 that is called [biology](https://en.wikipedia.org/wiki/Biology)🧠🦷👁🧬🧫🩸🐜🐝🦠🌿🍁🍂) given in the [universities](https://en.wikipedia.org/wiki/University) worldwide. 
+
+Because it is not a sex shop 🤐💩🤠😈👻🥴🐷🏩🐀🐞🍾🎰🚬🏳️‍🌈🎭👩‍❤️‍👩🩲🤖👨‍❤️‍👨👙🚫⚠️⛔️👎 that is considered a harmful affect to the society which is judged by the law in the court because it is the root cause to severe sexual diseases [[AIDS](https://en.wikipedia.org/wiki/HIV/AIDS), [Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis),  ... etc]) who have other kinds of exotic types which are not subject to [biology](https://en.wikipedia.org/wiki/Biology). 
+
+Take care and keep safe distance 🛡 to avoid infection from those other alien types 🚫⛔️⚠️🛑.
 
 ***
 
