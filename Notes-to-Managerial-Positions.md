@@ -16,4 +16,4 @@ Science acquired via a **`mixture of physical and mental strength`** not in the 
 
 ***
 
-Managerial positions inside the `Software Development Unit` are CTO and Scrum Master (Team Lead)
+[Managerial](https://en.wikipedia.org/wiki/Management) positions inside the `Software Development Unit` are CTO and Scrum Master (Team Lead).
