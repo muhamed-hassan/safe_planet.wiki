@@ -37,11 +37,11 @@ Then the `next state` can be started which is [Product's backlog](https://en.wik
 * `Product Owner`: 
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details AND 
 * `Java Architect`: Technical type tasks 
-  - for `testing environment` skeleton which will be done via the Senior System Admins [Linux Based], 
-  - CI/CD pipeline if automated deployment is adopted which will be done via the Senior DevOps Engineers [Linux Based], 
-  - filling the app's skeleton and connecting components which are done via Senior Java Developers [Backend], 
-  - filling the app's skeleton and connecting the web-frontend-component which are done via Senior JavaScript Developers [Web-Frontend], 
-  - filling the app's skeleton and connecting the mobile-frontend-component which are done via Senior Java Developers [Mobile-Frontend].
+  - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
+  - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior DevOps Engineers [Linux Based]**, 
+  - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**, 
+  - filling the app's skeleton and connecting the web-frontend-component which are done via **Senior JavaScript Developers [Web-Frontend]**, 
+  - filling the app's skeleton and connecting the mobile-frontend-component which are done via **Senior Java Developers [Mobile-Frontend]**.
 
 The ticket state is **`OPEN`**.
 
@@ -56,11 +56,11 @@ Then the `next state` can be started which is implementing the tickets from Tech
 The ticket state is **`TO DO`** upon assigning.
 
 * **Implementers:**
-  - Senior System Admins [Linux Based]
-  - `If automation model is applied:` Senior DevOps Engineers [Linux Based]
-  - Senior Java Developers [Backend]
-  - Senior JavaScript Developers [Web-Frontend]
-  - Senior Java Developers [Mobile-Frontend]
+  - **Senior System Admins [Linux Based]**
+  - `If automation model is applied:` **Senior DevOps Engineers [Linux Based]**
+  - **Senior Java Developers [Backend]**
+  - **Senior JavaScript Developers [Web-Frontend]**
+  - **Senior Java Developers [Mobile-Frontend]**
 
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
@@ -86,8 +86,8 @@ The ticket state is **`TO DO`** upon assigning.
   - The ticket state is **`In Progress`** upon start working on it
   - The ticket state is **`In Review`** and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
   - The ticket state is **`Under review`** upon starting the reviewing process via the `Senior Developer`
-  - The ticket state is **`Approved`** upon approval via the `Senior Developer` according to his/her specialization
-  - The ticket state is **`Done`** upon completion and marked via the `Senior Developer` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
+  - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization
+  - The ticket state is **`Done`** upon completion and marked via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 * **Negative Scenario:** 
   - Just use your brain to think about it, you have the ticket's states to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
