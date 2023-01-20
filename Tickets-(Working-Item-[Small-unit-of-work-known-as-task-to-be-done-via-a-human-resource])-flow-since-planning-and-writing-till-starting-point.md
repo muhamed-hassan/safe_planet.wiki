@@ -80,7 +80,7 @@ v
 
 ***
 
-Then the `next state` can be started which is adding features via the `Developers` from the 3 different specializations.
+Then the `next state` can be started which is adding features via the `Developers` from the [3 different specializations](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization#3-different-specializations-to-eliminate-the-dirty-business-and-manipulation-which-are-done-via-mother-fuckers-thieves-terrorists-who-steals-the-mental-efforts-of-human-resources-and-kill-them-later-when-they-become-old---also-this-way-of-specialization-the-human-resource-will-grow-steady-in-hisher-career-path-so-the-depth-and-breadth-will-grow-up-proportional-with-time-in-the-proper-direction-besides-becoming-stable-in-hisher-life-and-benefits-hisher-society).
 
 The ticket state is **`TO DO`** upon assigning.
 
