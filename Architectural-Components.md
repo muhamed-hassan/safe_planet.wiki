@@ -1,6 +1,6 @@
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
 
-[Mandatory prerequisites](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Architect) for effective `Java Architect`, besides consultation from universities worldwide upon need based on the needed use cases
+[Mandatory prerequisites](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Architect) for effective `Java Architect`, besides [consultation](https://en.wikipedia.org/wiki/Research_and_development) from universities worldwide upon need based on the needed use cases.
 
 ***
 ***
