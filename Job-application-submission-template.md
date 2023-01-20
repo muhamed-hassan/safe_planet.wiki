@@ -21,3 +21,7 @@ Thanks,
 * `position name` => [reference to some titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 
 * `job source system` => LinkedIn for instance till a hiring system connected with the legal universities is constructed 
+
+***
+
+[Attach](https://www.wikihow.com/Add-Attachments-on-Gmail) your resume as an attachment in the email before pressing SEND.
