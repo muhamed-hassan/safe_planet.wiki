@@ -1,5 +1,7 @@
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
+A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable unit`.
+
 ***
 
 # Project is controlled/managed via a [Project manager](https://en.wikipedia.org/wiki/Project_manager) via a science called [project management](https://en.wikipedia.org/wiki/Project_management):
@@ -84,8 +86,8 @@ The ticket state is **`TO DO`** upon assigning.
 
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
-  - The ticket state is **`In Review`** and assign it to a `Senior Developer` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
-  - The ticket state is **`Under review`** upon starting the reviewing process via the `Senior Developer`
+  - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
+  - The ticket state is **`Under review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]`
   - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization
   - The ticket state is **`Done`** upon completion and marked via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
