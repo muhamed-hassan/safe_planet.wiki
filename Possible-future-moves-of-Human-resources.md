@@ -1,6 +1,10 @@
 Internal moves forward are mandatory upon need because of the needed acquired extensive experience and knowledge over the time inside the corporation to bring more added value for both sides. Possible future moves upon occurrence of a vacant position inside the corporation for a human resource inside the unit of software development department.
 
-Idiot assholes don't have a brain to think or reason about anything in the universe of Allah (god of the universe) because they're mother fuckers disbelievers thieves. Because of their savageness, they need to make money without giving a value in exchange of it. Kids are more smart than those idiots. Moving like below diagram have no affect with the salary, it always depends on the given value you provide in exchange of money, its not fucken toy, it's called work that is abiding by governing systems rules to deliver something useful to the society not a dance club 💃👩‍❤️‍💋‍👨🌹🍻🎊🎭🎻🎺🎷🎸📽🎬🎥⚧️🏴‍☠️🏳️‍🌈 who deliver a bull shit harmful affect to the society which should be punished by justice ⚖️. Why the hell the governing system built an education system for their people and they're working to evolve it with time????
+Idiot assholes don't have a brain to think or reason about anything in the universe of Allah (god of the universe) because they're mother fuckers disbelievers thieves. Because of their savageness, they need to make money without giving a value in exchange of it. Kids are more smart than those idiots. 
+
+Moving like below diagram always depends on the given value you provide in exchange of money. Its not fucken toy, it's called work that is abiding by governing systems rules AKA `labor bureau` to deliver something useful to the society not a dance club 💃 👩‍❤️‍💋‍👨 🌹 🍻 🎊 🎭 🎻 🎺 🎷 🎸 📽 🎬 🎥 ⚧️ 🏴‍☠️ 🏳️‍🌈 who deliver a bull shit 💩 harmful affect to the society which should be punished by justice 👨‍⚖️ 📝 ⚖️. 
+
+Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) built an [education system](https://en.wikipedia.org/wiki/Education) for their people and they're working to evolve it with time ???? 🧠
 
 ***
 
