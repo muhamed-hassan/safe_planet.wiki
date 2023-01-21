@@ -10,7 +10,7 @@ Take care and keep safe distance 🛡 to avoid infection from those other alien 
 
 ***
 
-### Capacity: 1 Project
+### Capacity: 1 [Project](https://en.wikipedia.org/wiki/Project)
 
 ### Followed Pattern: Human-Resource-Type | Human-Resource-Count
 
