@@ -62,7 +62,7 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 * Then the final end users will be ready to use the service.
 
-**Timing matters to reduce the bills based on science which get acquired from universities worldwide not as those fagot licentious thieves terrorists (thieves) in the industry do on the cost of the human lives.**
+**Timing ✊ matters to reduce the bills based on science which get acquired from universities worldwide not as those fagot licentious thieves terrorists (thieves) in the industry do on the cost of the human lives.**
 
 ***
 
