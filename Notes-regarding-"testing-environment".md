@@ -5,13 +5,14 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 ***
 
 # Planned components in `testing environment`:
+
+Draw connectors between those components according to your plan.
+
 * Frontend (WEB and MOBILE)
 * Proxy
 * APP-x, APP-y, ...
 * MB-x, MB-y, ...
 * DS-x, DS-y, ...
-
-Draw connectors between those components according to your plan.
 
 Where APP is defined according to a certain use case as:
 * a REST API service OR 
