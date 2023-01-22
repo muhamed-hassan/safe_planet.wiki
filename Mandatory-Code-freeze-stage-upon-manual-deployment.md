@@ -11,6 +11,6 @@ A `code freeze period` shall begin which means `Merging PRs that passed the code
 `Note:` Merging PRs to the `master-branch` is NOT allowed at this stage, whether: 
 * you do it via automated configuration and using a button to trigger that, or 
 * by agreement with the team to STOP 
-  - the **development** (Done via Developers) and 
+  - **development** (Done via Developers) and 
   - **testing** (Done via Testers) work and 
   - **daily standups**.
