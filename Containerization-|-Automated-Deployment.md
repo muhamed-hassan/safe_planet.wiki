@@ -29,5 +29,5 @@
 * Use [base image](https://docs.docker.com/build/building/base-images/) wisely when writing [`Dockerfile`](https://docs.docker.com/engine/reference/builder/), because it affects on the image building time AKA transmitting fucken bloody hell a lot of packets over the network
   - Base image selection is based on less size and effectiveness like reviews and its robustness in different environments using a registry called [Docker Hub](https://hub.docker.com/).
 
-* Read a bit in image layers to optimize the image as much as you can (less layers is better)
+* Read a bit in [image layers](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) to optimize the image as much as you can (less layers is better)
 
