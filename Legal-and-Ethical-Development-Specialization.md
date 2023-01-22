@@ -76,7 +76,7 @@
 # Life Wisdom: GARBAGE IN => GARBAGE OUT 👌
 
 * Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency.
-  -  Example of an external dependency (library) => [**`maven`**](https://en.wikipedia.org/wiki/Apache_Maven) dependency considered as a usage of an external library
+  -  Example of an external dependency ([library](https://en.wikipedia.org/wiki/Library_(computing))) => [**`maven`**](https://en.wikipedia.org/wiki/Apache_Maven) dependency considered as a usage of an external library.
 
 * Too much unnecessary code and libraries affects the app stability.
   - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level.
