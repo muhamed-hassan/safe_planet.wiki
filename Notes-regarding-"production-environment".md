@@ -5,6 +5,9 @@ At this moment the successful developed verified software shall be **replicated*
 ***
 
 # Planned components in `production environment`:
+
+Draw connectors between those components according to your plan.
+
 * Frontend (WEB and MOBILE)
 * Proxy
 * LB_1, LB_2, ...
@@ -12,8 +15,6 @@ At this moment the successful developed verified software shall be **replicated*
 * APP-x, APP-y, ...
 * MB-x, MB-y, ...
 * DS-x, DS-y, ...
-
-Draw connectors between those components according to your plan.
 
 Where LB is defined as Load Balancer.
 
