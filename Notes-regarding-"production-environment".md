@@ -17,7 +17,9 @@ Draw connectors between those components according to your plan.
 
 Where LB is defined as Load Balancer.
 
-Where APP is defined as a REST API service ([2 - n] Replicas) OR a Scheduled Job (1 Replica - check the notes regarding this type) according to a certain use case.
+Where APP is defined according to a certain use case as: 
+* a REST API service ([2 - n] Replicas) OR 
+* a Scheduled Job (1 Replica - check the notes regarding this type) 
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
