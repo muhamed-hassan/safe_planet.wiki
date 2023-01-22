@@ -23,6 +23,6 @@
 
 ## Newcomers shall have exposure to the [KB (Knowledge base)](https://en.wikipedia.org/wiki/Knowledge_base) of the system under construction to know information about:
 * Planned and designed Architecture
-* Some other useful diagrams (LAZY TERRORISTS DONT SHOW THEIR INITIAL INTENT)
+* Some other useful diagrams (LAZY TERRORISTS 🤣 DO NOT SHOW THEIR INITIAL INTENT)
 * CI/CD plan and design if deployment automation is adopted
 * Tools to install to start work according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
