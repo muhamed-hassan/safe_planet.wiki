@@ -18,9 +18,9 @@
 
 ***
 
-# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+# Base before starting a `Junior Level`:
 
-* [React](https://reactjs.org/docs/getting-started.html)
+* [Foundation of Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro)
 
 ***
 
@@ -31,3 +31,9 @@
 * [Html](https://www.w3schools.com/html/) 
 
 * [Css](https://www.w3schools.com/css/)
+
+***
+
+# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+
+* [React](https://reactjs.org/docs/getting-started.html)
