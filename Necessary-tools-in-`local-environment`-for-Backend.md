@@ -1,6 +1,8 @@
 # Tools:
 
 * [Eclipse IDE](https://en.wikipedia.org/wiki/Eclipse_(software))
+  - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
+  - **Usage:** `Windows > Show View > Terminal`
 * To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 * [Git](https://en.wikipedia.org/wiki/Git) 
   - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
