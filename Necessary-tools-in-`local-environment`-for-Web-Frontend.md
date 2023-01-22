@@ -5,7 +5,9 @@
   - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
   - [Docs](https://code.visualstudio.com/docs)
 * To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
-* [Master developer tools in Chrome](https://en.wikipedia.org/wiki/Google_Chrome)
+* [Chrome](https://en.wikipedia.org/wiki/Google_Chrome)
+  - master [web-development-tools](https://en.wikipedia.org/wiki/Web_development_tools) to have full control over time. 
+    - Chrome > `Developer Tools` 
 * [Git](https://en.wikipedia.org/wiki/Git) 
   - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
   - don't use unnecessary commands, just what fits the need to get the job done.
