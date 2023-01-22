@@ -1,4 +1,6 @@
-Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live, the bare metal of `testing environment` should be cleaned and maintained for future projects after that.
+Deconstruct the `testing environment` upon moving and stabilization in `production environment` and going live. 
+
+The bare metal of `testing environment` should be cleaned and maintained for future projects after that.
 
 ***
 
