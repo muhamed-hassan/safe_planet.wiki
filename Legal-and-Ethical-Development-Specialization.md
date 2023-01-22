@@ -80,7 +80,15 @@
 * Too much unnecessary code and libraries affects the app stability.
   - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level.
 
-* [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, However during development always follow the single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model and know how to control it upon need. Advice for backend developers, just read about http-[thread-pool](https://en.wikipedia.org/wiki/Thread_pool) which is built-in inside [application server](https://en.wikipedia.org/wiki/Application_server) ([`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) uses [embedded application server](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto.webserver) now unlike stuff from [`Spring-Framework`](https://en.wikipedia.org/wiki/Spring_Framework) or [`Java-EE`](https://en.wikipedia.org/wiki/Jakarta_EE) which forces you to deploy the code into an [application server](https://en.wikipedia.org/wiki/Application_server). Just think about the code and easy configuration to get you system up an running, so you can consider it the most dominant now) and how it works.
+* [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model and know how to control it upon need. 
+
+* Advice for backend developers: 
+  - Just read about http-[thread-pool](https://en.wikipedia.org/wiki/Thread_pool) which is built-in inside [application server](https://en.wikipedia.org/wiki/Application_server) 
+    - [`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) uses [embedded application server](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto.webserver) NOW
+    - Unlike other stuff as below which forces you to deploy the code into an [application server](https://en.wikipedia.org/wiki/Application_server): 
+      - [`Spring-Framework`](https://en.wikipedia.org/wiki/Spring_Framework) or 
+      - [`Java-EE`](https://en.wikipedia.org/wiki/Jakarta_EE)
+  - Just think about the code and easy configuration to get you system up an running, so you can consider it the most dominant now) and how it works.
 
 * Don't go like a fucken sheep 🦄🐑🦚🦨🐭🐷🙈🙉🙊🐍🐁 after mother fuckers thieves who wants to make money as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) by upgrading a version without knowing the reason. The science taught inside the university is enough. Upgrading a version shall always be internally implicit because the explicit features shall be reused as long as it get exposed to the user regardless of his/her level (from 0/1 - on/off till developer level). It's nice to check how a [programming language is baked inside a university before see the light](https://en.wikipedia.org/wiki/Compiler) 👴♂👵♀💪👌📚📊🤲.
   - Bloody hell 😉 💪 reference to check if you got some free time mate 😇 => [`Compiler Construction`](https://en.wikibooks.org/wiki/Compiler_Construction)
