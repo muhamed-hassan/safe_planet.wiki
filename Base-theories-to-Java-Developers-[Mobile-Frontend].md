@@ -18,12 +18,12 @@
 
 ***
 
-# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
-
-* [Android SDK](https://developer.android.com/docs)
-
-***
-
 # Useful hands-on-experience starting from `Junior Level`:
 
 * [Java](https://github.com/muhamed-hassan/Foundation)
+
+***
+
+# Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+
+* [Android SDK](https://developer.android.com/docs)
