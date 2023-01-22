@@ -31,5 +31,6 @@
 * [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
 
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
+  - [Sharding](https://en.wikipedia.org/wiki/Shard_(database_architecture))
 
 * [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
