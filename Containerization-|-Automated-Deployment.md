@@ -10,6 +10,7 @@
 
 * **Build Server with [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software)) installed:** 
   - [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline should be planned and built via a **Senior DevOps Engineer [Linux Based]** for effective stable delivery according to a certain plan to the `testing environment` upon merging with `master-branch` a verified stable `feature-branch`
+  - Using a [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/)
 
 ***
 
