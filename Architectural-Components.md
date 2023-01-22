@@ -47,7 +47,7 @@ Justification identifies terrorists (thieves) which resides inside the industry 
 
 Those terrorists (thieves) are building fucken toys 😨 which are the opposite of all the theories which get taught via universities worldwide that are supported by governments ([civilization](https://en.wikipedia.org/wiki/Civilization)) worldwide, Which means waste of resources in both human and money level.
 
-Our last hope in our children (👶 => 👨‍🎓 and 👩‍🎓) in the future, maybe 100 years later or so, when those ignorant fagot licentious thieves terrorists got vanished via security authorities ([UN](https://en.wikipedia.org/wiki/United_Nations) elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 **[BLACK-OPS]**) worldwide. 
+Our last hope in our children (👶 => 👨‍🎓 and 👩‍🎓) in the future, maybe 100 years later or so, when those ignorant fagot licentious thieves terrorists got vanished 🤜 🕳 via security authorities ([UN](https://en.wikipedia.org/wiki/United_Nations) elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 **[BLACK-OPS]**) worldwide. 
 
 **Sample of GUARDIANS**
 ![guardians](https://github.com/muhamed-hassan/safe_planet/blob/master/docs/guardians.jpg)
