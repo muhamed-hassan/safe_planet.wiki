@@ -2,6 +2,8 @@ Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycl
 
 A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable unit`.
 
+[Agile](https://en.wikipedia.org/wiki/Agile_software_development) model is adopted.
+
 ***
 
 # Project is controlled/managed via a [Project manager](https://en.wikipedia.org/wiki/Project_manager) via a science called [project management](https://en.wikipedia.org/wiki/Project_management):
