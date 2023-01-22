@@ -74,7 +74,7 @@ The ticket state is **`TO DO`** upon assigning.
   - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 * **Negative Scenario:**
-  -  Just use your brain to think about it, you have the ticket's states to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+  -  Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
@@ -94,7 +94,7 @@ The ticket state is **`TO DO`** upon assigning.
   - The ticket state is **`Done`** upon completion and marked via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
 * **Negative Scenario:** 
-  - Just use your brain to think about it, you have the ticket's states to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+  - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |   ^
 
