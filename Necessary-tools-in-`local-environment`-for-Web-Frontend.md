@@ -2,6 +2,8 @@
 
 * [NodeJS](https://en.wikipedia.org/wiki/Node.js)
 * [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
+  - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
+  - [Docs](https://code.visualstudio.com/docs)
 * To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 * [Master developer tools in Chrome](https://en.wikipedia.org/wiki/Google_Chrome)
 * [Git](https://en.wikipedia.org/wiki/Git) 
