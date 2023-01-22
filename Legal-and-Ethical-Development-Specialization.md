@@ -77,7 +77,8 @@
 
 * Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency (Example: [**`maven`**](https://en.wikipedia.org/wiki/Apache_Maven) dependency considered as a usage of an external library)
 
-* Too much unnecessary code and libraries affects the app (up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level) stability.
+* Too much unnecessary code and libraries affects the app stability.
+  - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level.
 
 * [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, However during development always follow the single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model and know how to control it upon need. Advice for backend developers, just read about http-[thread-pool](https://en.wikipedia.org/wiki/Thread_pool) which is built-in inside [application server](https://en.wikipedia.org/wiki/Application_server) ([`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) uses [embedded application server](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto.webserver) now unlike stuff from [`Spring-Framework`](https://en.wikipedia.org/wiki/Spring_Framework) or [`Java-EE`](https://en.wikipedia.org/wiki/Jakarta_EE) which forces you to deploy the code into an [application server](https://en.wikipedia.org/wiki/Application_server). Just think about the code and easy configuration to get you system up an running, so you can consider it the most dominant now) and how it works.
 
