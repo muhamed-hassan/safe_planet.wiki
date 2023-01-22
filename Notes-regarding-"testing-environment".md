@@ -13,7 +13,9 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 
 Draw connectors between those components according to your plan.
 
-Where APP is defined as a REST API service OR a Scheduled Job.
+Where APP is defined according to a certain use case as:
+* a REST API service OR 
+* a Scheduled Job
 
 Where MB is defined as Message broker from a certain type according to a certain use case.
 
