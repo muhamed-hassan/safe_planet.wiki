@@ -32,4 +32,3 @@
 
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
   - [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
-  - [Sharding](https://en.wikipedia.org/wiki/Shard_(database_architecture))
