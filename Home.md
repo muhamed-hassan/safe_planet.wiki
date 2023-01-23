@@ -70,7 +70,7 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 # Fighting terrorism plan: ✊️
 * Build, stabilize, then route the traffic to end users and cut the water.
 * **Stolen services** AKA a country's underlying infrastructure and their synonymous to stabilize our lives via those licentious thieves terrorists that they use to terrify the surrounding society by their doings. 
-* Finally those fagots will be vanished 🤜 🕳 without a single drop of blood. 
+* Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood. 
   - Naughty corner punishment 😇 😉 🤭 👌.
 * Those mother fuckers are not mature yet and not raised well due to their [illegal families](https://en.wikipedia.org/wiki/Prostitution). 
 * Also they have a [`childish behavior`](https://en.wikipedia.org/wiki/Immature_personality_disorder) and they have no control over themselves => JAIL or DEATH is their punishment. 
