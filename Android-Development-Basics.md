@@ -7,3 +7,6 @@
 3. [The Android Developer’s Cookbook Building Applications with the Android SDK](https://github.com/muhamed-hassan/safe_planet/files/10482380/James.Steele.Nelson.To.-.The.Android.Developer.s.Cookbook.Building.Applications.with.the.Android.SDK.-.2010.pdf)
 
 4. [Android 3.0 Application Development Cookbook](https://github.com/muhamed-hassan/safe_planet/files/10482389/Merrifield.Mew.K.-.Android.3.0.Application.Development.Cookbook.-.2011.pdf)
+
+5. [Learning Android Application Development](https://github.com/muhamed-hassan/safe_planet/files/10482402/Montane.R.Dawson.L.-.Learning.Android.Application.Development.-.2016.pdf)
+
