@@ -24,6 +24,8 @@
 
 * [Java](https://github.com/muhamed-hassan/Foundation)
 
+* [Android Development Basics](https://github.com/muhamed-hassan/safe_planet/wiki/Android-Development-Basics)
+
 ***
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
