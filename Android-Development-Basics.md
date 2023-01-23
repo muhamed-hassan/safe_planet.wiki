@@ -16,5 +16,11 @@
 
 8. [The Android Developer’s Cookbook, Second Edition](https://github.com/muhamed-hassan/safe_planet/files/10482436/Ronan.Schwarz.-.The.Android.Developer.s.Cookbook.Second.Edition.-.2013.pdf)
 
+9. [Android 6 for Programmers An App-Driven Approach (3rd Edition)](https://drive.google.com/file/d/1xqWNZzYM7_DSHcyEiTu9cpUAm0fvlJ3Y/view?usp=sharing)
+
+10. [Head First Android Development](https://drive.google.com/file/d/1JX9zkNT5tOPhO88gcL57kcsRPuhXX9yJ/view?usp=share_link)
+
+11. [Professional Android 4 Application Development](https://drive.google.com/file/d/1D85Y_pEm800orViQmH-avHBnUmp7PrlX/view?usp=share_link)
+
 
 
