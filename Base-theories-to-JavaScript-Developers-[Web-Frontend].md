@@ -15,6 +15,7 @@
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 * [Web-Frontend](https://en.wikipedia.org/wiki/Front-end_web_development)
+  - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
 
 ***
 
