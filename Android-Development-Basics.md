@@ -14,4 +14,7 @@
 
 7. [Android Application Development Cookbook, 2nd Edition](https://github.com/muhamed-hassan/safe_planet/files/10482421/Rick.Boyer.Kyle.Mew.-.Android.Application.Development.Cookbook.2nd.Edition.-.2016.pdf)
 
+8. [The Android Developer’s Cookbook, Second Edition](https://github.com/muhamed-hassan/safe_planet/files/10482436/Ronan.Schwarz.-.The.Android.Developer.s.Cookbook.Second.Edition.-.2013.pdf)
+
+
 
