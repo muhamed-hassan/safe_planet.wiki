@@ -21,3 +21,4 @@
 21. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
 22. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
 23. [Email-Writing](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
+24. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
