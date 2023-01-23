@@ -12,4 +12,6 @@
 
 6. [Android UI Fundamentals Develop and Design](https://github.com/muhamed-hassan/safe_planet/files/10482416/Ostrander.J.-.Android.UI.Fundamentals.Develop.and.Design.-.2012.pdf)
 
+7. [Android Application Development Cookbook, 2nd Edition](https://github.com/muhamed-hassan/safe_planet/files/10482421/Rick.Boyer.Kyle.Mew.-.Android.Application.Development.Cookbook.2nd.Edition.-.2016.pdf)
+
 
