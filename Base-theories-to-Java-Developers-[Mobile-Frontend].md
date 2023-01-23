@@ -15,6 +15,7 @@
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
+  - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
 
 ***
 
