@@ -10,3 +10,6 @@
 
 5. [Learning Android Application Development](https://github.com/muhamed-hassan/safe_planet/files/10482402/Montane.R.Dawson.L.-.Learning.Android.Application.Development.-.2016.pdf)
 
+6. [Android UI Fundamentals Develop and Design](https://github.com/muhamed-hassan/safe_planet/files/10482416/Ostrander.J.-.Android.UI.Fundamentals.Develop.and.Design.-.2012.pdf)
+
+
