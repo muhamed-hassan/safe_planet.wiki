@@ -2,7 +2,10 @@
 
 ***
 
-## Models: [Dell](https://www.dell.com/en-us/shop/dell-laptops/sc/laptops), [HP](https://www.hp.com/us-en/shop/cat/laptops), [Lenovo](https://www.lenovo.com/eg/en/laptops/c/Laptops#type=TYPE_ATTR1)
+## Suggested Models: 
+* [Dell](https://en.wikipedia.org/wiki/Dell), 
+* [HP](https://en.wikipedia.org/wiki/Hewlett-Packard), 
+* [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
 
 ## For Development Roles:
 * Min 8 G RAM, Min i5 CPU, 250 G of disk storage is enough (HDD works fine, however it's preferred to get SSD if possible)
