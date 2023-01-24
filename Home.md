@@ -72,6 +72,7 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 * **Stolen services** AKA a country's underlying infrastructure and their synonymous to stabilize our lives via those licentious thieves terrorists that they use to terrify the surrounding society by their doings. 
 * Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood using the **eternal emptiness** methodology due to their savageness. 
   - Naughty corner punishment 😇 😉 🤭 👌.
+  - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 93 ) But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.` [Sura An-Nisaa - Aya 93] 
 * Those mother fuckers are not mature yet and not raised well due to their [illegal families](https://en.wikipedia.org/wiki/Prostitution). 
 * Also they have a [`childish behavior`](https://en.wikipedia.org/wiki/Immature_personality_disorder) and they have no control over themselves => JAIL or DEATH is their punishment. 
 * I doubt if those fagot licentious thieves terrorists have **legal existence** like licenses or so. 
