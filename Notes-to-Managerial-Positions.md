@@ -6,13 +6,13 @@
 
 ***
 
-# Sample of the bloody hell strongest 💪 [leaders](https://en.wikipedia.org/wiki/Leadership) over [history](https://en.wikipedia.org/wiki/History) (Science + Wisdom + Justice + Ultimate physical and mental strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
+# Sample of the bloody hell strongest 💪 [leaders](https://en.wikipedia.org/wiki/Leadership) over [history](https://en.wikipedia.org/wiki/History) (Science + Wisdom + Justice + Ultimate physical 💪 and mental 🧠 strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
 
 ***
 
 **Life wisdom:** Don't be a [savage dog 😡 🤓 💩 👿](https://en.wikipedia.org/wiki/Uncontacted_peoples) who has a [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement).
 
-Science acquired via a **`mixture of physical and mental strength`** not in the dance clubs mate 😇 which always win because it solves the complex problems of our world till the vanishment occurrence of the judgment day.
+Science acquired via a **`mixture of physical 💪 and mental 🧠 strength`** not in the dance clubs mate 😇 which always win because it solves the complex problems of our world till the vanishment occurrence of the judgment day.
 
 ***
 
