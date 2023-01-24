@@ -21,7 +21,11 @@ Find the proper specs for your needs in the local market via information technol
 
 In case of cash shortage, choose **installments payment method** upon availability.
 
-**Disk Storage Type:** [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) Vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
+**Main components:**
+* [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
+* [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
+* Disk: [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
+
 
 ***
 
