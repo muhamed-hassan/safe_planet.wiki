@@ -1,4 +1,4 @@
-# Recommendations for self study laptops
+# Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [laptops](https://en.wikipedia.org/wiki/Laptop) during [university phase](https://en.wikipedia.org/wiki/University).
 
 ***
 
