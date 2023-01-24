@@ -1,6 +1,6 @@
 ### [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
-* applying technical design tasks delivered to him/her via the `Java Architect` like connecting components with other backend components or others like (DBs, Message Brokers, ...) and structuring the component's layers. 
+* applying technical design tasks delivered to him/her via the `Java Architect` like connecting components with other DBs and Message Brokers and structuring the component's layers. 
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline/wiki) to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Backend]`
