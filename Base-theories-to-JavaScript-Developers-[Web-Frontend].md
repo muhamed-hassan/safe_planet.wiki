@@ -16,6 +16,8 @@
 
 * [Web-Frontend](https://en.wikipedia.org/wiki/Front-end_web_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
+  - [HTML](https://en.wikipedia.org/wiki/HTML)
+  - [CSS](https://en.wikipedia.org/wiki/CSS)
 
 ***
 
@@ -29,7 +31,7 @@
 
 * [JavaScript](https://www.w3schools.com/js/)
 
-* [Html](https://www.w3schools.com/html/) 
+* [HTML](https://www.w3schools.com/html/) 
 
 * [Css](https://www.w3schools.com/css/)
 
