@@ -33,7 +33,7 @@
 
 * [HTML](https://www.w3schools.com/html/) 
 
-* [Css](https://www.w3schools.com/css/)
+* [CSS](https://www.w3schools.com/css/)
 
 ***
 
