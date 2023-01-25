@@ -57,6 +57,12 @@ It's recommended to read a bit about [Bash-Shell](https://en.wikipedia.org/wiki/
 
 * after finalizing the [`production environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22#abstract-example), so you can move the developed system to the end users using the support of a governmental service called [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) by having a publicly accessible [URL](https://en.wikipedia.org/wiki/URL) via the [Internet](https://en.wikipedia.org/wiki/Internet).
 
+The mapping of **PRIVATE-IP** into **PUBLIC-IP** process. [**`Hint`**](https://en.wikipedia.org/wiki/IP_address)
+
+* **PRIVATE-IP** => Assigned IP inside a private network which shall be reachable later over the Internet.
+
+* **PUBLIC-IP** => Assigned reachable IP over the Internet which is covered via [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) for full-control purposes.
+
 ***
 
 **Allah (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.**
