@@ -21,7 +21,7 @@
 
 # Base before starting a `Junior Level`:
 
-* [Foundation of Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro)
+* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
 
 ***
 
