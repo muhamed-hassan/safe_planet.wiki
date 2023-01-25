@@ -17,6 +17,7 @@
 
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
+  - [XML](https://en.wikipedia.org/wiki/XML)
 
 ***
 
