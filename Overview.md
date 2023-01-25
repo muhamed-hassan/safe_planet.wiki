@@ -5,7 +5,7 @@
 ***
 
 # Plan:
-* Crazy Systems with high bloody hell fucken 🙂😍🥱💪 loads are defined as `systems with fluctuated high traffic (multiple users to a service) in nature which increases proportional with time`
+* Crazy Systems with high bloody hell fucken 🙂 😍 🥱 💪 loads are defined as `systems with fluctuated high traffic (multiple users to a service) in nature which increases proportional with time`
 * [Bare metal](https://en.wikipedia.org/wiki/Bare_machine) bloody hell strong 💪 hardware according to a certain plan for software development construction purposes regarding the manual-enterprise-information-system (governmental services, banking, pos, ... [crazy high f* loads - WHERE !!!]) that will be developed AKA automated using information technology theories which are taught via universities worldwide not the bull shit 💩 made via fagot licentious thieves terrorists in the industry worldwide.
 * Due to their ignorance level they mix between 
   - **client** (governmental or non like retails) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who got finished software as a black-box regarding the [executable](https://en.wikipedia.org/wiki/Executable) who runs over a stable production hardware environment beside future steady maintenance after delivery and 
@@ -16,7 +16,7 @@
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮 
-  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
+  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) [🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭](https://en.wikipedia.org/wiki/Joker_(character))
   - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👩‍❤️‍👩 ⚧
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ ⚧ 🧿 📿
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
