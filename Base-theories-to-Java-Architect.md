@@ -20,7 +20,7 @@
 
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
-* [Digital design (circuits design)](https://en.wikipedia.org/wiki/Digital_electronics)
+* [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
