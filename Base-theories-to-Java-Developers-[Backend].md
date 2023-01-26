@@ -22,7 +22,7 @@
 
 # Useful hands-on-experience starting from `Junior Level`:
 
-* [Java](https://github.com/muhamed-hassan/Foundation)
+* [Foundation in Java Programming Langauage](https://github.com/muhamed-hassan/Foundation)
 
 * [Relational Databases using MySQL](https://github.com/muhamed-hassan/foundation_relational_dbms)
 
