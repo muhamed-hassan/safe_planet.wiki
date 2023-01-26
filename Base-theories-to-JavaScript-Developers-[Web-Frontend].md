@@ -21,19 +21,9 @@
 
 ***
 
-# Base before starting a `Junior Level`:
+# Useful hands-on-experience starting from Junior Level:
 
-* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
-
-***
-
-# Useful hands-on-experience starting from `Junior Level`:
-
-* [HTML](https://www.w3schools.com/html/) 
-
-* [CSS](https://www.w3schools.com/css/)
-
-* [Foundation in JavaScript Programming Language](https://github.com/muhamed-hassan/safe_planet/wiki/Foundation-in-JavaScript-Programming-Language)
+* [Foundation in JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation)
   
 ***
 
