@@ -29,7 +29,8 @@
 
 # Useful hands-on-experience starting from `Junior Level`:
 
-* [JavaScript](https://www.w3schools.com/js/)
+* JavaScript
+  - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
