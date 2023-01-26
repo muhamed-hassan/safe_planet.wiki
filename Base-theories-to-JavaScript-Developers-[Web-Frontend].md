@@ -46,6 +46,12 @@
       - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
     - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
+    - ...
+    - Best practices
+      - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
+      - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
+      - [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
+      - [JavaScript Errors](https://www.w3schools.com/js/js_errors.asp)
     
 * [HTML](https://www.w3schools.com/html/) 
 
