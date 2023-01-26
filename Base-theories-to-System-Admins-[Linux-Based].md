@@ -16,8 +16,10 @@
 
 * Make it part of your body mate 😇
   - Bash
-    - [Overview](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
-    - [Reference](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
+    - [Bash_(Unix_shell)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+    - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
+    - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
+    - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
 
 ***
 
