@@ -12,3 +12,9 @@
 
 6. [VMWare Infrastructure](https://github.com/muhamed-hassan/safe_planet/files/10513272/VMWare.Infrastructure.3.pdf)
 
+7. [VMware Performance](https://github.com/muhamed-hassan/safe_planet/files/10513302/VMware.Performance.pdf)
+
+8.
+
+ 
+
