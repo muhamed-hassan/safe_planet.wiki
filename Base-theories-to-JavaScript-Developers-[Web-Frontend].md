@@ -30,6 +30,12 @@
 # Useful hands-on-experience starting from `Junior Level`:
 
 * [JavaScript](https://www.w3schools.com/js/)
+  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
+    - Concepts:
+      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
+      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
+      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
+      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
 
 * [HTML](https://www.w3schools.com/html/) 
 
