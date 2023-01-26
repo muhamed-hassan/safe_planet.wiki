@@ -29,6 +29,10 @@
 
 # Useful hands-on-experience starting from `Junior Level`:
 
+* [HTML](https://www.w3schools.com/html/) 
+
+* [CSS](https://www.w3schools.com/css/)
+
 * JavaScript
   - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
@@ -67,10 +71,6 @@
       - [JavaScript Debugging](https://www.w3schools.com/js/js_debugging.asp)
       - [Comments](https://www.w3schools.com/js/js_comments.asp)
       - [Regex](https://www.w3schools.com/js/js_regexp.asp)
-    
-* [HTML](https://www.w3schools.com/html/) 
-
-* [CSS](https://www.w3schools.com/css/)
 
 ***
 
