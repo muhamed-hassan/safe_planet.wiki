@@ -36,6 +36,15 @@
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
       - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
+    - Functions
+      - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
+    - [What are Objects?](https://www.w3schools.com/js/js_objects.asp)
+      - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
+    - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
+      - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
 
 * [HTML](https://www.w3schools.com/html/) 
 
