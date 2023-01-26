@@ -14,7 +14,10 @@
 
 7. [VMware Performance](https://github.com/muhamed-hassan/safe_planet/files/10513302/VMware.Performance.pdf)
 
-8.
+8. [VMware vSphere 4 Administration Instant Reference](https://github.com/muhamed-hassan/safe_planet/files/10513322/VMware.vSphere.4.Administration.Instant.Reference.pdf)
+
+9. 
+
 
  
 
