@@ -26,7 +26,7 @@
 
 13. [VMware vSphere. Install, Configure, Manage. Student Manual, vol.1. ESXi 5.0 and vCenter Server 5.0](https://drive.google.com/file/d/1PIN4FOHwUHsuZvdbs8raS4Lu9fslmMpB/view?usp=share_link)
 
-14. []()
+14. [VMware vSphere. Install, Configure, Manage. Student Manual, vol.2. ESXi 5.0 and vCenter Server 5.0](https://drive.google.com/file/d/10M6N8-LEaFz6rJEIx2YvUh3EaXhCwwy3/view?usp=share_link)
 
 
 
