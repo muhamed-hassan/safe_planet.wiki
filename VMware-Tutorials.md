@@ -8,5 +8,5 @@
 
 4. [VMware Workstation](https://github.com/muhamed-hassan/safe_planet/files/10513214/Sander.van.Vugt.-.VMware.Workstation.-.No.Experience.Necessary.-.2013.pdf)
 
-
+5. [VMware ESX server in the Enterprise Planning and securing virtualization servers](https://github.com/muhamed-hassan/safe_planet/files/10513249/VMware.ESX.server.in.the.Enterprise.Planning.and.securing.virtualization.servers.pdf)
 
