@@ -53,6 +53,8 @@
       - [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
       - [JavaScript Errors](https://www.w3schools.com/js/js_errors.asp)
       - [JavaScript Debugging](https://www.w3schools.com/js/js_debugging.asp)
+      - [Comments](https://www.w3schools.com/js/js_comments.asp)
+      - [Regex](https://www.w3schools.com/js/js_regexp.asp)
     
 * [HTML](https://www.w3schools.com/html/) 
 
