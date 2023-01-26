@@ -10,3 +10,5 @@
 
 5. [VMware ESX server in the Enterprise Planning and securing virtualization servers](https://github.com/muhamed-hassan/safe_planet/files/10513249/VMware.ESX.server.in.the.Enterprise.Planning.and.securing.virtualization.servers.pdf)
 
+6. [VMWare Infrastructure](https://github.com/muhamed-hassan/safe_planet/files/10513272/VMWare.Infrastructure.3.pdf)
+
