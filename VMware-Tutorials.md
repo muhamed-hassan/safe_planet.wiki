@@ -6,6 +6,7 @@
 
 3. [Learning VMware App Volumes](https://github.com/muhamed-hassan/safe_planet/files/10513202/Peter.von.Oven.-.Learning.VMware.App.Volumes.-.2016.pdf)
 
+4. [VMware Workstation](https://github.com/muhamed-hassan/safe_planet/files/10513214/Sander.van.Vugt.-.VMware.Workstation.-.No.Experience.Necessary.-.2013.pdf)
 
 
 
