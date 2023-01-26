@@ -20,7 +20,12 @@
 
 10. [VMware vSphere SDK](https://github.com/muhamed-hassan/safe_planet/files/10513333/VMwareVI_vSphereSDK.pdf)
 
-11.
+11. [Virtualizing SQL Server with VMware](https://drive.google.com/file/d/1PkzWzyldG8AH_EcLTQeX_s34KheVQeVC/view?usp=share_link)
+
+12. [VMware vSphere. Install, Configure, Manage. Student Labs. ESXi 5.0 and vCenter Server 5.0](https://github.com/muhamed-hassan/safe_planet/files/10513376/VMware.vSphere.Install.Configure.Manage.Student.Labs.ESXi.5.0.and.vCenter.Server.5.0.-.2011.pdf)
+
+13.
+
 
 
 
