@@ -24,7 +24,9 @@
 
 12. [VMware vSphere. Install, Configure, Manage. Student Labs. ESXi 5.0 and vCenter Server 5.0](https://github.com/muhamed-hassan/safe_planet/files/10513376/VMware.vSphere.Install.Configure.Manage.Student.Labs.ESXi.5.0.and.vCenter.Server.5.0.-.2011.pdf)
 
-13.
+13. [VMware vSphere. Install, Configure, Manage. Student Manual, vol.1. ESXi 5.0 and vCenter Server 5.0](https://drive.google.com/file/d/1PIN4FOHwUHsuZvdbs8raS4Lu9fslmMpB/view?usp=share_link)
+
+14. []()
 
 
 
