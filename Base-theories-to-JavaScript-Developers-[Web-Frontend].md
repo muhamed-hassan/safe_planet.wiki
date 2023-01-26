@@ -52,6 +52,9 @@
     - Ajax
       - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
+    - Browser BOM
+      - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
     - ...
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
