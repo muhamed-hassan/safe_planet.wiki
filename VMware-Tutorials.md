@@ -16,7 +16,10 @@
 
 8. [VMware vSphere 4 Administration Instant Reference](https://github.com/muhamed-hassan/safe_planet/files/10513322/VMware.vSphere.4.Administration.Instant.Reference.pdf)
 
-9. 
+9. [VMware Cookbook](https://github.com/muhamed-hassan/safe_planet/files/10513329/VMwareCookbook.pdf)
+
+10.
+
 
 
  
