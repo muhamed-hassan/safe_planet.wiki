@@ -23,7 +23,7 @@
 
 # Useful hands-on-experience starting from `Junior Level`:
 
-* [Foundation in JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation)
+* [Foundation in JavaScript Programming Language for Web Frontend Development Purposes](https://github.com/muhamed-hassan/javascript-dev-foundation)
   
 ***
 
