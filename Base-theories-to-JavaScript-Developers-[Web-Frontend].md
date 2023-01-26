@@ -56,6 +56,9 @@
       - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
     - ...
+    - JS HTML DOM
+      - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
