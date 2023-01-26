@@ -1,6 +1,6 @@
 # Tools:
 
-* [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
+* [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code)
   - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
   - [Docs](https://code.visualstudio.com/docs)
 * [Git](https://en.wikipedia.org/wiki/Git) 
