@@ -23,7 +23,7 @@
 
 # Useful hands-on-experience starting from `Junior Level`:
 
-* [Java](https://github.com/muhamed-hassan/Foundation)
+* [Foundation in Java Programming Langauage](https://github.com/muhamed-hassan/Foundation)
 
 * [Android Development Basics](https://github.com/muhamed-hassan/safe_planet/wiki/Android-Development-Basics)
 
