@@ -12,6 +12,15 @@
 
 ***
 
+# Useful hands-on-experience starting from `Junior Level`:
+
+* Make it part of your body mate 😇
+  - Bash
+    - [Overview](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+    - [Reference](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
+
+***
+
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [vmware](https://www.vmware.com/support/pubs/)
