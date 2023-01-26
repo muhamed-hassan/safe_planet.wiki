@@ -1,6 +1,7 @@
 # Tools to start over lovely [bare metal](https://en.wikipedia.org/wiki/Bare_machine) strong 💪 hardware:
 
 * **[Virtualization](https://en.wikipedia.org/wiki/Virtualization) Technology:** [VMware](https://en.wikipedia.org/wiki/VMware)
+  - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/VMware-Tutorials)
 
 * **[Linux](https://en.wikipedia.org/wiki/Linux) with multiple distros**:
   - You can pick up [Ubuntu Server LTS 64 bits version](https://en.wikipedia.org/wiki/Ubuntu) 😍 to construct up and running a [Virtual Machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine)
