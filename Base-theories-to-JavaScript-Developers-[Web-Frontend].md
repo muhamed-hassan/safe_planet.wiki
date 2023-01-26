@@ -45,7 +45,8 @@
     - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
       - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
-
+    - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
+    
 * [HTML](https://www.w3schools.com/html/) 
 
 * [CSS](https://www.w3schools.com/css/)
