@@ -46,6 +46,8 @@
       - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
     - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
+      - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
     - ...
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
