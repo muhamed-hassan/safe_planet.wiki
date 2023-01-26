@@ -52,6 +52,7 @@
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
       - [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
       - [JavaScript Errors](https://www.w3schools.com/js/js_errors.asp)
+      - [JavaScript Debugging](https://www.w3schools.com/js/js_debugging.asp)
     
 * [HTML](https://www.w3schools.com/html/) 
 
