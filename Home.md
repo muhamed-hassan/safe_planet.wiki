@@ -70,7 +70,7 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 # Fighting terrorism plan: ✊️
 * Build, stabilize, then route the traffic to end users and cut the water.
 * **Stolen services** AKA a country's underlying infrastructure and their synonymous to stabilize our lives via those licentious thieves terrorists that they use to terrify the surrounding society by their doings. 
-* Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood using the **eternal emptiness** methodology due to their savageness. 
+* Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood using the **eternal emptiness 😣 😖 👹 💉** methodology due to their savageness. 
   - Naughty corner punishment 😇 😉 🤭 👌.
   - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 93 ) But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.` [Sura An-Nisaa - Aya 93]
   - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 151 ) Say, "Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason."` [Sura Al-An'aam - Aya 151]
