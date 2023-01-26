@@ -18,7 +18,9 @@
 
 9. [VMware Cookbook](https://github.com/muhamed-hassan/safe_planet/files/10513329/VMwareCookbook.pdf)
 
-10.
+10. [VMware vSphere SDK](https://github.com/muhamed-hassan/safe_planet/files/10513333/VMwareVI_vSphereSDK.pdf)
+
+11.
 
 
 
