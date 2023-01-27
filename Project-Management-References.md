@@ -42,7 +42,9 @@
 
 17. [Project Management Practitioner's Handbook](https://github.com/muhamed-hassan/safe_planet/files/10520386/Project.Management.Practitioner.s.Handbook.pdf)
 
-18. 
+18. [Project management[c] how to plan and manage successful projects](https://github.com/muhamed-hassan/safe_planet/files/10520435/Project.management.c.how.to.plan.and.manage.successful.projects.pdf)
+
+19. 
 
 
 
