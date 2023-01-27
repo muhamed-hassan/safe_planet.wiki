@@ -14,7 +14,7 @@
 
 # Useful references `upon need`:
 
-* [Operating Systems]()
+* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
 ***
 
