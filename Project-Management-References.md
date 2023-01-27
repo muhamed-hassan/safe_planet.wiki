@@ -26,8 +26,9 @@
 
 9. [Introduction to the Mathematics of Operations Research with Mathematica (Pure and applied mathematics)](https://github.com/muhamed-hassan/safe_planet/files/10520249/Introduction.to.the.Mathematics.of.Operations.Research.with.Mathematica.Pure.and.applied.mathematics.pdf)
 
-10. 
+10. [Navigating Complexity A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520256/Navigating.Complexity.A.Practice.Guide.pdf)
 
+11.
 
 
 
