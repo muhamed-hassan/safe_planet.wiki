@@ -10,4 +10,8 @@
 
 1. [A Guide to Project Management 6th_ed](https://github.com/muhamed-hassan/safe_planet/files/10520125/A.Guide.to.Project.Management.6th_ed.pdf)
 
+2. [A PROJECT MANAGERS BOOK OF FORMS. Second Edition](https://github.com/muhamed-hassan/safe_planet/files/10520134/A.PROJECT.MANAGERS.BOOK.OF.FORMS.Second.Edition.pdf)
+
+3.
+
 
