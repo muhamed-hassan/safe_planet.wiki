@@ -28,7 +28,10 @@
 
 10. [Navigating Complexity A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520256/Navigating.Complexity.A.Practice.Guide.pdf)
 
-11.
+11. [Operations Research. An Introduction, 10th edition](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
+
+12. 
+
 
 
 
