@@ -40,7 +40,10 @@
 
 16. [Project Management A Systems Approach to Planning, Scheduling, and Controlling](https://github.com/muhamed-hassan/safe_planet/files/10520358/Project.Management.A.Systems.Approach.to.Planning.Scheduling.and.Controlling.pdf)
 
-17. 
+17. [Project Management Practitioner's Handbook](https://github.com/muhamed-hassan/safe_planet/files/10520386/Project.Management.Practitioner.s.Handbook.pdf)
+
+18. 
+
 
 
 
