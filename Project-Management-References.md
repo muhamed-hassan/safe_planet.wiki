@@ -21,6 +21,6 @@
 
 6. [Briefcase Books Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520183/Briefcase.Books_Project.Management.pdf)
 
-7. 
+7. [Effective_Software_Project_Management](https://github.com/muhamed-hassan/safe_planet/files/10520189/Effective_Software_Project_Management.pdf)
 
 
