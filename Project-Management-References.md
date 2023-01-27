@@ -44,7 +44,9 @@
 
 18. [Project management[c] how to plan and manage successful projects](https://github.com/muhamed-hassan/safe_planet/files/10520435/Project.management.c.how.to.plan.and.manage.successful.projects.pdf)
 
-19. 
+19. [Project_Planning_Control_4E](https://github.com/muhamed-hassan/safe_planet/files/10520441/Project_Planning_Control_4E.pdf)
+
+20. 
 
 
 
