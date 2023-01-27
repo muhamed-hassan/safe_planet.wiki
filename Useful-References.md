@@ -3,3 +3,11 @@
 * [Systems Analysis](https://en.wikipedia.org/wiki/Systems_analysis)
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+
+***
+
+# Suggested References:
+
+1. [Business Analysis for Practitioners A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520773/Business.Analysis.for.Practitioners.A.Practice.Guide.pdf)
+
+2. 
