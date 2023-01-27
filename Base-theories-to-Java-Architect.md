@@ -41,4 +41,4 @@
 
 * [Enterprise Integration Patterns - Designing, Building And Deploying Messaging Solutions - With Notes](https://github.com/muhamed-hassan/safe_planet/files/10516710/Addison.Wesley.-.Enterprise.Integration.Patterns.-.Designing.Building.And.Deploying.Messaging.Solutions.-.With.Notes.pdf)
 
- 
+* [Service-Oriented Architecture. Analysis and Design for Services and Microservices](https://github.com/muhamed-hassan/safe_planet/files/10516767/Erl.T.-.Service-Oriented.Architecture.Analysis.and.Design.for.Services.and.Microservices.-.2017.PDF)
