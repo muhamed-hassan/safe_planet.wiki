@@ -24,5 +24,10 @@
 
 8. [Fundamentals of project management](https://github.com/muhamed-hassan/safe_planet/files/10520199/Fundamentals.of.project.management.pdf)
 
+9. [Introduction to the Mathematics of Operations Research with Mathematica (Pure and applied mathematics)](https://github.com/muhamed-hassan/safe_planet/files/10520249/Introduction.to.the.Mathematics.of.Operations.Research.with.Mathematica.Pure.and.applied.mathematics.pdf)
+
+10. 
+
+
 
 
