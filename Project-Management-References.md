@@ -32,8 +32,9 @@
 
 12. [Practice standard for project configuration management](https://github.com/muhamed-hassan/safe_planet/files/10520292/Practice.standard.for.project.configuration.management.pdf)
 
-13. 
+13. [Practice Standard for Project Estimating](https://github.com/muhamed-hassan/safe_planet/files/10520337/Practice.Standard.for.Project.Estimating.pdf)
 
+14. 
 
 
 
