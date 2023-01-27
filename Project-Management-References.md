@@ -36,6 +36,8 @@
 
 14. [Practice standard for scheduling](https://github.com/muhamed-hassan/safe_planet/files/10520348/Practice.standard.for.scheduling.pdf)
 
-15. 
+15. [Practice Standard for Work Breakdown Structures](https://github.com/muhamed-hassan/safe_planet/files/10520353/Practice.Standard.for.Work.Breakdown.Structures.pdf)
+
+16. 
 
 
