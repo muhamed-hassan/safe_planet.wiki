@@ -16,5 +16,6 @@
 
 4. [Agile Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520152/Agile.Practice.Guide.pdf)
 
-5. 
+5. [Agile Project Management with Green Hopper 6 Blueprints](https://github.com/muhamed-hassan/safe_planet/files/10520157/Agile.Project.Management.with.GreenHopper.6.Blueprints.pdf)
+
 
