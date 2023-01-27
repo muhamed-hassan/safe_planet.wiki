@@ -30,7 +30,9 @@
 
 11. [Operations Research. An Introduction, 10th edition](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
 
-12. 
+12. [Practice standard for project configuration management](https://github.com/muhamed-hassan/safe_planet/files/10520292/Practice.standard.for.project.configuration.management.pdf)
+
+13. 
 
 
 
