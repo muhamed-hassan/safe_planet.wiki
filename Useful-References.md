@@ -12,4 +12,5 @@
 
 2. [Requirements Management A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520781/Requirements.Management.A.Practice.Guide.pdf)
 
-3. 
+3. [The PMI Guide to BUSINESS ANALYSIS](https://github.com/muhamed-hassan/safe_planet/files/10520784/The.PMI.Guide.to.BUSINESS.ANALYSIS.pdf)
+
