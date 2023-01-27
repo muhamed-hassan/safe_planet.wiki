@@ -19,3 +19,8 @@
 5. [Agile Project Management with Green Hopper 6 Blueprints](https://github.com/muhamed-hassan/safe_planet/files/10520157/Agile.Project.Management.with.GreenHopper.6.Blueprints.pdf)
 
 
+6. [Briefcase Books Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520183/Briefcase.Books_Project.Management.pdf)
+
+7. 
+
+
