@@ -34,7 +34,8 @@
 
 13. [Practice Standard for Project Estimating](https://github.com/muhamed-hassan/safe_planet/files/10520337/Practice.Standard.for.Project.Estimating.pdf)
 
-14. 
+14. [Practice standard for scheduling](https://github.com/muhamed-hassan/safe_planet/files/10520348/Practice.standard.for.scheduling.pdf)
 
+15. 
 
 
