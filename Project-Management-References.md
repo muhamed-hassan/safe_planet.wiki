@@ -8,4 +8,6 @@
 
 # Suggested References:
 
- 
+1. [A Guide to Project Management 6th_ed](https://github.com/muhamed-hassan/safe_planet/files/10520125/A.Guide.to.Project.Management.6th_ed.pdf)
+
+
