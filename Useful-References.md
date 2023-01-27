@@ -14,3 +14,4 @@
 
 3. [The PMI Guide to BUSINESS ANALYSIS](https://github.com/muhamed-hassan/safe_planet/files/10520784/The.PMI.Guide.to.BUSINESS.ANALYSIS.pdf)
 
+4. [Use_case_diagram](https://en.wikipedia.org/wiki/Use_case_diagram)
