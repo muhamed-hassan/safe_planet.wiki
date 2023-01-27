@@ -38,6 +38,9 @@
 
 15. [Practice Standard for Work Breakdown Structures](https://github.com/muhamed-hassan/safe_planet/files/10520353/Practice.Standard.for.Work.Breakdown.Structures.pdf)
 
-16. 
+16. [Project Management A Systems Approach to Planning, Scheduling, and Controlling](https://github.com/muhamed-hassan/safe_planet/files/10520358/Project.Management.A.Systems.Approach.to.Planning.Scheduling.and.Controlling.pdf)
+
+17. 
+
 
 
