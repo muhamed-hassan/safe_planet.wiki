@@ -10,4 +10,6 @@
 
 1. [Business Analysis for Practitioners A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520773/Business.Analysis.for.Practitioners.A.Practice.Guide.pdf)
 
-2. 
+2. [Requirements Management A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520781/Requirements.Management.A.Practice.Guide.pdf)
+
+3. 
