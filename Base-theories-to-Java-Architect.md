@@ -32,3 +32,13 @@
 
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
   - [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
+
+***
+
+# Useful references `upon need`:
+
+* [Messaging Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/).
+
+* [Enterprise Integration Patterns - Designing, Building And Deploying Messaging Solutions - With Notes](https://github.com/muhamed-hassan/safe_planet/files/10516710/Addison.Wesley.-.Enterprise.Integration.Patterns.-.Designing.Building.And.Deploying.Messaging.Solutions.-.With.Notes.pdf)
+
+ 
