@@ -5,6 +5,7 @@
 
 `CTO` is responsible to interview the:
 * [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst) [**`Hint`**](https://en.wikipedia.org/wiki/Systems_analysis)
+  - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References)
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner)
 * UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
