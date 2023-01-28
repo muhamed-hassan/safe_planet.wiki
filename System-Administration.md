@@ -69,7 +69,7 @@ The mapping of **PRIVATE-IP** into **PUBLIC-IP** process. [**`Hint`**](https://e
 
 ***
 
-Be aware of wire resistance techniques. It Can be the distance between VM boxes on ground. [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can.
+Be aware of wire resistance techniques. It can be the distance between SERVERS on ground. [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can.
 
 The resistance of a wire is directly proportional to its length and inversely proportional to its cross-sectional area. Resistance also depends on the material of the conductor. The resistance of a conductor, or circuit element, generally increases with increasing temperature.
 
