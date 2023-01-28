@@ -69,6 +69,10 @@ The mapping of **PRIVATE-IP** into **PUBLIC-IP** process. [**`Hint`**](https://e
 
 ***
 
+Be aware of wire resistance techniques. It Can be the distance between VM boxes on ground. [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can.
+
+***
+
 ![TB1u0l0IcfpK1RjSZFOXXa6nFXa-2336-906 png_](https://user-images.githubusercontent.com/17825804/204989298-bbadae14-a43e-43e3-91da-fbd205853afb.png)
 
 ![whatisdocker](https://user-images.githubusercontent.com/17825804/204989313-aaca0493-4db3-43ec-a3f3-127054707f24.png)
