@@ -31,4 +31,4 @@ In case of cash shortage, choose **installments payment method** upon availabili
 
 **Life Wisdom:** 
 
-`Use your fucken resources like CASH wisely, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.`
+Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
