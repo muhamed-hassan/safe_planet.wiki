@@ -1,6 +1,7 @@
 # Tools to start over lovely bare [metal strong](https://en.wikipedia.org/wiki/Bare_machine) 💪 hardware:
 
 * **Master Brain:** [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes)
+  - [Tutorials](https://kubernetes.io/docs/tutorials/)
 
 * **[Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) Runtime (Wrapper around deployable package):** [Docker](https://en.wikipedia.org/wiki/Docker_(software)) 
   - Mini-vm for saving costs no more. Don't over-think it. To construct an up and running a [container](https://en.wikipedia.org/wiki/OS-level_virtualization)
