@@ -64,7 +64,7 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
 
   <tr>
     <th>Starting Point</th>
-    <th>Possible Moves</th>
+    <th colspan="4">Possible Moves</th>
   </tr>
 
   <tr>
