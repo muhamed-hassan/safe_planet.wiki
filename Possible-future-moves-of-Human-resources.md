@@ -106,11 +106,11 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
     <td></td>
   </tr>
 
-  <tr>
-    <td></td>
+  <tr>    
     <td>Senior JavaScript Developer [Web Frontend]</td>
     <td>CTO</td>
     <td>Board of Management</td>
+    <td></td>
     <td></td>
   </tr>
 
@@ -123,10 +123,10 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td></td>
     <td>Senior Java Developer [Mobile Frontend]</td>
     <td>CTO</td>
     <td>Board of Management</td>
+    <td></td>
     <td></td>
   </tr>
 
@@ -139,10 +139,10 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td></td>
     <td>Senior Tester [QA]</td>
     <td>CTO</td>
     <td>Board of Management</td>
+    <td></td>
     <td></td>
   </tr>
 
@@ -155,10 +155,10 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td></td>
     <td>Senior System Admin [Linux Based]</td>
     <td>CTO</td>
     <td>Board of Management</td>
+    <td></td>
     <td></td>
   </tr>
 
@@ -171,10 +171,10 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td></td>
     <td>Senior DevOps Engineer [Linux Based]</td>
     <td>CTO</td>
     <td>Board of Management</td>
+    <td></td>
     <td></td>
   </tr>
 </table>
