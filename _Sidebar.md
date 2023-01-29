@@ -5,7 +5,7 @@
 5. [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 6. [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 7. [Git Repositories | Access Control](https://github.com/muhamed-hassan/safe_planet/wiki/Git-Repositories-%7C-Access-Control)
-8. [Testing notes (QA Tester)](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
+8. [Testing notes - Tester [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 9. [Daily Standups](https://github.com/muhamed-hassan/safe_planet/wiki/Daily-Standups)
 10. [Onboarding process upon hiring newcomers](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers)
 11. [Tickets Flow AKA Industrial Software Manufacturing Process](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
