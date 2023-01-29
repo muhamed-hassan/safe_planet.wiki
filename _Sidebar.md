@@ -11,7 +11,7 @@
 11. [Tickets Flow AKA Industrial Software Manufacturing Process](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
 12. [Sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) 
 13. [Legal and Ethical Aspects of Contracts](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-aspects-of-contracts)
-14. [Maintenance Deals: (new contracts after delivery) to avoid wasting the money of the clients and burning out the human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients)
+14. [Maintenance Deals: new contracts after delivery to avoid wasting the money of the clients and burning out the human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients)
 15. [Human Resources Planning to the (Software Development Unit)](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit))
 16. [Possible future moves of Human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources)
 17. [Notes to Managerial Positions](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-to-Managerial-Positions)
