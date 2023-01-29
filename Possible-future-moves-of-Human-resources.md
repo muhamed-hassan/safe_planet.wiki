@@ -57,3 +57,165 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
 * `Junior DevOps Engineer [Linux Based] => Can be moved to => Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
 
 * `Senior DevOps Engineer [Linux Based] => Can be moved to => CTO => Can be moved to => Board of Management`
+
+***
+
+<table style="width:100%">
+
+  <tr>
+    <th>Starting Point</th>
+    <th>Possible Moves</th>
+  </tr>
+
+  <tr>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Business Analyst</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Product Owner</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>UI/UX Designer</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Scrum Master (Team Lead)</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Project Manager</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Java Architect</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior Java Developer [Backend]</td>
+    <td>Senior Java Developer [Backend]</td>
+    <td>Java Architect</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+  </tr>
+
+  <tr>
+    <td>Senior Java Developer [Backend]</td>
+    <td>Java Architect</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior JavaScript Developer [Web Frontend]</td>
+    <td>Senior JavaScript Developer [Web Frontend]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Senior JavaScript Developer [Web Frontend]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior Java Developer [Mobile Frontend]</td>
+    <td>Senior Java Developer [Mobile Frontend]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Senior Java Developer [Mobile Frontend]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior Tester [QA]</td>
+    <td>Senior Tester [QA]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Senior Tester [QA]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior System Admin [Linux Based]</td>
+    <td>Senior System Admin [Linux Based]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Senior System Admin [Linux Based]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Junior DevOps Engineer [Linux Based]</td>
+    <td>Senior DevOps Engineer [Linux Based]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Senior DevOps Engineer [Linux Based]</td>
+    <td>CTO</td>
+    <td>Board of Management</td>
+    <td></td>
+  </tr>
+</table>
