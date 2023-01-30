@@ -1,10 +1,10 @@
-# [Spring](https://en.wikipedia.org/wiki/Spring_Framework) over Tomcat:
+# [Spring](https://en.wikipedia.org/wiki/Spring_Framework) over [Tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat):
 * spring-web[[REST](https://en.wikipedia.org/wiki/REST)], 
 * spring-data[[JPA](https://en.wikipedia.org/wiki/Java_Persistence_API)], 
 
 ***
 
-# [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE) over Glassfish:
+# [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE) over [Glassfish](https://en.wikipedia.org/wiki/GlassFish):
 * JAX-RS, 
 * [EJB](https://en.wikipedia.org/wiki/Enterprise_JavaBean), 
 * [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API),
