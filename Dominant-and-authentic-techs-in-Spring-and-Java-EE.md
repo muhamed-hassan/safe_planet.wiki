@@ -1,15 +1,15 @@
-# Spring over Tomcat:
+# [Spring](https://en.wikipedia.org/wiki/Spring_Framework) over Tomcat:
 * spring-web[REST], 
-* spring-data[JPA], 
+* spring-data[[JPA](https://en.wikipedia.org/wiki/Java_Persistence_API)], 
 
 ***
 
-# Java EE over Glassfish:
+# [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE) over Glassfish:
 * JAX-RS, 
-* EJB, 
-* JPA,
+* [EJB](https://en.wikipedia.org/wiki/Enterprise_JavaBean), 
+* [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API),
  
 ***
 ***
 
-Beside their dependencies using Maven as a dependency management 🔧 🔨 🗜 🧰
+Beside their dependencies using [Maven](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency management 🔧 🔨 🗜 🧰
