@@ -5,7 +5,7 @@
 ***
 
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE) over [Glassfish](https://en.wikipedia.org/wiki/GlassFish):
-* JAX-RS, 
+* [JAX-RS](https://en.wikipedia.org/wiki/Jakarta_RESTful_Web_Services), 
 * [EJB](https://en.wikipedia.org/wiki/Enterprise_JavaBean), 
 * [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API),
  
