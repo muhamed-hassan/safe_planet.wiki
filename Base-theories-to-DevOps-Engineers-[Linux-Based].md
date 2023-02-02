@@ -27,6 +27,9 @@
     - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
     - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
+    - How to create SSH key?
+      - Link between client machine and server machine
+    - Login via SSH keys
 
 ***
 
