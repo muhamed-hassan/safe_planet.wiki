@@ -12,7 +12,7 @@
 
 * For the future, may be in the next 100 years or so due to the licentious thieves terrorists (thieves) who are inside the industry worldwide who are not using information technology theories which get acquired from the universities worldwide and not abiding by the governing systems worldwide, hence destroying the societies worldwide.
 
-* Terrorists ([Thieves](https://en.wikipedia.org/wiki/Joker_(character))) do not keep clear work history and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...
+* Terrorists ([Thieves](https://en.wikipedia.org/wiki/Joker_(character))) do not keep clear work history 🗃 🗂 🗄 🖇 📇 📌 📚 and it affects negatively on auditing, maintainability, stability, productivity, delivery, and others ...
 
 * [Ignorant Cow boys style 🥚 🍾 🤠](https://en.wikipedia.org/wiki/Joker_(character)):
   - in automating manual-enterprise-information-system is by having a chicken 🐔[`SAAS`](https://en.wikipedia.org/wiki/Software_as_a_service) who produces golden eggs 🥚 proportional with time by having a bull shit 💩 called fixed product called generic dynamic product who doesn't fit their needs or makes their lives easier => some sort of absence of the universities theories worldwide is a terror negative affect to our societies globally.
