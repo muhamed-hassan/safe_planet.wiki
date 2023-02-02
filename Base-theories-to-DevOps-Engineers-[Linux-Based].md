@@ -16,6 +16,8 @@
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
+* [Linux](https://en.wikibooks.org/wiki/Guide_to_Unix/Linux)
+
 ***
 
 # Useful hands-on-experience starting from `Junior Level`:
