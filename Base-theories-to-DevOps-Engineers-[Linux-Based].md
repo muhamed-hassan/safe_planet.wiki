@@ -31,7 +31,7 @@
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
     - How to create SSH key?
       - Link between client machine and server machine
-    - Login via SSH keys
+    - Login to remote machines via SSH keys
 
 ***
 
