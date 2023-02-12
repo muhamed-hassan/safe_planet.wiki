@@ -22,7 +22,7 @@
 
 * [Linux from scratch](https://en.wikibooks.org/wiki/Linux_From_Scratch)
 
-* [Using And Administering Linux](https://github.com/muhamed-hassan/safe_planet/files/10715666/Using.And.Administering.Linux.pdf)
+* [Using and administering Linux](https://github.com/muhamed-hassan/safe_planet/files/10715666/Using.And.Administering.Linux.pdf)
 
 * [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
 
