@@ -26,6 +26,8 @@
 
 * [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
 
+* [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
+
 ***
 
 # Useful hands-on-experience starting from `Junior Level`:
