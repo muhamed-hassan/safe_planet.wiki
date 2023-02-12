@@ -4,10 +4,6 @@
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
-* [Linux](https://en.wikipedia.org/wiki/Linux)
-
-* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
 ***
@@ -15,10 +11,6 @@
 # Useful references `upon need`:
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
-
-* [Guide to Linux](https://en.wikibooks.org/wiki/Guide_to_Unix/Linux)
-
-* [Linux from scratch](https://en.wikibooks.org/wiki/Linux_From_Scratch)
 
 * [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
 
