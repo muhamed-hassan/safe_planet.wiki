@@ -7,4 +7,4 @@
 * What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases? 
 * What is the difference between [@Component](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/stereotype/Component.html), [@Repository](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/stereotype/Repository.html), [@Service](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/stereotype/Service.html), and [@RestController](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html) in [Spring Boot](https://spring.io/projects/spring-boot)? 
 
-`For your information, this kind of interview should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
+`For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
