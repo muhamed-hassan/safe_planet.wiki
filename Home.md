@@ -69,6 +69,7 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 
 # Fighting terrorism plan: ✊️
 * Build, stabilize, then route the traffic to end users and cut the water.
+  - [SWAP Algorithm is used to fight those mother fuckers without a single drop of blood to avoid wasting our valuable time on those useless people](https://en.wikipedia.org/wiki/Swap_(computer_programming))
 * **Stolen services** AKA a country's underlying infrastructure and their synonymous to stabilize our lives via those licentious thieves terrorists that they use to terrify the surrounding society by their doings. 
 * Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood using the **eternal emptiness 😣 😖 👹 💉** methodology due to their savageness. 
   - Naughty corner punishment 😇 😉 🤭 👌.
