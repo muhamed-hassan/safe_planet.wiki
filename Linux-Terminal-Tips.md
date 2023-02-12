@@ -1,3 +1,5 @@
+💪 👌 🤔 🐧 🎮 💻 🖥 ⌨ 🖱 ⚙
+
 ![linux-logo](https://user-images.githubusercontent.com/17825804/218304358-b1fa27ec-bcae-4532-a6b3-9922228b5521.png)
 
 ![new-ubuntu-logo-reveal](https://user-images.githubusercontent.com/17825804/218304363-d2ee8597-dfac-4f92-b316-cd638eeef070.jpg)
