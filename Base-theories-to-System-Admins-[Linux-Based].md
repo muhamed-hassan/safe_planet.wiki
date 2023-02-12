@@ -18,9 +18,13 @@
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
-* [Guide to Unix](https://en.wikibooks.org/wiki/Guide_to_Unix/Linux)
+* [Guide to Linux](https://en.wikibooks.org/wiki/Guide_to_Unix/Linux)
 
 * [Linux from scratch](https://en.wikibooks.org/wiki/Linux_From_Scratch)
+
+* [Using And Administering Linux](https://github.com/muhamed-hassan/safe_planet/files/10715666/Using.And.Administering.Linux.pdf)
+
+*
 
 ***
 
