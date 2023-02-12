@@ -20,6 +20,8 @@
 
 * [Linux from scratch](https://en.wikibooks.org/wiki/Linux_From_Scratch)
 
+* [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
+
 * [Effective DevOps. Building a Culture of Collaboration, Affinity, and Tooling at Scale](https://github.com/muhamed-hassan/safe_planet/files/10715665/Effective.DevOps.Building.a.Culture.of.Collaboration.Affinity.and.Tooling.at.Scale.pdf)
 
 ***
