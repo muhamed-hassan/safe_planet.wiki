@@ -4,4 +4,4 @@
 * What is the [thread](https://en.wikipedia.org/wiki/Thread_(computing))? 
 * What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases? 
 
-`For your information, this kind of interview should have pen and paper to visualize the understanding of those concepts in practice`
+`For your information, this kind of interview should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
