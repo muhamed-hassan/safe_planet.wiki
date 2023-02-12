@@ -1,3 +1,9 @@
+[**`Professionalism tips`**](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) for both interviewees and interviewers.
+
+***
+***
+***
+
 `Board of Management` is responsible to interview the:
 * [Engineering Manager / Head of Software Department / CTO (Chief Technical Officer)](https://en.wikipedia.org/wiki/Chief_technology_officer) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 
