@@ -35,4 +35,4 @@
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
 
 * [Charity activities](https://github.com/muhamed-hassan/safe_planet) to the [society](https://en.wikipedia.org/wiki/Earth) as a tech person
-  - You'll never grow up and feel fully satisfied during filling your spare times wisely unless you taught yourself to re-use the science to benefit yourself and the surrounding society upon capability. The other negative direction will fucken evaporate you and will bring you down to your knees 😇.
+  - You'll never grow up and feel fully satisfied 😊 ✅ during filling your spare times ⌛ wisely 🧠 unless you taught yourself to re-use the science 📚 📄 🖊 📝 to benefit yourself and the surrounding society upon capability. The other negative direction will fucken evaporate you and will bring you down to your knees 😇.
