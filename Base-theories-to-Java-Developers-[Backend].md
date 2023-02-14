@@ -1,3 +1,7 @@
+# > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
+***
+
 # Theories:
 
 * [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
