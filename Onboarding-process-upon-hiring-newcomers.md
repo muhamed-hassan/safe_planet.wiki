@@ -12,12 +12,15 @@
 
 ## Newcomers shall have:
 
-* Gift to raise inside the newcomer the positive energy and loyalty beside welcoming it as a new home AKA 2nd family to produce something useful for itself and for the society because it stays a long time (8 hours daily => 40 hours weekly) outside the original home, so it's a proper way
+* Gift to raise inside the newcomer the positive energy and loyalty beside welcoming it as a new home AKA 2nd family to produce something useful for itself and for the society because it stays a long time (8 hours daily => 40 hours weekly) outside the original home, so it's a proper way.
+  - Coffee MUG
+  - Notes with Pen 
+  - Backpack for Laptop
 
-* An orientation about the company, communication channels to other units (departments) upon need, and other related stuff
+* An orientation about the company, communication channels to other units (departments) upon need, and other related stuff.
 
 * Stuff from the `Internal IT Unit`:
-  - Clean Laptop (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) ready to start working effectively
+  - Clean [Laptop](https://en.wikipedia.org/wiki/Laptop) (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) ready to start working effectively
   - [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
   - Access control according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 
