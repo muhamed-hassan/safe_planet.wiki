@@ -1,3 +1,7 @@
+# > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
+***
+
 # Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [laptops](https://en.wikipedia.org/wiki/Laptop) during [university phase](https://en.wikipedia.org/wiki/University).
 
 ***
