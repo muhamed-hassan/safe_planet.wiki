@@ -13,7 +13,7 @@
 ## Newcomers shall have:
 
 * Gift 🎁 to raise inside the newcomer the positive energy 💯 and loyalty beside welcoming it as a new home AKA 2nd family to produce something useful for itself and for the society because it stays a long time (8 hours daily => 40 hours weekly) outside the original home, so it's a proper way.
-  - Coffee MUG ☕
+  - [Coffee MUG ☕](https://github.com/muhamed-hassan/safe_planet/wiki/Coffee-MUG)
   - Notes 📒 with Pen 🖊
   - Backpack 💼 for Laptop 💻
 
