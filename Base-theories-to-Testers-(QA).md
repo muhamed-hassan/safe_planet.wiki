@@ -1,3 +1,7 @@
+# > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
+***
+
 # Theories:
 
 * [Software Testing](https://en.wikipedia.org/wiki/Software_testing)
