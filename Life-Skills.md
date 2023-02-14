@@ -1,6 +1,9 @@
 # [Necessary skills for life](https://en.wikipedia.org/wiki/Soft_skills)
 
-* [Communication skills](https://en.wikipedia.org/wiki/Communication) (Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://en.wikipedia.org/wiki/Uncontacted_peoples))
+* [Professionalism](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_post_details%3BkojSAZ0jQtKpaURFQfgdag%3D%3D)
+
+* [Communication skills](https://en.wikipedia.org/wiki/Communication) 
+  - Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://en.wikipedia.org/wiki/Uncontacted_peoples)
 
 * [Presentation skills](https://en.wikipedia.org/wiki/Presentation)
 
