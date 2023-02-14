@@ -1,0 +1,34 @@
+# [Necessary skills for life](https://en.wikipedia.org/wiki/Soft_skills)
+
+* [Communication skills](https://en.wikipedia.org/wiki/Communication) (Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://en.wikipedia.org/wiki/Uncontacted_peoples))
+
+* [Presentation skills](https://en.wikipedia.org/wiki/Presentation)
+
+* [Teamwork](https://en.wikipedia.org/wiki/Teamwork)
+
+* [Work ethics](https://en.wikipedia.org/wiki/Work_ethic)
+
+* [Time management](https://en.wikipedia.org/wiki/Time_management)
+
+* [Self discipline](https://en.wikipedia.org/wiki/Discipline)
+
+* [Email writing](https://www.wikihow.com/Write-an-Email)
+
+* [How to resolve conflicts](https://www.wikihow.com/Resolve-Conflict)
+
+* [Emotional intelligence](https://en.wikipedia.org/wiki/Emotional_intelligence)
+
+* [Mental](https://en.wikipedia.org/wiki/Control_(psychology)#Cognitive_control) and [emotional](https://en.wikipedia.org/wiki/Control_(psychology)#Emotional_control) [maturity](https://en.wikipedia.org/wiki/Maturity_(psychological)) control within different situations like ([Stress](https://en.wikipedia.org/wiki/Stress_(biology)), [Conflicts](https://en.wikipedia.org/wiki/Conflict_(process)), ...) to avoid being a [psychopath](https://en.wikipedia.org/wiki/Psychopathy) with [IMMATURE PERSONALITY DISORDER](https://en.wikipedia.org/wiki/Immature_personality_disorder) AKA [terrorist with](https://en.wikipedia.org/wiki/Joker_(character)) [childish behavior](https://en.wikipedia.org/wiki/Joker_(character)) 🤣 🤔 😫 😤 😵 😱 🤓 🤥 🤪 🤮 👻 🤡 😈 👾 🤖 🙈 🙉 🙊 🧜 🧙 🧛 🧞 🤟 👎 🚫
+
+* [Brainstorming](https://en.wikipedia.org/wiki/Brainstorming)
+
+* How to admit mistakes to be resolved later via the team 
+  - Team acts as a 2nd family, so they should help each other in an ethical way
+
+* [Business etiquette](https://en.wikipedia.org/wiki/Work_etiquette)
+
+* Conversational level of [English language](https://github.com/muhamed-hassan/references-in-english) because it's globally used among different countries as an intermediate if [school](https://en.wikipedia.org/wiki/Education) knowledge is degraded a bit
+
+* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
+
+* [Charity activities](https://github.com/muhamed-hassan/safe_planet) to the [society](https://en.wikipedia.org/wiki/Earth) as a tech person
