@@ -1,3 +1,7 @@
+# > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
+***
+
 # Theories:
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
