@@ -8,4 +8,6 @@ It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org
 
 ***
 
-[Information privacy](https://en.wikipedia.org/wiki/Information_privacy) theories and laws shall be planned during data collection.
+[Information privacy](https://en.wikipedia.org/wiki/Information_privacy) theories and laws shall be planned during data collection:
+* Collect (WRITE) what is needed to get the job done.
+* Display (READ) data according to a certain authorization level OR it's just belongs to the user itself.
