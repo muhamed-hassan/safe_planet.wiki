@@ -41,3 +41,7 @@ Take care and keep safe distance 🛡 to avoid infection from those other alien 
 ### If automated deployment is adopted, then we need to have the below human resources as well:
 * `Junior DevOps Engineer [Linux Based]` => 5
 * `Senior DevOps Engineer [Linux Based]` => 5
+
+***
+
+### [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
