@@ -1,5 +1,5 @@
 # `VERY IMPORTANT`: 
-* Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_deployment) and be used later upon need under the supervision of the `CTO` and `Java Architect`. Also note that another unit (Department) should be responsible for giving the Access control (Permission) to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) which is called the `Internal IT Unit`
+* Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_deployment) and be used later upon need under the supervision of the `CTO` and `Java Architect`. Also note that another unit (Department) should be responsible for giving the Access control (Permission) to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) which is called the [`Internal IT Unit`](https://github.com/muhamed-hassan/internal-it-unit).
 
 * MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
 
