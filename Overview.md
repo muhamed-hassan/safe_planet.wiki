@@ -35,3 +35,9 @@
 * [`LOCAL`](https://github.com/muhamed-hassan/profiling/wiki/Usage#local-profile): [Iterative development](https://en.wikipedia.org/wiki/Iterative_and_incremental_development) cycles to the next environment **=>** 
 * [`TESTING`](https://github.com/muhamed-hassan/profiling/wiki/Usage#testing-profile): One shot replicated to the next environment which is eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment **=>** 
 * [`PRODUCTION`](https://github.com/muhamed-hassan/profiling/wiki/Usage#production-profile): Lazy constructed upon completion from the previous environment **/NULL**
+
+***
+
+Salary is determined as the minimum wage that is announced via the government periodically plus the amount of the added value from the employee which is measured by its skills, knowledge and expertise per country.
+
+You earned it. No one is eligible to ask you [what is your expected salary](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Expected-Package-comics).
