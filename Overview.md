@@ -46,3 +46,4 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
 
 ### Warning ⚠: 
 * Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
+* [List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
