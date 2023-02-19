@@ -43,3 +43,6 @@
 **`Note to self:`** Skills, knowledge and expertise are increased gradually as a result of self-study and getting-hands-on-experience on your own pace whether you get it on the [workplace](https://en.wikipedia.org/wiki/Workplace) or on your own personal laptop. You're a fucken mature person 🤬, so no one is going to put it on your mouth. This is life mate 😇.
 
 You earned it 👍. No one is eligible to ask you [what is your expected salary 🤪](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Expected-Package-comics).
+
+### Warning ⚠: 
+* Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
