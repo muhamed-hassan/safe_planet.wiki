@@ -1,3 +1,7 @@
+![now-hiring-help-wanted-job-ss-1920](https://user-images.githubusercontent.com/17825804/220897372-b95ea072-73bd-4fe7-935a-27d4f5fd2158.jpg)
+
+***
+
 ### We are please to announce that we have the below open position(s):
 
 1. `<position name>`
