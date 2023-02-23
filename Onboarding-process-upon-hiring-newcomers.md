@@ -1,3 +1,7 @@
+![wp1842458](https://user-images.githubusercontent.com/17825804/220909558-cd9e1720-00e3-440d-8c80-c328a10730f4.jpg)
+
+![357995](https://user-images.githubusercontent.com/17825804/220909595-346f616b-ac3f-4ffb-9595-8989f7ad50fa.jpg)
+
 ## Prerequisites to start clean mate: [Legal/Ethical Corporation Model](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend)
 
 ## `Life Wisdom`: GARBAGE IN => GARBAGE OUT 👌
