@@ -1,3 +1,7 @@
+![data-center-controls](https://user-images.githubusercontent.com/17825804/220925422-74302705-2751-44ed-86cb-0d0eb20af39d.jpeg)
+
+![06e81815e8a93ed8379530e379efee9d471d2511](https://user-images.githubusercontent.com/17825804/220925500-2e68599b-7429-4bc4-8242-e4ae368f8c8b.png)
+
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
 
 * [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
