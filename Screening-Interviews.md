@@ -1,3 +1,7 @@
+![istock-1176842719_orig](https://user-images.githubusercontent.com/17825804/220897832-1d251273-548f-4a25-86f1-be927a3ce1ac.jpg)
+
+***
+
 [**`Professionalism tips`**](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) for both interviewees and interviewers.
 
 ***
