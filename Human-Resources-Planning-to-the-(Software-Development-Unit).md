@@ -1,3 +1,5 @@
+![9-Ways-to-Build-Trust-in-a-Team-3](https://user-images.githubusercontent.com/17825804/220903782-0bb2f417-7d57-4e80-8778-d69be4d6d736.jpeg)
+
 # Finite lifetime till the wiping out of the universe created via GOD (Allah) => Project by Project
 
 ***
