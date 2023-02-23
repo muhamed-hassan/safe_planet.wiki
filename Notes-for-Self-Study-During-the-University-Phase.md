@@ -1,3 +1,11 @@
+![4521334](https://user-images.githubusercontent.com/17825804/220900828-c2acdf56-1693-4516-9824-74be9577c891.jpg)
+
+![background](https://user-images.githubusercontent.com/17825804/220900870-89e8276e-53a8-4f9d-8d0c-9e4813324aea.jpg)
+
+![1176261](https://user-images.githubusercontent.com/17825804/220900890-164fb5d7-d667-464d-85fb-10f8406a2ca5.png)
+
+![wp2035999](https://user-images.githubusercontent.com/17825804/220900905-62cc6cdd-9f46-4957-8a7f-de8856ddfc2b.jpg)
+
 # > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
 ***
