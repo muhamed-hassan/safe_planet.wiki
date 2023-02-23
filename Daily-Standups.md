@@ -1,3 +1,12 @@
+![CG_0023_1920x1080](https://user-images.githubusercontent.com/17825804/220915068-dede1856-43a1-460a-88f9-01e68e2c237d.png)
+
+![hands-on-desk-at-meeting](https://user-images.githubusercontent.com/17825804/220915094-49e74b9b-1ff1-430c-94ad-2b3bfcf30151.jpg)
+
+![productivityfeaturedimage](https://user-images.githubusercontent.com/17825804/220915113-14c65100-1aa0-402e-8e28-f8ccfa27da17.jpg)
+
+
+***
+
 # Required Attendees: 
 
 * Scrum Master (Team Lead)
