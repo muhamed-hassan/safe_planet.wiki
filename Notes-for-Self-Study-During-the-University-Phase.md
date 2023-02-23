@@ -39,7 +39,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-In case of cash shortage, choose **installments payment method** upon availability.
+In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **installments payment method** upon availability.
 
 **Main components:**
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
