@@ -22,3 +22,5 @@ Nice to practice using strategic games to know how to use the underlying resourc
 [Managerial](https://en.wikipedia.org/wiki/Management) positions inside the `Software Development Unit` are:
 * [CTO](https://en.wikipedia.org/wiki/Chief_technology_officer) and 
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master).
+
+It's nice to read a bit in your spare times about [`people's management`](https://en.wikipedia.org/wiki/People_Management)
