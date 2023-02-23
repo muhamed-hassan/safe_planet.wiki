@@ -1,3 +1,9 @@
+![103044108-GettyImages-159171378](https://user-images.githubusercontent.com/17825804/220897470-02f70948-2dbd-4f54-8ec1-ed3f8d0ef832.jpg)
+
+![how-to-write-a-job-advertisement-6b31e4bd0849126da59ed1e3de361ea01fa7427d2e69cf97344dc7bfb6326aa27fae7491a87cc10907c7f5d4aa187505b2a75e14d87d2f6d17b902c97004a27b](https://user-images.githubusercontent.com/17825804/220897495-93a43efb-2aa5-4312-b240-25bcd346dce1.jpg)
+
+***
+
 # [Linkedin](https://en.wikipedia.org/wiki/LinkedIn) or a Hiring system connected to university:
 
 ### Search labels (mental model):
