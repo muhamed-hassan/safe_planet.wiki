@@ -1,3 +1,9 @@
+![269-2694491_harvard-university-building-wallpaper-hd-boston-harvard](https://user-images.githubusercontent.com/17825804/220940391-585631c1-8be5-4c76-b277-801a9543469e.jpg)
+
+![4598611-students-university-teachers-school-blackboard-physics-mathematics-desk-knowledge-college](https://user-images.githubusercontent.com/17825804/220940446-5f28dfb8-4a9a-454a-9063-e86ced832950.jpg)
+
+***
+
 Upon initiating a new company and after stabilization as well, don't be shy 😉 to consult professors from different specializations to get the necessary theories for your use cases upon need. 
 
 They don't bite mate 😍. 
