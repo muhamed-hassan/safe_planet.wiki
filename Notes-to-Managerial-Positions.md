@@ -1,3 +1,23 @@
+![getty_644338590_366916](https://user-images.githubusercontent.com/17825804/220902256-56cdf17a-cc51-4342-8fde-41aa5009eb09.jpg)
+
+![doodles-on-project-management-xwvsyosv7rb5my5r](https://user-images.githubusercontent.com/17825804/220902297-442f47b6-c10c-4b6b-8efa-3b0425d5d6c0.jpg)
+
+![modern-creative-communication-internet-network-connect-smart-city-1-scaled](https://user-images.githubusercontent.com/17825804/220902322-89b1b9ec-425a-463b-a66e-db70bb2f4c96.jpg)
+
+![wp1973372](https://user-images.githubusercontent.com/17825804/220902350-1b4a5367-9f00-41ef-8864-4b6b0c387144.png)
+
+![Frictionless-Digital-Payments](https://user-images.githubusercontent.com/17825804/220902377-84268a7a-7aa8-4b2d-aae0-1ec27bd9dc94.jpg)
+
+![1930779](https://user-images.githubusercontent.com/17825804/220902404-edd6907b-82f4-458a-a3c3-09fda4946913.png)
+
+![big-data-technology-business-finance-concept](https://user-images.githubusercontent.com/17825804/220902427-24455fa9-a9d3-4228-a85f-5edf61b53107.jpg)
+
+![bigstock-Businessman-Analyze-Sales-Data-419941510](https://user-images.githubusercontent.com/17825804/220902454-70452d0e-009f-4f95-b12d-3ce1ecd8a269.png)
+
+![Cybersecurity_Tablet-Tech-scaled](https://user-images.githubusercontent.com/17825804/220902469-f6f23550-e28a-4a3f-8ee8-c023fbdb0f6e.jpg)
+
+***
+
 [Allah](https://en.wikipedia.org/wiki/Allah) (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.
 
 ***
