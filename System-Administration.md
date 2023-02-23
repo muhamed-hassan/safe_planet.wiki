@@ -1,4 +1,4 @@
-![data-center-controls](https://user-images.githubusercontent.com/17825804/220925422-74302705-2751-44ed-86cb-0d0eb20af39d.jpeg)
+![1038679-symmetry-technology-interior-design-server-data-center-line-hall](https://user-images.githubusercontent.com/17825804/220926086-578d1933-cc18-4d00-92d4-ee4bbccca296.jpg)
 
 ![06e81815e8a93ed8379530e379efee9d471d2511](https://user-images.githubusercontent.com/17825804/220925500-2e68599b-7429-4bc4-8242-e4ae368f8c8b.png)
 
