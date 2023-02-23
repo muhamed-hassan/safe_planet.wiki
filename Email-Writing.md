@@ -1,3 +1,7 @@
+![rawpixel-651365-unsplash-2-1600x900](https://user-images.githubusercontent.com/17825804/220896628-1e0a2bd7-5550-420e-9f7b-381da9571829.jpg)
+
+***
+
 # References:
 
 * [Write an Email](https://www.wikihow.com/Write-an-Email)
