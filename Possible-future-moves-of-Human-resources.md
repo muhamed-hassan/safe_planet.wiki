@@ -1,3 +1,7 @@
+![1907187](https://user-images.githubusercontent.com/17825804/220903273-8e31b1fd-8bcf-42cd-a851-f8340aa3a857.png)
+
+***
+
 Internal moves forward are mandatory upon need because of the needed acquired extensive experience and knowledge over the time inside the corporation to bring more added value for both sides. Possible future moves upon occurrence of a vacant position inside the corporation for a human resource inside the unit of software development department.
 
 Idiot assholes don't have a brain to think or reason about anything in the universe of Allah (god of the universe) because they're mother fuckers disbelievers thieves. Because of their savageness, they need to make money without giving a value in exchange of it. Kids are more smart than those idiots. 
