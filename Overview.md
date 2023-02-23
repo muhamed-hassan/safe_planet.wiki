@@ -1,3 +1,7 @@
+![28494](https://user-images.githubusercontent.com/17825804/220940924-49c0c649-3d1f-4673-8def-306ebe0ce7e0.png)
+
+![fantasy-planets](https://user-images.githubusercontent.com/17825804/220940954-fd7562ce-329d-4315-a717-2e0db25b8371.jpg)
+
 # Environment infrastructure model:
 * [Virtualization](https://en.wikipedia.org/wiki/Virtualization) model whether [deployment](https://en.wikipedia.org/wiki/Software_deployment) is manual via [**System Admin [Linux Based]**](https://en.wikipedia.org/wiki/System_administrator) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via **DevOps Engineer [Linux Based]** using set of tools according to a certain plan
 * [Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model whether [deployment](https://en.wikipedia.org/wiki/Software_deployment) is manual via [**System Admin [Linux Based]**](https://en.wikipedia.org/wiki/System_administrator) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via **DevOps Engineer [Linux Based]** using set of tools according to a certain plan
