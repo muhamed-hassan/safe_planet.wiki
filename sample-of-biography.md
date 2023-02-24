@@ -11,6 +11,8 @@
 * [Sample 9](https://www.youtube.com/watch?v=DZ7m6KLcuWU)
 * [Sample 10](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 
+**Lovely 😍 Till I Collapse.**
+
 ***
 
 ### [Sample songs in ARAB-LAND 🎵 🎤 🎷 🎸 🎹 🎧](https://github.com/muhamed-hassan/safe_planet/wiki/sample-songs-in-arab-land)
