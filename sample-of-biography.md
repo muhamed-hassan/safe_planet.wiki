@@ -12,6 +12,10 @@
 * [Sample 10](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 
 ***
+
+### [sample songs in arab land](https://github.com/muhamed-hassan/safe_planet/wiki/sample-songs-in-arab-land)
+
+***
 ***
 
 ![High_resolution_wallpaper_background_ID_77700767102](https://user-images.githubusercontent.com/17825804/220883357-1cfd46d6-3152-4f4e-b698-84e3076080b0.jpg)
