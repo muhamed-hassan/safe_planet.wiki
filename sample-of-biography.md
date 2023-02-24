@@ -1,4 +1,4 @@
-# [Biography 🧠 💪](https://en.wikipedia.org/wiki/Biography)
+# [Biography 🧠 ⚡ 💪](https://en.wikipedia.org/wiki/Biography)
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Sample 0](https://www.youtube.com/watch?v=xbqNb2PFKKA)
