@@ -1,1 +1,12 @@
-TODO
+# Sample songs:
+* [Sample 0](https://www.youtube.com/watch?v=6Xbak7iux8o)
+* [Sample 1](https://www.youtube.com/watch?v=GgB3okbbZr0)
+* [Sample 2](https://www.youtube.com/watch?v=dq9-OUWTcpI)
+* [Sample 3](https://www.youtube.com/watch?v=42-k6YQLa_I)
+* [Sample 4](https://www.youtube.com/watch?v=LTv9FyjrId8)
+* [Sample 5](https://www.youtube.com/watch?v=_Fwf45pIAtM)
+* [Sample 6](https://www.youtube.com/watch?v=3ULUohpQqMU)
+* [Sample 7](https://www.youtube.com/watch?v=kpGJRlKZa4U)
+* [Sample 8](https://www.youtube.com/watch?v=3urs1Pdvg68)
+* [Sample 9](https://www.youtube.com/watch?v=yCk-Y_6xd6o)
+* [Sample 10](https://www.youtube.com/watch?v=lxf5_e9Ky7Q)
