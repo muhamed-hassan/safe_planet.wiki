@@ -4,7 +4,7 @@
 
 ***
 
-Each [Contract](https://en.wikipedia.org/wiki/Contract) is undefined (not constrained with time), however it should be defined according to the **agreed deliverables** with the client.
+Each [Contract](https://en.wikipedia.org/wiki/Contract) is not constrained with time. However it should be defined according to the **agreed deliverables** with the client.
 
 Almost all of the [mother fuckers licentious thieves terrorists](https://en.wikipedia.org/wiki/Joker_(character)) in the industry worldwide use the word `deadline`. Just mark them as thieves once you hear that word mate 😉.
 
