@@ -1,3 +1,5 @@
+![vintage-silver-flipping-coin-with](https://user-images.githubusercontent.com/17825804/221255761-76b3eb0c-6fda-435f-a453-e54d9ec5893f.png)
+
 **[Allah](https://en.wikipedia.org/wiki/Allah) (The GOD of this [universe](https://en.wikipedia.org/wiki/Universe)) gives us the [brain 🧠](https://en.wikipedia.org/wiki/Brain) to think and reasoning about 🤔 🤨 everything to make our lives better and gives us `2 options` whether:**
 
 1. To be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death OR
