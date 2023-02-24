@@ -11,7 +11,7 @@
 * [Sample 9](https://www.youtube.com/watch?v=DZ7m6KLcuWU)
 * [Sample 10](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 
-**Lovely 😍 Till I Collapse.**
+[**Lovely 😍 Till I Collapse.**](https://www.youtube.com/watch?v=MFzYXid7tUk)
 
 ***
 
