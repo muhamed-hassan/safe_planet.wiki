@@ -1,4 +1,4 @@
-[Nice wisdom from bad examples as IT/Software companies worldwide.](https://www.youtube.com/watch?v=pMx5DU2fsp8)
+### [Nice 👌 wisdom from bad examples ❌ as IT/Software companies worldwide 🗺.](https://www.youtube.com/watch?v=pMx5DU2fsp8)
 
 ***
 
