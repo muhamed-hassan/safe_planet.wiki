@@ -15,9 +15,9 @@
 * [Sample 10](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 
 [**Lovely 😍 Till I Collapse.**](https://www.youtube.com/watch?v=MFzYXid7tUk)
-  * [Snacks](https://youtu.be/qP-7GNoDJ5c)
+  * [Snacks 🥐 🥞 🍎 🌭 🍔 🍩 🍪 🍰 ☕](https://youtu.be/qP-7GNoDJ5c)
     - [UK style 😎](https://en.wikipedia.org/wiki/Flag_of_the_United_Kingdom)
-  * [Snacks](https://www.youtube.com/watch?v=SEhSs5Uemsk)
+  * [Snacks 🥐 🥞 🍎 🌭 🍔 🍩 🍪 🍰 ☕](https://www.youtube.com/watch?v=SEhSs5Uemsk)
     - [EG style 😉](https://en.wikipedia.org/wiki/Flag_of_Egypt)
 
 ***
