@@ -1,3 +1,7 @@
+[Nice wisdom from bad examples as IT/Software companies worldwide.](https://www.youtube.com/watch?v=pMx5DU2fsp8)
+
+***
+
 # Sample songs:
 * [Sample 0](https://www.youtube.com/watch?v=6Xbak7iux8o)
 * [Sample 1](https://www.youtube.com/watch?v=GgB3okbbZr0)
