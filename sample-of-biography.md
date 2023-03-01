@@ -2,6 +2,9 @@
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
+  - x0 
+  - x1
+  - [MADARA the dead body revived](https://www.youtube.com/watch?v=zp6xM6Aezmg)
 * [Sample 0](https://www.youtube.com/watch?v=xbqNb2PFKKA)
 * [Sample 1](https://www.youtube.com/watch?v=_8xDtjlR3ek)
 * [Sample 2](https://www.youtube.com/watch?v=C0BMx-qxsP4)
