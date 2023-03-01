@@ -3,7 +3,7 @@
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
   - [Hunter X Hunter](https://www.youtube.com/watch?v=JOz8CVQjTuA) 
-  - x1
+  - [Dragon Ball](https://www.youtube.com/watch?v=WsyNv1DR8XQ)
   - [MADARA the dead body revived](https://www.youtube.com/watch?v=zp6xM6Aezmg)
 * [Sample 0](https://www.youtube.com/watch?v=xbqNb2PFKKA)
 * [Sample 1](https://www.youtube.com/watch?v=_8xDtjlR3ek)
