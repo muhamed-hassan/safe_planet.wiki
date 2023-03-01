@@ -22,3 +22,5 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 * [Sample 7](https://www.youtube.com/watch?v=3urs1Pdvg68)
 * [Sample 8](https://www.youtube.com/watch?v=yCk-Y_6xd6o)
 * [Sample 9](https://www.youtube.com/watch?v=NVz5UlKebGA)
+* [Sample 10](https://www.youtube.com/watch?v=YQpuETX_tr0)
+  - In the future 🤣 unless there is a vacancy in a bank which acts as an economical entity. 
