@@ -7,7 +7,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 
 # Sample songs:
 * [Intro 😊](https://www.youtube.com/watch?v=YiA6XHXkq5I)
-  - [Sample scenes regarding the MEN who preserve peace across the globe, little sluts.](https://www.youtube.com/watch?v=hQ6e-3Hb61Y)
+  - [Sample scenes regarding the MEN who preserve peace across the globe 🗺, little sluts 🤬.](https://www.youtube.com/watch?v=hQ6e-3Hb61Y)
 * [Sample 0](https://www.youtube.com/watch?v=6Xbak7iux8o)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=CgKl7EQu7zU)
 * [Sample 1](https://www.youtube.com/watch?v=GgB3okbbZr0)
