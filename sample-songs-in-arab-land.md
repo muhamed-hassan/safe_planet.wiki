@@ -26,6 +26,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 * [Sample 8](https://www.youtube.com/watch?v=yCk-Y_6xd6o)
 * [Sample 9](https://www.youtube.com/watch?v=NVz5UlKebGA)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=yucT7EUh3m4)
+  - [Sub Item of Sample 1](https://www.youtube.com/watch?v=beHwOi6N-Q8)
 * [Sample 10](https://www.youtube.com/watch?v=YQpuETX_tr0)
   - In the future 🤣 unless there is a vacancy in a bank which acts as an economical entity. 
   - FYI: valid work in the mean time can be found within governmental entities regardless it's type and economical entities as banks.
