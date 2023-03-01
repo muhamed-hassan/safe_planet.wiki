@@ -17,6 +17,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 * [Sample 4](https://www.youtube.com/watch?v=LTv9FyjrId8)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=lxf5_e9Ky7Q)
   - [Sub Item of Sample 1](https://www.youtube.com/watch?v=t_OhYWt72tc)
+  - [Sub Item of Sample 2](https://www.youtube.com/watch?v=COQGVnGKqCo)
 * [Sample 5](https://www.youtube.com/watch?v=_Fwf45pIAtM)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=RMDsTnQiRzM)
 * [Sample 6](https://www.youtube.com/watch?v=3ULUohpQqMU)
