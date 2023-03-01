@@ -22,5 +22,9 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 * [Sample 7](https://www.youtube.com/watch?v=3urs1Pdvg68)
 * [Sample 8](https://www.youtube.com/watch?v=yCk-Y_6xd6o)
 * [Sample 9](https://www.youtube.com/watch?v=NVz5UlKebGA)
+  - [Sub Item of Sample 0](https://www.youtube.com/watch?v=yucT7EUh3m4)
 * [Sample 10](https://www.youtube.com/watch?v=YQpuETX_tr0)
   - In the future 🤣 unless there is a vacancy in a bank which acts as an economical entity. 
+  - FYI: valid work in the mean time can be found within governmental entities regardless it's type and economical entities as banks.
+    - IT/Software jobs are illegal now due to the terrorists which belongs to illegal families who started it, because it's not established as economical entities who do a useful work to its society.
+    - mother fuckers read newspapers inside those jobs hardly due to their ignorance, besides others are struggling to make a clean money.
