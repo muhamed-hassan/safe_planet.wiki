@@ -39,3 +39,22 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
   - FYI: valid work in the mean time can be found within governmental entities regardless it's type and economical entities as banks.
     - IT/Software jobs are illegal now due to the terrorists which belongs to illegal families who started it, because it's not established as economical entities who do a useful work to its society.
     - mother fuckers read newspapers inside those jobs hardly due to their ignorance, besides others are struggling to make a clean money.
+
+***
+
+![1](https://user-images.githubusercontent.com/17825804/222885385-eec67ae1-2953-42d2-bbf4-fdadd3774e77.jpg)
+
+![2](https://user-images.githubusercontent.com/17825804/222885389-9d717eb1-94da-4720-bb74-c4e60ca33c19.jpg)
+
+![3](https://user-images.githubusercontent.com/17825804/222885394-4ce90f87-aad4-4f1b-bb87-a899c292b369.jpg)
+
+![4](https://user-images.githubusercontent.com/17825804/222885402-c44ea7cd-9b7e-426c-b81a-20904e841efa.png)
+
+![5](https://user-images.githubusercontent.com/17825804/222885407-e635a607-add7-4b95-8b68-b504dd1150e0.png)
+
+![6](https://user-images.githubusercontent.com/17825804/222885410-c1645d21-55f5-4db7-b6ba-b67513368192.jpg)
+
+![7](https://user-images.githubusercontent.com/17825804/222885418-99617305-4066-459c-8928-ee1f702ac318.jpg)
+
+![8](https://user-images.githubusercontent.com/17825804/222885424-266cfecf-7e07-463f-9bcd-72a4bfaece3f.jpg)
+
