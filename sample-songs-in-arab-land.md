@@ -28,6 +28,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
       - zaman AKA gold old days of [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) where they where giving the chance of [work](https://en.wikipedia.org/wiki/Work_(human_activity)) that keeps their [dignity](https://en.wikipedia.org/wiki/Dignity) whether they're graduates from [vocational-education](https://en.wikipedia.org/wiki/Vocational_education) or [university-education](https://en.wikipedia.org/wiki/University) to everyone by fucken instantaneously eliminating any variance with science universally. 
 * [Sample 5](https://www.youtube.com/watch?v=_Fwf45pIAtM)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=RMDsTnQiRzM)
+  - [Sub Item of Sample 1](https://www.youtube.com/watch?v=bdMOWSG2MSA)
 * [Sample 6](https://www.youtube.com/watch?v=3ULUohpQqMU)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=kpGJRlKZa4U)
 * [Sample 7](https://www.youtube.com/watch?v=3urs1Pdvg68)
