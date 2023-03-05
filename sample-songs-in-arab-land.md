@@ -23,7 +23,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
   - [Sub Item of Sample 1](https://www.youtube.com/watch?v=t_OhYWt72tc)
   - [Sub Item of Sample 2](https://www.youtube.com/watch?v=COQGVnGKqCo)
   - [Sub Item of Sample 3](https://www.youtube.com/watch?v=A4AlHrAU8Po)
-    - Lovely 😍 [humiliation](https://en.wikipedia.org/wiki/Humiliation) to savage dogs countryside business owners.
+    - Lovely 😍 [humiliation](https://en.wikipedia.org/wiki/Humiliation) to savage dogs countryside business owners besides the extension of their families globally regardless of their existence.
     - [Message to non-educated savage countryside who lost the transmission signal due to their criminality.](https://www.youtube.com/watch?v=5D11vEr-3DY)
       - zaman AKA gold old days of [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) where they where giving the chance of [work](https://en.wikipedia.org/wiki/Work_(human_activity)) that keeps their [dignity](https://en.wikipedia.org/wiki/Dignity) whether they're graduates from [vocational-education](https://en.wikipedia.org/wiki/Vocational_education) or [university-education](https://en.wikipedia.org/wiki/University) to everyone by fucken instantaneously eliminating any variance with science universally. 
 * [Sample 5](https://www.youtube.com/watch?v=_Fwf45pIAtM)
