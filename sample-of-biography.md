@@ -61,7 +61,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 
 ***
 
-![wallpapersden com_76254-1920x1080](https://user-images.githubusercontent.com/17825804/220883695-72d9d052-e365-4a00-bb45-95decec5806b.jpg)
+![f48c546e3176a534e06c9748274aef0b](https://user-images.githubusercontent.com/17825804/222970078-c4a216ce-adc4-42db-8058-24d6e6107da6.jpg)
 
 ***
 
