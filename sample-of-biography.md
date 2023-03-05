@@ -1,5 +1,7 @@
 # [Biography 🧠 ⚡ 💪](https://en.wikipedia.org/wiki/Biography)
 
+We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
+
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
   - [Hunter X Hunter 😉](https://www.youtube.com/watch?v=JOz8CVQjTuA) 
