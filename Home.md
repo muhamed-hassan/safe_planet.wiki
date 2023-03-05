@@ -7,7 +7,7 @@
 
 **before wiping out the universe after judgment day, its your choice mates 😇.**
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 3 ) He thinks that his wealth will make him immortal.` [Sura Al-Humaza - Aya 3]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 3 ) He thinks that his `[**`wealth`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)` will make him immortal.` [Sura Al-Humaza - Aya 3]
 
 ***
 ***
