@@ -25,7 +25,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
   - [Sub Item of Sample 3](https://www.youtube.com/watch?v=A4AlHrAU8Po)
     - Lovely humiliation to savage dogs countryside business owners.
     - [Message to non-educated savage countryside who lost the transmission signal due to their criminality.](https://www.youtube.com/watch?v=5D11vEr-3DY)
-      - zaman AKA gold old days of [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) where they where giving the chance of work to everyone by fucken instantaneously eliminating any variance with science universally. 
+      - zaman AKA gold old days of [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) where they where giving the chance of work that keeps their dignity whether they're graduates from [vocational-education](https://en.wikipedia.org/wiki/Vocational_education) or [university-education](https://en.wikipedia.org/wiki/University) to everyone by fucken instantaneously eliminating any variance with science universally. 
 * [Sample 5](https://www.youtube.com/watch?v=_Fwf45pIAtM)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=RMDsTnQiRzM)
 * [Sample 6](https://www.youtube.com/watch?v=3ULUohpQqMU)
