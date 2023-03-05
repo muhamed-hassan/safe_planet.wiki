@@ -1,7 +1,7 @@
 # [Biography 🧠 ⚡ 💪](https://en.wikipedia.org/wiki/Biography)
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
-* Known as elite special forces 🦇 😇.
+* Known as elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇.
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
