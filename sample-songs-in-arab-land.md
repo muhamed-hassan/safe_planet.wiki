@@ -65,6 +65,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
     - IT/Software jobs are illegal now due to the terrorists which belongs to illegal families who started it, because it's not established as economical entities who do a useful work to its society.
     - mother fuckers read newspapers inside those jobs hardly due to their ignorance, besides others are struggling to make a clean money.
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=VLaaz4myizw)
+  - [Sub Item of Sample 1](https://www.youtube.com/watch?v=_a-THDfbZ3I)
 
 ***
 
