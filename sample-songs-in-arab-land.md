@@ -57,6 +57,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 * [Sample 9](https://www.youtube.com/watch?v=NVz5UlKebGA)
   - [Sub Item of Sample 0](https://www.youtube.com/watch?v=yucT7EUh3m4)
   - [Sub Item of Sample 1](https://www.youtube.com/watch?v=beHwOi6N-Q8)
+  - [Sub Item of Sample 2](https://youtu.be/YozAF3-mIRg?list=RDGMEMHDXYb1_DDSgDsobPsOFxpAVMYozAF3-mIRg)
   - [CAPITAL](https://en.wikipedia.org/wiki/Capital_city)
     - [Reminder to savage countryside dogs 😇 before seeing the hell in your lifetime 🔥 upon identification.](https://www.youtube.com/watch?v=2AFqG8xXSSg)
     - [Mentality](https://www.youtube.com/watch?v=M66U_DuMCS8) 
