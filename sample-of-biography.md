@@ -3,6 +3,7 @@
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
 * Known as elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇.
 * Real personality will be known after your death (hell or heaven) because it can not 🤔 be measured 📏 via any scale on the universe between different ALLAH's creatures 😇 during the life before wiping out the entire universe.
+  - [Have fun 😉](https://www.youtube.com/watch?v=mT9RgRXpcmM), little sluts before doing the first stone in stabilization plans that will provide stable jobs to university grads by 100 %
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
