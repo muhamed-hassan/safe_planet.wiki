@@ -16,6 +16,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
   - [Avengers](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
   - [Legal BAD-BOY 🦇 😇](https://www.youtube.com/watch?v=uj3FIwVKjDo), mother fuckers.
   - [Lightning 🌩 ⚡ Speed](https://youtu.be/hebWYacbdvc)
+  - [Legends Never Die](https://youtu.be/0P3d7-mHCbg)
 * [Sample 0](https://www.youtube.com/watch?v=xbqNb2PFKKA)
 * [Sample 1](https://www.youtube.com/watch?v=_8xDtjlR3ek)
 * [Sample 2](https://www.youtube.com/watch?v=C0BMx-qxsP4)
