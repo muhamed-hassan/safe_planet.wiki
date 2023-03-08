@@ -2,6 +2,7 @@
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
 * Known as elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇.
+* Real personality will be known after your death because it can not be measured via any scale on the planet 😇 during the life before wiping out the entire universe.
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
