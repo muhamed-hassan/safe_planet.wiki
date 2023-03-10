@@ -4,6 +4,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 16 ) Say, [O Muhammad], "Never will fleeing benefit you if you should flee from death or killing; and then [if you did], you would not be given enjoyment [of life] except for a little."` [Sura Al-Ahzaab - Aya 16]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 19 ) And the intoxication of death will bring the truth; that is what you were trying to avoid.` [Sura Qaaf - Aya 19]
+
 ***
 ***
 ***
