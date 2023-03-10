@@ -1,3 +1,9 @@
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 11 ) And how many a city which was unjust have We shattered and produced after it another people.` [Sura Al-Anbiyaa - Aya 11]
+
+***
+***
+***
+
 # [Biography 🧠 ⚡ 💪](https://en.wikipedia.org/wiki/Biography)
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
