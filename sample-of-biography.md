@@ -97,4 +97,8 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 
 ![thumb-1920-599607](https://user-images.githubusercontent.com/17825804/223510241-b4cb2ab5-1104-4c51-ac9f-2c015e738184.jpg)
 
+***
+
+![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
+
 
