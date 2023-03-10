@@ -6,6 +6,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 19 ) And the intoxication of death will bring the truth; that is what you were trying to avoid.` [Sura Qaaf - Aya 19]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran:  `( 99 ) [For such is the state of the disbelievers], until, when death comes to one of them, he says, "My Lord, send me back` [Sura Al-Muminoon - Aya 99]
+
 ***
 ***
 ***
