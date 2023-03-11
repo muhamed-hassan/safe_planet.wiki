@@ -8,6 +8,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran:  `( 99 ) [For such is the state of the disbelievers], until, when `[`death`](https://youtu.be/LHu2sqK_t-A)` comes to one of them, he says, "My Lord, send me back ( 100 ) That I might do righteousness in that which I left behind." No! It is only a word he is saying; and behind them is a barrier until the Day they are resurrected.` [Sura Al-Muminoon - Aya 99 to Aya 100]
 
+***
+
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 4 ) And how many cities have We destroyed, and Our punishment came to them at night or while they were sleeping at noon.` [Sura Al-A'raaf - Aya 4]
 
 ***
