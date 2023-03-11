@@ -12,6 +12,8 @@
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 4 ) And how many cities have We destroyed, and Our punishment came to them at night or while they were sleeping at noon.` [Sura Al-A'raaf - Aya 4]
 
+Securing cities across the globe using the scientific-brute-force via vanishing the criminals and terrorists. 😇
+
 ***
 ***
 ***
