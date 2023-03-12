@@ -27,13 +27,13 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
-  - [Batman](https://www.youtube.com/watch?v=bu6EBd3rPmI)
-  - [One Punch Man](https://youtu.be/PM_ebkOcxZY)
-  - [Tiger Mask](https://www.youtube.com/watch?v=LRbye-zpmks)
-  - [Grendizer](https://www.youtube.com/watch?v=4KIk8h9xNL8)
+  - [Batman 🦇](https://www.youtube.com/watch?v=bu6EBd3rPmI)
+  - [One Punch Man ✊](https://youtu.be/PM_ebkOcxZY)
+  - [Tiger Mask 🐯](https://www.youtube.com/watch?v=LRbye-zpmks)
+  - [Grendizer 🛸](https://www.youtube.com/watch?v=4KIk8h9xNL8)
   - [Hunter X Hunter](https://www.youtube.com/watch?v=JOz8CVQjTuA) 
   - [One Piece](https://www.youtube.com/watch?v=PCVXntb8WiE)
-  - [Dragon Ball](https://www.youtube.com/watch?v=WsyNv1DR8XQ)
+  - [Dragon Ball 🐲](https://www.youtube.com/watch?v=WsyNv1DR8XQ)
   - [MADARA the dead body revived 😉](https://www.youtube.com/watch?v=zp6xM6Aezmg)
     - [Sub Item Sample 0](https://www.youtube.com/watch?v=p_is7qzLuFM)
   - [Avengers](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
