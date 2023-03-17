@@ -26,7 +26,7 @@
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) [🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭](https://en.wikipedia.org/wiki/Joker_(character))
   - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👩‍❤️‍👩 ⚧
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ ⚧ 🧿 📿
-    - داعش - القاعدة - الـأخوان وأمثالها من الجهات المزيفة التى تأخذ الإيمان بالرب لتحقيق أغراضها القذرة
+    - داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
