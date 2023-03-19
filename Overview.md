@@ -28,6 +28,7 @@
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ ⚧ 🧿 📿
     - داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
     - [Misinterpreting QURAN texts as they fuck their women from their ass](https://youtu.be/RWdUbYXe8PI)
+      - Just check [this version that based on science 📚](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sexual-session) which is left to us via [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) in the past since creation to know the difference.
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
