@@ -29,6 +29,8 @@
     - داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
     - [Misinterpreting QURAN texts as they fuck their women from their ass](https://youtu.be/RWdUbYXe8PI)
       - Just check [this version that based on science 📚](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sexual-session) which is left to us via [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) in the past since creation to know the difference.
+      - Along history they made a lot of wars to diverge the faith in [god](https://en.wikipedia.org/wiki/Allah) as prophets taught us to achieve their nasty plans. Just check the below text:
+        - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 19 ) Indeed, the religion in the sight of Allah is Islam. And those who were given the Scripture did not differ except after knowledge had come to them - out of jealous animosity between themselves. And whoever disbelieves in the verses of Allah, then indeed, Allah is swift in [taking] account.` [Sura Aal-Imran - Aya 19]
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
