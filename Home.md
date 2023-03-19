@@ -3,7 +3,7 @@
 ### **[Allah](https://en.wikipedia.org/wiki/Allah) (The GOD of this [universe](https://en.wikipedia.org/wiki/Universe)) gives us the [brain 🧠](https://en.wikipedia.org/wiki/Brain) to think and reasoning about 🤔 🤨 everything to make our lives better and gives us `2 options` whether:**
 
 1. To be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death OR
-2. Vice versa as a mother fucker licentious thieve terrorist [hypocrite](https://en.wikipedia.org/wiki/Prostitution) disbeliever savage dog who goes to hell 🔥 after his/her death 
+2. Vice versa as a mother fucker licentious thieve terrorist [hypocrite](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) disbeliever savage dog who goes to hell 🔥 after his/her death 
 
 **before wiping out the universe after judgment day, its your choice mates 😇.**
 
