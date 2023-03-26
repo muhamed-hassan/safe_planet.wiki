@@ -2,6 +2,8 @@
 
 ![06e81815e8a93ed8379530e379efee9d471d2511](https://user-images.githubusercontent.com/17825804/220925500-2e68599b-7429-4bc4-8242-e4ae368f8c8b.png)
 
+![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780709-2ba4d301-5e0a-4186-a1bc-116d9f7bef6a.jpg)
+
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
 
 * [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
