@@ -8,6 +8,8 @@
 
 ![f96518a4-a260-43af-bbd5-4ebdefb94de3_Architecture2](https://user-images.githubusercontent.com/17825804/220917342-7e37dc57-0524-481a-adb2-a890070e0a3a.png)
 
+![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780748-fdf39a8d-67a4-4b6e-9a78-ddfac6bdcbe9.jpg)
+
 # Base theories from universities worldwide regardless of suggested references: 
 
 * [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Testers-(QA))
