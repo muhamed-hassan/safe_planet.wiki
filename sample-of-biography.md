@@ -73,6 +73,10 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 ### [Sample songs in ARAB-LAND 🎵 🎤 🎷 🎸 🎹 🎧](https://github.com/muhamed-hassan/safe_planet/wiki/sample-songs-in-arab-land)
 
 ***
+
+Resurrection day sign, mother fuckers who call yourselves ISIS, Kaeda, Brother Muslims, or what the shit else ???
+
+***
 ***
 
 ![High_resolution_wallpaper_background_ID_77700767102](https://user-images.githubusercontent.com/17825804/220883357-1cfd46d6-3152-4f4e-b698-84e3076080b0.jpg)
