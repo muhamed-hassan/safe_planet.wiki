@@ -74,7 +74,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 
 ***
 
-Resurrection day sign, mother fuckers who call yourselves ISIS, Kaeda, Brother Muslims, or what the shit else ???
+Resurrection day sign (Fake Mahdi Ruler 👎), mother fuckers who call yourselves ISIS, Kaeda, Brother Muslims, or what the shit else ???
 
 ***
 ***
