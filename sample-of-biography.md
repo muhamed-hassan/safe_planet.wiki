@@ -84,7 +84,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 49 ) And [recall] when We saved your forefathers from the people of `[**Pharaoh**](https://youtu.be/0KSOMA3QBU0)`, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord.` [Sura Al-Baqara - Aya 49]
 
-[Invitation to peace. ✌](https://youtu.be/e0MsGWmpswg)
+[`Invitation to peace. ✌`](https://youtu.be/e0MsGWmpswg)
 
 ***
 ***
