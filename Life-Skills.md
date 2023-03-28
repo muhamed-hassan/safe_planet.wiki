@@ -1,5 +1,9 @@
 # [Necessary skills for life](https://en.wikipedia.org/wiki/Soft_skills)
 
+* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
+
+* [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
+
 * [Professionalism](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_post_details%3BkojSAZ0jQtKpaURFQfgdag%3D%3D)
 
 * [Communication skills](https://en.wikipedia.org/wiki/Communication) 
