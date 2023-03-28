@@ -78,7 +78,7 @@ Resurrection day sign (Fake Mahdi Ruler 👎), mother fuckers who call yourselve
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 23 ) Indeed, those who [falsely] accuse chaste, unaware and believing women are cursed in this world and the Hereafter; and they will have a great punishment ( 24 ) On a Day when their tongues, their hands and their feet will bear witness against them as to what they used to do.` [Sura An-Noor - Aya 23 to Aya 24]
 
-This for those [mother fuckers](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Jiggling) who deceive women. To eliminate their start to raise good young generations. 
+This for those [mother fuckers](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Jiggling) who deceive women. To eliminate their [start](https://github.com/muhamed-hassan/safe_planet/wiki#allah-the-god-of-this-universe-gives-us-the-brain--to-think-and-reasoning-about---everything-to-make-our-lives-better-and-gives-us-2-options-whether) to raise good young generations. 
 
 ***
 ***
