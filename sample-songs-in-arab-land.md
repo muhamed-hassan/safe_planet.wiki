@@ -50,7 +50,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
   - [Sub Item of Sample 2](https://www.youtube.com/watch?v=WwB5w-Rt88k)
   - [Sub Item of Sample 3](https://www.youtube.com/watch?v=Sua3g0DBwv8)
   - [Sub Item of Sample 4](https://www.youtube.com/watch?v=0Ve5A5SKq2Y)
-    - Can be translated in action as directed to one straight way without any diversion AKA good intention mates 😇 in action.
+    - Can be translated in action as directed to one straight way without any [diversion](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies) AKA good intention mates 😇 in action.
   - [Sub Item of Sample 5](https://www.youtube.com/watch?v=E0FOgrBe4DY)
   - [Sub Item of Sample 6](https://www.youtube.com/watch?v=15VrKkUkcPw)
   - [Sub Item of Sample 7](https://www.youtube.com/watch?v=4XabABDIPWQ)
