@@ -74,7 +74,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 
 ***
 
-Resurrection day sign (Fake Mahdi Ruler 👎), mother fuckers who call yourselves ISIS, Kaeda, Brother Muslims, or what the shit 💩 else ???
+Resurrection day sign (Fake Mahdi Ruler 👎), mother fuckers who call yourselves ISIS, Kaeda, Brother Muslims, or what the shit 💩 else ??? => إعادة تجديد الخطاب الدينى 😜
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 23 ) Indeed, those who [falsely] accuse chaste, unaware and believing women are cursed in this world and the Hereafter; and they will have a great punishment ( 24 ) On a Day when their tongues, their hands and their feet will bear witness against them as to what they used to do.` [Sura An-Noor - Aya 23 to Aya 24]
 
