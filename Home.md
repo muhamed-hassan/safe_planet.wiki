@@ -5,7 +5,7 @@
 1. To be a believer by our doings to benefit ourselves and the surrounding society in a good way to go to heaven after our death OR
 2. Vice versa as a mother fucker licentious thieve terrorist [hypocrite](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) disbeliever savage dog who goes to hell 🔥 after his/her death 
 
-**before wiping out the universe after judgment day, its your choice mates 😇.**
+**before wiping out the universe after judgment day, [its your choice mates 😇](https://youtu.be/kFIBsdMu4pQ).**
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 3 ) He thinks that his `[**`wealth`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#money-laundering)` will make him immortal.` [Sura Al-Humaza - Aya 3]
 
