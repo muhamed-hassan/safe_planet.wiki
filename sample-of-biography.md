@@ -86,6 +86,8 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 [`Invitation to peace. ✌`](https://youtu.be/e0MsGWmpswg)
 
+[I'm only human after all 👋](https://youtu.be/L3wKzyIN1yk)
+
 ***
 ***
 
