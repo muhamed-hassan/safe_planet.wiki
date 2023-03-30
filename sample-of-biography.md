@@ -48,7 +48,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 * [Sample 3](https://www.youtube.com/watch?v=sbSsuyQ-1do)
 * [Sample 4](https://www.youtube.com/watch?v=pXwaKB7YOjw)
 * [Sample 5](https://www.youtube.com/watch?v=uL2EJwOlVDc)
-* [Sample 6](https://www.youtube.com/watch?v=fkPJ3aENjvM)
+* [Sample 6](https://youtu.be/RzEkF0_kQik)
 * [Sample 7](https://www.youtube.com/watch?v=7-wAzlqzXH0)
 * [Sample 8](https://www.youtube.com/watch?v=EJQPFtTUqJY)
 * [Sample 9](https://www.youtube.com/watch?v=DZ7m6KLcuWU)
