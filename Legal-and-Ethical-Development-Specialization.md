@@ -79,6 +79,10 @@
 
 ***
 
+[Github portfolio tips for developers](https://github.com/muhamed-hassan/safe_planet/wiki/Github-portfolio-tips-for-developers)
+
+***
+
 Don't be afraid if you're a newcomer to the industry. The University-education is enough, so NO need to fucken courses or certificates which means the programming constructs you had learned so far is enough to produce a fully working useful software. Just get `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future**. 
 
 ***
