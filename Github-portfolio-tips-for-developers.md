@@ -1,4 +1,5 @@
 ![GitHub](https://user-images.githubusercontent.com/17825804/229181081-0f52b4cf-2d08-417a-84bd-578c35b57179.jpeg)
+![Personal-Branding](https://user-images.githubusercontent.com/17825804/229191947-7c8f6531-8c7e-40ca-9a20-da286e8ced32.jpeg)
 
 1. Lab tasks/exercises during university education if you're enrolled in technology colleges
 2. Self study concepts in your specialization you have acquired along the time regardless of your background AKA university degree
