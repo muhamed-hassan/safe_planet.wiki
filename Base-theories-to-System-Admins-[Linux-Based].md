@@ -40,6 +40,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
 
+* [Computer Systems. A Programmer's Perspective](https://github.com/muhamed-hassan/safe_planet/files/11124210/Computer.Systems.A.Programmer.s.Perspective.pdf)
+
 ***
 
 # Useful hands-on-experience starting from `Junior Level`:
