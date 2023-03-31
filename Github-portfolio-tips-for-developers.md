@@ -5,3 +5,8 @@
 * OOP -> Object Oriented Programming Concepts
 * CRUD -> Operations with data storage as **C**reate, **R**ead, **U**pdate, **D**elete
 * ...
+
+***
+
+![keep-calm-and-study-hard](https://user-images.githubusercontent.com/17825804/229180870-f518fd30-cd86-4023-9db7-c02a74d0bfb7.jpg)
+![E8JL4TlWQAIcaWk](https://user-images.githubusercontent.com/17825804/229180877-8f5ec7d7-bae9-4df0-835f-107437ecdac3.jpg)
