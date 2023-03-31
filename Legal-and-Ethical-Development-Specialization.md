@@ -83,7 +83,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 
 ***
 
-# Life Wisdom: GARBAGE IN => GARBAGE OUT 👌
+# Life Wisdom: [GARBAGE IN => GARBAGE OUT](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) 👌
 
 * Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency.
   -  Example of an external dependency ([library](https://en.wikipedia.org/wiki/Library_(computing))) => [**`maven`**](https://en.wikipedia.org/wiki/Apache_Maven) dependency considered as a usage of an external library.
