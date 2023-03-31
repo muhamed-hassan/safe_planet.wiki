@@ -5,8 +5,8 @@
 
 ***
 
-1. Lab tasks/exercises during university education if you're enrolled in technology colleges
-2. Self study concepts in your specialization you have acquired along the time regardless of your background AKA university degree
+1. Lab tasks/exercises during university education if you're enrolled in technology colleges as Engineering or Computer Science ones.
+2. Self study concepts in your specialization you have acquired along the time regardless of your background AKA university degree.
 
 ### Examples regarding which concepts shall be mentioned:
 * OOP -> Object Oriented Programming Concepts
