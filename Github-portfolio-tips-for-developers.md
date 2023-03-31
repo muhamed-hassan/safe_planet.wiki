@@ -6,7 +6,7 @@
 ***
 
 1. Lab tasks/exercises during university education if you're enrolled in technology colleges as Engineering or Computer Science ones.
-2. Self study concepts in your specialization you have acquired along the time regardless of your background AKA university degree.
+2. Self study concepts in your [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization#3-different-specializations-to-eliminate-the-dirty-business-and-manipulation-which-are-done-via-mother-fuckers-thieves-terrorists-who-steals-the-mental-efforts-of-human-resources-and-kill-them-later-when-they-become-old---also-this-way-of-specialization-the-human-resource-will-grow-steady-in-hisher-career-path-so-the-depth-and-breadth-will-grow-up-proportional-with-time-in-the-proper-direction-besides-becoming-stable-in-hisher-life-and-benefits-hisher-society) you have acquired along the time regardless of your background AKA university degree.
 
 ### Examples regarding which concepts shall be mentioned:
 * OOP -> Object Oriented Programming Concepts
