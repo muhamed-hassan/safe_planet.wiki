@@ -1,3 +1,5 @@
+![GitHub](https://user-images.githubusercontent.com/17825804/229181081-0f52b4cf-2d08-417a-84bd-578c35b57179.jpeg)
+
 1. Lab tasks/exercises during university education if you're enrolled in technology colleges
 2. Self study concepts in your specialization you have acquired along the time regardless of your background AKA university degree
 
