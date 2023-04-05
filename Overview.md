@@ -61,6 +61,6 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
 ### Warning ⚠: 
 * Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
 * [List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
-* Legal/Ethical working conditions based on job nature can be flexible, fixed or shift based: 
+* [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
   - 8 hours per day
   - 5 days per week
