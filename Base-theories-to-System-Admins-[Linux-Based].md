@@ -1,3 +1,7 @@
+![2560px-Ubuntu_logo svg](https://user-images.githubusercontent.com/17825804/230327050-e6e30374-a387-4b9b-8ded-889d17f78b96.png)
+
+***
+
 **Suggested duration:** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
