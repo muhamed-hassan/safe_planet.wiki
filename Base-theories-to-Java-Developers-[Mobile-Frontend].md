@@ -1,3 +1,7 @@
+![Android-Logo](https://user-images.githubusercontent.com/17825804/230324134-b88071d3-0203-4df4-903c-1d3600edd1e7.png)
+
+***
+
 **Suggested duration:** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
