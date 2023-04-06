@@ -34,6 +34,8 @@
 
 [Science](https://en.wikipedia.org/wiki/Education) acquired via a **`mixture of physical 💪 and mental 🧠 strength`** NOT in the dance clubs mate 😇 which always win because it solves the complex problems of our world till the vanishment occurrence of the judgment day.
 
+***
+
 Nice to practice using strategic games to know how to use the underlying resources wisely mate 😇.
 ![qmpgbzqE7f2NnqdxJbdxF4](https://user-images.githubusercontent.com/17825804/216316131-fcec90b4-e975-4663-bd39-8efb73ff6acf.jpg)
 
