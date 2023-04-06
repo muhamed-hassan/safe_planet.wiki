@@ -1,4 +1,4 @@
-![istock-1176842719_orig](https://user-images.githubusercontent.com/17825804/220897832-1d251273-548f-4a25-86f1-be927a3ce1ac.jpg)
+![job-interview-illustration-concept-flat-illustration-isolated-on-white-background-vector](https://user-images.githubusercontent.com/17825804/230337323-8b149c83-cc33-4ca1-aa1b-ce3e51cb9df3.jpg)
 
 ***
 
