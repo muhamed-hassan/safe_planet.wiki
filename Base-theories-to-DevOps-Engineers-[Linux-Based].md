@@ -1,3 +1,7 @@
+![How-to-Fix-CorePlague-Vulnerabilities-in-Jenkins-Server-And-Update-Center](https://user-images.githubusercontent.com/17825804/230326855-5d5309f7-4c7a-4787-9c9d-fe08f2181d97.png)
+
+***
+
 **Suggested duration:** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
