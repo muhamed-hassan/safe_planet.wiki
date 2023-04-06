@@ -22,6 +22,8 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 
 Suggested [references](https://github.com/muhamed-hassan/safe_planet/wiki/Project-Management-References) in project management.
 
+***
+
 Nice to practice using strategic games to know how to use the underlying resources wisely mate 😇.
 ![xxx](https://user-images.githubusercontent.com/17825804/216315506-84c41fd2-0b6a-49c8-ab84-14d410e48801.jpg)
 
