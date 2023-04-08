@@ -37,7 +37,7 @@
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
-  - they memorize the wrong business rules besides sometimes they inventing it 😂, 
+  - they memorize the wrong business rules besides sometimes they [inventing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) it 😂, 
   - it looks like selling shiny tomatoes 🍅 for them, just polish the unstable UI. 
 * Last sad funny one [R/D (Research and Development)](https://en.wikipedia.org/wiki/Research_and_development) belongs to [university](https://en.wikipedia.org/wiki/University) via [PHD holders](https://en.wikipedia.org/wiki/Doctor_of_Philosophy) AKA [LEGAL professors](https://en.wikipedia.org/wiki/Professor) and manufacturing belongs to company however some crazy ignorant people do it in companies 😂
 * Some [system administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration) tools depending on the [planned environment type](https://github.com/muhamed-hassan/profiling) and [deployment](https://en.wikipedia.org/wiki/Software_deployment) plan whether it'll be [manual](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) or [automated](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) 
