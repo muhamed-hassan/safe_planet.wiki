@@ -29,7 +29,7 @@
 
 ***
 
-Find the proper specs for your needs in the local market via information technology malls.
+### Find the proper specs for your needs in the local market via information technology malls.
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Electronics stores in berlin`
 
