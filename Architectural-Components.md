@@ -80,5 +80,12 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 # [Notes regarding `Production Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
 
+***
+***
+
+# Below examples is segment based:
+* [Example 0](https://github.com/muhamed-hassan/customer-service-api)
+* [Example 1](https://github.com/muhamed-hassan/system_integration_poc)
+* [Example 2](https://github.com/muhamed-hassan/messaging-poc)
 
 
