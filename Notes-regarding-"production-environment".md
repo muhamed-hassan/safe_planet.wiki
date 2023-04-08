@@ -20,9 +20,9 @@ Where LB is defined as Load Balancer.
 
 Where APP is defined according to a certain use case as: 
 * a REST API service ([2 - n] Replicas) OR 
-* a Scheduled Job (1 Replica - check the [notes](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline) regarding this type) 
+* a Scheduled Job (1 Replica) 
 
-Where MB is defined as Message broker from a certain type according to a certain use case.
+Where MB is defined as Message broker from a certain type according to a certain use case (check the [notes](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline) regarding this type).
 
 Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
 
