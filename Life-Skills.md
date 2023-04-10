@@ -34,6 +34,8 @@
 
 * [Business etiquette](https://en.wikipedia.org/wiki/Work_etiquette)
 
+* [Business networking](https://en.wikipedia.org/wiki/Business_networking)
+
 * Conversational level of [English language](https://github.com/muhamed-hassan/references-in-english) because it's globally used among different countries as an intermediate if [school](https://en.wikipedia.org/wiki/Education) knowledge is degraded a bit
 
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
