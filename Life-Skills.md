@@ -42,3 +42,7 @@
 
 * [Charity activities](https://github.com/muhamed-hassan/safe_planet) to the [society](https://en.wikipedia.org/wiki/Earth) as a tech person
   - You'll never grow up and feel fully satisfied 😊 ✅ during filling your spare times ⌛ wisely 🧠 unless you taught yourself to re-use the science 📚 📄 🖊 📝 to benefit yourself and the surrounding society upon capability. The other negative direction will fucken evaporate you and will bring you down to your knees 😇.
+
+***
+
+Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution). And follow [social distancing rules 🛡](https://en.wikipedia.org/wiki/Social_distancing) during making conversations with others to avoid negative impression which might kill you or put you in prison 😇.
