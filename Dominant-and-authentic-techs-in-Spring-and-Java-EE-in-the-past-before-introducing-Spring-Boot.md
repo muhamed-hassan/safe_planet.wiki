@@ -14,4 +14,4 @@
 ***
 ***
 
-Beside their dependencies using [Maven](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency management 🔧 🔨 🗜 🧰
+Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency management tool 🔧 🔨 🗜 🧰
