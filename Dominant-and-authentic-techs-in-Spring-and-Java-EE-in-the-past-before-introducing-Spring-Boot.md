@@ -8,6 +8,7 @@
 * [JAX-RS](https://en.wikipedia.org/wiki/Jakarta_RESTful_Web_Services), 
 * [EJB](https://en.wikipedia.org/wiki/Enterprise_JavaBean), 
 * [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API),
+* [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)
  
 ***
 ***
