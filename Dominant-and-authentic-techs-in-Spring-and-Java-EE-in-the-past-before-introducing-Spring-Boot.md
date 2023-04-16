@@ -1,6 +1,7 @@
 # [Spring](https://en.wikipedia.org/wiki/Spring_Framework) over [Tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat):
 * spring-webmvc[[REST](https://en.wikipedia.org/wiki/REST)], 
 * spring-data-[JPA](https://en.wikipedia.org/wiki/Java_Persistence_API), 
+* spring-[JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)
 
 ***
 
