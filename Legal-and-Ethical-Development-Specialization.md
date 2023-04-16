@@ -95,7 +95,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 * Too much unnecessary code and libraries affects the app stability.
   - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level.
 
-* [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model and know how to control it upon need. 
+* [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the **single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model** and know how to control it upon need. 
 
 * Advice for backend developers: 
   - Just read about http-[thread-pool](https://en.wikipedia.org/wiki/Thread_pool) which is built-in inside [application server](https://en.wikipedia.org/wiki/Application_server) 
