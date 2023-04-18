@@ -1,3 +1,5 @@
+![3 Benefits of Outsourcing the QA and Testing of Your New Programming Software](https://user-images.githubusercontent.com/17825804/220917304-d46e3fa3-6558-40c1-b4d4-44149e2a1079.png)
+
 **Suggested duration:** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
