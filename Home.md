@@ -1,3 +1,8 @@
+![1374998-sun-solar-system-planets-digital-art-4k-pc-wallpaper](https://user-images.githubusercontent.com/17825804/233377131-0cb5096f-9978-4657-b98f-a47ccd51d38a.jpg)
+
+***
+***
+
 ![vintage-silver-flipping-coin-with](https://user-images.githubusercontent.com/17825804/221255761-76b3eb0c-6fda-435f-a453-e54d9ec5893f.png)
 
 ### **[Allah](https://en.wikipedia.org/wiki/Allah) (The GOD of this [universe](https://en.wikipedia.org/wiki/Universe)) gives us the [brain 🧠](https://en.wikipedia.org/wiki/Brain) to [think and reasoning](https://en.wikipedia.org/wiki/Logical_reasoning) about 🤔 🤨 everything to make our lives better and gives us `2 options` whether:**
