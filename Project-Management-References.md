@@ -50,6 +50,8 @@
 
 21. [Project Management - wikibook](https://en.wikibooks.org/wiki/Project_Management)
 
+22. [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
+
 
 
 
