@@ -20,3 +20,7 @@
 20. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
 21. [Email-Writing](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
 22. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
+
+***
+
+[Extras](https://github.com/muhamed-hassan/safe_planet/wiki/Extras)
