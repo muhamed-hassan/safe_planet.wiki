@@ -1,5 +1,13 @@
+![maxresdefault](https://user-images.githubusercontent.com/17825804/233274770-30d895ae-9cba-42ef-b638-dca492737272.jpg)
+
+***
+
 1. [Preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation)
 
 2. [Preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
 
 3. [Establishment of internal IT unit (department)](https://github.com/muhamed-hassan/internal-it-unit)
+
+***
+
+![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
