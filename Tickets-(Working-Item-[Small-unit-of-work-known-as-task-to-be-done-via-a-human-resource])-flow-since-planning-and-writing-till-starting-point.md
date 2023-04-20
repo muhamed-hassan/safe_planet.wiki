@@ -25,6 +25,7 @@ Suggested [references](https://github.com/muhamed-hassan/safe_planet/wiki/Projec
 ***
 
 Nice to practice using strategic games to know how to use the underlying resources wisely mate 😇.
+
 ![xxx](https://user-images.githubusercontent.com/17825804/216315506-84c41fd2-0b6a-49c8-ab84-14d410e48801.jpg)
 
 A specialized software shall be made of [Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes after establishing a verified bloody hell 💪 strong paper-document-system 📚 🖊 🗂 first via the science acquired via a [LEGAL-university](https://en.wikipedia.org/wiki/University) 📚 🎓 🧠 💯 🌍 ✅ which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) not from the AIR [🌈 💩 👽 🤖 👾 👹 🤡 🧙‍♂️ 🧜‍♀️ 🧞‍♂️ 🐷 🦄 🐞 🛸](https://en.wikipedia.org/wiki/Joker_(character)).
