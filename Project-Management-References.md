@@ -8,9 +8,9 @@
 
 # Suggested References:
 
-1. [A Guide to Project Management 6th_ed](https://github.com/muhamed-hassan/safe_planet/files/10520125/A.Guide.to.Project.Management.6th_ed.pdf)
+1. [A Guide to Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520125/A.Guide.to.Project.Management.6th_ed.pdf)
 
-2. [A PROJECT MANAGERS BOOK OF FORMS. Second Edition](https://github.com/muhamed-hassan/safe_planet/files/10520134/A.PROJECT.MANAGERS.BOOK.OF.FORMS.Second.Edition.pdf)
+2. [A Project managers, book of forms](https://github.com/muhamed-hassan/safe_planet/files/10520134/A.PROJECT.MANAGERS.BOOK.OF.FORMS.Second.Edition.pdf)
 
 3. [A Standard for Enterprise Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520143/A.Standard.for.Enterprise.Project.Management.pdf)
 
@@ -20,7 +20,7 @@
 
 6. [Briefcase Books Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520183/Briefcase.Books_Project.Management.pdf)
 
-7. [Effective_Software_Project_Management](https://github.com/muhamed-hassan/safe_planet/files/10520189/Effective_Software_Project_Management.pdf)
+7. [Effective Software Project Management](https://github.com/muhamed-hassan/safe_planet/files/10520189/Effective_Software_Project_Management.pdf)
 
 8. [Fundamentals of project management](https://github.com/muhamed-hassan/safe_planet/files/10520199/Fundamentals.of.project.management.pdf)
 
@@ -28,7 +28,7 @@
 
 10. [Navigating Complexity A Practice Guide](https://github.com/muhamed-hassan/safe_planet/files/10520256/Navigating.Complexity.A.Practice.Guide.pdf)
 
-11. [Operations Research. An Introduction, 10th edition](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
+11. [Operations Research. An Introduction](https://github.com/muhamed-hassan/safe_planet/files/10520271/Operations.Research.An.Introduction.10th.edition.pdf)
 
 12. [Practice standard for project configuration management](https://github.com/muhamed-hassan/safe_planet/files/10520292/Practice.standard.for.project.configuration.management.pdf)
 
@@ -42,11 +42,13 @@
 
 17. [Project Management Practitioner's Handbook](https://github.com/muhamed-hassan/safe_planet/files/10520386/Project.Management.Practitioner.s.Handbook.pdf)
 
-18. [Project management[c] how to plan and manage successful projects](https://github.com/muhamed-hassan/safe_planet/files/10520435/Project.management.c.how.to.plan.and.manage.successful.projects.pdf)
+18. [How to plan and manage successful projects](https://github.com/muhamed-hassan/safe_planet/files/10520435/Project.management.c.how.to.plan.and.manage.successful.projects.pdf)
 
-19. [Project_Planning_Control_4E](https://github.com/muhamed-hassan/safe_planet/files/10520441/Project_Planning_Control_4E.pdf)
+19. [Project Planning Control](https://github.com/muhamed-hassan/safe_planet/files/10520441/Project_Planning_Control_4E.pdf)
 
 20. [The Standard for Risk Management in Portfolios, Programs, and Project](https://github.com/muhamed-hassan/safe_planet/files/10520445/The.Standard.for.Risk.Management.in.Portfolios.Programs.and.Project.pdf)
+
+21. [Project Management - wikibook](https://en.wikibooks.org/wiki/Project_Management)
 
 
 
