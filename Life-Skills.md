@@ -13,7 +13,7 @@
 
 * [Teamwork](https://en.wikipedia.org/wiki/Teamwork)
 
-* [Work ethics](https://en.wikipedia.org/wiki/Work_ethic)
+* [Work](https://en.wikipedia.org/wiki/Work_ethic) and [business](https://en.wikipedia.org/wiki/Business_ethics) ethics
 
 * [Time management](https://en.wikipedia.org/wiki/Time_management)
 
