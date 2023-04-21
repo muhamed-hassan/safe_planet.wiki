@@ -100,7 +100,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 * Advice for backend developers: 
   - Just read about http-[thread-pool](https://en.wikipedia.org/wiki/Thread_pool) which is built-in inside [application server](https://en.wikipedia.org/wiki/Application_server) 
     - [`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) uses [embedded application server](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto.webserver) NOW
-    - Unlike other stuff [as below](https://github.com/muhamed-hassan/safe_planet/wiki/Dominant-and-authentic-techs-in-Spring-and-Java-EE-in-the-past-before-introducing-Spring-Boot) which forces you to deploy the code into an [application server](https://en.wikipedia.org/wiki/Application_server): 
+    - Unlike other stuff [as below](https://github.com/muhamed-hassan/safe_planet/wiki/Dominant-and-authentic-techs-in-Spring-and-Java-EE-in-the-past-before-introducing-Spring-Boot) which forces you to deploy the generated [bytecode](https://en.wikipedia.org/wiki/Bytecode) into an [application server](https://en.wikipedia.org/wiki/Application_server): 
       - [`Spring-Framework`](https://en.wikipedia.org/wiki/Spring_Framework) or 
       - [`Java-EE`](https://en.wikipedia.org/wiki/Jakarta_EE)
   - Just think about the code and easy configuration to get the system up an running and how it works, so you can consider [`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) the most dominant now.
