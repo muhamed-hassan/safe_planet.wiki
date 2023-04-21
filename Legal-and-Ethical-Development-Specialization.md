@@ -93,7 +93,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
   -  Example of an external dependency ([library](https://en.wikipedia.org/wiki/Library_(computing))) => [**`maven`**](https://en.wikipedia.org/wiki/Apache_Maven) dependency considered as a usage of an external library.
 
 * Too much unnecessary code and libraries affects the app stability.
-  - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the OS level.
+  - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level.
 
 * [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the **single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model** and know how to control it upon need. 
 
