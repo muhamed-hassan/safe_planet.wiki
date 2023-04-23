@@ -1,5 +1,3 @@
-![28494](https://user-images.githubusercontent.com/17825804/220940924-49c0c649-3d1f-4673-8def-306ebe0ce7e0.png)
-
 ![fantasy-planets](https://user-images.githubusercontent.com/17825804/220940954-fd7562ce-329d-4315-a717-2e0db25b8371.jpg)
 
 ![kids-beginners-world-edu-k-3-clip-1](https://user-images.githubusercontent.com/17825804/232563736-c94ec4cc-0471-4a5a-88ed-8758bab6ef21.png)
