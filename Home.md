@@ -1,4 +1,6 @@
-![1374998-sun-solar-system-planets-digital-art-4k-pc-wallpaper](https://user-images.githubusercontent.com/17825804/233377131-0cb5096f-9978-4657-b98f-a47ccd51d38a.jpg)
+![220940924-49c0c649-3d1f-4673-8def-306ebe0ce7e0](https://user-images.githubusercontent.com/17825804/233821491-c1cbb74b-441b-4ca9-bb93-99386384275c.png)
+
+![91470-earth-space-digital-universe-planets-hd-4k](https://user-images.githubusercontent.com/17825804/219568027-628ef8fe-a3a8-4535-8e76-dcb006cc1220.jpg)
 
 ***
 ***
