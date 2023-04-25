@@ -23,7 +23,7 @@
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
 * Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
-* Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
+* Senior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
 * [Senior System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) [**`Hint`**](https://en.wikipedia.org/wiki/Linux)
 * Senior DevOps Engineer [Linux Based] [**`Hint`**](https://en.wikipedia.org/wiki/CI/CD)
