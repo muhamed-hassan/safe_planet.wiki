@@ -26,7 +26,7 @@
   - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-UI-UX-Designer)
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
-* Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
+* Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Java-Architect-Screening)
 * Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
