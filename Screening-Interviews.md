@@ -31,7 +31,7 @@
 ***
 
 `Java Architect` is responsible to interview the:
-* Senior Java Developer [Backend]
+* Senior Java Developer [Backend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BBackend%5D-Screening)
 
 ***
 
