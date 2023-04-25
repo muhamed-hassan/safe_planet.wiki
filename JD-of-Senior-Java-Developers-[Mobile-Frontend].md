@@ -4,6 +4,7 @@
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline) to other `Senior Java Developers [Mobile Frontend]` and `Junior Java Developers [Mobile Frontend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Mobile Frontend]` 
+* doing [interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D-Screening) to `Junior Java Developers [Mobile Frontend]`
 
 ***
 
