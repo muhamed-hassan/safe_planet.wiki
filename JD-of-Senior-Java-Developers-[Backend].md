@@ -4,6 +4,7 @@
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline) to other `Senior Java Developers [Backend]` and `Junior Java Developers [Backend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Backend]`
+* doing [interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BBackend%5D-Screening) to `Junior Java Developers [Backend]`
 
 ***
 
