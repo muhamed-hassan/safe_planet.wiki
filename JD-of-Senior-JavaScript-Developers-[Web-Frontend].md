@@ -4,6 +4,7 @@
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline) to other `Senior JavaScript Developers [Web Frontend]` and `Junior JavaScript Developers [Web Frontend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior JavaScript Developers [Web Frontend]`
+* doing [interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening) to `Junior JavaScript Developers [Web Frontend]`
 
 ***
 **`Hint:`** 
