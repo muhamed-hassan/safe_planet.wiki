@@ -22,7 +22,7 @@
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
 * Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
-* Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Front-end_web_development)
+* Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://en.wikipedia.org/wiki/Mobile_app_development)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
 * [Senior System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) [**`Hint`**](https://en.wikipedia.org/wiki/Linux)
