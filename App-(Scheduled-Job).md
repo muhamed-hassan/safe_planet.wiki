@@ -16,7 +16,7 @@ If you have enough theoretical background, then you can utilize this component t
 
 **Examples:** 
 
-* Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs `Hint: Thread.sleep(5000)` between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
+* Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs [`Hint: Thread.sleep(5000)`](https://github.com/muhamed-hassan/safe_planet/wiki/sleep(-)) between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
 
 * Reporting and Analytics
   - Accept report request via frontend channels => 
