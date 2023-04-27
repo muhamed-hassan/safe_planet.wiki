@@ -66,7 +66,7 @@
 ***
 
 `Senior DevOps Engineer [Linux Based]` is responsible to interview the:
-* Junior DevOps Engineer [Linux Based]
+* Junior DevOps Engineer [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-DevOps-Engineer-%5BLinux-Based%5D-Screening)
 
 
 
