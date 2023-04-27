@@ -61,7 +61,7 @@
 ***
 
 `Senior System Admin [Linux Based]` is responsible to interview the:
-* Junior System Admin [Linux Based]
+* Junior System Admin [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-System-Admin-%5BLinux-Based%5D-Screening)
 
 ***
 
