@@ -12,4 +12,6 @@
 
 * What is a [directory (folder)](https://en.wikipedia.org/wiki/Directory_(computing))?
 
+* What is [object-relational-mapping](https://github.com/muhamed-hassan/orm-using-jpa)?
+
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
