@@ -42,6 +42,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
   - [Lightning 🌩 ⚡ Speed](https://youtu.be/hebWYacbdvc)
   - [Legends Never Die](https://youtu.be/0P3d7-mHCbg)
   - [Born as warriors (Gift from GOD)](https://www.youtube.com/watch?v=Lw8U3CZKJdU)
+  - [Infer after your graduation holding bachelor degree](https://youtu.be/dtKMEAXyPkg)
 * [Sample 0](https://www.youtube.com/watch?v=xbqNb2PFKKA)
 * [Sample 1](https://www.youtube.com/watch?v=_8xDtjlR3ek)
 * [Sample 2](https://www.youtube.com/watch?v=C0BMx-qxsP4)
