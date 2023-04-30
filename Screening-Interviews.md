@@ -1,5 +1,7 @@
 **[`Interview`](https://en.wikipedia.org/wiki/Job_interview)` time window:`** 1 to 2 hours
 
+[Sample of effective screening/interviewing of a **Junior Java Developer (Backend)**](https://www.linkedin.com/pulse/effectiveideal-screeninginterviewing-junior-java-backend-hassan/)
+
 ***
 ***
 
