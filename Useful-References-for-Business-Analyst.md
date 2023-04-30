@@ -4,6 +4,8 @@
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
+* Considering [information privacy](https://en.wikipedia.org/wiki/Information_privacy) usage while collecting data
+
 ***
 
 # Suggested References:
