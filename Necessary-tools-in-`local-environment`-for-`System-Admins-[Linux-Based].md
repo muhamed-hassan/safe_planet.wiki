@@ -13,9 +13,9 @@
 ## You have to pick up from 2 options based on plans:
 
 ### If [virtualization](https://en.wikipedia.org/wiki/Virtualization) technology is adopted:
-* [VMware Tanzu](https://en.wikipedia.org/wiki/VMware) upon need
+* [VMware Tanzu](https://en.wikipedia.org/wiki/VMware)
 
 ### If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) technology is adopted:
-* [Docker](https://en.wikipedia.org/wiki/Docker_(software)) upon need
-* [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) upon need
+* [Docker](https://en.wikipedia.org/wiki/Docker_(software))
+* [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes)
   - configure Docker-Desktop to use it after installation
