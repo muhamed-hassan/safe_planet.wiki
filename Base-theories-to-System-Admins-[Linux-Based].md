@@ -70,7 +70,12 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
-* [vmware](https://www.vmware.com/support/pubs/)
+## You have to pick up from 2 options based on plans.
 
+### If [virtualization](https://en.wikipedia.org/wiki/Virtualization) technology is adopted:
+* [vmware](https://www.vmware.com/support/pubs/)
 * [Ubuntu](https://ubuntu.com/core/docs)
 
+### If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) technology is adopted:
+* [Kubernetes](https://kubernetes.io/docs/home/)
+* [Docker](https://docs.docker.com/reference/)
