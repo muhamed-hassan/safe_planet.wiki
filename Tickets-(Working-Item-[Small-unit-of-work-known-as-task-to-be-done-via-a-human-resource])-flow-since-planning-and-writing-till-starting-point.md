@@ -96,9 +96,9 @@ The ticket state is **`TO DO`** upon assigning.
 * **Negative Scenario:**
   -  Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
-|
+| ^
 
-v
+v |
 
 ***
 
@@ -140,6 +140,9 @@ The ticket state is **`TO DO`** upon assigning.
 
 * **Negative Scenario:**
   - Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
+
+###
+###
 
 ***
 ***
