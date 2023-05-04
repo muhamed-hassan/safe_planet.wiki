@@ -43,5 +43,6 @@
 * System analysis
 * User interface design
 * C++ hardware development
+  - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
 * Network engineering
 
