@@ -22,10 +22,20 @@
 ### [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
 * Java backend development
+  - To work as:
+    - [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+    - [Java Architect](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 * JavaScript web-frontend development
+  - To work as:
+    - [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * Java mobile development
+  - To work as:
+    - [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * C# backend development
 * Linux-server system administration
+  - To work as:
+    - [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+    - [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 * Windows-server system administration
 * Software testing
 * System analysis
