@@ -22,9 +22,9 @@ Where APP is defined according to a certain use case as:
 * a REST API service ([2 - n] Replicas) OR 
 * a Scheduled Job (1 Replica) 
 
-Where MB is defined as Message broker from a certain type according to a certain use case.
+Where MB is defined as a message-broker from a certain type according to a certain use case.
 
-Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
+Where DS is defined as data-storage and it could be either relational or non relational database according to a certain use case.
 
 ***
 
