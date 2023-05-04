@@ -1,7 +1,3 @@
-![Kubernetes-Logo](https://user-images.githubusercontent.com/17825804/232705693-2d4a14f8-5cc8-42a0-bb11-bd432e6f1377.png)
-
-![Docker-Logo-2013](https://user-images.githubusercontent.com/17825804/232705724-da4713c5-bf10-4126-8b00-f4e8123b9e2b.png)
-
 ![How-to-Fix-CorePlague-Vulnerabilities-in-Jenkins-Server-And-Update-Center](https://user-images.githubusercontent.com/17825804/230326855-5d5309f7-4c7a-4787-9c9d-fe08f2181d97.png)
 
 ***
