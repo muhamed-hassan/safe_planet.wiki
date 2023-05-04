@@ -141,8 +141,9 @@ The ticket state is **`TO DO`** upon assigning.
 * **Negative Scenario:**
   - Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
-###
-###
+**###**
+
+**###**
 
 ***
 ***
