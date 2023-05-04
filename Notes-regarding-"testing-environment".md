@@ -18,9 +18,9 @@ Where APP is defined according to a certain use case as:
 * a REST API service OR 
 * a Scheduled Job
 
-Where MB is defined as Message broker from a certain type according to a certain use case (check the [notes](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline) regarding this type).
+Where MB is defined as a message-broker from a certain type according to a certain use case
 
-Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case.
+Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case
 
 ***
 
