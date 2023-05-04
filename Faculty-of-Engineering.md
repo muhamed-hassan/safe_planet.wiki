@@ -38,6 +38,9 @@
     - [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
     - [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 * Windows-server system administration
+  - To work as:
+    - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles) in IT department
+    - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in software development department
 * Software testing
   - To work as:
     - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
@@ -47,5 +50,5 @@
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
 * Network engineering
   - To work as:
-    - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit)
+    - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
 
