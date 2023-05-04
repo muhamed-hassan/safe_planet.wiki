@@ -8,6 +8,8 @@
 
 3. [Establishment of internal IT unit (department)](https://github.com/muhamed-hassan/internal-it-unit)
 
+4. [Faculty of Engineering](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering)
+
 ***
 
 ![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
