@@ -1,4 +1,4 @@
-## You have to pick up from 2 options based on plans.
+# You have to pick up from 2 options based on plans:
 
 ### `If `[virtualization](https://en.wikipedia.org/wiki/Virtualization)` technology is adopted:`
 
