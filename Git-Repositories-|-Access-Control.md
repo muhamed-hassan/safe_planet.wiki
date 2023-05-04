@@ -46,8 +46,7 @@
 * Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
 * Access to web-frontend component which are made of JavaScript with React
-* Access to mobile-frontend component which are made of Java with Android SDK
-* Access to other config files like Nginx, ...
+* Access to other configurations files like Nginx, ...
 * If **[containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted**, then he/she shall have access to used `Dockerfile` and `Kubernetes` configurations files 
 
 **`Hint:`** `Dockerfile` and `Kubernetes` configurations files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
