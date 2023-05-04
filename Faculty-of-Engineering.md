@@ -38,6 +38,8 @@
     - [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 * Windows-server system administration
 * Software testing
+  - To work as:
+    - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 * System analysis
 * User interface design
 * C++ hardware development
