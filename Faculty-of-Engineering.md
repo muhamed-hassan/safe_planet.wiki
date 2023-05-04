@@ -46,4 +46,6 @@
 * C++ hardware development
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
 * Network engineering
+  - To work as:
+    - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit)
 
