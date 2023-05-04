@@ -32,6 +32,7 @@
   - To work as:
     - [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * C# backend development
+  - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
 * Linux-server system administration
   - To work as:
     - [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
