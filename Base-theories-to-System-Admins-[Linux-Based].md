@@ -1,7 +1,20 @@
+## You have to pick up from 2 options based on plans.
+
+### `If `[virtualization](https://en.wikipedia.org/wiki/Virtualization)` technology is adopted:`
+
 ![VMware-logo](https://user-images.githubusercontent.com/17825804/232705560-d34ddc9f-2a07-4dab-9cfb-1b1982b4f10f.png)
 
 ![2560px-Ubuntu_logo svg](https://user-images.githubusercontent.com/17825804/230327050-e6e30374-a387-4b9b-8ded-889d17f78b96.png)
 
+***
+
+### `If `[containerization](https://en.wikipedia.org/wiki/Containerization_(computing))` technology is adopted:`
+
+![232705693-2d4a14f8-5cc8-42a0-bb11-bd432e6f1377](https://user-images.githubusercontent.com/17825804/236137809-7199aeda-6b53-4c68-b196-287c42fc8f49.png)
+
+![232705724-da4713c5-bf10-4126-8b00-f4e8123b9e2b](https://user-images.githubusercontent.com/17825804/236137830-62cce1b8-4ae6-448b-8887-85bfc403abe5.png)
+
+***
 ***
 
 **Suggested duration:** 6 months
