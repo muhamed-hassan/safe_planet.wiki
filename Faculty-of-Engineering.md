@@ -44,8 +44,12 @@
 * Software testing
   - To work as:
     - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-* System analysis
-* User interface design
+* [System analysis](https://en.wikipedia.org/wiki/Systems_analysis)
+  - To work as:
+    - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
+* [User interface design](https://en.wikipedia.org/wiki/User_interface_design)
+  - To work as:
+    - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
 * C++ hardware development
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
 * Network engineering
