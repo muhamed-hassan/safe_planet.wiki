@@ -13,13 +13,13 @@
 ***
 ***
 
-### Major:
+### [Major](https://en.wikipedia.org/wiki/Academic_major):
 
 [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
 ***
 
-### Minor:
+### [Minor](https://en.wikipedia.org/wiki/Academic_minor):
 
 * Java backend development
 * JavaScript web-frontend development
