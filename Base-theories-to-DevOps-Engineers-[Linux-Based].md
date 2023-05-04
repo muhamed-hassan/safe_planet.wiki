@@ -57,9 +57,4 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 ***
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
-
 * [Jenkins](https://www.jenkins.io/doc/book/)
-
-* [Kubernetes](https://kubernetes.io/docs/home/)
-
-* [Docker](https://docs.docker.com/reference/)
