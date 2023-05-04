@@ -61,7 +61,7 @@ It's recommended to read a bit about [Bash-Shell](https://en.wikipedia.org/wiki/
 
 * upon preparation of the [`testing environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22#abstract-example), so you can have a publicly accessible [URL](https://en.wikipedia.org/wiki/URL) via the [Internet](https://en.wikipedia.org/wiki/Internet) to the `(Junior | Senior) Java Developers [Mobile-Frontend]` using the support of a governmental service called [ISP](https://en.wikipedia.org/wiki/Internet_service_provider).
 
-* after finalizing the [`production environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22#abstract-example), so you can move the developed system to the end users using the support of a governmental service called [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) by having a publicly accessible [URL](https://en.wikipedia.org/wiki/URL) via the [Internet](https://en.wikipedia.org/wiki/Internet).
+* after finalizing the [`production environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22#abstract-example), so you can move AKA replicate the verified ✅ developed system to the end users using the support of a governmental service called [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) by having a publicly accessible [URL](https://en.wikipedia.org/wiki/URL) via the [Internet](https://en.wikipedia.org/wiki/Internet).
 
 The mapping of **PRIVATE-IP** into **PUBLIC-IP** process. [**`Hint`**](https://en.wikipedia.org/wiki/IP_address)
 
