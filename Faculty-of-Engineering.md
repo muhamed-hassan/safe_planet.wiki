@@ -7,3 +7,27 @@
       - building internal systems to employees (add their titles)
     - programming hardware effectively (add their titles)
     - effective IT departments to support organizations in their daily work (add their titles)
+
+***
+***
+
+### Major:
+
+Computer Science 
+
+***
+
+### Minor:
+
+* Java backend development
+* JavaScript web-frontend development
+* Java mobile development
+* C# backend development
+* Linux-server system administration
+* Windows-server system administration
+* Software testing
+* System analysis
+* User interface design
+* C++ hardware development
+* Network engineering
+
