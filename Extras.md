@@ -12,6 +12,8 @@
 
 5. [Faculty of Commerce](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
 
+6. [Information Technology Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
+
 ***
 
 ![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
