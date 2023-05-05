@@ -1,0 +1,11 @@
+# [Information Technology](https://en.wikipedia.org/wiki/Information_technology) [Ministry](https://en.wikipedia.org/wiki/Ministry_(government_department)):
+
+Shall be responsible to bring valuable projects that will develop the surrounding society to the [Information technology companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) according to their specialization, in the future.
+
+***
+
+### Examples:
+
+* Automating paper-document-system of [postal offices](https://en.wikipedia.org/wiki/Post_office), [banks](https://en.wikipedia.org/wiki/Bank), ...
+
+* Developing reliable hardware in [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) and [telecom](https://en.wikipedia.org/wiki/Telecommunications) for effective services to end users.
