@@ -56,3 +56,11 @@
   - To work as:
     - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
 
+***
+***
+
+### [FYA](https://en.wiktionary.org/wiki/FYA):
+
+There is no shitty graduation projects.
+
+Just realistic lab-exercises are enough to get hands-on-experience along the time to avoid wasting time and filling brains with [porn content](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
