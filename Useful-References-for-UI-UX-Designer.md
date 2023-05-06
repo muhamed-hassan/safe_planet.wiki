@@ -2,6 +2,8 @@
 
 * [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
 
+* [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
+
 ***
 
 # Suggested References:
