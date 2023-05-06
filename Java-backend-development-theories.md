@@ -26,7 +26,7 @@
 
 [Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
 
-[Linux](https://en.wikipedia.org/wiki/Linux)
+[Linux OS](https://en.wikipedia.org/wiki/Linux)
 
 [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
