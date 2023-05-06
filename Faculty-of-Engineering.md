@@ -1,3 +1,12 @@
+Once you get a **`pass score`** in the [secondary school](https://en.wikipedia.org/wiki/Secondary_school) with a reasonable level of understanding of the topics you have gone through so far, then you shall be able to apply to the **Faculty of Engineering** without the obstacles in the meantime due to the [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are setting those blockers.
+
+|
+
+v
+
+***
+***
+
 # Faculty of [Engineering](https://en.wikipedia.org/wiki/Engineering):
 
 * Should be 4 years across the globe.
