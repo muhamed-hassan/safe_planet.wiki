@@ -73,3 +73,12 @@ v
 There is no shitty graduation projects.
 
 Just realistic lab-exercises are enough to get hands-on-experience along the time to avoid wasting time and filling brains with [porn content](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
+
+***
+***
+
+|
+
+v
+
+[Teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant) shall give hands-on-labs regarding necessary [life-skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) in the job market at the last year in the last [semester](https://en.wikipedia.org/wiki/Academic_term), so under-grads can be aware about what they have to acquire in order to get a clean money not going the [prostitution way](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
