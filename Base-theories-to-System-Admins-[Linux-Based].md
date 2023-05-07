@@ -66,8 +66,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 # Useful hands-on-experience starting from `Junior Level`:
 
 * Make it part of your body mate 😇
-  - Bash
-    - [Bash_(Unix_shell)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+  - [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
     - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
     - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
     - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
