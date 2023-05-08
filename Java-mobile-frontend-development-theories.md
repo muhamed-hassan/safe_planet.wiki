@@ -1,10 +1,10 @@
+# Theories:
+
 [Computing](https://en.wikipedia.org/wiki/Computing)
 
 [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
 
 [Mobile Frontend Development](https://en.wikipedia.org/wiki/Mobile_app_development)
-
-
 - [XML](https://en.wikipedia.org/wiki/XML)
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
