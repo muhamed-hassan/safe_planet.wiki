@@ -4,7 +4,7 @@
 
 [C# Programming Language](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
 
-[C# purpose in action]()
+[C# purpose in action](https://github.com/muhamed-hassan/safe_planet/wiki/C%23-purpose-in-action)
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
