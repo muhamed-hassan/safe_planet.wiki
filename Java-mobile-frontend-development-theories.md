@@ -29,8 +29,6 @@
 
 [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
-[Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
-
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
