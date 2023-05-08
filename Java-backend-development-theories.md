@@ -8,6 +8,8 @@
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
+[Linux OS](https://en.wikipedia.org/wiki/Linux)
+
 [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
 [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
@@ -27,8 +29,6 @@
 [Code Review](https://github.com/muhamed-hassan/code_review_guideline)
 
 [Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
-
-[Linux OS](https://en.wikipedia.org/wiki/Linux)
 
 [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
