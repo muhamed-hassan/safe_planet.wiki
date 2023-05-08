@@ -4,6 +4,8 @@
 
 [C# Programming Language](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
 
+[C# purpose in action]()
+
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
 [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
