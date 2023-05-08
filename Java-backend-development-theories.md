@@ -4,7 +4,7 @@
 
 [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
 
-[Java purpose in action]()
+[Java purpose in action](https://github.com/muhamed-hassan/safe_planet/wiki/Java-purpose-in-action)
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
