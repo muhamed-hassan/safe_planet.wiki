@@ -1,3 +1,3 @@
 # [Core](https://en.wikipedia.org/wiki/.NET)
 
-To build internal systems like users registration system inside a university that are designed for handling **estimated stable load** utilizing [Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft). Which mean the users of those internal systems will be the employees not the final end users who shall receive the service as they'll be built using other technologies.
+To build internal systems like users registration system inside a university that are designed for handling **estimated stable load** utilizing [`Microsoft technologies`](https://en.wikipedia.org/wiki/Microsoft). Which mean the users of those internal systems will be the employees not the final end users who shall receive the service as they'll be built using other technologies.
