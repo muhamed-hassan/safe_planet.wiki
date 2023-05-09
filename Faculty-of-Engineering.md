@@ -32,27 +32,27 @@ v
 
 * [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Java-backend-development-theories)
   - To work as:
-    - [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+    - [(Junior | Senior) Java Developer [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
     - [Java Architect](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 * [JavaScript web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/JavaScript-web-frontend-development-theories)
   - To work as:
-    - [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+    - [(Junior | Senior) JavaScript Developer [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Java-mobile-frontend-development-theories)
   - To work as:
-    - [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+    - [(Junior | Senior) Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/C%23-backend-development-theories)
   - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
 * [Linux-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-server-system-administration-theories)
   - To work as:
-    - [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-    - [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
+    - [(Junior | Senior) System Admin [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+    - [(Junior | Senior) DevOps Engineer [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 * [Windows-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Windows-server-system-administration-theories)
   - To work as:
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles) in IT department
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in software development department
 * [Software testing](https://github.com/muhamed-hassan/safe_planet/wiki/Software-testing-theories)
   - To work as:
-    - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
+    - [(Junior | Senior) Tester [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 * [System analysis](https://github.com/muhamed-hassan/safe_planet/wiki/System-analysis-theories)
   - To work as:
     - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
