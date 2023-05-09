@@ -50,7 +50,7 @@ v
   - To work as:
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles) in IT department
     - [(Junior | Senior) System Admin (windows based)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in software development department
-* Software testing
+* [Software testing](https://github.com/muhamed-hassan/safe_planet/wiki/Software-testing-theories)
   - To work as:
     - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 * [System analysis](https://en.wikipedia.org/wiki/Systems_analysis)
