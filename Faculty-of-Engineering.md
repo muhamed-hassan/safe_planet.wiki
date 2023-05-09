@@ -61,7 +61,7 @@ v
     - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
 * [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/C---hardware-development-theories)
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
-* Network engineering
+* [Network engineering](https://github.com/muhamed-hassan/safe_planet/wiki/Network-engineering-theories)
   - To work as:
     - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
 
