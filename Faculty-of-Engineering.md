@@ -53,7 +53,7 @@ v
 * [Software testing](https://github.com/muhamed-hassan/safe_planet/wiki/Software-testing-theories)
   - To work as:
     - [(Junior | Senior) Testers [QA]](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-* [System analysis](https://en.wikipedia.org/wiki/Systems_analysis)
+* [System analysis](https://github.com/muhamed-hassan/safe_planet/wiki/System-analysis-theories)
   - To work as:
     - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
 * [User interface design](https://github.com/muhamed-hassan/safe_planet/wiki/User-interface-design-theories)
