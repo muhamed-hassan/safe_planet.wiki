@@ -56,7 +56,7 @@ v
 * [System analysis](https://en.wikipedia.org/wiki/Systems_analysis)
   - To work as:
     - [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst)
-* [User interface design](https://en.wikipedia.org/wiki/User_interface_design)
+* [User interface design](https://github.com/muhamed-hassan/safe_planet/wiki/User-interface-design-theories)
   - To work as:
     - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
 * [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/C---hardware-development-theories)
