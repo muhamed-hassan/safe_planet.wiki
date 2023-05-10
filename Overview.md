@@ -33,6 +33,8 @@
         - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 125 ) Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided.` [Sura An-Nahl - Aya 125]
         - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Do you order righteousness of the people and forget yourselves while you recite the Scripture? Then will you not reason?` [Sura Al-Baqara - Aya 44]
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
+    - political activists ❌
+    - hackers ❌
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
