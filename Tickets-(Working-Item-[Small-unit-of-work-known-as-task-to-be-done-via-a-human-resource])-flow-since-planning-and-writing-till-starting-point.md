@@ -147,9 +147,7 @@ v |
 
 ***
 
-**###**
-
-**###**
+Development work is stopped during the **week** of demonstrating finished work to the client.
 
 ***
 ***
