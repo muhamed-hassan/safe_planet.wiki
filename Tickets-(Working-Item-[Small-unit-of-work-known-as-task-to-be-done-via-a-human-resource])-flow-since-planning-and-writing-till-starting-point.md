@@ -83,7 +83,7 @@ The ticket state is **`TO DO`** upon assigning.
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
   - The ticket state is **`In Review`** and assign it to `Java Architect` for auditing
-  - The ticket state is **`Under review`** upon starting the auditing process via the `Java Architect`
+  - The ticket state is **`Under Review`** upon starting the auditing process via the `Java Architect`
   - The ticket state is **`Approved`** upon approval via the `Java Architect`
   - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
@@ -103,7 +103,7 @@ The ticket state is **`TO DO`** upon assigning.
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
   - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
-  - The ticket state is **`Under review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]`
+  - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]`
   - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization
   - The ticket state is **`Done`** upon completion and marked via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
 
