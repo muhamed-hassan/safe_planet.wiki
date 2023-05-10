@@ -23,7 +23,7 @@
     - やくざ
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) [🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭](https://en.wikipedia.org/wiki/Joker_(character))
   - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👩‍❤️‍👩 ⚧
-    - [masons](https://en.wikipedia.org/wiki/Uncontacted_peoples)
+    - masons
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ ⚧ 🧿 📿
     - داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
     - [Misinterpreting QURAN texts](https://youtu.be/RWdUbYXe8PI) as they fuck their whores AKA [illegal wives](https://youtu.be/w_qVeIUZdbE) from their ass
