@@ -162,7 +162,7 @@ Periodical demos to the client at the end of each [sprint](https://github.com/mu
 
 ### `Legal/Ethical work buffer:`
 
-* Ticket by ticket to avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
+Ticket by ticket to avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
 
 ***
 
