@@ -1,10 +1,4 @@
-![user-task-activities-prioritized@2x-1](https://user-images.githubusercontent.com/17825804/220908757-f95a0ccc-f384-4863-a8aa-f2842377f8bc.jpg)
-
-![istock-11355416131](https://user-images.githubusercontent.com/17825804/220908810-fc462438-1422-42e8-ab3a-fc1478bd1bdf.png)
-
-![5137771](https://user-images.githubusercontent.com/17825804/220908834-49b5196a-b57c-44f1-af5b-117a1a0cffe9.jpg)
-
-![1_head_todo_9-24](https://user-images.githubusercontent.com/17825804/220908874-53c1ca91-90e5-4187-aed7-338201ea1e93.png)
+![overview on software manufacturing process](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1bff21f1-0e0c-4e87-bcc4-57de067be62c)
 
 ![The-16-Best-Kanban-Apps-for-Increased-Productivity-in-2020](https://user-images.githubusercontent.com/17825804/220908909-f23194fc-89ed-4d88-99e3-27a0375022e9.jpg)
 
