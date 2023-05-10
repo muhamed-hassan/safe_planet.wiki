@@ -124,7 +124,7 @@ To avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) those
 
 Just check the below instructions.
 
-At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to move it.
+At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to transition it to **`Completed`** state.
 
 The ticket state is **`TO DO`** upon assigning.
 
@@ -148,7 +148,7 @@ Development work is stopped during the **week** of demonstrating periodical fini
 
 ### `Demo`nstrations:
 
-Ticket state to mark it as **`Completed`** at the end via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
+Ticket state to mark it as **`Completed`** at the end of each sprint via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as indicator of completion and delivery.
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
 
