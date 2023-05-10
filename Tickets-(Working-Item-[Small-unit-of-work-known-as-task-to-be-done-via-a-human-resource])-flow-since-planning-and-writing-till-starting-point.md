@@ -151,6 +151,8 @@ Periodical demos to the client at the end of each [sprint](https://github.com/mu
 
 Ticket by ticket to avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
 
+When the ticket's state is **`Done`**, then a human resource can have a new ticket.
+
 ***
 
 [Code review](https://github.com/muhamed-hassan/code_review_guideline) request occurs during the daily standups as well like previous case (state: **`in review`**). Assignee is changed to the reviewer person.
