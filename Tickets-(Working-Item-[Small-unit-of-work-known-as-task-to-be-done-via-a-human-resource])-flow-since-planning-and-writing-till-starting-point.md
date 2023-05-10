@@ -158,9 +158,13 @@ Ticket state to mark it as **`Completed`** at the end via the `Scrum Master (Tea
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
 
+***
+
 ### `Legal/Ethical work buffer:`
 
 * Ticket by ticket to avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
+
+***
 
 [Code review](https://github.com/muhamed-hassan/code_review_guideline) request occurs during the daily standups as well like previous case (state: **`in review`**). Assignee is changed to the reviewer person.
 
