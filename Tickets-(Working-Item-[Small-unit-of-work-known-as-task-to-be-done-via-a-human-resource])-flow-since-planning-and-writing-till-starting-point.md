@@ -121,7 +121,7 @@ Then the `next state` can be started which is testing the approved tickets via t
 
 * **Happy Scenario:**
   - The ticket state is **`In Test`** upon start working on it
-  - The ticket state is **`Completed`** upon completion and marked via the `Testers (QA Stuff)` during the daily standup consulting the `Scrum Master (Team Lead)`
+  - The ticket state is **`Done`** upon completion and marked via the `Testers (QA Stuff)`
 
 * **Negative Scenario:**
   - Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
