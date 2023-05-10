@@ -115,17 +115,9 @@ v   |
 
 ***
 
-Then the `next state` can be started which is testing the done features via the `Testers (QA Stuff)`. 
-
-To avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) those human resources, they shall start working at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), so they can see a done tickets to start working on, to avoid wasting their time.
+Then the `next state` can be started which is testing the approved tickets via the `Testers (QA Stuff)`. 
 
 `Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow. 
-
-Just check the below instructions.
-
-At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to transition it to **`Completed`** state.
-
-The ticket state is **`TO DO`** upon assigning.
 
 * **Happy Scenario:**
   - The ticket state is **`In Test`** upon start working on it
@@ -139,6 +131,8 @@ The ticket state is **`TO DO`** upon assigning.
 v |
 
 ***
+
+At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to transition it to **`Completed`** state.
 
 Development work is stopped during the **week** of demonstrating periodical finished work to the client.
 
