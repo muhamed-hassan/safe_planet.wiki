@@ -4,6 +4,14 @@
 
 ***
 
+## System analysis phase:
+
+![1 System analysis phase](https://github.com/muhamed-hassan/safe_planet/assets/17825804/34bae92b-2f18-48fd-abfd-51822ddbe8c4)
+
+***
+***
+***
+
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
 A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable unit` based on the seniority level of the human resource AKA [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model).
