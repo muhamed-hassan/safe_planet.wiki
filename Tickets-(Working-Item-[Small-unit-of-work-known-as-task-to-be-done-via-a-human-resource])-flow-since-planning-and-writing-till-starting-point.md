@@ -3,11 +3,15 @@
 ![overview on software manufacturing process](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2d834c3d-a082-461a-a30f-234762ccbbb2)
 
 ***
+***
+
+# Possible states of assigned tickets:
 
 ## 1 - System analysis phase:
 
 ![1 System analysis phase](https://github.com/muhamed-hassan/safe_planet/assets/17825804/34bae92b-2f18-48fd-abfd-51822ddbe8c4)
 
+***
 ***
 ***
 ***
