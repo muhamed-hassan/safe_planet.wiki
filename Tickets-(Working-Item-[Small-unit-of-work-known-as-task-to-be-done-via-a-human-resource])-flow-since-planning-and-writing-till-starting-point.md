@@ -7,9 +7,21 @@
 
 # Possible states of assigned tickets:
 
-## 1 - System analysis phase:
+## `1 - System analysis phase`:
 
 ![1 System analysis phase](https://github.com/muhamed-hassan/safe_planet/assets/17825804/34bae92b-2f18-48fd-abfd-51822ddbe8c4)
+
+***
+
+## `2-a User interface design`:
+
+![2-a User interface design](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b7a02816-5c37-4a0e-9f6a-011f8ce53bf6)
+
+## `2-b System design`:
+
+![2-b System design](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1152f7ef-e49f-44c2-a997-c913a566e8dc)
+
+***
 
 ***
 ***
@@ -29,10 +41,6 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 Suggested [references](https://github.com/muhamed-hassan/safe_planet/wiki/Project-Management-References) in project management.
 
 ***
-
-Nice to practice using strategic games to know how to use the underlying resources wisely mate 😇.
-
-![xxx](https://user-images.githubusercontent.com/17825804/216315506-84c41fd2-0b6a-49c8-ab84-14d410e48801.jpg)
 
 A specialized software shall be made of [Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes after establishing a verified bloody hell 💪 strong paper-document-system 📚 🖊 🗂 first via the science acquired via a [LEGAL-university](https://en.wikipedia.org/wiki/University) 📚 🎓 🧠 💯 🌍 ✅ which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) not from the AIR [🌈 💩 👽 🤖 👾 👹 🤡 🧙‍♂️ 🧜‍♀️ 🧞‍♂️ 🐷 🦄 🐞 🛸](https://en.wikipedia.org/wiki/Joker_(character)).
 
