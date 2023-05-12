@@ -7,33 +7,33 @@
 
 # Possible states of assigned tickets:
 
-## `1 - System analysis phase`:
+> 1 - System analysis phase:
 
 ![1 System analysis phase](https://github.com/muhamed-hassan/safe_planet/assets/17825804/34bae92b-2f18-48fd-abfd-51822ddbe8c4)
 
 ***
 
-## `2-a User interface design`:
+> 2-a User interface design:
 
 ![2-a User interface design](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b7a02816-5c37-4a0e-9f6a-011f8ce53bf6)
 
-## `2-b System design`:
+> 2-b System design:
 
 ![2-b System design](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1152f7ef-e49f-44c2-a997-c913a566e8dc)
 
 ***
 
-## `3-a Product's backlog filling`:
+> 3-a Product's backlog filling:
 
 ![3-a Product's backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/803bb2c6-f88b-49f9-9e85-6160b57579f8)
 
-## `3-b Product's backlog filling`:
+> 3-b Product's backlog filling:
 
 ![3-b Product's backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/901214fa-fcef-4eb3-b2f2-2f810b179642)
 
 ***
 
-## `4 - Applying technical design tasks`:
+> 4 - Applying technical design tasks:
 
 ![4 Applying technical design tasks](https://github.com/muhamed-hassan/safe_planet/assets/17825804/168e5a92-1c49-4a70-b2e7-f73e058d902c)
 
