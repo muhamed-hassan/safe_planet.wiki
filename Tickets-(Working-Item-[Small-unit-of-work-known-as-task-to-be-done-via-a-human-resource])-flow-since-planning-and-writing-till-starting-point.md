@@ -32,6 +32,12 @@
 ![3-b Product's backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/901214fa-fcef-4eb3-b2f2-2f810b179642)
 
 ***
+
+## `4 - Applying technical design tasks`:
+
+![4 Applying technical design tasks](https://github.com/muhamed-hassan/safe_planet/assets/17825804/168e5a92-1c49-4a70-b2e7-f73e058d902c)
+
+***
 ***
 ***
 ***
