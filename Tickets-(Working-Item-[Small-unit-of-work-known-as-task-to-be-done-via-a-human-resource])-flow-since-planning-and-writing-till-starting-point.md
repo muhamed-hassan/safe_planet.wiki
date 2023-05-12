@@ -35,15 +35,13 @@ v
 
 ***
 
-Then the `next state` can be started which is start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+**Those 2 points occurs in parallel**
 
-|
+Then the `next state` can be started which is:
 
-v
+* start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
-***
-
-Then the `next state` can be started which is adding [System Architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+* adding [System Architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |
 
