@@ -38,6 +38,12 @@
 ![4 Applying technical design tasks](https://github.com/muhamed-hassan/safe_planet/assets/17825804/168e5a92-1c49-4a70-b2e7-f73e058d902c)
 
 ***
+
+> 5 - Adding and testing features:
+
+![5 Adding and testing features](https://github.com/muhamed-hassan/safe_planet/assets/17825804/15fe8149-1125-4399-a70c-59bd17c3f169)
+
+***
 ***
 ***
 ***
