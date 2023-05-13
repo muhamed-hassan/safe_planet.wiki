@@ -68,7 +68,7 @@ Suggested [references](https://github.com/muhamed-hassan/safe_planet/wiki/Projec
 
 ***
 
-A specialized software shall be made of [Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes after establishing a verified bloody hell 💪 strong paper-document-system 📚 🖊 🗂 first via the science acquired via a [LEGAL-university](https://en.wikipedia.org/wiki/University) 📚 🎓 🧠 💯 🌍 ✅ which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) not from the AIR [🌈 💩 👽 🤖 👾 👹 🤡 🧙‍♂️ 🧜‍♀️ 🧞‍♂️ 🐷 🦄 🐞 🛸](https://en.wikipedia.org/wiki/Joker_(character)).
+A specialized software shall be made of [Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) to keep the projects history internally when such [specialized companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made for full control purposes after establishing a verified bloody hell 💪 strong paper-document-system 📚 🖊 🗂 first via the science acquired via a [LEGAL-university](https://en.wikipedia.org/wiki/University) 📚 🎓 🧠 💯 🌍 ✅ which is subject to a [governing system](https://en.wikipedia.org/wiki/Government) not from the AIR [🌈 💩 👽 🤖 👾 👹 🤡 🧙‍♂️ 🧜‍♀️ 🧞‍♂️ 🐷 🦄 🐞 🛸](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 ***
 ***
