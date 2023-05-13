@@ -44,6 +44,12 @@
 ![5 Adding and testing features](https://github.com/muhamed-hassan/safe_planet/assets/17825804/15fe8149-1125-4399-a70c-59bd17c3f169)
 
 ***
+
+> 6 - finalizing tickets that will be demonstrated to the client:
+
+![6 finalizing tickets that will be demonestrated to the client](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fc0ce0bf-b841-4734-a7ea-832892d35aad)
+
+***
 ***
 ***
 ***
