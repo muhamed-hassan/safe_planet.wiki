@@ -106,7 +106,7 @@ Lovely [😍 WELCOME](https://www.youtube.com/watch?v=4_vtOKcfCG8) from the `gan
 
 ![1](https://user-images.githubusercontent.com/17825804/222885385-eec67ae1-2953-42d2-bbf4-fdadd3774e77.jpg)
 
-![2](https://user-images.githubusercontent.com/17825804/222885389-9d717eb1-94da-4720-bb74-c4e60ca33c19.jpg)
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/eafa0fc2-4ccc-498a-8350-52b9d1b152c2)
 
 ![3](https://user-images.githubusercontent.com/17825804/222885394-4ce90f87-aad4-4f1b-bb87-a899c292b369.jpg)
 
