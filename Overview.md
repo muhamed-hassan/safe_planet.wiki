@@ -73,7 +73,7 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
   - in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
   - and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
 
-* **`Relocation ⚠ ❌`** is illegal to foreign countries until all legal graduates fill the job market, then if they have a shortage, you can be hired based on your efficiency not on your [hole-width](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+* **`Relocation ⚠ ❌`** is illegal to foreign countries until all local legal graduates fill the job market, then if they have a shortage, you can be hired based on your efficiency not on your [hole-width](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
   - legal graduates defined as:
     - Vocation education level
     - University education level
