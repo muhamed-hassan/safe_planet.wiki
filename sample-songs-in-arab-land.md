@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b964f280-08ec-4218-8b3a-531e000ebc87)
+
 ### [Nice 👌 wisdom from bad examples ❌ as IT/Software ☠ 👾 👽 🤖 💩 🤡 😼 companies worldwide 🗺.](https://www.youtube.com/watch?v=pMx5DU2fsp8)
 
 ***
