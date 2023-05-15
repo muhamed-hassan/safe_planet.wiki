@@ -1,3 +1,7 @@
+[**`Warriors seal`**](https://www.youtube.com/watch?v=oPA0z4W-kcU)
+
+***
+
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 11 ) And how many a city which was unjust have We shattered and produced after it another people.` [Sura Al-Anbiyaa - Aya 11]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran:  `( 78 ) Wherever you may be, `[`death`](https://youtu.be/LHu2sqK_t-A)` will overtake you, even if you should be within towers of lofty construction. But if good comes to them, they say, "This is from Allah "; and if evil befalls them, they say, "This is from you." Say, "All [things] are from Allah." So what is [the matter] with those people that they can hardly understand any statement?` [Sura An-Nisaa - Aya 78]
