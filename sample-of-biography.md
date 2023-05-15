@@ -1,4 +1,4 @@
-[**`Warriors seal`**](https://www.youtube.com/watch?v=oPA0z4W-kcU)
+[**`WARRIORS-SEAL`**](https://www.youtube.com/watch?v=oPA0z4W-kcU)
 
 ***
 
