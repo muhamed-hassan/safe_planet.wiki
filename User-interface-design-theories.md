@@ -9,6 +9,7 @@
 [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
+* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [User interface design](https://en.wikipedia.org/wiki/User_interface_design)
 
