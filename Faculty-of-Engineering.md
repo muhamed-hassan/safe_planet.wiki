@@ -1,3 +1,7 @@
+![Types-of-Engineering-Degrees](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ec47e95c-4abf-4a63-8bd5-6ac0eb911c92)
+
+***
+
 Once you get a **`pass score`** in the [secondary school](https://en.wikipedia.org/wiki/Secondary_school) with a reasonable level of understanding of the topics you have gone through so far, then you shall be able to apply to the **Faculty of Engineering** as realistic names of other faculties - without the obstacles in the meantime due to the [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are setting those blockers.
 
 |
