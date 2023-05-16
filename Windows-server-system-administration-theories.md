@@ -6,7 +6,6 @@
 
 [Windows Desktop OS](https://en.wikipedia.org/wiki/Microsoft_Windows)
 
-
 [Windows Server OS](https://en.wikipedia.org/wiki/Windows_Server)
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
@@ -18,4 +17,4 @@
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
-
+* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
