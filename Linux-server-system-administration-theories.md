@@ -15,5 +15,6 @@
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
+* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [Software Deployment](https://en.wikipedia.org/wiki/Software_deployment)
