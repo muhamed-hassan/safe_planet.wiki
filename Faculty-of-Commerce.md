@@ -1,3 +1,7 @@
+![Commerce-Career-Options-FB](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e8a1367c-b6d3-417d-a98d-625c6b6ed0ed)
+
+***
+
 # Faculty of [Commerce](https://en.wikipedia.org/wiki/Commerce):
 
 Shall have a department of **management** to produce those titles:
