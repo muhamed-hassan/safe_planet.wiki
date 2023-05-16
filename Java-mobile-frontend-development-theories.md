@@ -5,7 +5,7 @@
 [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
 
 [Mobile Frontend Development](https://en.wikipedia.org/wiki/Mobile_app_development)
-- [XML](https://en.wikipedia.org/wiki/XML)
+* [XML](https://en.wikipedia.org/wiki/XML)
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
@@ -32,5 +32,6 @@
 [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
 [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
+* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [Software Architecture](https://en.wikipedia.org/wiki/Software_architecture)
