@@ -2,4 +2,4 @@
 
 To avoid fucken long unnecessary queues which are made via mother fuckers terrorists to hurt people.
 
-Because of their ignorance, their illegal mothers didn't feed them the rules of [social distancing](https://en.wikipedia.org/wiki/Social_distancing).
+Their illegal mothers didn't feed them the rules of [social distancing](https://en.wikipedia.org/wiki/Social_distancing), so they can do their favorite thing freely which is the [sexual harassment](https://en.wikipedia.org/wiki/Sexual_harassment).
