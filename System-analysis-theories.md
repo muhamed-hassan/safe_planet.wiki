@@ -5,6 +5,7 @@
 [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
 [Systems Analysis](https://en.wikipedia.org/wiki/Systems_analysis)
+* [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
