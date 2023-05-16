@@ -4,9 +4,9 @@
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
-[Windows Desktop OS](https://en.wikipedia.org/wiki/Microsoft_Windows)
-
-[Windows Server OS](https://en.wikipedia.org/wiki/Windows_Server)
+Windows OS
+* [Desktop version](https://en.wikipedia.org/wiki/Microsoft_Windows)
+* [Server version](https://en.wikipedia.org/wiki/Windows_Server)
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
