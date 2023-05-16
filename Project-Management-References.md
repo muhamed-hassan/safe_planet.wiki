@@ -52,6 +52,9 @@
 
 22. [Operations Researches - wikibook](https://en.wikibooks.org/wiki/Operations_Research)
 
+***
+
+![age-of-empires-2-definitive-edition-looks-great-but-still-has-to-compete-against-itself-1561469173320](https://github.com/muhamed-hassan/safe_planet/assets/17825804/252215d8-405a-4dad-9e1c-d5f6d4e0deb2)
 
 
 
