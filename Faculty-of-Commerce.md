@@ -15,3 +15,10 @@ Shall have a department of **management** to produce those titles:
 ### [Major](https://en.wikipedia.org/wiki/Academic_major): 
 
 [Management](https://en.wikipedia.org/wiki/Management)
+
+***
+***
+***
+
+Those titles requires acquired science in [supervision](https://en.wikipedia.org/wiki/Supervision).
+
