@@ -69,6 +69,8 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
   - 8 hours per day
   - 5 days per week
 
+* You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
+
 * Don't forget your right 
   - in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
   - and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
