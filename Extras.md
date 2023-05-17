@@ -18,6 +18,8 @@
 
 8. [Manpower Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Manpower-Ministry)
 
+9. [Annual announcements regarding housing](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing)
+
 ***
 
 ![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
