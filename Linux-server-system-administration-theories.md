@@ -4,7 +4,8 @@
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
-[Linux OS](https://en.wikipedia.org/wiki/Linux)
+[Linux](https://en.wikipedia.org/wiki/Linux)
+* [Ubuntu OS](https://en.wikipedia.org/wiki/Ubuntu)
 
 [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
