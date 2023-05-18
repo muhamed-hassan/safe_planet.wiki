@@ -1,6 +1,6 @@
 # Ministry of Manpower shall held responsible of:
 
-* Delivering an up-to-date book which contains available legal jobs with all details during the last year:
+* Delivering an up-to-date book which contains available legal jobs with all details during the last year via a certain fees:
   - Vocational education level
   - University education level
 
