@@ -9,3 +9,10 @@
   - [University education degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) 
 
 * Auditing the variance in applying labor laws in action to preserve their rights.
+
+***
+
+![hiring-recruitment-open-vacancy-design-we-are-hiring-join-to](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cf1a5519-1172-4daf-a3da-e94726c7cb78)
+
+![cq5dam web 1280 1280](https://github.com/muhamed-hassan/safe_planet/assets/17825804/3ceabbde-2bf9-49eb-acdb-29ebe9823395)
+
