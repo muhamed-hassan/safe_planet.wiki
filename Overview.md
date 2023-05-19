@@ -81,3 +81,5 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
   - legal graduates defined as:
     - Vocational education level
     - University education level
+
+* [**`Citizenship to foreigners ⚠ ❌`**](https://en.wikipedia.org/wiki/Citizenship) shall not be given, just the right to do something useful which is can not be done via the people of a country.
