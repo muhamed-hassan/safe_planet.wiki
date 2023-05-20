@@ -23,3 +23,18 @@
 ![Apache_Maven_logo svg](https://user-images.githubusercontent.com/17825804/232294361-7521ec63-0855-41bc-ae69-d39f78a1983c.png)
 
 Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency management tool 🔧 🔨 🗜 🧰
+
+***
+***
+
+### Software deployment mechanism:
+
+* app-server
+  - Move an archived version into target-deployment-machine
+  - Unarchive it
+  - Ignite it
+
+* deployment-package
+  - Move it into target-deployment-machine
+  - Deploy it inside the app-server using related commands based on the app-server specs
+
