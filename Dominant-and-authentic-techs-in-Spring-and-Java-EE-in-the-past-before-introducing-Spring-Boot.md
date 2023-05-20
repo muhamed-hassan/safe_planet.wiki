@@ -29,6 +29,10 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 ### Software deployment mechanism:
 
+* Cleaning phase:
+  - Kill the running app
+  - Remove the old app-server
+
 * app-server
   - Move an archived version into target-deployment-machine
   - Unarchive it
