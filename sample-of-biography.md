@@ -43,7 +43,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
   - [Avengers](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
   - [Good seed, remains as that till the death.](https://youtu.be/wf16WUYLfpQ)
   - [Legal BAD-BOY 🦇 😇](https://youtu.be/OxjKx0Vojy4), mother fuckers.
-  - [Lightning 🌩 ⚡ Speed](https://youtu.be/hebWYacbdvc)
+  - [Lightning 🌩 ⚡ Speed](https://www.youtube.com/watch?v=3GSjxS7a7nU)
   - [Legends Never Die](https://youtu.be/0P3d7-mHCbg)
   - [Born as warriors (Gift from GOD)](https://www.youtube.com/watch?v=Lw8U3CZKJdU)
   - [Infer after your graduation holding bachelor degree](https://youtu.be/dtKMEAXyPkg)
