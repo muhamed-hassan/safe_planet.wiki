@@ -106,10 +106,6 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ***
 
-![206-2061751_1920x1080-batman-wallpaper-in-hd-pictures-19201200-batman](https://user-images.githubusercontent.com/17825804/220883453-048b067f-2e86-4248-a225-65bc5380b43a.jpg)
-
-***
-
 ![20465875](https://user-images.githubusercontent.com/17825804/220883612-8369179e-fca3-4168-8135-c4a40bb730b8.jpg)
 
 ***
