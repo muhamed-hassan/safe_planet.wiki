@@ -144,4 +144,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
 
+***
+
+![space-black-hole-va](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cb26a603-dfeb-4791-a45d-e301266dae99)
 
