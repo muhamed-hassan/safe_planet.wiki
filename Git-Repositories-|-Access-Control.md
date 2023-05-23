@@ -7,7 +7,7 @@
 # `VERY IMPORTANT`: 
 * Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_deployment) and be used later upon need under the supervision of the `CTO` and `Java Architect`. 
 
-* Another [`unit (Department)`](https://github.com/muhamed-hassan/internal-it-unit) should be responsible for giving the Access control **`(Permission)`** to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) using the assistance of **`Help Desk`** clerk.
+* Another [`unit (Department)`](https://github.com/muhamed-hassan/internal-it-unit) should be responsible for giving the [Access control **`(Permission)`**](https://en.wikipedia.org/wiki/Access_control) to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) using the assistance of **`Help Desk`** clerk.
 
 * [Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) 
 
