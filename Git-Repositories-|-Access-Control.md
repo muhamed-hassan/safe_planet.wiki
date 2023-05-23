@@ -26,7 +26,7 @@
 
 # Java Architect:
 * Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
-* Merge `feature-branch` to `master-branch` as a 2nd approver
+* Merge `feature-branch` to `master-branch` as a **2nd approver**
 
 ***
 
