@@ -122,6 +122,8 @@ The ticket state is **`TO DO`** upon assigning.
   * `Junior JavaScript Developer [Web-Frontend]`
   * `Senior JavaScript Developer [Web-Frontend]`
 
+Note that frontend-side tickets has dependency over backend-side ones.
+
 The ticket state is **`TO DO`** upon assigning.
 
 * **Happy Scenario:**
