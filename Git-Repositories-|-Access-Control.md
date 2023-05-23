@@ -9,8 +9,6 @@
 
 * Another [`unit (Department)`](https://github.com/muhamed-hassan/internal-it-unit) should be responsible for giving the Access control **`(Permission)`** to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) using the assistance of **`Help Desk`** clerk.
 
-* MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED
-
 * [Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) 
 
 ***
