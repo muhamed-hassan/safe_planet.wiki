@@ -98,15 +98,39 @@ v |
 
 ***
 
-Then the `next state` can be started which is adding features via the `Developers` from the [3 different specializations](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization#3-different-specializations-to-eliminate-the-dirty-business-and-manipulation-which-are-done-via-mother-fuckers-thieves-terrorists-who-steals-the-mental-efforts-of-human-resources-and-kill-them-later-when-they-become-old---also-this-way-of-specialization-the-human-resource-will-grow-steady-in-hisher-career-path-so-the-depth-and-breadth-will-grow-up-proportional-with-time-in-the-proper-direction-besides-becoming-stable-in-hisher-life-and-benefits-hisher-society).
+## Then the `next state` can be started which is:
+
+### 1.  adding features in **`backend-side`** via the `Developers`.
+  * `Junior Java Developer [Backend]`
+  * `Senior Java Developer [Backend]`
 
 The ticket state is **`TO DO`** upon assigning.
 
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
-  - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` for reviewing
-  - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]`
-  - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization
+  - The ticket state is **`In Review`** and assign it to a `Senior Java Developer [Backend]` for reviewing
+  - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior Java Developer [Backend]`
+  - The ticket state is **`Approved`** upon approval via a `Senior Java Developer [Backend]`
+  - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
+
+* **Negative Scenario:** 
+  - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+
+### 2. adding features in **`frontend-side`** via the `Developers`.
+  * `Junior Java Developer [Mobile-Frontend]`
+  * `Senior Java Developer [Mobile-Frontend]`
+  * `Junior JavaScript Developer [Web-Frontend]`
+  * `Senior JavaScript Developer [Web-Frontend]`
+
+The ticket state is **`TO DO`** upon assigning.
+
+* **Happy Scenario:**
+  - The ticket state is **`In Progress`** upon start working on it
+  - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` for reviewing
+  - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]`
+  - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` according to his/her specialization
+  - The ticket state is **`In Test`** upon start working on it via the `(Junior | Senior) Tester (QA Stuff)`
+  - The ticket state is **`Pass`** upon completion and marked via the `(Junior | Senior) Tester (QA Stuff)`
   - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 * **Negative Scenario:** 
@@ -115,23 +139,6 @@ The ticket state is **`TO DO`** upon assigning.
 |   ^
 
 v   |
-
-***
-
-Then the `next state` can be started which is testing the approved tickets via the `Testers (QA Stuff)`. 
-
-`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow. 
-
-* **Happy Scenario:**
-  - The ticket state is **`In Test`** upon start working on it
-  - The ticket state is **`Done`** upon completion and marked via the `Testers (QA Stuff)`
-
-* **Negative Scenario:**
-  - Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
-
-| ^
-
-v |
 
 ***
 
@@ -161,6 +168,10 @@ When the ticket's state is **`Done`**, then a human resource can have a new tick
 [Code review](https://github.com/muhamed-hassan/code_review_guideline) request occurs during the daily standups as well like previous case (state: **`In Review`**). Assignee is changed to the reviewer person.
 
 Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
+
+Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
+
+`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow. 
 
 ***
 ***
