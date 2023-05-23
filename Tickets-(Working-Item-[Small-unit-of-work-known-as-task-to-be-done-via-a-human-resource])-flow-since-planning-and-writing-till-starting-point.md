@@ -169,7 +169,7 @@ Attach `UI/UX Designer` output to the frontend tickets to have usable effective 
 
 Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
-`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the UI (WEB | MOBILE) due to finished tickets from the developers, also it has a certain flow. 
+`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the **UI (WEB | MOBILE)** due to finished tickets from the developers, also it has a certain flow. 
 
 ***
 ***
