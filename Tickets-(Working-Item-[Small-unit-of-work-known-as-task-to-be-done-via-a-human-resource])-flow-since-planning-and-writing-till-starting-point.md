@@ -12,6 +12,8 @@
 ***
 ***
 
+**MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS ILLEGAL AND NOT ALLOWED**
+
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
 A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable unit` based on the seniority level of the human resource AKA [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model).
