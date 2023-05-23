@@ -165,8 +165,6 @@ When the ticket's state is **`Done`**, then a human resource can have a new tick
 
 ***
 
-[Code review](https://github.com/muhamed-hassan/code_review_guideline) request occurs during the daily standups as well like previous case (state: **`In Review`**). Assignee is changed to the reviewer person.
-
 Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
 
 Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
