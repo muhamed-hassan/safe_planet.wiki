@@ -30,9 +30,13 @@
 
 ***
 
-> 5 - Adding and testing features:
+> 5-a Adding features to backend-side:
 
-![5 Adding and testing features](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2af089b0-b65a-4da9-9b59-56d17513b4b3)
+![5-a Adding features to backend-side](https://github.com/muhamed-hassan/safe_planet/assets/17825804/53853b32-2fd2-4d0c-b52b-86298a1e0743)
+
+> 5-b Adding features to frontend-side:
+
+![5-b Adding features to frontend-side](https://github.com/muhamed-hassan/safe_planet/assets/17825804/8f951100-2431-402b-aeed-7099d2454db0)
 
 ***
 
