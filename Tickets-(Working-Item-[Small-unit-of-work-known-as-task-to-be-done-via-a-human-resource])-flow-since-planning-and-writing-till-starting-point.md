@@ -107,6 +107,7 @@ The ticket state is **`TO DO`** upon assigning.
   - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` for reviewing according to his/her specialization during the daily standup consulting the `Scrum Master (Team Lead)`
   - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]`
   - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Backend | Web-Frontend | Mobile-Frontend]` according to his/her specialization
+  - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 * **Negative Scenario:** 
   - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
