@@ -101,8 +101,7 @@ v |
 ## Then the `next state` can be started which is:
 
 ### 1.  adding features in **`backend-side`** via the `Developers`.
-  * `Junior Java Developer [Backend]`
-  * `Senior Java Developer [Backend]`
+  * `(Junior | Senior) Java Developer [Backend]`
 
 The ticket state is **`TO DO`** upon assigning.
 
@@ -117,10 +116,8 @@ The ticket state is **`TO DO`** upon assigning.
   - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 ### 2. adding features in **`frontend-side`** via the `Developers`.
-  * `Junior Java Developer [Mobile-Frontend]`
-  * `Senior Java Developer [Mobile-Frontend]`
-  * `Junior JavaScript Developer [Web-Frontend]`
-  * `Senior JavaScript Developer [Web-Frontend]`
+  * `(Junior | Senior) Java Developer [Mobile-Frontend]`
+  * `(Junior | Senior) JavaScript Developer [Web-Frontend]`
 
 Note that frontend-side tickets has dependency over backend-side ones.
 
