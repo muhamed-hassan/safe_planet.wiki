@@ -13,7 +13,7 @@ v
 
 # Faculty of [Engineering](https://en.wikipedia.org/wiki/Engineering):
 
-* Should be 4 years across the globe.
+* Should be 4 years across the [globe](https://en.wikipedia.org/wiki/Earth).
 
 * An effective department of **`COMPUTER SCIENCE`** shall be established, hence no need for other shitty named faculties as faculty of computer science, faculty of science or alikes ...
   - This department shall put a good seed in life needs regarding information technology usage as below
