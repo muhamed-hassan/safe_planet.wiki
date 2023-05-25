@@ -8,6 +8,9 @@
 # [Possible states of assigned tickets](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-states-of-assigned-tickets)
 
 ***
+
+# [Ticket template example](https://github.com/muhamed-hassan/safe_planet/wiki/PM-Ticket_Template_Example)
+
 ***
 ***
 ***
