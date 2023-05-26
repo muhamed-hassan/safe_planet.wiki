@@ -2,6 +2,9 @@
 
 ## Defectors from the [system](https://en.wikipedia.org/wiki/Government)
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/30f88e4c-6e23-469e-8421-fb9818bf277b)
+
+***
 ***
 
 ![347003](https://user-images.githubusercontent.com/17825804/233821722-b0538be9-769e-4338-9f49-7b20a41387ac.jpg)
