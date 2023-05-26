@@ -20,7 +20,7 @@
 
 * [Self discipline](https://en.wikipedia.org/wiki/Discipline)
 
-* [Email writing](https://www.wikihow.com/Write-an-Email)
+* [Email writing](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
 
 * [How to resolve conflicts](https://www.wikihow.com/Resolve-Conflict)
 
