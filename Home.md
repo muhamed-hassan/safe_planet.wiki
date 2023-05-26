@@ -4,6 +4,8 @@
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/30f88e4c-6e23-469e-8421-fb9818bf277b)
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/16642933-e899-45bd-92a1-40e9b43a5876)
+
 ***
 ***
 
