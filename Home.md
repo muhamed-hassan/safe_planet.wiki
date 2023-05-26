@@ -65,7 +65,7 @@ Battle of good and evil is finite till the judgment day, but we as believers in 
 
 * [Internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) => It's like services from postal offices AKA unification and **usable end users channels like WEB UI and MOBILE UI interfaces for end users**, unlike existing shitty stuff 💩 🏳️‍🌈 🚽
 
-* [Central banks](https://en.wikipedia.org/wiki/List_of_central_banks) which are controlling the money worldwide and other sub-banks because they're subject to the governing systems, hence no need for other fucken toys (terrorists AKA mafia 🏴‍☠️🏳️‍🌈) who call themselves payment providers or money transfer companies or any other bull shit 💩. Why they don't use banks as end users because it should fulfill their services like (Online shopping, loans, investments, ...)? Are they terrorists who are doing money laundry or other kinds of dirty businesses? ...
+* [Central banks](https://en.wikipedia.org/wiki/List_of_central_banks) which are controlling the money worldwide and other sub-banks because they're subject to the governing systems, hence no need for other fucken toys (terrorists AKA mafia 🏴‍☠️🏳️‍🌈) who call themselves payment providers or money transfer companies or any other bull shit 💩. Why they don't use banks as end users because it should fulfill their services? Are they terrorists who are doing money laundry or other kinds of dirty businesses? ...
 
 * Ride-sharing systems (taxis) shall be subject as well to governing systems later as it represents a type of public transportation and governed electronically from the drivers POV to stabilize their life as mentioned before and keep the rights of riders as well **[lives saving]**
 
