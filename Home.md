@@ -2,6 +2,8 @@
 
 ## [Defectors](https://youtu.be/qpgTC9MDx1o) from the [system](https://en.wikipedia.org/wiki/Government)
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2916e103-1768-41e7-a0e8-ab8ce20bb0a5)
+
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/30f88e4c-6e23-469e-8421-fb9818bf277b)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/16642933-e899-45bd-92a1-40e9b43a5876)
