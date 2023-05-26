@@ -37,6 +37,10 @@
 
 * [Business networking](https://en.wikipedia.org/wiki/Business_networking)
 
+* [How to handle psychological abuse?](https://en.wikipedia.org/wiki/Psychological_abuse)
+  - [Recognize a toxic relationship](https://www.wikihow.com/Recognize-a-Toxic-Relationship)
+  - [How to tell whether you're in a toxic relationship?](https://www.wikihow.life/Tell-Whether-You%27re-In-a-Toxic-Relationship)
+
 * Conversational level of [English language](https://github.com/muhamed-hassan/references-in-english) because it's globally used among different countries as an intermediate if [school](https://en.wikipedia.org/wiki/Education) knowledge is degraded a bit
 
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
