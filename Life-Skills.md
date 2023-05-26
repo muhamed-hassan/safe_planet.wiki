@@ -8,6 +8,7 @@
 
 * [Communication skills](https://en.wikipedia.org/wiki/Communication) 
   - Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+  - [Effective usage of body language](https://en.wikipedia.org/wiki/Body_language) to avoid being a pitch as ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
 
 * [Presentation skills](https://en.wikipedia.org/wiki/Presentation)
 
