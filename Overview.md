@@ -1,6 +1,6 @@
 ![220939865-d2982140-434b-4771-ac28-dd1bcec30a3c](https://user-images.githubusercontent.com/17825804/233821801-d21933ea-d418-4cc7-84d2-384d7b50314c.jpg)
 
-# Environment infrastructure model:
+# Environment infrastructure model can be either of the below:
 * [Virtualization](https://en.wikipedia.org/wiki/Virtualization) model whether [deployment](https://en.wikipedia.org/wiki/Software_deployment) is manual via [**System Admin [Linux Based]**](https://en.wikipedia.org/wiki/System_administrator) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via **DevOps Engineer [Linux Based]** using set of tools according to a certain plan
 * [Containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model whether [deployment](https://en.wikipedia.org/wiki/Software_deployment) is manual via [**System Admin [Linux Based]**](https://en.wikipedia.org/wiki/System_administrator) at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server or automated via **DevOps Engineer [Linux Based]** using set of tools according to a certain plan
 
