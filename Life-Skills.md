@@ -16,7 +16,7 @@
 
 * [Work](https://en.wikipedia.org/wiki/Work_ethic) and [business](https://en.wikipedia.org/wiki/Business_ethics) ethics
 
-* [Time management](https://en.wikipedia.org/wiki/Time_management)
+* [Time management](https://github.com/muhamed-hassan/safe_planet/wiki/Workday-management)
 
 * [Self discipline](https://en.wikipedia.org/wiki/Discipline)
 
