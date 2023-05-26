@@ -2,6 +2,8 @@
 
 [**`WARRIORS-SEAL`**](https://www.youtube.com/watch?v=oPA0z4W-kcU)
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1029d640-1318-464c-b950-aee35172df84)
+
 ***
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 11 ) And how many a city which was unjust have We shattered and produced after it another people.` [Sura Al-Anbiyaa - Aya 11]
