@@ -62,6 +62,8 @@ v
 
 ## Then the `next state` can be started which is [Product's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
 
+## The ticket state is `OPEN`
+
 * `Product Owner`: 
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details AND 
 * `Java Architect`: Technical type tasks 
@@ -70,8 +72,6 @@ v
   - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**, 
   - filling the app's skeleton and connecting the web-frontend-component which are done via **Senior JavaScript Developers [Web-Frontend]**, 
   - filling the app's skeleton and connecting the mobile-frontend-component which are done via **Senior Java Developers [Mobile-Frontend]**.
-
-The ticket state is **`OPEN`**.
 
 |
 
