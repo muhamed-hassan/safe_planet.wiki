@@ -78,9 +78,9 @@ v
 
 ***
 
-Then the `next state` can be started which is implementing the tickets from Technical type which done previously via the `Java Architect`.
+## Then the `next state` can be started which is implementing the tickets from `technical type` which done previously via the `Java Architect`.
 
-The ticket state is **`TO DO`** upon assigning.
+## The ticket state is `TO DO` upon assigning.
 
 * **Implementers:**
   - **Senior System Admins [Linux Based]**
@@ -105,7 +105,9 @@ v |
 
 ***
 
-## Then the `next state` can be started which is:
+## Then the `next state` can be started which as below: 
+
+## `Java Architect` is responsible to assign tickets based on the seniority level and the ticket state is `TO DO` upon assigning.
 
 ### 1.  adding features in **`backend-side`** via the `Developers`.
   * `(Junior | Senior) Java Developer [Backend]`
