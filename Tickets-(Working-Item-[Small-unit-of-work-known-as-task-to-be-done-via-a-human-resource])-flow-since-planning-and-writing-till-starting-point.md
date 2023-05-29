@@ -108,7 +108,7 @@ v |
 
 ## Then the `next state` can be started which as below: 
 
-## `Java Architect` is responsible to assign tickets based on the seniority level and the ticket state is `TO DO` upon assigning.
+## `Java Architect` is responsible to assign tickets based on the seniority level
 
 ### 1.  adding features in **`backend-side`** via the `Developers`.
   * `(Junior | Senior) Java Developer [Backend]`
