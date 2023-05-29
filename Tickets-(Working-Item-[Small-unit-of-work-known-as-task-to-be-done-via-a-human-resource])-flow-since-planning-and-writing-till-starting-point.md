@@ -67,7 +67,7 @@ v
 ## The ticket state is `OPEN`
 
 * `Product Owner`: 
-  - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details AND 
+  - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details
 * `Java Architect`: Technical type tasks 
   - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
   - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior DevOps Engineers [Linux Based]**, 
