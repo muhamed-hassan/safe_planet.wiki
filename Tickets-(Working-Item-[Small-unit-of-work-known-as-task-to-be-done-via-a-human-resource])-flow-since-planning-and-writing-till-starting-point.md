@@ -46,9 +46,9 @@ v
 
 ***
 
-**Those 2 points occurs in parallel**
+## Those 2 points occurs in parallel
 
-Then the `next state` can be started which is:
+## Then the `next state` can be started which is:
 
 * start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
@@ -60,7 +60,8 @@ v
 
 ***
 
-Then the `next state` can be started which is [Product's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
+## Then the `next state` can be started which is [Product's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
+
 * `Product Owner`: 
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details AND 
 * `Java Architect`: Technical type tasks 
