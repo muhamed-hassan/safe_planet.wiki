@@ -81,5 +81,8 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
   - legal graduates defined as:
     - Vocational education level
     - University education level
+  - Upon need add an effective **`remote-working-setup model`** to deliver the work remotely to another country to reduce the cost of unnecessary travelling
+    - [Sample](https://en.wikipedia.org/wiki/Remote_work)
+    - Setup can include infrastructure setup as STABLE internet connection and [video-conference tools](https://en.wikipedia.org/wiki/Videotelephony) besides others ...   
 
 * [**`Citizenship to foreigners ⚠ ❌`**](https://en.wikipedia.org/wiki/Citizenship) shall not be given, just the right to do something useful which is can not be done via the people of a country.
