@@ -1,4 +1,4 @@
-![hands-on-desk-at-meeting](https://user-images.githubusercontent.com/17825804/220915094-49e74b9b-1ff1-430c-94ad-2b3bfcf30151.jpg)
+![online-meeting-icon-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1d58de4c-7ecc-4531-ae4c-5796e638fb4e)
 
 ***
 
