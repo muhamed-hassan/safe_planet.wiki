@@ -77,7 +77,7 @@ You earned it 👍. No one is eligible to ask you [what is your expected salary 
 
 * [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
 
-* **`Relocation ⚠ ❌`** is illegal AKA travelling ✈️ to foreign countries for the purpose of work UNTIL all local legal graduates fill the job market. Then if they have a shortage, you can be hired based on your efficiency not on your [hole-width](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+* **`Relocation ⚠ ❌`** is illegal AKA travelling ✈️ to foreign countries for the purpose of work UNTIL **all-local-legal-graduates** fill the job market. Then if they have a shortage, you can be hired based on your efficiency not on your [hole-width](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
   - legal graduates defined as:
     - Vocational education level
     - University education level
