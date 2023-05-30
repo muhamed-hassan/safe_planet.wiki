@@ -106,11 +106,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ***
 
-![the-batman-red-4k-2020-4k-1366x768](https://user-images.githubusercontent.com/17825804/220883407-5cad7600-3e02-4c7a-bf36-1eafaa501e8b.jpg)
-
-***
-
-![20465875](https://user-images.githubusercontent.com/17825804/220883612-8369179e-fca3-4168-8135-c4a40bb730b8.jpg)
+![guardians](https://github.com/muhamed-hassan/safe_planet/assets/17825804/25d0d72b-bdee-4a8f-b3eb-aec81b45dbfc)
 
 ***
 
