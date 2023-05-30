@@ -57,10 +57,6 @@ Those terrorists (thieves) are building fucken toys 😨 which are the opposite 
 
 Our last hope in our children (👶 => 👨‍🎓 and 👩‍🎓) in the future, maybe 100 years later or so, when those ignorant fagot licentious thieves terrorists got vanished 🤜 🕳 via security authorities ([UN](https://en.wikipedia.org/wiki/United_Nations) elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 **[BLACK-OPS]**) worldwide. 
 
-**`Sample of GUARDIANS:`**
-
-![guardians](https://github.com/muhamed-hassan/safe_planet/blob/master/docs/guardians.jpg)
-
 ***
 
 Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`. Just 1 replica is enough which means saving some money like power consumption ([electricity bills](https://en.wikipedia.org/wiki/Electricity_pricing)) and others not on the cost of human lives as those fagot licentious thieves terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others 💪.
