@@ -166,6 +166,8 @@ Ticket state to mark it as **`Completed`** at the end of each sprint via the `Sc
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
 
+![set-of-circle-percentage-diagrams-from-0-to-100-percent-infographic-colored-indicator-green-to-red-free-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/773f6239-2395-429a-bcaf-d9d3fcd747ea)
+
 ***
 
 ### `Legal/Ethical work buffer:`
