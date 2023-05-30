@@ -8,7 +8,7 @@
 
 [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
-[Linux OS](https://en.wikipedia.org/wiki/Linux)
+[Linux](https://en.wikipedia.org/wiki/Linux)
 
 [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
