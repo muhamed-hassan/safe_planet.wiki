@@ -6,8 +6,11 @@
 
 Shall have a department of **management** to produce those titles:
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
+  - Project's supervisor 
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) 
+  - Project's supervisor 
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master)
+  - People's supervisor 
 
 ***
 ***
@@ -20,5 +23,5 @@ Shall have a department of **management** to produce those titles:
 ***
 ***
 
-Those titles requires acquired science in [supervision](https://en.wikipedia.org/wiki/Supervision) and [people's management](https://en.wikipedia.org/wiki/People_Management).
+Those titles requires acquired science in [supervision](https://en.wikipedia.org/wiki/Supervision).
 
