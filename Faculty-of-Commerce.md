@@ -20,5 +20,5 @@ Shall have a department of **management** to produce those titles:
 ***
 ***
 
-Those titles requires acquired science in [supervision](https://en.wikipedia.org/wiki/Supervision).
+Those titles requires acquired science in [supervision](https://en.wikipedia.org/wiki/Supervision) and [people's management](https://en.wikipedia.org/wiki/People_Management).
 
