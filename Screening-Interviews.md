@@ -75,5 +75,11 @@
 `Senior DevOps Engineer [Linux Based]` is responsible to interview the:
 * Junior DevOps Engineer [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-DevOps-Engineer-%5BLinux-Based%5D-Screening)
 
+***
+***
+***
+***
 
+**`CTO`** is responsible to fill the vacant positions based on the human resources plan via sending a request to a specialized recruitment-company regarding the needed human resources, then it shall keep them up-to-date monthly about filling the vacant positions status. To close the request upon finishing it.
 
+Not on the fucken-ass which is used via the [sick team](https://en.wikipedia.org/wiki/HIV/AIDS) as the case now globally which is called [nepotism](https://en.wikipedia.org/wiki/Nepotism) and in تعريص Arabic. 
