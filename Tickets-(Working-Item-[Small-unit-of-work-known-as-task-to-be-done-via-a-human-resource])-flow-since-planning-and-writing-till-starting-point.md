@@ -15,7 +15,7 @@
 ***
 ***
 
-**MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS 0%, MORE IS [AN ILLEGAL ACT AND NOT ALLOWED](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)**
+**MANUFACTURING DEFECTS (MALFUNCTIONING, BUGS, ...) UPON COMPLETION IS `0%`, MORE IS [AN ILLEGAL ACT AND NOT ALLOWED](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)**
 
 ***
 
