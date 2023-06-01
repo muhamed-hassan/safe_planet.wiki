@@ -11,7 +11,7 @@
 * [List of Email Abbreviations](https://en.wikipedia.org/wiki/List_of_email_subject_abbreviations)
 
 * [Microsoft Outlook](https://en.wikipedia.org/wiki/Microsoft_Outlook)
-  - To be used inside a [respectful organization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) for internal/external communication purposes
+  - To be used inside a [respectful organization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) for internal/external communication purposes as an [EMPLOYEE](https://simple.wikipedia.org/wiki/Employee)
 
 * [Gmail](https://en.wikipedia.org/wiki/Gmail)
   - To be used for personal purposes as communication with other people and organizations.
