@@ -1,6 +1,6 @@
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/7ad3e299-3cbb-486b-a4d1-54fd6013acfb)
 
-[**`WARRIORS-SEAL`**](https://www.youtube.com/watch?v=oPA0z4W-kcU)
+[**`WARRIORS-SEAL - en`**](https://www.youtube.com/watch?v=oPA0z4W-kcU) => [END OF SHIT - ar](https://youtu.be/fOfAVvJ6r7k)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1029d640-1318-464c-b950-aee35172df84)
 
