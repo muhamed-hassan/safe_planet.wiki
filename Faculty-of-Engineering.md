@@ -2,6 +2,8 @@
 
 # For your good health before being evaporated kids, please do not mimic those [movies](https://youtu.be/aSHw3Huksd0) in real life, just depend on acquired science and skills to reach your destination: 
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/bbf6f673-6781-4c0c-94c1-ba0ee921e25e)
+
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/37bfc3a4-9cd9-4da2-8456-cd4d5565448c)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/152c8612-f040-4122-a17b-40f82d42974c)
