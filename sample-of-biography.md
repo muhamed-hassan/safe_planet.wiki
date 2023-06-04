@@ -150,5 +150,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ***
 
+### [What is a black hole in action ?](https://youtu.be/kOEDG3j1bjs)
+
 ![space-black-hole-va](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cb26a603-dfeb-4791-a45d-e301266dae99)
 
