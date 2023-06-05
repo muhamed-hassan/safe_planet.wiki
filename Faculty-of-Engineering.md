@@ -6,6 +6,8 @@
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6aef3a6a-4821-4160-98cb-f563b0fdbc18)
 
+[as a life lesson to kill the arrogants who stick to fake university certificates which do not reflect life needs AKA HGS](https://youtu.be/2AFqG8xXSSg?list=RDM3sxUE4eIac)
+
 # For your good health before being evaporated kids, please do not mimic those [movies](https://youtu.be/aSHw3Huksd0) in real life, just depend on acquired science and skills to reach your destination: 
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/bbf6f673-6781-4c0c-94c1-ba0ee921e25e)
