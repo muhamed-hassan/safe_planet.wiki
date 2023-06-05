@@ -2,6 +2,10 @@
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/abb3f77d-a38f-4082-ac1a-eed6eea057e6)
 
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cfa2e3a5-8b01-40c0-a9d4-8673896f748b)
+
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6aef3a6a-4821-4160-98cb-f563b0fdbc18)
+
 # For your good health before being evaporated kids, please do not mimic those [movies](https://youtu.be/aSHw3Huksd0) in real life, just depend on acquired science and skills to reach your destination: 
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/bbf6f673-6781-4c0c-94c1-ba0ee921e25e)
