@@ -84,11 +84,17 @@ Battle of good and evil is finite till the judgment day, but we as believers in 
 
 ***
 
-`Thieves of country's infrastructure are the first priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9146eb51-1843-4480-8666-7eefd575d6ec)
+
+`Thieves of a country's infrastructure are the first priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
+* [Internet service provider](https://en.wikipedia.org/wiki/Internet_service_provider)
+* [Telecom provider](https://en.wikipedia.org/wiki/Telecommunications)
 
 `Evaporate the target, don't leave tails. ✊️`
 
 Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https://en.wikipedia.org/wiki/The_Art_of_War)
+
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/66bfc65b-2c99-4be2-8010-6672ddac6598)
 
 ***
 
