@@ -1,5 +1,7 @@
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/8873c9e3-4390-4c62-8950-87f4ff91823a)
 
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/850c5e62-6a21-4e59-b081-c63644d26b82)
+
 # Hello mates 😇:
 
 There is no need for [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are stealing money under the cover of a governmental organization who sell shitty papers and forces shitty rules regarding jobs and faculties globally.
@@ -23,3 +25,4 @@ Then you have the right to work in a legal job in your country.
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0f54aca5-49e4-4243-9a64-0b629afefcfc)
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9e54e451-7947-4296-a63e-63c3010bc572)
