@@ -10,3 +10,7 @@ If you hold a legal degree as below:
 * University education level
 
 Then you have the right to work in a legal job in your country.
+
+***
+
+**`FYA:`** Applying non-harmful **Labor bureau** rules per country is enough.
