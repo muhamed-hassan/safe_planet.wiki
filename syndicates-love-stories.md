@@ -4,6 +4,8 @@
 
 There is no need for [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are stealing money under the cover of a governmental organization who sell shitty papers and forces shitty rules regarding jobs and faculties globally.
 
+**`syndicate`** can be called the result of sons of belly-dancers in dirty-language as they taught in their barns.
+
 ***
 
 If you hold a legal degree as below:
