@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/8873c9e3-4390-4c62-8950-87f4ff91823a)
+
 # Hello mates 😇:
 
 There is no need for [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are stealing money under the cover of a governmental organization who sell shitty papers and forces shitty rules regarding jobs and faculties globally.
