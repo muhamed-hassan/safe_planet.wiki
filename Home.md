@@ -86,7 +86,7 @@ Battle of good and evil is finite till the judgment day, but we as believers in 
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9146eb51-1843-4480-8666-7eefd575d6ec)
 
-[**`Thieves`**](https://en.wikipedia.org/wiki/Mercenary)` of a country's infrastructure are the first priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
+[**`Thieves`**](https://en.wikipedia.org/wiki/Mercenary)` of a country's infrastructure are the FIRST priority (MAIN BOTTLE NECK) to start manual-enterprise-information-systems effectively`
 * [Internet service provider](https://en.wikipedia.org/wiki/Internet_service_provider)
 * [Telecom provider](https://en.wikipedia.org/wiki/Telecommunications)
 
