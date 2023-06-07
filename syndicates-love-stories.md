@@ -14,3 +14,8 @@ Then you have the right to work in a legal job in your country.
 ***
 
 **`FYA:`** Applying non-harmful **Labor bureau** rules per country is enough.
+
+***
+
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0f54aca5-49e4-4243-9a64-0b629afefcfc)
+
