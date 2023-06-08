@@ -1,6 +1,6 @@
 # [Information Technology](https://en.wikipedia.org/wiki/Information_technology) [Ministry](https://en.wikipedia.org/wiki/Ministry_(government_department)):
 
-Shall be responsible to bring valuable projects that will develop the surrounding society to the [Information technology companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) according to their specialization, in the future.
+Shall be responsible to bring valuable projects that will develop the surrounding society to the [Information technology companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) according to their specialization, in the future 😇.
 
 ***
 
