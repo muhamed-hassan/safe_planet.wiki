@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/558ec349-0daa-4397-8162-f2385379bbdc)
+
 # Ministry of Manpower shall held responsible of:
 
 * Delivering an up-to-date book which contains available legal jobs with all details during the last year via a certain fees from the nearest postal-office based on the `education level` NOT on the fucken rumors which made via [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who do not know how to close the door while they're doing their shit 💩:
