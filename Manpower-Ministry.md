@@ -2,7 +2,7 @@
 
 # Ministry of Manpower shall held responsible of:
 
-* Delivering an up-to-date PDF book file which contains available legal jobs with all details during the last year via a certain fees from the nearest postal-office based on the `education level` NOT on the fucken rumors which made via [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who do not know how to close the door while they're doing their shit 💩:
+* Delivering a [soft copy](https://www.dictionary.com/browse/soft-copy) of available legal jobs with all details during the last year via a certain fees mailed as a [package](https://en.wikipedia.org/wiki/Parcel_post) from the nearest postal-office in a [pdf format](https://en.wikipedia.org/wiki/PDF) on a [usb-drive](https://en.wikipedia.org/wiki/USB_flash_drive) based on the `education level` NOT on the fucken rumors which made via [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who do not know how to close the door while they're doing their shit 💩:
   - Vocational education level
   - University education level
 
