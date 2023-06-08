@@ -2,6 +2,9 @@
 
 ### [The families of business-owners](https://en.wikipedia.org/wiki/Domestic_violence) globally came from [slaves-social-class](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA low-level tribes not like other clean species 🧬 as [humans](https://en.wikipedia.org/wiki/Human) which is an extreme-culture that shall be eliminated.
 
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/05c6789f-1829-4f37-b4e4-6546c07cb6ee)
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0151167a-3f70-4861-9842-933fae021d0d)
+
 # Here you have the criminal evidences and legal proofs on the [terrorists business owners 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) across the [globe](https://en.wikipedia.org/wiki/Earth) besides the extension of their families everywhere.
 
 ## [Defectors](https://youtu.be/qpgTC9MDx1o) from the [system](https://en.wikipedia.org/wiki/Government)
