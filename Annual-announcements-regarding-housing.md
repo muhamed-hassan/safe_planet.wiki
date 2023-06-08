@@ -1,4 +1,4 @@
-An up-to-date book contains vacant flats with details from the nearest postal-office via an annual subscription upon need.
+[Soft copy](https://www.dictionary.com/browse/soft-copy) of vacant flats with details mailed as a [package](https://en.wikipedia.org/wiki/Parcel_post) from the nearest postal-office in a [pdf format](https://en.wikipedia.org/wiki/PDF) on a [usb-drive](https://en.wikipedia.org/wiki/USB_flash_drive) via an annual subscription upon need.
 
 ***
 
