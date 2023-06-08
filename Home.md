@@ -1,6 +1,6 @@
 # [WikiLeaks](https://en.wikipedia.org/wiki/WikiLeaks) of [belly-dancers 😻 💃](https://youtu.be/tB8aS-2eURo) which are known today by [business owners 🛡 ❌](https://en.wikipedia.org/wiki/Mercenary) due to their catastrophic impact on the economy per country and the global ones. They are barbarian-nomadic-tribes and they'll be like this forever because they're not re-using the science widely due to their ignorance and not abiding by the system per each country. [Nepotism](https://en.wikipedia.org/wiki/Nepotism) runs in their [bloods 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Feces) because they are raised in barns to be slaves.
 
-### [The families of business-owners](https://en.wikipedia.org/wiki/Domestic_violence) globally came from [slaves-social-class](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA low-level tribes not like other clean species 🧬 as [humans](https://en.wikipedia.org/wiki/Human) which is an extreme-culture that shall be eliminated.
+### [The families of 🏳️‍🌈business-owners](https://en.wikipedia.org/wiki/Domestic_violence) globally came from [slaves-social-class](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA low-level tribes not like other clean species 🧬 as [humans](https://en.wikipedia.org/wiki/Human) which is an extreme-culture that shall be eliminated.
 
 ![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/05c6789f-1829-4f37-b4e4-6546c07cb6ee)
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0151167a-3f70-4861-9842-933fae021d0d)
