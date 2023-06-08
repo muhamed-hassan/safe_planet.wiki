@@ -8,4 +8,4 @@ Shall be responsible to bring valuable projects that will develop the surroundin
 
 * Automating paper-document-system of [postal offices](https://en.wikipedia.org/wiki/Post_office), [banks](https://en.wikipedia.org/wiki/Bank), ...
 
-* Developing reliable hardware in [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) and [telecom](https://en.wikipedia.org/wiki/Telecommunications) for effective services to end users.
+* Developing reliable hardware in [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) and [telecom](https://en.wikipedia.org/wiki/Telecommunications) for effective services to end users because those services are too shitty and shall be built from scratch on a green shiny stable ground 😇.
