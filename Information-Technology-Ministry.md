@@ -1,3 +1,6 @@
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/87d5ac68-d178-4b09-863e-ce8cd77754c4)
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/4e29ecc6-b809-4fb1-80a6-384d92901d96)
+
 # [Information Technology](https://en.wikipedia.org/wiki/Information_technology) [Ministry](https://en.wikipedia.org/wiki/Ministry_(government_department)):
 
 Shall be responsible to bring valuable projects that will develop the surrounding society to the [Information technology companies](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) according to their specialization, in the future 😇.
