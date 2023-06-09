@@ -2,6 +2,8 @@
 
 ***
 
+0. [Legal working conditions globally as a HUMAN](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
+
 1. [Preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation)
 
 2. [Preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
