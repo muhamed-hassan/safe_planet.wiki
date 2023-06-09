@@ -12,7 +12,7 @@ Salary is paid in **local currency per country**, if other that is found, then y
 
 ***
 
-Abiding by non-harmful laws of **Labour-Bureau**
+Abiding by non-harmful laws of **Labour-Bureau** as fucken [human-rights](https://en.wikipedia.org/wiki/Human_rights)
 
 ***
 
