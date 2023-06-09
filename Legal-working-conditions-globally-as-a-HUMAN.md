@@ -12,6 +12,10 @@ Salary is paid in **local currency per country**, if other that is found, then y
 
 ***
 
+Abiding by non-harmful laws of **Labour-Bureau**
+
+***
+
 [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
 * 8 hours per day
 * 5 days per week
