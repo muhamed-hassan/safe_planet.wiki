@@ -33,3 +33,8 @@ Don't forget your right:
 ***
 
 [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
+
+***
+***
+
+[**`Template of a legal contract`**](https://en.wikipedia.org/wiki/Contract)
