@@ -16,7 +16,7 @@ Salary is paid in **local currency per country**, if other that is found, then y
 
 Abiding by non-harmful laws of **Labour-Bureau** as fucken [human-rights](https://en.wikipedia.org/wiki/Human_rights)
 
-Doing **one job** at a time based on a mutual agreement between the employee and the organization utilizing a [JD](https://en.wikipedia.org/wiki/Job_description).
+Doing **one job** at a time based on a mutual legally written agreement between the employee and the organization utilizing a [JD](https://en.wikipedia.org/wiki/Job_description).
 
 ***
 
