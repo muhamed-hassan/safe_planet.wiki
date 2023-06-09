@@ -1,3 +1,5 @@
+![giphy (6)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/944576b2-a4d9-4be5-a357-2afae4552140)
+
 **`Work-period`** is determined since **day 1** of work till **retirement age of 60 years** to both males and females NOT other unknown fucken types as [transgenders](https://github.com/muhamed-hassan/safe_planet/wiki#wikileaks-of-belly-dancers---which-are-known-today-by-business-owners---due-to-their-catastrophic-impact-on-the-economy-per-country-and-the-global-ones-they-are-barbarian-nomadic-tribes-and-theyll-be-like-this-forever-because-theyre-not-re-using-the-science-widely-due-to-their-ignorance-and-not-abiding-by-the-system-per-each-country-nepotism-runs-in-their-bloods--%EF%B8%8F-because-they-are-raised-in-barns-to-be-slaves) who shall get evaporated from the land upon identification.
 
 [Salary 💶 💳](https://en.wikipedia.org/wiki/Salary) is determined as the minimum wage that is announced via the [government](https://en.wikipedia.org/wiki/Government) periodically plus ➕ the amount of the added value from the employee which is measured by its skills, knowledge and expertise per [country](https://en.wikipedia.org/wiki/Country).
@@ -38,3 +40,15 @@ Don't forget your right:
 ***
 
 [**`Template of a legal contract`**](https://en.wikipedia.org/wiki/Contract)
+
+***
+
+![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1eac1f97-d687-4e2e-b7f7-3545a0d85031)
+![giphy (4)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/266a191f-d97c-40e2-b958-1a93909d47f6)
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/373db115-2659-45aa-b467-6aabe91a6115)
+![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b1e35f5f-5eb9-45a1-916b-ab3623d07e5a)
+
+![giphy (5)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fc3b8023-d031-4690-9fe2-ac69d56caa72)
+
+![giphy (7)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/53776f3a-b0e3-4aae-9dd4-3b3865550c7f)
+
