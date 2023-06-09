@@ -4,18 +4,26 @@
 
 You earned it 👍. No one is eligible to ask you [what is your expected salary 🤪](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Expected-Package-comics).
 
-* Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
+Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
 
-* [List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
+[List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
 
-* [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
-  - 8 hours per day
-  - 5 days per week
+***
 
-* You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
+[Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
+* 8 hours per day
+* 5 days per week
 
-* Don't forget your right 
-  - in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
-  - and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
+***
 
-* [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
+You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
+
+***
+
+Don't forget your right: 
+* in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
+* and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
+
+***
+
+[Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
