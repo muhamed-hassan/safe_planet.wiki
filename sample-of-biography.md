@@ -37,6 +37,8 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 * Real personality will be known after your death (hell or heaven) because it can not 🤔 be measured 📏 via any scale on the universe between different ALLAH's creatures 😇 during the life before wiping out the entire universe.
   - [Have fun 😉](https://www.youtube.com/watch?v=mT9RgRXpcmM), little sluts before doing the first stone in stabilization plans that will provide stable jobs to university grads by 100 % which will prevent declaring a nuclear war 💥 ☢ on the [illegal families 🥋 🥊 🎳 ⚽ 🏈 🏓](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
+**`Hobbies:`** hunting down countryside savage dogs 😍 AKA المعيز السايبة
+
 ## Samples videos 🎥 🎞 🎬 📽 📺 📼:
 * [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
   - [Batman 🦇](https://www.youtube.com/watch?v=bu6EBd3rPmI)
