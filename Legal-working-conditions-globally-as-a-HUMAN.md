@@ -18,6 +18,8 @@ Abiding by non-harmful laws of **Labour-Bureau** as fucken [human-rights](https:
 
 Doing **one job** at a time based on a mutual legally written agreement between the employee and the organization utilizing a [JD](https://en.wikipedia.org/wiki/Job_description).
 
+[BTW](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#by-the-way)
+
 ***
 
 [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
