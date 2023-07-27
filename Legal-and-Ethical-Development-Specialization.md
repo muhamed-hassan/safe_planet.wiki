@@ -105,3 +105,12 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 
 * Don't go like a fucken sheep [🦄 🐑 🦚 🐭 🐷 🙈 🙉 🙊 🐍 🐁](https://en.wikipedia.org/wiki/Joker_(character)) after mother fuckers thieves who wants to make money as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) by upgrading a version without knowing the reason. The science taught inside the university is enough. Upgrading a version shall always be internally implicit because the explicit features shall be reused as long as it get exposed to the user regardless of his/her level (from 0/1 - on/off till developer level). It's nice to check how a [programming language is baked inside a university before see the light](https://en.wikipedia.org/wiki/Compiler) 👴♂👵♀💪👌📚📊🤲.
   - Bloody hell 😉 💪 reference to check if you got some free time mate 😇 => [`Compiler Construction`](https://en.wikibooks.org/wiki/Compiler_Construction)
+
+***
+***
+
+### Coding is a science not a talent acquired from prostitution business families 🤣
+
+Code is written based on a science 📚 AKA programming and is created based on mathematics utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count by hand or even 1 + 1.
+
+So if you try learn how to code in a certain specialization ✅, you should not repeat ☠️ ⚠️ ⛔ 🚫 ❌ 💩 the same academic-mistake 🙈 🙉 🙊 globally 🌍 🌎 🌏 which is writing the code by luck which is concluding the code statements as mathematical steps in solving a certain problem 🦄 🐷 👎 AKA misunderstandable bunch of unrelated illogical (x, y, z and om ahmed).
