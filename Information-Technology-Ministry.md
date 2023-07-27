@@ -7,7 +7,7 @@ Shall be responsible to bring valuable projects that will develop the surroundin
 
 ***
 
-### Examples:
+### Examples on projects that shall be brought by information-technology-ministry to information-technology-association according to its established economical entities:
 
 * Automating paper-document-system of [postal offices](https://en.wikipedia.org/wiki/Post_office), [banks](https://en.wikipedia.org/wiki/Bank), ...
 
