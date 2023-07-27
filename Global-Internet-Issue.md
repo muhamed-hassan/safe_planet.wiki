@@ -1,3 +1,7 @@
+![Wired-vs-Wireless-Networking-b915a5950e8e4241a5520703d2b2d255](https://github.com/muhamed-hassan/safe_planet/assets/17825804/dcf6caea-0d77-49fe-8721-c2fb32fdc955)
+
+***
+
 [Internet](https://en.wikipedia.org/wiki/Internet) shall be installed into houses in unlimited speed with unlimited download📥/upload📤 quota size utilizing [wireless-technologies](https://en.wikipedia.org/wiki/Wireless) from the satellite-receiver 📡 per country directly with reasonable monthly subscription because its a one of [human rights](https://en.wikipedia.org/wiki/Human_rights) but due to the current mother fuckers ignorants terrorists, this will be delayed a bit for around 1,000 years or so till the vanishment of those nomadic tribes and having a full control over their asses as always 😇 mates.
 
 Which means, no need to current useless wires who causes a lot of fake downtime issues 🤣. 
