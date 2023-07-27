@@ -1,1 +1,3 @@
-TODO
+Internet shall be installed into houses in unlimited speed with unlimited download📥/upload📤 quota size utilizing wireless-technologies from the satellite-receiver per country directly with reasonable monthly subscription because its a one of human rights but due to the current mother fuckers ignorants terrorists, this will be delayed a bit for around 1,000 years or so till the vanishment of those nomadic tribes and having a full control over their asses as always 😇.
+
+Which means, no need to current useless wires who causes a lot of fake downtime issues. 
