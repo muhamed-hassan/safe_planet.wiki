@@ -28,6 +28,8 @@
 
 12. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
+13. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
+
 ***
 
 ![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
