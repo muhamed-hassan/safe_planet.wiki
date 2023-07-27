@@ -1,1 +1,17 @@
-TODO
+First of all, you need to teach yourself who to be an approachable being using this [guide](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills).
+
+Having a clear vision over the contents AKA the bird's eye.
+
+Using wise communication skills to deliver the contents that will be developed later via the students subconsciously without putting them under stress as proper voice tone and the smooth flow of points under demonstration AKA the logical connections between points otherwise you can consider the demonstrator as a thief which does not belong to the place.
+
+Using white background and pleasant colors with less words inside the pdf-presentation as much as you can AKA utilize the technology in your era, assholes, to avoid the brain distraction during the demonstration.
+
+Make sure that the students have their human rights given to them as proper social distancing applied on desks besides good lighting and air conditioning.
+
+Be on time as a demonstrator because it is a sign of a mutual respect to both the organization where you work and the students otherwise you can consider the demonstrator as a thief which does not belong to the place.
+
+Wearing human clothes not other than that as whores and uneducated people.
+
+Check the [Self-care guideline](https://github.com/muhamed-hassan/self-care) to be professional in your life and not be treated as thieves and terrorists.
+
+The main objective is to produce good citizens later NOT raising young terrorists, pitches.
