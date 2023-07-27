@@ -111,6 +111,6 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 
 ### Coding is a science not a talent acquired from prostitution business families 🤣
 
-Code is written based on a science 📚 AKA programming and is created based on mathematics utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count by hand or even 1 + 1.
+Code is written based on a science 📚 AKA [programming](https://en.wikipedia.org/wiki/Computer_programming) and is created based on [mathematics](https://en.wikipedia.org/wiki/Mathematics) utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count by hand or even 1 + 1.
 
 So if you try learn how to code in a certain specialization ✅, you should not repeat ☠️ ⚠️ ⛔ 🚫 ❌ 💩 the same academic-mistake 🙈 🙉 🙊 globally 🌍 🌎 🌏 which is writing the code by luck which is concluding the code statements as mathematical steps in solving a certain problem 🦄 🐷 👎 AKA misunderstandable bunch of unrelated illogical (x, y, z and om ahmed).
