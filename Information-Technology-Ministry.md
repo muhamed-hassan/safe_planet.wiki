@@ -17,4 +17,4 @@ Shall be responsible to bring valuable projects that will develop the surroundin
 
 ***
 
-Labor inside this ministry shall be an educated staff who having a legal PHD degree in different engineering displaces with real practical experience not people who got their dirty thoughts from their porn movies and their cartoons. 
+Labor inside this ministry shall be an educated staff who having a legal PHD degree in different engineering disciplines with real practical experience not people who got their dirty thoughts from their porn movies and their cartoons. 
