@@ -52,3 +52,12 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 **Life Wisdom:** 
 
 Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
+
+***
+***
+
+### Get underlying machine's specifications AKA double checking the machine you have bought.
+
+![1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ea5af54e-c9d1-4cf7-8b1f-95261019fa03)
+
+![2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d8a08478-ded2-4760-872e-e25653f69d64)
