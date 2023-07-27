@@ -24,6 +24,8 @@
 
 10. [syndicates love stories](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
 
+11. [Global Internet 🌐 Issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue)
+
 ***
 
 ![information-technology-1](https://user-images.githubusercontent.com/17825804/233274808-fbfddeed-9167-40b8-9e36-4e977162f7fd.jpg)
