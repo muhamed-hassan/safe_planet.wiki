@@ -14,3 +14,7 @@ Shall be responsible to bring valuable projects that will develop the surroundin
 * Developing reliable hardware in [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) and [telecom](https://en.wikipedia.org/wiki/Telecommunications) for effective services to end users because those services are too shitty 💩 and shall be built from scratch on a [green shiny stable ground 😇](https://github.com/muhamed-hassan/safe_planet/wiki#those-governmental-services-shall-get-investigated-first-because-it-affects-a-country-underlying-infrastructure).
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0f5bc1ae-91fa-4ec5-bb1a-4fdcaffa96c9)
+
+***
+
+Labor inside this ministry shall be an educated staff who having a legal PHD degree in different engineering displaces with real practical experience not people who got their dirty thoughts from their porn movies and their cartoons. 
