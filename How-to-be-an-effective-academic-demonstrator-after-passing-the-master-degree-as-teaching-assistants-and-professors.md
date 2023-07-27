@@ -1,4 +1,4 @@
-First of all, you need to teach yourself who to be an approachable being using this [guide](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills).
+First of all, you need to teach yourself how to be an approachable person using this [guide](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills).
 
 Having a clear vision over the contents AKA the bird's eye.
 
