@@ -4,6 +4,10 @@
 
 ***
 
+Those specifications are variable with time depending on multiple factors as component under installation requirements and hardware limitations.
+
+***
+
 [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
 
 [Xeon processor](https://en.wikipedia.org/wiki/Xeon)
