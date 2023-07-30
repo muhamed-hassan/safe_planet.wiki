@@ -17,4 +17,8 @@ Shall be responsible to bring valuable projects that will develop the surroundin
 
 ***
 
-Labor inside this ministry shall be an educated staff who having a legal PHD degree in different engineering disciplines with real practical experience not people who got their dirty thoughts from their porn movies and their cartoons. 
+Labor inside this ministry shall be an educated staff who having a legal PHD degree in different engineering disciplines with real practical experience not people who got their dirty thoughts from their porn movies and their cartoons.
+
+***
+
+Working in `information-technology` field shall be based on science not a drag-drop profession based on toys came to light as a paranormal phenomena from the barbarians witchers who did not even attend the school and have fake money and can buy things that do not fit their social state which belongs to slaves uncontacted people. 
