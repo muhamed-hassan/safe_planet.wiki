@@ -9,5 +9,5 @@ Which means, no need to current useless wires who causes a lot of fake downtime 
 Internet lines are corrupted globally and too slow due to the lazy asses who added them over landlines which shall be separated and each one shall be charged in an individual manner upon need.
 
 ### FYI:
-* Cellular-lines 📱 are the evolvement of landlines ☎️.
-* Landlines ☎️ should be established via wireless-technologies since the beginning using certain mechanisms similar to Cellular-lines 📱.
+* Cellular-lines 📱 are the evolvement of [landlines ☎️](https://en.wikipedia.org/wiki/Landline).
+* [Landlines ☎️](https://en.wikipedia.org/wiki/Landline) should be established via wireless-technologies since the beginning using certain mechanisms similar to Cellular-lines 📱.
