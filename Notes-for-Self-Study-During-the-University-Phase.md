@@ -54,4 +54,4 @@ Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself i
 
 ### [How to control a Windows-OS service?](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-control-a-Windows%E2%80%90OS-service%3F)
 
-
+### [How to speed up the Windows‐OS startup?](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-speed-up-the-Windows%E2%80%90OS-startup%3F)
