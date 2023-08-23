@@ -4,12 +4,21 @@
 
 ![Topic 0 - 0](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1166f10d-f6ae-4e01-9144-249dfab9d6a3)
 
+***
+
+### Disabling the startup of applications:
+
 ![Topic 0 - 1 a](https://github.com/muhamed-hassan/safe_planet/assets/17825804/dc7d8afa-c1cf-4089-9848-1a081e99da5a)
 
 ![Topic 0 - 1 b](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b8bf759c-d244-4f62-8477-86977f9e61ab)
 
+***
+
+### Disabling the startup of services:
+
 ![Topic 0 - 2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/42cb9be4-db8b-42c6-bf11-f17946389cce)
 
+***
 ***
 
 ### Benefits:
