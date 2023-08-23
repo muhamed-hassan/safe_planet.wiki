@@ -50,27 +50,8 @@ Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself i
 ***
 ***
 
-### Get underlying machine's specifications AKA double checking the machine you have bought.
+### [Get underlying machine's specifications AKA double checking the machine you have bought.](https://github.com/muhamed-hassan/safe_planet/wiki/Get-underlying-machine's-specifications-AKA-double-checking-the-machine-you-have-bought)
 
-Press `Window` button AND `R` button together to get the below **run-dialog**
+### [How to control a Windows-OS service?](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-control-a-Windows%E2%80%90OS-service%3F)
 
-![windows_run](https://github.com/muhamed-hassan/safe_planet/assets/17825804/037cab52-9678-4ffa-8f0a-947722f1f4fb)
 
-![1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ea5af54e-c9d1-4cf7-8b1f-95261019fa03)
-
-![2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d8a08478-ded2-4760-872e-e25653f69d64)
-
-***
-***
-
-### How to control a Windows-OS service?
-
-Press `Window` button AND `R` button together to get the below **run-dialog**
-
-![windows_run](https://github.com/muhamed-hassan/safe_planet/assets/17825804/037cab52-9678-4ffa-8f0a-947722f1f4fb)
-
-![0 - Open services control window](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e84e8876-bf6f-4f81-972c-d1cdfeaf0cd2)
-
-![1 - Click on properties of the service](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cda25fce-2c74-455c-bda5-17177eb30e28)
-
-![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/103cc383-bb42-443a-9f6f-6190ad4cc6ac)
