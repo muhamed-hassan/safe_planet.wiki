@@ -84,4 +84,4 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 * [Example 2](https://github.com/muhamed-hassan/messaging-poc)
 * [Example 3](https://github.com/muhamed-hassan/one_system_security_poc)
 * [Example 4](https://github.com/muhamed-hassan/profiling)
-
+* [Example 5](https://github.com/muhamed-hassan/ci-cd-template)
