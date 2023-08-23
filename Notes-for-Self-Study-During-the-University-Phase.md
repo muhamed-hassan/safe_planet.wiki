@@ -1,11 +1,5 @@
 ![4521334](https://user-images.githubusercontent.com/17825804/220900828-c2acdf56-1693-4516-9824-74be9577c891.jpg)
 
-![background](https://user-images.githubusercontent.com/17825804/220900870-89e8276e-53a8-4f9d-8d0c-9e4813324aea.jpg)
-
-![1176261](https://user-images.githubusercontent.com/17825804/220900890-164fb5d7-d667-464d-85fb-10f8406a2ca5.png)
-
-![wp2035999](https://user-images.githubusercontent.com/17825804/220900905-62cc6cdd-9f46-4957-8a7f-de8856ddfc2b.jpg)
-
 # > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
 ***
@@ -65,3 +59,18 @@ Press `Window` button AND `R` button together to get the below **run-dialog**
 ![1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ea5af54e-c9d1-4cf7-8b1f-95261019fa03)
 
 ![2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d8a08478-ded2-4760-872e-e25653f69d64)
+
+***
+***
+
+### How to control a Windows-OS service?
+
+Press `Window` button AND `R` button together to get the below **run-dialog**
+
+![windows_run](https://github.com/muhamed-hassan/safe_planet/assets/17825804/037cab52-9678-4ffa-8f0a-947722f1f4fb)
+
+![0 - Open services control window](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e84e8876-bf6f-4f81-972c-d1cdfeaf0cd2)
+
+![1 - Click on properties of the service](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cda25fce-2c74-455c-bda5-17177eb30e28)
+
+![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/103cc383-bb42-443a-9f6f-6190ad4cc6ac)
