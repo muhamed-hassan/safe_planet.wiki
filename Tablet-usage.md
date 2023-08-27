@@ -12,4 +12,4 @@ You will need to buy a tablet saver as well.
 
 ![PixelTablet-TurtleSkin-Black](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c10897ce-5aec-4348-a4a0-f2978746281d)
 
-![For-Mediacom-SmartPad-10-1-S4-10-1-inch-Universal-Tablet-Cover-Case-Free-Stylus](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c9ba4e9c-07af-4075-93c3-416b8ee816cf)
+
