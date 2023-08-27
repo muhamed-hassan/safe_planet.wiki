@@ -12,4 +12,4 @@ You will need to buy a tablet saver as well.
 
 ![PixelTablet-TurtleSkin-Black](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c10897ce-5aec-4348-a4a0-f2978746281d)
 
-
+![714+49QUhML _AC_UF1000,1000_QL80_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/699d1091-3152-4c17-9925-397b5be11ad5)
