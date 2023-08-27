@@ -63,3 +63,5 @@ Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself i
 `If you can not control the `[touch-pad](https://en.wikipedia.org/wiki/Touchpad)`, then you have to buy a `[wired-usb-mouse](https://github.com/muhamed-hassan/safe_planet/wiki/Wired-USB-Mouse)` to be connected to the laptop and be used later instead of `[touch-pad](https://en.wikipedia.org/wiki/Touchpad).
 
 [`Why you might need to buy a tablet?`](https://github.com/muhamed-hassan/safe_planet/wiki/Tablet-usage)
+
+[`Suggested routers for home.`](https://github.com/muhamed-hassan/safe_planet/wiki/Wireless-Routers)
