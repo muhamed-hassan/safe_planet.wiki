@@ -41,6 +41,12 @@ Don't forget your right:
 [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
 
 ***
+
+Adhering to the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of the work.
+
+**FYA:** you have to report employees to the police who violates this privacy law because they're considered as dangerous terrorists who put a country in a danger.
+
+***
 ***
 
 [**`Template of a legal contract`**](https://en.wikipedia.org/wiki/Contract)
