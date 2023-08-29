@@ -9,7 +9,7 @@ Any software that is made for spying or hacking purposes whether on mobile or co
 * download the records of calls in a certain mobile.
 * ...
 
-Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of others.
+Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of others which is considered a [cybercrime](https://en.wikipedia.org/wiki/Cybercrime).
 
 ***
 
