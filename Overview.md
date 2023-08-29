@@ -67,3 +67,5 @@
     - Setup can include infrastructure setup as STABLE internet connection and [video-conference tools](https://en.wikipedia.org/wiki/Videotelephony) besides others ...   
 
 * [**`Citizenship to foreigners ⚠ ❌`**](https://en.wikipedia.org/wiki/Citizenship) shall not be given, just the right to do something useful which is can not be done via the people of a country.
+
+So, why the fuck the **`ministry-of-emigration`** do exist ??? why those mercenaries bring thieves to a country while its own people still suffering from bad living circumstances !!!
