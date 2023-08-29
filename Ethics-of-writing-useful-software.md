@@ -22,3 +22,4 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 ![Prevent-Cybercrime-Feature](https://github.com/muhamed-hassan/safe_planet/assets/17825804/08e0e595-115e-4073-9038-7e72a9b419a4)
 
+![-1x-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/42f30634-c389-4e8c-959c-1d9abf792a79)
