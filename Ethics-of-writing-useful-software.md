@@ -17,7 +17,7 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 ***
 
-**`FYA/FYI:`** There is no legal way to install such nasty software whether inside a governmental organization or an economical organization or for personal usage. This is called corruption that put the entire organization to justice upon identification and execution later.
+**`FYA/FYI:`** There is no legal way to install such nasty software whether inside a governmental organization or an economical organization or for personal usage. This is called [_corruption_](https://en.wikipedia.org/wiki/Corruption) that put the entire organization to justice upon identification and execution later.
 
 **`Life wisdom:`** If you fuck, then fuck hard in a planned direct way till judgment day. Do not be as assholes who spies on others to share their personal information in a sneaky way for personal gains as discredit them. 
 
