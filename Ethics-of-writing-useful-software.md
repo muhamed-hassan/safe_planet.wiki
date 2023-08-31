@@ -21,6 +21,12 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 **`Life wisdom:`** If you fuck, then fuck hard in a planned direct way till judgment day. Do not be as assholes who spies on others to share their personal information in a sneaky way for personal gains as discredit them. 
 
+### For more information regarding automating paper-document-system AKA some of real life needs not SEX-SHOPS as the aforementioned stuff:
+
+* [Paperless society](https://en.m.wikipedia.org/wiki/Paperless_society)
+* [Paperless office](https://en.m.wikipedia.org/wiki/Paperless_office)
+* [Meaning of Paperless](https://www.dictionary.com/browse/paperless)
+
 ***
 ***
 
