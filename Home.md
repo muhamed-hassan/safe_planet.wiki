@@ -7,7 +7,7 @@
 
 # Here you have the criminal evidences and legal proofs on the [terrorists business owners 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) across the [globe](https://en.wikipedia.org/wiki/Earth) besides the extension of their families everywhere.
 
-# نتيجة الحمل للفلاحين البلطجية العربجية عالميا المندمجين بشكل غير قانونى وغير أخلاقى داخل المجتمع بكل دولة - حيث يجب إعدامهم على الفور من شدة خطورتهم على الغير
+# حفلة التوسعة الشرجية و نتيجة الحمل للفلاحين البلطجية العربجية عالميا المندمجين بشكل غير قانونى وغير أخلاقى داخل المجتمع بكل دولة - حيث يجب إعدامهم على الفور من شدة خطورتهم على الغير
 
 ## [Defectors](https://youtu.be/qpgTC9MDx1o) from the [system](https://en.wikipedia.org/wiki/Government)
 
