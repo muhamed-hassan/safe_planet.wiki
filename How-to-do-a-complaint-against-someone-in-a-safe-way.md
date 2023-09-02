@@ -1,4 +1,4 @@
-If someone mistreated you, whether during your onboarding process or after that, then you have to collect your thoughts and do a **COMPLAINT** against that person in a written way whether using a paper or an email depending on the maturity of the organization where you work.
+If someone mistreated you, whether during your onboarding process or after that, then you have to collect your thoughts and do a [**COMPLAINT**](https://en.wikipedia.org/wiki/Complaint) against that person in a written way whether using a paper or an email depending on the maturity of the organization where you work.
 
 **`FYI/FYA:`** You have to write down the bad doings of that person to you AKA it's damage effect to yourself.
 
