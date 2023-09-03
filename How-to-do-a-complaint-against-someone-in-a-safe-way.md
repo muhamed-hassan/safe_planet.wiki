@@ -1,4 +1,4 @@
-If someone [mistreated](https://en.wikipedia.org/wiki/Abuse) you, whether during your onboarding process or after that, then you have to collect your thoughts and do a [**COMPLAINT**](https://en.wikipedia.org/wiki/Complaint) against that person in a written way whether using a paper or an email depending on the maturity of the organization where you work.
+If someone [mistreated](https://en.wikipedia.org/wiki/Abuse)/[harassed](https://en.wikipedia.org/wiki/Workplace_harassment)/[bullied](https://en.wikipedia.org/wiki/Workplace_bullying) you, whether during your onboarding process or after that, then you have to collect your thoughts and do a [**COMPLAINT**](https://en.wikipedia.org/wiki/Complaint) against that person in a written way whether using a paper or an email depending on the maturity of the organization where you work.
 
 **`FYI/FYA:`** You have to write down the bad doings of that person to you AKA it's damage effect to yourself.
 
@@ -22,4 +22,7 @@ Your title is Scrum Master (Team Lead)
 
 **Exceptional case:** report that complaint to the police mentioning the status with the organization
 
+***
+***
 
+Another useful [reference](https://www.wikihow.com/Deal-with-Workplace-Bullying-and-Harassment) to handle mother fuckers properly.
