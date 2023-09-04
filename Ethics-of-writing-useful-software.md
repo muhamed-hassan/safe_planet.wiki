@@ -4,7 +4,7 @@
 
 A produced software should be useful to the society utilizing its given services to users regardless of their type.
 
-Any software that is made for spying or hacking purposes whether on mobile or computer shall be vanished along with the terrorists (mercenaries) who are using them whether inside a governmental entities or economical entities or even for personal usage.
+Any software that is made for spying or hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are using them whether inside a governmental entities or economical entities or even for personal usage.
 
 ***
 
