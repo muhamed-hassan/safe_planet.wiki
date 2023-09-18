@@ -10,4 +10,7 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 ***
 
-![pexels-david-mcbee-1546168](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5577b2fc-7c59-457c-9695-f13a0139a9e0)
+![1200px-Wohnsiedlung-Wassertorplatz-Bergfriedstr-Berlin-Kreuzberg-Okt-2016](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5e7a4406-2195-492d-929b-ff306d648796)
+
+![233531333_4204466853001994_6137904789485555698_n-1024x768](https://github.com/muhamed-hassan/safe_planet/assets/17825804/93f909dc-c925-441f-bbd5-53d4f4027a9b)
+
