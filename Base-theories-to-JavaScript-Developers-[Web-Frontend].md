@@ -43,6 +43,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   
 ***
 
+#### Please visit this [link](https://github.com/muhamed-hassan/safe_planet/wiki/Full-stack-developer-joke) for jokes 🤣 to avoid being a naive
+
+***
+
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [React](https://reactjs.org/docs/getting-started.html)
