@@ -1,4 +1,4 @@
-How the fuck a developer can be both frontend and backend developer at the same time with the same amount of salary with the same fake mind that can not follow up on the career path as monkeys 🙈 🙉 🙊 globally.
+How the fuck a developer can be both frontend and backend developer at the same time with the same amount of salary with the same fake mind that can not follow up on the [career path](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources) as monkeys 🙈 🙉 🙊 globally.
 
 ***
 
