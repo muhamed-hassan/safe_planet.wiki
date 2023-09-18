@@ -47,3 +47,15 @@ Nice to practice using strategic games to know how to use the underlying resourc
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master).
 
 It's nice to read a bit in your spare times about [`people's management`](https://en.wikipedia.org/wiki/People_Management)
+
+***
+***
+
+## Kicking ass the fagots upon identification:
+
+You have to take care of the employees who violates the work ethics/rules upon identification to keep the organisation clean/safe as much as you can from assholes as an employee who have a managerial/supervision duties.
+
+### Rules:
+
+* Three sequential warning letters AKA one per violation beside a proper incremental discount from the salary also you have to face that employee about the situation trying to limit such incidents next time AKA behave it as much as you can and try to deep dive into its personality to know what is the reason of such doing because it might need health support as mental treatment
+* [Reporting the incident to the police](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station) after immediate termination due to the severity of such employee on the fourth violation
