@@ -65,3 +65,5 @@ Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself i
 [`Why you might need to buy a tablet?`](https://github.com/muhamed-hassan/safe_planet/wiki/Tablet-usage)
 
 [`Suggested routers for home.`](https://github.com/muhamed-hassan/safe_planet/wiki/Wireless-Routers)
+
+[`You might need to buy a printer.`](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
