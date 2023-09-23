@@ -11,6 +11,7 @@ Any kind of illegal unauthorized unacceptable surveillance by the law. Old schoo
 ***
 
 ### Nasty examples:
+
 * spying on mobiles to hear what goes around in a certain perimeter, if a strange pitch get your mobile number and wants to play a whores game.
 * download the records of calls in a certain mobile.
 * controlling the hacked mobile to the extent that let the corrupted employee be able to open/close the camera and bring personal photos for [blackmailing](https://www.dictionary.com/browse/blackmail) purposes.
