@@ -4,13 +4,17 @@
 
 A produced software should be useful to the society utilizing its given services to users regardless of their type.
 
-Any software that is made for spying or hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are using them whether inside a governmental entities or economical entities or even for personal usage.
+Any software that is made for spying/hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are using them whether inside a governmental entities or economical entities or even for personal usage.
+
+Any kind of illegal unauthorized unacceptable surveillance by the law. Old school always fucks down to the grave or even ashes is better 😉.
 
 ***
 
 ### Nasty examples:
 * spying on mobiles to hear what goes around in a certain perimeter, if a strange pitch get your mobile number and wants to play a whores game.
 * download the records of calls in a certain mobile.
+* controlling the hacked mobile to the extent that let the corrupted employee be able to open/close the camera and bring personal photos for [blackmailing](https://www.dictionary.com/browse/blackmail) purposes.
+* the mother fucker corrupted officer can hear what goes around the mobile within a certain perimeter.
 * ...
 
 Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of others which is considered a [cybercrime](https://en.wikipedia.org/wiki/Cybercrime).
@@ -26,6 +30,12 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 * [Paperless society](https://en.m.wikipedia.org/wiki/Paperless_society)
 * [Paperless office](https://en.m.wikipedia.org/wiki/Paperless_office)
 * [Meaning of Paperless](https://www.dictionary.com/browse/paperless)
+
+***
+
+ISIS the most dangerous tribes of terrorists on the planet installed surveillance systems via dark-magic within the #security_authorities to its agents (corrupted officers AKA mercenaries along with their families till the most degree) who are using it unofficially per each country globally for terrorism purposes and they get evaporated after that upon identification. Other hungry dogs can be business owners as well. On the move to execute those pitches till giving the green flag of removal of their shit 💩 completely to start doing good deeds on green stable ground 😇. Those corrupted officers should pay each salary they have given to the government because they do not have any honor due to their nasty doings. Execution or evaporation is not enough to them. They still insisting on classifying people based on their collected data AKA [racism](https://en.wikipedia.org/wiki/Racism). So please be aware that your national-id card should hold ONLY [colored photo, full name, generated unique id] and this is considered enough to do any kind of paperwork within your country.
+
+**`FYA:`** if someone said that education and school is not necessary, then you can consider it as an ignorant terrorist who is living on fake money. 
 
 ***
 ***
