@@ -13,7 +13,7 @@ Hope you're doing well.
 
 We are pleased to let you know that you are invited to `<interview type>` on `<day month year hh:mm timezone>` for the open vacancy of `<position name>`.
 
-`<interview location details>`
+`<interview location details beside google-maps-point for live tracking purposes upon need>`
 
 Just let us know if you faced any troubles to attend the appointment, so we can reschedule at another suitable time.
 
