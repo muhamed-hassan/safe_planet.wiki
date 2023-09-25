@@ -10,4 +10,10 @@ Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the
 
 ***
 
+[How to print a document?](https://www.wikihow.com/Print-a-Document). `Choose windows-os one`
+
+**`FYI/FYA:`** The same way of thinking can be applied on similar application as pdf-reader for instance.
+
+***
+
 ![384035-printersregular-dell-e310dw](https://github.com/muhamed-hassan/safe_planet/assets/17825804/8852ded8-7ce0-4f18-adfb-831e1ea069ca)
