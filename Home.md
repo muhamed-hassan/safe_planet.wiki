@@ -154,3 +154,7 @@ Misusing security authorities training considered a defection from the system wh
 
 A [vehicle registration plate](https://en.wikipedia.org/wiki/Vehicle_registration_plate) of both military and police is not made for individuals, however it's made for vehicles that belongs to their governmental entities. So, if you found a person who hold a **vehicle registration plate** that belong to military or police, then you can consider this person as a corrupted person beside the department that issue this kind of plates for personal usage.
 
+It can steal real-weapons or important documents under the cover of that plate and you can imagine the worst scenarios as well !!!. Besides it can sell them to mercenaries to support their shit. 
+
+**`FYI:`** Military or police officer should wear its **governmental uniform** that represents the place where it works. Otherwise this is considered a corruption and misuse of profession's place. Why the fuck they give it to them, so that lazy-ass come to work later wearing a hot-short instead of that respectful uniform ???
+
