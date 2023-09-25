@@ -152,5 +152,5 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 
 Misusing security authorities training considered a defection from the system which shall be evaporated from the land as savage dogs upon identification according to its severity or reporting them to the police immediately.
 
-
+A [vehicle registration plate](https://en.wikipedia.org/wiki/Vehicle_registration_plate) of both military and police is not made for individuals, however it's made for vehicles that belongs to their governmental entities. So, if you found a person who hold a **vehicle registration plate** that belong to military or police, then you can consider this person as a corrupted person beside the department that issue this kind of plates for personal usage.
 
