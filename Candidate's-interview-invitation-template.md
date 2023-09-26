@@ -33,3 +33,14 @@ HR Team
 * `position name` => [reference to some titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 
 * `interview location details` => [Address format](https://en.wikipedia.org/wiki/Address)
+
+***
+***
+
+### How to share google-maps-point:
+
+[`Example of sharing silicon-valley location`](https://maps.app.goo.gl/DwSMB1zFVhsnp26t9)
+
+![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b1f13ad9-2539-478c-8465-0ecc0903d833)
+
+![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ee6f9275-fa75-4fd7-84db-bbec92b6c064)
