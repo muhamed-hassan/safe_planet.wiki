@@ -17,3 +17,7 @@ Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wi
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+
+***
+
+Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-testing-software) for jokes 🤣 to avoid being a naive
