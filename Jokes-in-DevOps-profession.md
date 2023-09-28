@@ -9,3 +9,8 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 ![4ff56bbe-9009-44d0-93fe-d6fd0bbe97df_Grafana+Long+Memo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f421c3a6-9ce0-4745-8c69-0752588f1a4a)
 
 ![2560px-Terraform_Logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6e15e344-4cf2-473b-b4b4-ac986c402da8)
+
+![Zabbix_logo_square svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c272468f-3853-48eb-9596-affd81a46182)
+
+![ansible_logo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ef55f3da-ed52-498a-9c6d-9826a3075aeb)
+![Red_Hat_Enterprise_Linux_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2db3b829-5390-49c0-954d-2d49c0216189)
