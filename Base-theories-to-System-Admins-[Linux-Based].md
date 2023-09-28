@@ -80,6 +80,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) for jokes 🤣 to avoid being a naive
+
+***
+
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 ## You have to pick up from 2 options based on plans.
