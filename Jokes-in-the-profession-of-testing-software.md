@@ -1,7 +1,13 @@
-Using [paranormal things](https://en.wikipedia.org/wiki/Paranormal) as:
+### Using [paranormal things](https://en.wikipedia.org/wiki/Paranormal) as:
 
 * [mvt](https://en.wikipedia.org/wiki/Hotelling%27s_T-squared_distribution) OR 
 * [testing automation](https://en.wikipedia.org/wiki/Test_automation) OR 
 * [A/B testing](https://en.wikipedia.org/wiki/A/B_testing)
 
 to increase the complexity of the made invention 🥳 instead of validating the correctness **manually** using methodologies based on scientific factors. 
+
+***
+
+![Picture1-3](https://github.com/muhamed-hassan/safe_planet/assets/17825804/3a84077a-826e-490f-afcf-b800d2bd72c9)
+
+![Selenium_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e3a2fdce-71ed-4689-84f1-91edc4766226)
