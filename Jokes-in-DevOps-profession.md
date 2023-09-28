@@ -1,7 +1,11 @@
-Having no computer science degree to recognize the meaning of **automated-software-deployment**.
+Having no computer science degree to recognize the meaning of **automated-software-deployment**. Besides using continues monitoring that affects the deployed app stability. Once you go for production, you do not have to monitor on low level. You just need to use the app as a black-box without gathering any low level unnecessary statistics that get discarded later. Just for show-off. 
 
 ***
 
 ### Missy samples:
 
 ![68747470733a2f2f692e696d6775722e636f6d2f707967396d48312e706e67](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c7687303-548c-49fe-9c5d-a401cf77fbe2)
+
+![4ff56bbe-9009-44d0-93fe-d6fd0bbe97df_Grafana+Long+Memo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f421c3a6-9ce0-4745-8c69-0752588f1a4a)
+
+![2560px-Terraform_Logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6e15e344-4cf2-473b-b4b4-ac986c402da8)
