@@ -85,3 +85,8 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 * [Example 3](https://github.com/muhamed-hassan/one_system_security_poc)
 * [Example 4](https://github.com/muhamed-hassan/profiling)
 * [Example 5](https://github.com/muhamed-hassan/ci-cd-template)
+
+***
+***
+
+Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-around-non%E2%80%90existent-architects) for jokes 🤣 to avoid being a naive
