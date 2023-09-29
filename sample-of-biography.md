@@ -97,7 +97,7 @@ This for those [mother fuckers](https://github.com/muhamed-hassan/specialized-so
 
 Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of those fake uncontacted stones unlike [civilized people](https://github.com/muhamed-hassan/self-care) who belong to [governing system](https://en.wikipedia.org/wiki/Government)s.
 
-**`FYA/FYI:`** Those fake uncontacted stones NOT made via creatures AKA humans. They're the result of god's anger (punishment) on disbelievers over the history. Hence no need for fucken shit **Ministry of Antiquities AKA old-monuments** which can be considered as a waste of money of useless dusty people who have no added value in exchange of their job.
+**`FYA/FYI:`** Those [fake uncontacted stones](https://github.com/muhamed-hassan/safe_planet/wiki/samples-of-fake-uncontacted-stones) NOT made via creatures AKA humans. They're the result of god's anger (punishment) on disbelievers over the history. Hence no need for fucken shit **Ministry of Antiquities AKA old-monuments** which can be considered as a waste of money of useless dusty people who have no added value in exchange of their job.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 49 ) And [recall] when We saved your forefathers from the people of `[**Pharaoh**](https://youtu.be/0KSOMA3QBU0)`, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord.` [Sura Al-Baqara - Aya 49]
 
