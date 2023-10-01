@@ -1,2 +1,9 @@
+If you developed something, you do not need to corrupt its internal to claim later it does not work anymore to make something new in the favor of your whores.
+
+***
+
 ![1_weB7L-TSVVaOWhMZO9TMBw](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0a216289-fadb-4558-bfe4-058a234da1af)
+
 ![2560px-Xamarin-logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1697d41a-90f9-4def-9353-d9fcd5eb4655)
+
+![react-native-logo-884x1024](https://github.com/muhamed-hassan/safe_planet/assets/17825804/224065f9-1b5e-4e62-974f-4d002e481b3f)
