@@ -45,6 +45,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-mobile-software-development) for jokes 🤣 to avoid being a naive
+
+***
+
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [Android SDK](https://developer.android.com/docs)
