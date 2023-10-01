@@ -1,4 +1,4 @@
-If you developed something, you do not need to corrupt its internal to claim later it does not work anymore to make something new in the favor of your whores.
+If you developed something, you do not need to corrupt its internals to claim later it does not work anymore to make something new in the favor of your whores.
 
 ***
 
