@@ -13,3 +13,5 @@ Check the below sample as a roadmap of failure.
 ![Kotlin_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/53c53736-4eb8-4198-bf9b-e0f8c820c10c)
 
 ![open_graph_image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fdfe7159-87ee-4f3b-a4c2-00101cb65c08)
+
+![logo-bootstrap-2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b7710302-86ff-4350-8922-883c9ad005d4)
