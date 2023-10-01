@@ -5,3 +5,11 @@ Check the below sample as a roadmap of failure.
 ***
 
 ![Full_Stack_Java_Developer_RoadMapBy_Ramesh_Java_Guides Latest](https://github.com/muhamed-hassan/safe_planet/assets/17825804/67b13c82-bae1-4c7d-9d9c-c0fe15aa59a7)
+
+![the-seo-guide-to-angular](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c1c07fe6-2714-4e40-a179-cd1c23d57ff8)
+
+![2560px-Scala-full-color svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/83ff9db3-59a6-4c54-a8ea-64ffbac503d9)
+
+![Kotlin_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/53c53736-4eb8-4198-bf9b-e0f8c820c10c)
+
+![open_graph_image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fdfe7159-87ee-4f3b-a4c2-00101cb65c08)
