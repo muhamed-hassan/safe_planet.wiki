@@ -52,3 +52,16 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [Android SDK](https://developer.android.com/docs)
+
+***
+***
+
+### Another usages to android technology:
+
+Can be used to replace [old boards](https://en.wikipedia.org/wiki/Blackboard) in education phases with [touch-screen](https://en.wikipedia.org/wiki/Touchscreen) from different sizes. Also any kind of demonstration-boards in workplace.
+
+Besides manufacturing small-[touch-screen](https://en.wikipedia.org/wiki/Touchscreen)s that contain reliable [navigation-system](https://en.wikipedia.org/wiki/Navigation_system) connected to satellites directly like [g-maps](https://en.wikipedia.org/wiki/Google_Maps) which can be embedded into:
+* Public transportation from different types.
+* Military/Police vehicles.
+* Air-planes in general.
+* ... etc
