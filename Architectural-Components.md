@@ -89,4 +89,9 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 ***
 ***
 
-Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-around-non%E2%80%90existent-architects) for jokes 🤣 to avoid being a naive
+Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-around-non%E2%80%90existent-architects) for jokes 🤣 to avoid being a naive.
+
+***
+***
+
+When you become a bloody-hell-authentic-strong-architect 💪 😇, then you can depend on this [**`tool`**](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component) to start initiating the services properly without wasting a lot of time on manual-work.
