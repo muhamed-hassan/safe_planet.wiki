@@ -59,7 +59,7 @@ Our last hope in our children (👶 => 👨‍🎓 and 👩‍🎓) in the futur
 
 ***
 
-Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`. Just 1 replica is enough which means saving some money like power consumption ([electricity bills](https://en.wikipedia.org/wiki/Electricity_pricing)) and others not on the cost of human lives as those fagot licentious thieves terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others 💪.
+Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`. Just 1 replica is enough which means saving some money like power consumption ([electricity bills](https://en.wikipedia.org/wiki/Electricity_pricing)) and others not on the cost of human lives as those fagot licentious thieves terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others 💪. Replication is used on [app-layer level](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)) to maximize the usage of http-thread-pool per app that are responsible to serve the requests of users to avoid being on hold on http-thread-pool.
 
 * [Vertical-Scaling](https://en.wikipedia.org/wiki/Scalability#Vertical_or_scale_up) for those components should be planned first, because there is a difference between testing and production environments, also be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). 
 
