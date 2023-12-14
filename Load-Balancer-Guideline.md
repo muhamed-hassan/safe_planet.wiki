@@ -5,3 +5,10 @@
 * If [virtualization](https://en.wikipedia.org/wiki/Virtualization) model is adopted to the entire system, then the recommended [load balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) will be [`Ngnix`](https://www.nginx.com/resources/wiki/start/topics/tutorials/install/#official-debian-ubuntu-packages) installed inside a Linux [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS 64 bits version`](https://en.wikipedia.org/wiki/Ubuntu) installation
 
 * If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted to the entire system, then the recommended [load balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) will be [`ingress-nginx`](https://github.com/kubernetes/ingress-nginx) with installation [guide](https://kubernetes.github.io/ingress-nginx/deploy/)
+
+* Load balancer is added in front of APPs from certain type in `production environment` to route the requests from the proxy-component to them properly via LB.
+  - Example:
+    - LB_1 <-> APP-a_1, .., APP-a_N ;
+    - LB_2 <-> APP-b_1, .., APP-b_N ;
+    - ..
+    - LB_N <-> APP-z_1, .., APP-z_N ;
