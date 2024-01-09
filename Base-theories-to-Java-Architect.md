@@ -3,6 +3,7 @@
 * [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
   - [Thread](https://en.wikibooks.org/wiki/Java_Programming/Threads_and_Runnables)
   - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety)
+  - [Basic synchronization](https://en.wikibooks.org/wiki/Java_Programming/Basic_Synchronization)
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
   - [Thread](https://en.wikipedia.org/wiki/Thread_(computing))
