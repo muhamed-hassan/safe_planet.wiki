@@ -10,6 +10,11 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 ***
 
+**`FYA/FYI:`** 🙃 😉 😇 Bought flat should be prepared in advance with utilities (Internet, Landline, Electricity, Water, Gas, ...) upon receiving using the name of the buyer. Unfortunately 🤮 not as the case now globally 🌍 when you buy one and wait the extra registration procedures of other utilities for about 2 years or so. Be aware that **ministry-of-housing** is responsible to provide reachable registration channels to buy such legal **`fully-equipped-flat`** from the government to avoid fucken-racism ❤️‍🔥 😈 🤮.
+
+***
+***
+
 ![1200px-Wohnsiedlung-Wassertorplatz-Bergfriedstr-Berlin-Kreuzberg-Okt-2016](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5e7a4406-2195-492d-929b-ff306d648796)
 
 ![233531333_4204466853001994_6137904789485555698_n-1024x768](https://github.com/muhamed-hassan/safe_planet/assets/17825804/93f909dc-c925-441f-bbd5-53d4f4027a9b)
