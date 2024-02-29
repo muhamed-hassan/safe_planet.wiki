@@ -38,6 +38,8 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 ***
 
+![Tiered SOA architecture](https://github.com/muhamed-hassan/safe_planet/assets/17825804/3643381e-4382-4d7a-b25f-16cfc4e45cb8)
+
 # Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
