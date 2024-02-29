@@ -1,6 +1,6 @@
 You do not have to be certified in order to be an architect. Just start on a stable ground. Know what you're building for what project. 
 
-Do you work in a legal manner or for the favor of terror groups. Think well.
+Do you work in a legal manner or for the favor of terror groups. Think well 😇.
 
 ***
 
