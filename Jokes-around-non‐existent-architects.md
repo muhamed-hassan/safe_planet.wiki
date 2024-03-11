@@ -14,3 +14,4 @@ Some of the [fakely claimed design patterns of software architecture](https://ww
 
 ![e4fbb07b8f2858e4f0b82a9f11f9ef21](https://github.com/muhamed-hassan/safe_planet/assets/17825804/83c748e7-d60c-42ca-882b-eb941a9272c9)
 
+![gof-design-patterns-l](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ce9332dc-e862-4d5e-ab27-2a543f13a165)
