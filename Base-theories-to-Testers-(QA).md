@@ -18,6 +18,9 @@ Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wi
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
+* [Quality assurance](https://en.wikipedia.org/wiki/Quality_assurance)
+  - [Usage in software manufacturing](https://en.wikipedia.org/wiki/Software_quality_assurance)
+
 ***
 
 Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-testing-software) for jokes 🤣 to avoid being a naive
