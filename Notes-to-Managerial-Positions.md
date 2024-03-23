@@ -63,7 +63,7 @@ You have to take care of the employees who violates the work ethics/rules upon i
 ***
 ***
 
-### Warning, Just use it as a guide to avoid being killed or smashed if you're a thug mother fucker:
+### Warning 🛡 ⚠, Just use it as a guide to avoid being killed or smashed if you're a thug mother fucker:
 
 Asking someone for something politely utilizing your communication skills as body language and proper voice tone besides [safe distance](https://en.wikipedia.org/wiki/Social_distancing) between you and the other person means saying:
 
