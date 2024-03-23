@@ -58,4 +58,17 @@ You have to take care of the employees who violates the work ethics/rules upon i
 ### Rules:
 
 * Three sequential warning letters AKA one per violation beside a proper incremental discount from the salary also you have to face that employee about the situation trying to limit such incidents next time AKA behave it as much as you can and try to deep dive into its personality to know what is the reason of such doing because it might need health support as mental treatment
-* [Reporting the incident to the police](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station) after immediate termination due to the severity of such employee on the fourth violation
+* [Reporting the incident to the police](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station) after immediate termination due to the severity of such employee on the fourth violation.
+
+***
+***
+
+### Warning, Just use it as a guide to avoid being killed or smashed if you're a thug mother fucker:
+
+Asking someone for something politely utilizing your communication skills as body language and proper voice tone besides [safe distance](https://en.wikipedia.org/wiki/Social_distancing) between you and the other person means saying:
+
+Could you please VERB-OF-REQUEST?
+
+**`Polite example:`** We got a new assignment, so could you please have this task and let me know once it's done.
+
+**`Nasty example: `** AKA _COMMAND-METHOD_ ( Finish this job NOW, faster faster !!!. using improper voice tone with people who have bad smell ).
