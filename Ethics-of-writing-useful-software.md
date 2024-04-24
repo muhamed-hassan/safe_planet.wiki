@@ -40,15 +40,21 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 **`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية
 
+![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/70b0d84a-2ef7-4757-9369-ea3d57ee097b)
+
+![aed473b330f9535ca4eaa98bbedba314142dfb4c_high](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9c95ca82-ec01-4c90-974b-7c3ed5b4fb5d)
+
 **`FYA:`** if someone said that education and school is not necessary, then you can consider it as an ignorant terrorist who is living on fake money. 
 
 ***
 ***
 
-![Prevent-Cybercrime-Feature](https://github.com/muhamed-hassan/safe_planet/assets/17825804/08e0e595-115e-4073-9038-7e72a9b419a4)
-
 ![-1x-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/42f30634-c389-4e8c-959c-1d9abf792a79)
 
-![infographics-of-hacker-cyber-crime-with-hacking-and-identity-theft-illustrations-cyber-attack-of-personal-data-information-email-drawing-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/646ab63c-cf84-4717-9045-28a3256766f8)
+![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/60f13a15-7eff-4782-bdad-bccbb478ffb0)
+
+![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/62ced9fd-c630-4b3b-b139-45377824b218)
+
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/20fc2874-3407-4e03-9cb5-806b8cb74164)
 
 
