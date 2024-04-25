@@ -42,7 +42,7 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 ![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/70b0d84a-2ef7-4757-9369-ea3d57ee097b)
 
-![aed473b330f9535ca4eaa98bbedba314142dfb4c_high](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9c95ca82-ec01-4c90-974b-7c3ed5b4fb5d)
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1112503d-e80c-46ed-baf7-62616bde8785)
 
 **`FYA:`** if someone said that education and school is not necessary, then you can consider it as an ignorant terrorist who is living on fake money. 
 
@@ -57,4 +57,8 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/20fc2874-3407-4e03-9cb5-806b8cb74164)
 
+![aed473b330f9535ca4eaa98bbedba314142dfb4c_high](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9c95ca82-ec01-4c90-974b-7c3ed5b4fb5d)
 
+![GettyImages-1202504608](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b8645e59-3c92-41ae-a0c6-8970a511275a)
+
+![Crazy+Club+LOGO](https://github.com/muhamed-hassan/safe_planet/assets/17825804/13ccf0eb-0f20-47eb-981e-3144005dd50d)
