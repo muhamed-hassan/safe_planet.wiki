@@ -13,4 +13,8 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 ![Zabbix_logo_square svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c272468f-3853-48eb-9596-affd81a46182)
 
 ![ansible_logo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ef55f3da-ed52-498a-9c6d-9826a3075aeb)
+
 ![Red_Hat_Enterprise_Linux_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2db3b829-5390-49c0-954d-2d49c0216189)
+
+![Python-Symbol](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c35bda57-91bb-4778-bc6b-aac9eea0307d)
+
