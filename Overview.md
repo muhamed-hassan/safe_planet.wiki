@@ -36,7 +36,7 @@
         - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 246 ) Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, "Send to us a king, and we will fight in the way of Allah "? He said, "Would you perhaps refrain from fighting if fighting was prescribed for you?" They said, "And why should we not fight in the cause of Allah when we have been driven out from our homes and from our children?" But when fighting was prescribed for them, they turned away, except for a few of them. And Allah is Knowing of the wrongdoers.` [Sura Al-Baqara - Aya 246]
         - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 70 ) We had already taken the covenant of the Children of Israel and had sent to them messengers. Whenever there came to them a messenger with what their souls did not desire, a party [of messengers] they denied, and another party they killed.` [Sura Al-Maaida - Aya 70]
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
-    - political activists ❌
+    - [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - hackers ❌
     - [Hungary 🏳️‍🌈](https://www.youtube.com/watch?v=vKKM8J3y3G0) is a small countryside village claims that it is a country while it rejects the fact its belonging to Germany AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe.
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
