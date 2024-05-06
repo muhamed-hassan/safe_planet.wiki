@@ -38,7 +38,7 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 **`Manufacturing source:`** PRIVATE-SECTOR-OF-ISIS
 
-**`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية
+[**`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية](https://youtu.be/lU3CnE7GxZc?si=mkmJjSsf4bLC9_bg)
 
 ![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/70b0d84a-2ef7-4757-9369-ea3d57ee097b)
 
