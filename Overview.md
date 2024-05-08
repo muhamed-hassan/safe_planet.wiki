@@ -60,7 +60,7 @@
 ### Warning ⚠:
 
 * **`Relocation ⚠ ❌`** is illegal AKA travelling ✈️ to foreign countries for the purpose of work UNTIL **all-local-legal-graduates** fill the job market. Then if they have a shortage, you can be hired based on your efficiency not on your [butthole-width](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
-  - working for foreign countries is not open to junior levels, but they should be a strong effective experienced senior level
+  - working for foreign countries is not open to junior levels, but they are open for a strong effective experienced senior levels
   - legal graduates defined as:
     - Vocational education level
     - University education level
