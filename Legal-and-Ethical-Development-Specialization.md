@@ -113,7 +113,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 
 Code is written based on a science 📚 AKA [programming](https://en.wikipedia.org/wiki/Computer_programming) and is created based on [mathematics](https://en.wikipedia.org/wiki/Mathematics) utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count-by-hand 🖐 or even 1 + 1.
 
-So if you try learn how to code in a certain specialization ✅, you should not repeat ☠️ ⚠️ ⛔ 🚫 ❌ 💩 the same academic-mistake 🙈 🙉 🙊 globally 🌍 🌎 🌏 which is writing the code by luck which is concluding the code statements as mathematical steps in solving a certain problem 🦄 🐷 👎 AKA misunderstandable bunch of unrelated illogical (x, y, z and om ahmed).
+So if you try learn how to code in a certain specialization ✅, you should not repeat ☠️ ⚠️ ⛔ 🚫 ❌ 💩 the same [academic-mistake 🙈 🙉 🙊 globally 🌍 🌎 🌏](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki#%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA-%D9%84%D8%AF%D9%83%D8%A7%D8%AA%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9----formulas-syndrome-of-university-professors) which is writing the code by luck which is concluding the code statements as mathematical steps in solving a certain problem 🦄 🐷 👎 AKA misunderstandable bunch of unrelated illogical (x, y, z and om ahmed).
 
 In real life you SHOULD know how to run a usable meaningful code via the IDE in the first not on a meat's paper 😇 mates before generating the binary-standalone-code.
 
