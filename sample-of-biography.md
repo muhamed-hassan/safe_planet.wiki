@@ -146,7 +146,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ***
 
-![kratos-in-god-of-war-wallpaper](https://user-images.githubusercontent.com/17825804/224334955-900d8ded-90f4-4e4e-aa2f-bd45e3ca8ed7.jpg)
+![curse_by_ai_arkitekt_dhbg5f6-fullview](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6906cdef-b04f-4b6e-a1ca-728129ea36df)
 
 ***
 
