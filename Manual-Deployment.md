@@ -8,7 +8,10 @@
 
 ### Custom case regarding mobile-app deployment: 
 
-* You have to deploy the versioned [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over [Google Play](https://en.wikipedia.org/wiki/Google_Play).
+* You have to deploy the `versioned` [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over the physical devices of testing-team.
+
+* On completion from the development:
+  - You have to deploy the `latest version` of [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over [Google Play](https://en.wikipedia.org/wiki/Google_Play) to be available for final-end-users.
 
 
 
