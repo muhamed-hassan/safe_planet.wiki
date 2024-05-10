@@ -22,8 +22,6 @@
 
 * Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
 
-* Mobile Frontend (Java, Android SDK): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
-
 ***
 
 ## Hints upon Docker usage in different environments:
