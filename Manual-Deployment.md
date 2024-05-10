@@ -10,7 +10,7 @@
 
 * You have to deploy the `versioned` [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over the [physical devices](https://github.com/muhamed-hassan/safe_planet/wiki/mobile-physical-devices) of [testing-team](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
-* On completion from the development:
+* On completion from the development AKA replicating to production-environment:
   - You have to deploy the `latest version` of [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over [Google Play](https://en.wikipedia.org/wiki/Google_Play) to be available for final-end-users.
 
 
