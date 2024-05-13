@@ -8,6 +8,8 @@ Check the below sample as a roadmap of failure.
 
 ![frontend_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a214c460-c203-4bae-9314-9fe28bd34f42)
 
+![full-stack_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2e65b9b8-8402-4ef7-bab0-c86164763b4f)
+
 ***
 
 ![the-seo-guide-to-angular](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c1c07fe6-2714-4e40-a179-cd1c23d57ff8)
