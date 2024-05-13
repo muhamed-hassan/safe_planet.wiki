@@ -17,3 +17,5 @@ Some of the [fakely claimed design patterns of software architecture](https://ww
 ![gof-design-patterns-l](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ce9332dc-e862-4d5e-ab27-2a543f13a165)
 
 ![software-architect_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0a206ed6-ba4d-49e3-9772-048fd1266c8c)
+
+![Cloud Computing Expert-roadmap](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c0c7c49c-e506-4192-95e4-6522db092014)
