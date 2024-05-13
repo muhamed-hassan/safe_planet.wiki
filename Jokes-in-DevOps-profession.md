@@ -6,6 +6,8 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 
 ![68747470733a2f2f692e696d6775722e636f6d2f707967396d48312e706e67](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c7687303-548c-49fe-9c5d-a401cf77fbe2)
 
+![devops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/13aea24b-a301-465b-9024-fd2e5b0abf2f)
+
 ![4ff56bbe-9009-44d0-93fe-d6fd0bbe97df_Grafana+Long+Memo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f421c3a6-9ce0-4745-8c69-0752588f1a4a)
 
 ![2560px-Terraform_Logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6e15e344-4cf2-473b-b4b4-ac986c402da8)
