@@ -8,6 +8,8 @@ to increase the complexity of the made invention 🥳 instead of validating the 
 
 ***
 
+![qa_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/be46ce4f-c86a-423b-aa3d-4258171567a2)
+
 ![Picture1-3](https://github.com/muhamed-hassan/safe_planet/assets/17825804/3a84077a-826e-490f-afcf-b800d2bd72c9)
 
 ![Selenium_logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e3a2fdce-71ed-4689-84f1-91edc4766226)
