@@ -6,6 +6,8 @@ Check the below sample as a roadmap of failure.
 
 ![Full_Stack_Java_Developer_RoadMapBy_Ramesh_Java_Guides Latest](https://github.com/muhamed-hassan/safe_planet/assets/17825804/67b13c82-bae1-4c7d-9d9c-c0fe15aa59a7)
 
+![frontend_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a214c460-c203-4bae-9314-9fe28bd34f42)
+
 ***
 
 ![the-seo-guide-to-angular](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c1c07fe6-2714-4e40-a179-cd1c23d57ff8)
