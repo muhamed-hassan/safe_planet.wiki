@@ -1,4 +1,4 @@
-A group of mother fuckers who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
+A group of mother fuckers 🖕 who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
 
 They're living on a fake money AKA those pitches have no fucken purpose in life as:
 
