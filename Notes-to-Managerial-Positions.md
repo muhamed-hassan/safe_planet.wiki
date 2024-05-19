@@ -71,4 +71,4 @@ Could you please VERB-OF-REQUEST?
 
 **`Polite example:`** We got a new assignment, so could you please have this task and let me know once it's done.
 
-**`Nasty example: `** AKA _COMMAND-METHOD_ ( Finish this job NOW, faster faster !!!. using improper voice tone with people who have bad smell ).
+**`Nasty example: `** AKA _[COMMAND-METHOD](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki#loud-voice-syndrome)_ ( Finish this job NOW, faster faster !!!. using improper voice tone with people who have bad smell ).
