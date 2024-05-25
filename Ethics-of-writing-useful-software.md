@@ -20,6 +20,8 @@ Any kind of illegal unauthorized unacceptable surveillance by the law. Old schoo
 
 Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of others which is considered a [cybercrime](https://en.wikipedia.org/wiki/Cybercrime).
 
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
+
 ***
 
 **`FYA/FYI:`** There is no legal way to install such nasty software whether inside a governmental organization or an economical organization or for personal usage. This is called [_corruption_](https://en.wikipedia.org/wiki/Corruption) that put the entire organization to justice upon identification and execution later.
