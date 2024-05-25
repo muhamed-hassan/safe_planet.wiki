@@ -34,6 +34,8 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 * [Paperless office](https://en.m.wikipedia.org/wiki/Paperless_office)
 * [Meaning of Paperless](https://www.dictionary.com/browse/paperless)
 
+![tmp_XlZPRL_e257de06af666fe3_Bretman_BrianZiff_Shot_01_0115_A-WM-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5c1c49ab-6e22-4821-bc7a-34941b949eaf)
+
 ***
 
 ISIS the most dangerous tribes of terrorists on the planet installed surveillance systems via dark-magic within the #security_authorities to its agents (corrupted officers AKA mercenaries along with their families till the most degree) who are using it unofficially per each country globally for terrorism purposes and they get evaporated after that upon identification. Other hungry dogs can be business owners as well. On the move to execute those pitches till giving the green flag of removal of their shit 💩 completely to start doing good deeds on green stable ground 😇. Those corrupted officers should pay each salary they have given to the government because they do not have any honor due to their nasty doings. Execution or evaporation is not enough to them. They still insisting on classifying people based on their collected data AKA [racism](https://en.wikipedia.org/wiki/Racism). So please be aware that your national-id card should hold ONLY [colored photo, full name, generated unique id] and this is considered enough to do any kind of paperwork within your country.
