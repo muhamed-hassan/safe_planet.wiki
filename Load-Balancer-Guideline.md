@@ -8,7 +8,7 @@
 
 * Load balancer is added in front of APPs from certain type in `production environment` to route the requests from the proxy-component to them properly via LB.
   - Example:
-    - LB_1 <-> APP-a_1, .., APP-a_N ;
-    - LB_2 <-> APP-b_1, .., APP-b_N ;
+    - LB_1 <-> RS-a_1, .., RS-a_N ;
+    - LB_2 <-> RS-b_1, .., RS-b_N ;
     - ..
-    - LB_N <-> APP-z_1, .., APP-z_N ;
+    - LB_N <-> RS-z_1, .., RS-z_N ;
