@@ -1,5 +1,9 @@
 You do not have to be certified in order to be an architect. Just start on a stable ground. Know what you're building for what project. 
 
+**`FYI/FYA:`** stable ground means starting as a REAL **Junior Java developer [Backend]** as below diagram depicts:
+
+![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f4e441a1-1b0e-434f-9f5c-ae7ae9c204c4)
+
 Do you work in a legal manner or for the favor of terror groups. Think well 😇.
 
 ***
