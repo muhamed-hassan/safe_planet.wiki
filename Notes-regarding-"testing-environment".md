@@ -10,17 +10,18 @@ Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
-* APP-x, APP-y, ...
+* RS-x, RS-y, ...
+* SJ-x, SJ-y, ...
 * MB-x, MB-y, ...
 * DS-x, DS-y, ...
 
-Where APP is defined according to a certain use case as:
-* a REST API service OR 
-* a Scheduled Job
+Where RS is defined as a REST API service
+ 
+Where SJ is defined as a Scheduled Job
 
-Where MB is defined as a message-broker from a certain type according to a certain use case
+Where MB is defined as a message-broker
 
-Where DS is defined as data storage and it could be either relational or non relational database according to a certain use case
+Where DS is defined as a data storage that utilizes a relational-database
 
 ***
 
