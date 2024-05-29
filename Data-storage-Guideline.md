@@ -1,8 +1,6 @@
 # Guide:
 
-Data storages are divided into [relational](https://en.wikipedia.org/wiki/Relational_database) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) databases.
-
-It's recommended to install the DB-Server-App (Example: [MySQL Server](https://en.wikipedia.org/wiki/MySQL)) inside a Linux [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS 64 bits version`](https://en.wikipedia.org/wiki/Ubuntu) installation regardless of the model which has been adopted via the Java Architect whether it'll be a [virtualization](https://en.wikipedia.org/wiki/Virtualization) or a [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)).  
+It's recommended to install the DB-Server-App (Example: [MySQL Server](https://en.wikipedia.org/wiki/MySQL)) inside a Linux [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS 64 bits version`](https://en.wikipedia.org/wiki/Ubuntu) installation regardless of the model which has been adopted via the `Java Architect` whether it'll be a [virtualization](https://en.wikipedia.org/wiki/Virtualization) or a [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)).  
 
 It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org/wiki/Solid-state_drive) type.
 
@@ -10,4 +8,4 @@ It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org
 
 [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) theories and laws shall be taken into consideration during the planning phase regarding data collection regardless of your location on the map 🗺:
 * Collect 📝 (WRITE) what is needed to get the job done.
-* Display 🖥 (READ) data according to a certain authorization level OR it's just belongs to the user itself.
+* Display 🖥 (READ) data according to a certain authorization-level OR it's just belongs to the user itself.
