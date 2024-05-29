@@ -43,9 +43,9 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 # Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
-* [App - REST API service (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): 
+* [RESTful API service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): 
   - [hexagonal](https://en.wikipedia.org/wiki/Hexagon)
-* [App - Scheduled Job (type)](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
+* [Scheduled Job](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 * [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline): 
   - vertical [cylinder](https://en.wikipedia.org/wiki/Cylinder)
 * [Message broker](https://github.com/muhamed-hassan/safe_planet/wiki/Message-Broker-Guideline): 
@@ -61,7 +61,7 @@ Our last hope in our children (👶 => 👨‍🎓 and 👩‍🎓) in the futur
 
 ***
 
-Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`. Just 1 replica is enough which means saving some money like power consumption ([electricity bills](https://en.wikipedia.org/wiki/Electricity_pricing)) and others not on the cost of human lives as those fagot licentious thieves terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others 💪. Replication is used on [app-layer level](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)) to maximize the usage of http-thread-pool per app that are responsible to serve the requests of users to avoid being on hold on http-thread-pool.
+Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) in `testing environment`. Just 1 replica is enough which means saving some money like power consumption ([electricity bills](https://en.wikipedia.org/wiki/Electricity_pricing)) and others not on the cost of human lives as those fagot licentious thieves terrorists (thieves) in the industry do. We postpone this step till `production environment` for high availability and stability and others 💪. Replication is used on [REST-API-service level](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)) to maximize the usage of **http-thread-pool** per component that are responsible to serve the requests of users to avoid being on-hold in-front-of the **http-thread-pool**.
 
 * [Vertical-Scaling](https://en.wikipedia.org/wiki/Scalability#Vertical_or_scale_up) for those components should be planned first, because there is a difference between testing and production environments, also be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). 
 
