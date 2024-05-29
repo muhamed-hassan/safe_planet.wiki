@@ -38,7 +38,7 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 ***
 
-![Tiered SOA architecture](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a76edb4a-59be-4e90-8cac-1ed19c0681a7)
+![Tiered SOA architecture](https://github.com/muhamed-hassan/safe_planet/assets/17825804/17ada4b6-f207-44c4-92ee-b95cd0e2cdbb)
 
 # Common components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
