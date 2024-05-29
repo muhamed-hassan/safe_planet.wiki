@@ -11,20 +11,20 @@ Draw connectors between those components according to your plan.
 * Frontend (WEB and MOBILE)
 * Proxy
 * LB_1, LB_2, ...
-* APP-x_1, .., APP-x_N, APP-y_1, .., APP-y_N, ...
-* APP-x, APP-y, ...
-* MB-x, MB-y, ...
-* DS-x, DS-y, ...
+* RS-x_1, .., RS-x_N, RS-y_1, .., RS-y_N, ...
+* SJ-x, SJ-y, ...
+* MB
+* DS
 
-Where LB is defined as Load Balancer.
+Where LB is defined as Load balancer.
 
-Where APP is defined according to a certain use case as: 
-* a REST API service ([2 - n] Replicas) OR 
-* a Scheduled Job (1 Replica) 
+Where RS is defined as a REST API service => ( [2 - N] Replicas )
 
-Where MB is defined as a message-broker from a certain type according to a certain use case.
+Where SJ is defined as a Scheduled Job => ( 1 Replica )
 
-Where DS is defined as data-storage and it could be either relational or non relational database according to a certain use case.
+Where MB is defined as a message-broker that can hold n of queues
+
+Where DS is defined as a data storage that utilizes a relational-database
 
 ***
 
