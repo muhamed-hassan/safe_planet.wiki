@@ -12,14 +12,14 @@ Draw connectors between those components according to your plan.
 * Proxy
 * RS-x, RS-y, ...
 * SJ-x, SJ-y, ...
-* MB-x, MB-y, ...
-* DS-x, DS-y, ...
+* MB
+* DS
 
 Where RS is defined as a REST API service
  
 Where SJ is defined as a Scheduled Job
 
-Where MB is defined as a message-broker
+Where MB is defined as a message-broker that can hold n of queues
 
 Where DS is defined as a data storage that utilizes a relational-database
 
