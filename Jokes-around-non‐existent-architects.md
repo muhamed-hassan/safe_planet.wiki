@@ -4,7 +4,7 @@ You do not have to be certified in order to be an architect. Just start on a sta
 
 ![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f4e441a1-1b0e-434f-9f5c-ae7ae9c204c4)
 
-Do you work in a legal manner or for the favor of terror groups. Think well 😇.
+Do you work in a [**legal-manner**](https://www.youtube.com/watch?v=mB1aKom35XI&pp=ygUYcHV0IHRoYXQgc2hpdCBzbG93bW90aW9u) or for the favor of terror groups. Think well 😇.
 
 ***
 
