@@ -23,3 +23,11 @@ Some of the [fakely claimed design patterns of software architecture](https://ww
 ![software-architect_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0a206ed6-ba4d-49e3-9772-048fd1266c8c)
 
 ![Cloud Computing Expert-roadmap](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c0c7c49c-e506-4192-95e4-6522db092014)
+
+![100-explicit-architecture-svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/4a8e9ad1-8bf6-4b0a-9c39-df5a0003a6eb)
+
+![39235549-c466f50a-4893-11e8-914c-ac17af314731](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b6c18d0d-9991-4dba-a117-cc78cf5259e4)
+
+![ddd-v1-metamodel](https://github.com/muhamed-hassan/safe_planet/assets/17825804/74fa629a-d565-4425-aeb7-e8edd75d85a3)
+
+![gPKrg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0834f9ee-8a85-402d-af9e-7d754b93e118)
