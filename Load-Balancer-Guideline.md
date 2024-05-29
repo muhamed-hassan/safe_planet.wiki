@@ -6,7 +6,7 @@
 
 * If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted to the entire system, then the recommended [load balancer](https://en.wikipedia.org/wiki/Load_balancing_(computing)) will be [`ingress-nginx`](https://github.com/kubernetes/ingress-nginx) with installation [guide](https://kubernetes.github.io/ingress-nginx/deploy/)
 
-* Load balancer is added in front of APPs from certain type in `production environment` to route the requests from the proxy-component to them properly via LB.
+* Load balancer is added in-front-of REST-API-services from the same type in `production environment` to route the requests from the proxy-component to them properly via LB.
   - Example:
     - LB_1 <-> RS-a_1, .., RS-a_N ;
     - LB_2 <-> RS-b_1, .., RS-b_N ;
