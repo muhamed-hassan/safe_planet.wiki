@@ -33,3 +33,7 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![ddd-v1-metamodel](https://github.com/muhamed-hassan/safe_planet/assets/17825804/74fa629a-d565-4425-aeb7-e8edd75d85a3)
 
 ![gPKrg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0834f9ee-8a85-402d-af9e-7d754b93e118)
+
+![1683194882044](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d03f9f60-1cd3-40b4-a3e8-f66b65420350)
+
+![1676517964517](https://github.com/muhamed-hassan/safe_planet/assets/17825804/21ce80b4-d762-48b0-b209-c308896d0563)
