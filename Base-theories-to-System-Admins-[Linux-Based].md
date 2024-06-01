@@ -74,6 +74,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - Using package-manager to install/uninstall packages (Apps as MySQL-Server) via [**`apt-get`**](https://manpages.ubuntu.com/manpages/bionic/man8/apt-get.8.html)
     - [Examples](https://help.ubuntu.com/community/AptGet/Howto)
   - Manage services via [**`systemctl`**](https://github.com/muhamed-hassan/safe_planet/wiki/systemctl)
+  - Check the liveness of remotely installed apps using [**`telnet`**](https://github.com/muhamed-hassan/safe_planet/wiki/telnet)
   - [Understanding and using file permissions](https://help.ubuntu.com/community/FilePermissions)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
     - How to create SSH key?
