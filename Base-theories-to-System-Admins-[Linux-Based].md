@@ -76,7 +76,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - Manage services via [**`systemctl`**](https://github.com/muhamed-hassan/safe_planet/wiki/systemctl)
   - Check the liveness of remotely installed apps using [**`telnet`**](https://github.com/muhamed-hassan/safe_planet/wiki/telnet)
   - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
-    - [Understanding and using file permissions](https://help.ubuntu.com/community/FilePermissions)
+    - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
     - How to create SSH key?
       - Link between client machine and server machine
