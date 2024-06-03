@@ -89,6 +89,7 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 * [Example 5](https://github.com/muhamed-hassan/ci-cd-template)
 * [Example 6](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
 * [Example 7](https://github.com/muhamed-hassan/profiling-in-js)
+* [Example 8](https://github.com/muhamed-hassan/architecture-plan-of-CRUD-system)
 
 ***
 ***
