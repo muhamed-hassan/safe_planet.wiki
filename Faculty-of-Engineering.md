@@ -72,6 +72,7 @@ v
     - [(Junior | Senior) Java Developer [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/C%23-backend-development-theories)
   - Check [preparation of Junior C# Developer [Backend]](https://github.com/muhamed-hassan/c-sharp-dev-foundation) for more details
+  - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) where you can add REAL-VALUE
 * [Linux-server system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-server-system-administration-theories)
   - To work as:
     - [(Junior | Senior) System Admin [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
@@ -91,6 +92,7 @@ v
     - [UI/UX Designer](https://en.wikipedia.org/wiki/User_experience_design)
 * [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/C-plus-plus-hardware-development-theories)
   - Check [preparation of Junior C++ Developer](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) for more details
+  - [Type of organizations](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras-1) where you can add REAL-VALUE
 * [Network engineering](https://github.com/muhamed-hassan/safe_planet/wiki/Network-engineering-theories)
   - To work as:
     - [(Junior | Senior) Network Engineer](https://github.com/muhamed-hassan/internal-it-unit/wiki#required-titles)
