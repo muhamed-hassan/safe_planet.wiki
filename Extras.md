@@ -10,17 +10,15 @@
 
 4. [University scientific materials](https://github.com/muhamed-hassan/safe_planet/wiki/University-Scientific-Materials)
 
-5. [Manpower Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Manpower-Ministry)
+5. [Annual announcements regarding housing](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing)
 
-6. [Annual announcements regarding housing](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing)
+6. [syndicates love stories](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
 
-7. [syndicates love stories](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
+7. [Global Internet 🌐 Issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue)
 
-8. [Global Internet 🌐 Issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue)
+8. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
-9. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
-
-10. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
+9. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
 ***
 
