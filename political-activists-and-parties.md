@@ -1,3 +1,5 @@
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
+
 A group of mother fuckers 🖕 who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
 
 They're living on a fake money AKA those pitches have no fucken purpose in life as:
