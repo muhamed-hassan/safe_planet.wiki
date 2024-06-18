@@ -10,7 +10,6 @@ They're living on a fake money AKA those pitches have no fucken purpose in life 
 
 Why the hell those pitches can not do legal work after legal education to make their country better, then globally ????
 
-
 ![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0ae816bd-d5cc-4106-8034-8367303407f5)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0dd4e672-9546-44c6-9e9a-59402021916e)
@@ -18,3 +17,5 @@ Why the hell those pitches can not do legal work after legal education to make t
 ![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/50fe4c25-abb5-4fd5-9a52-3fa93c77956c)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fcc2d70d-4e87-443f-be10-0711b8314968)
+
+![Capitalism-fa485e11b6d246dab6c07deb5c35bb18](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e002b11f-9b4b-4ca0-b006-e4259b8b8ab8)
