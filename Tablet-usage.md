@@ -4,6 +4,8 @@ Can be used in isolated areas that might have Internet connectivity as a lightwe
 
 You will need to buy a tablet saver as well.
 
+**`FYI/FYA`**: Ask the sales-person for an **Android Tablet**.
+
 ***
 
 ![8bee6fc0-eef9-11ed-bbeb-100c1c169cac cf](https://github.com/muhamed-hassan/safe_planet/assets/17825804/60f217ed-2814-4513-bd36-fd5d543bcbb7)
