@@ -12,7 +12,7 @@ Do you work in a [**legal-manner**](https://www.youtube.com/watch?v=mB1aKom35XI&
 
 Some of the [fakely claimed design patterns of software architecture](https://www.edureka.co/blog/microservices-design-patterns) and [x0](https://www.geeksforgeeks.org/top-microservices-patterns/) that do not follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle) and [KISS](https://en.wikipedia.org/wiki/KISS_principle) besides it is infected with [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) upon implementation in action with the fucken nasty cheap `product model`.
 
-For green-non-sense-health avoid those illogical terms as [AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world) or [BIG-DATA](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section#big-data-joke) or similar wonders and explain always in simple human language. DO NOT MISS [SCHOOL](https://github.com/muhamed-hassan/necessary-information-technology-to-kids) 😇.
+For green-non-sense-health avoid those illogical terms as [AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world) or [BIG-DATA](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section#big-data-joke) or [non-sense shit 💩 in data-management](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) or similar wonders and explain always in simple human language. DO NOT MISS [SCHOOL](https://github.com/muhamed-hassan/necessary-information-technology-to-kids) 😇.
 
 ![1_7LhhijyJ-w5wEFskbPXtMA](https://github.com/muhamed-hassan/safe_planet/assets/17825804/31d85d82-f27c-4029-a452-ba18596af6ab)
 
