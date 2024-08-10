@@ -14,6 +14,7 @@
   - [**specialized software development company**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
   - [GERMAN-NAZI-PARTY](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
+  - [Indian hindus](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
   - [BRITISH-HOOLIGANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - la mafia
