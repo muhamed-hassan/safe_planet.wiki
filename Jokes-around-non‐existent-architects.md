@@ -37,3 +37,13 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![1683194882044](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d03f9f60-1cd3-40b4-a3e8-f66b65420350)
 
 ![1676517964517](https://github.com/muhamed-hassan/safe_planet/assets/17825804/21ce80b4-d762-48b0-b209-c308896d0563)
+
+![aws-1](https://github.com/user-attachments/assets/e0ca0b9e-e07c-4c6e-9974-e393e49b5525)
+
+![Azure Cloud Engineer-roadmap](https://github.com/user-attachments/assets/56e0005a-46cc-4be3-8fcf-0ddccf6d7aaa)
+
+![backend-1](https://github.com/user-attachments/assets/a9b4c056-d966-4cd9-ad61-011765e9c8fc)
+
+![devops-1](https://github.com/user-attachments/assets/4c7b652d-e8e1-4e9d-940c-3deac5873a7b)
+
+![GCP Cloud Architect-roadmap](https://github.com/user-attachments/assets/a5af7566-6d1d-4fce-a425-56b2a2dfcae6)
