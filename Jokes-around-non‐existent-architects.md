@@ -47,3 +47,8 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![devops-1](https://github.com/user-attachments/assets/4c7b652d-e8e1-4e9d-940c-3deac5873a7b)
 
 ![GCP Cloud Architect-roadmap](https://github.com/user-attachments/assets/a5af7566-6d1d-4fce-a425-56b2a2dfcae6)
+
+![Code Quality-roadmap](https://github.com/user-attachments/assets/d13e248a-a9dc-49bb-be99-849a3f897c0a)
+
+![system-design-1](https://github.com/user-attachments/assets/c18e8537-2ba4-4905-b459-6e6c2fc28a2c)
+
