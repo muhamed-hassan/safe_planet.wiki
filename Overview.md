@@ -25,6 +25,7 @@
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) [🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭](https://en.wikipedia.org/wiki/Joker_(character))
   - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👩‍❤️‍👩 ⚧
     - masons
+    - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ ⚧ 🧿 📿
     - داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
     - قبائل بنى إسرائيل وليست دولة إسرائيل حيث انها مازالت تحتوى على جزء من هذه القبائل التى كان أصلها ارض مصر والمعروفة حاليا بداعش نظرا لمستوى ارهابهم بسبب انغمساهم العميق فى فنون الدجل والشعوذة والسحر. واجزاء أخرى من هذة القبائل منتشر عالميا تحت الجنسية المصرية سواء اكان مسافرا بطريقة شرعية او غير شرعية. لا يوجد أدنى علاقة بقبائل بنى إسرائيل والديانة المزيفة التى تدعى اليهودية،  حيث أن كلمة يهودية فى القرآن مرتبطة بالكفرة المخربين الغير مسالمين والغير خاضعين لقوانين اى دولة ذات الرائحة الكريهة مثل الحيوانات القدرة المرتزقة.
