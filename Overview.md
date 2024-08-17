@@ -40,7 +40,8 @@
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - [hackers](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
-    - [Hungary 🏳️‍🌈](https://www.youtube.com/watch?v=vKKM8J3y3G0) is a small countryside village claims that it is a country while it rejects the fact its belonging to Germany AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe.
+    - [Hungary 🏳️‍🌈](https://www.youtube.com/watch?v=vKKM8J3y3G0) is a small countryside village claims that it is a country while it rejects the fact its belonging to Germany AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe. Even hungarian is a german dialact not a language on its own.
+    - zionists 💩
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
