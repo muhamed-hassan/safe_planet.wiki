@@ -22,3 +22,9 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 
 ![Python-Symbol](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c35bda57-91bb-4778-bc6b-aac9eea0307d)
 
+![1_mZJrit89kT7-sidSnx1Y_Q](https://github.com/user-attachments/assets/4c25651f-3cc2-48af-b1c1-bf3878443016)
+
+![lename_=_UTF-8''jenkins-monitoring](https://github.com/user-attachments/assets/2d7f3018-243a-456b-9af9-ee5fcdd22709)
+
+![webapp-monitor](https://github.com/user-attachments/assets/5f709ae2-c02d-4a16-85b0-e62969cb7930)
+
