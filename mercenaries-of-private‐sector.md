@@ -1,0 +1,21 @@
+# private-military-contractors = mercenaries of private-sector (corporates)
+
+![1421523314_blackwater5](https://github.com/user-attachments/assets/8081669c-5a5d-48e2-9c4a-a332b994ce3d)
+
+![2721629600000578-0-image-a-37_1427795672027](https://github.com/user-attachments/assets/ffdb286b-4b82-4cc1-8968-c31c38309dd7)
+
+![blackwater-jobs](https://github.com/user-attachments/assets/9cd362fb-21cc-414c-bdc2-a1e2e295f98d)
+
+![DwsYOpJXcAAkHvv](https://github.com/user-attachments/assets/97e85b5b-0114-4167-b66e-6c58f4507336)
+
+![esa-trtp-01-1](https://github.com/user-attachments/assets/08aba90a-96e8-46c2-95a2-2b913c439150)
+
+![GettyImages-1700770515](https://github.com/user-attachments/assets/b8d8f10a-e963-4e34-b67a-d6cf7102fae3)
+
+![Marines_of_the_Peoples_Liberation_Army_Navy-1024x683](https://github.com/user-attachments/assets/0fc3c77b-36ae-4741-a2c7-ff99f2812a65)
+
+![514e780df5704791bde86c8512629cda](https://github.com/user-attachments/assets/7d5738f0-ed50-4542-a7e4-5b666e29862e)
+
+![19250719_1525719720792804_3518917313669711657_o](https://github.com/user-attachments/assets/6dcd09ec-9898-486e-a84d-50148b923091)
+
+![6b4ab2ba-8f91-46ba-b02b-7cf983840de1](https://github.com/user-attachments/assets/4e2a707a-8216-41e5-be61-33d805917432)
