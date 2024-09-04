@@ -1,5 +1,9 @@
 # private-military-contractors = mercenaries of private-sector (corporates)
 
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/b26b3a7c-9715-45d4-81b1-ff40ea711e45)
+
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/fb929447-2295-4949-9307-5d3b026f812b)
+
 ![1421523314_blackwater5](https://github.com/user-attachments/assets/8081669c-5a5d-48e2-9c4a-a332b994ce3d)
 
 ![2721629600000578-0-image-a-37_1427795672027](https://github.com/user-attachments/assets/ffdb286b-4b82-4cc1-8968-c31c38309dd7)
