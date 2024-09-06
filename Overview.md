@@ -15,7 +15,6 @@
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
   - [GERMAN-NAZI-PARTY](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
   - [INDIAN-HINDUS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
-  - [BRITISH-HOOLIGANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - la mafia
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
