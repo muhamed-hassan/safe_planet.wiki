@@ -23,6 +23,7 @@ Then you have the right to work in a legal job in your country.
 
 ***
 
-![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0f54aca5-49e4-4243-9a64-0b629afefcfc)
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/6eb9305c-289e-4dbd-a35b-9946ff967a6c)
 
-![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9e54e451-7947-4296-a63e-63c3010bc572)
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/1a4e5bbc-9845-4f50-ab28-9226bacb70e4)
+
