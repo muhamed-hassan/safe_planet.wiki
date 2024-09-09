@@ -50,3 +50,15 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Fu
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [React](https://reactjs.org/docs/getting-started.html)
+
+***
+
+# Examples:
+
+* [web-frontend-example-1](https://github.com/muhamed-hassan/web-frontend-example-1)
+
+* [web-frontend-example-2](https://github.com/muhamed-hassan/web-frontend-example-2)
+
+* [web-frontend-example-3](https://github.com/muhamed-hassan/web-frontend-example-3)
+
+* [web-frontend-poc-in-js](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
