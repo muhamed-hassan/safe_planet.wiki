@@ -54,6 +54,20 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 * [Android SDK](https://developer.android.com/docs)
 
 ***
+
+# Examples:
+
+* [Mobile-frontend-example-1](https://github.com/muhamed-hassan/Mobile-frontend-example-1)
+
+* [Mobile-frontend-example-2](https://github.com/muhamed-hassan/Mobile-frontend-example-2)
+
+* [Mobile-frontend-example-3](https://github.com/muhamed-hassan/Mobile-frontend-example-3)
+
+* [Mobile-frontend-example-4](https://github.com/muhamed-hassan/Mobile-frontend-example-4)
+
+* [Mobile-frontend-example-5](https://github.com/muhamed-hassan/Mobile-frontend-example-5)
+
+***
 ***
 
 ### Another usages to android technology:
