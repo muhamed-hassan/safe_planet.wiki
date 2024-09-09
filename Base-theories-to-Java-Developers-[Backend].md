@@ -51,3 +51,9 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Fu
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [Spring-Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
+
+***
+
+# Examples:
+
+* [RESTful API](https://github.com/muhamed-hassan/customer-service-api)
