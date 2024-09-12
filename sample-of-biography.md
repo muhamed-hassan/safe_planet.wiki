@@ -126,19 +126,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 ***
 
-![the-flash-run-wallpaper-2400x1350_50](https://user-images.githubusercontent.com/17825804/220883736-35269bd5-134c-470d-82ab-43c40756b90e.jpg)
-
-***
-
 ![146393](https://user-images.githubusercontent.com/17825804/220885059-23b16dd3-3f4f-4761-b38d-c3a614e9efe5.jpg)
-
-***
-
-![VEaWkB](https://user-images.githubusercontent.com/17825804/220885091-fbb38273-853c-40a5-9329-dd3d27a4e7f1.jpg)
-
-***
-
-![Iron-man-hd-wallpaper](https://user-images.githubusercontent.com/17825804/220885127-7dd38f06-8688-4184-8e42-bd120c9e37d1.jpg)
 
 ***
 
