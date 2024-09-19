@@ -8,6 +8,12 @@
 
 ***
 
+In short, why the fuck we need someone who understands the science of UI/UX ???
+
+Simply because we need to ease the usage of the systems that will be built by final users to the extent that let them do not need to ask anybody and just enter the needed data to get the fucken job done. 
+
+***
+
 # Suggested References:
 
 * [User Experience Design](https://github.com/muhamed-hassan/safe_planet/files/10521145/User.Experience.Design.pdf)
