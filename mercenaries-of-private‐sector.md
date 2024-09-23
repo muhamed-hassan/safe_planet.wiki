@@ -34,6 +34,10 @@
 
 ![1421523314_blackwater5](https://github.com/user-attachments/assets/8081669c-5a5d-48e2-9c4a-a332b994ce3d)
 
+![1_chvEpa2tVObGDgUZ93_gow](https://github.com/user-attachments/assets/5903ac20-e878-48d6-ae93-9aed54c4098f)
+
+![jh9gdyz](https://github.com/user-attachments/assets/89ec9796-1aa9-4866-8658-7d6c7eaeb9f2)
+
 ![2721629600000578-0-image-a-37_1427795672027](https://github.com/user-attachments/assets/ffdb286b-4b82-4cc1-8968-c31c38309dd7)
 
 ![blackwater-jobs](https://github.com/user-attachments/assets/9cd362fb-21cc-414c-bdc2-a1e2e295f98d)
