@@ -76,6 +76,8 @@
 
 ![Private-Military-Contractor-Pay-Vs-Military-Pay](https://github.com/user-attachments/assets/7aff79d3-b602-4ee0-a7ba-e5892f36f599)
 
+![yemen-1-gty-bb-240117_1705527339566_hpMain_16x9_1600](https://github.com/user-attachments/assets/675fb8f1-d8b7-40c3-aa0e-b69938326a0c)
+
 ![shutterstock_2155030509-scaled](https://github.com/user-attachments/assets/9da21e70-4ada-4731-a56a-824a35238c58)
 
 ![Tutare-Website-Picture-Frame-1-1024x935](https://github.com/user-attachments/assets/c3a8a663-9fee-441d-922c-df54a9a6dd19)
