@@ -96,8 +96,6 @@
 
 ![ac590a_b10e6f4d2db047bda5e55e5f8f08fc91~mv2](https://github.com/user-attachments/assets/9914a2d8-8b69-4835-b514-1b1249040a8e)
 
-![armed-guard-1683701176](https://github.com/user-attachments/assets/c03947d3-b009-409b-9d88-a521475c8ce5)
-
 ![our-team-private-security-guard-services-downtown-kansas-city-s-k-security-28](https://github.com/user-attachments/assets/15dfd63d-ad75-43ee-a164-6b295e1cd178)
 
 ![philadelphia_armed_guards_mosque](https://github.com/user-attachments/assets/e48ca624-c858-43a8-94a9-30313d4a735b)
