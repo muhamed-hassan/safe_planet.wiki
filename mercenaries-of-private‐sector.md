@@ -1,6 +1,6 @@
 # private-military-contractors = mercenaries of private-sector (corporates)
 
-### mercenary = fagot = thug = scumbag = asshole = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
+### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
 
 ![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/b26b3a7c-9715-45d4-81b1-ff40ea711e45)
 
