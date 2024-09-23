@@ -50,6 +50,14 @@
 
 ![Marines_of_the_Peoples_Liberation_Army_Navy-1024x683](https://github.com/user-attachments/assets/0fc3c77b-36ae-4741-a2c7-ff99f2812a65)
 
+![200304-taliban-afghanistan-mc-929](https://github.com/user-attachments/assets/b0011442-a18a-46ce-a5b6-7d17be07b531)
+
+![philippinesusattacksabu_sayyaffiles_photoafp](https://github.com/user-attachments/assets/5e11d529-1531-48f1-9121-f86d061c1823)
+
+![taliban-kabul-GettyImages-2166145331-1](https://github.com/user-attachments/assets/286dacdc-3bf3-45c9-8ec7-78a8d24f2399)
+
+![TIP-Uyghur-Jihadists-in-Syria-May-2020-e1669642518609](https://github.com/user-attachments/assets/2706ac28-8e11-4e09-b0f4-69d35e9229ed)
+
 ![514e780df5704791bde86c8512629cda](https://github.com/user-attachments/assets/7d5738f0-ed50-4542-a7e4-5b666e29862e)
 
 ![19250719_1525719720792804_3518917313669711657_o](https://github.com/user-attachments/assets/6dcd09ec-9898-486e-a84d-50148b923091)
