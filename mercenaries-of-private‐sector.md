@@ -56,6 +56,26 @@
 
 ![6b4ab2ba-8f91-46ba-b02b-7cf983840de1](https://github.com/user-attachments/assets/4e2a707a-8216-41e5-be61-33d805917432)
 
+![private-military-contractors-course-8](https://github.com/user-attachments/assets/f027c614-7d4c-4cf6-b9ee-9dd033a9fcc6)
+
+![Terrorist-Groups](https://github.com/user-attachments/assets/1b7fb47c-e70d-471b-a18c-243dcc5ef2a5)
+
+![9f192ab8-d50f-4328-9385-24b7a969716e sized-1000x1000](https://github.com/user-attachments/assets/a3cf86d6-9bb9-4d19-828b-7537e0bf118c)
+
+![8506aea3-c18e-40b7-9b55-e39df1d0fc80_c0537df5](https://github.com/user-attachments/assets/6d653d54-1de8-4852-b773-64f003cd3e52)
+
+![1712654936567-2024-04-09-iss-today-iswap-banner](https://github.com/user-attachments/assets/250760b5-ae73-4f52-8207-46fed6febdae)
+
+![fred-webiste-1](https://github.com/user-attachments/assets/759a5a9c-3778-44bc-9e42-0529326571a6)
+
+![GettyImages-140718522-i-copy](https://github.com/user-attachments/assets/2b35ab30-95a8-4731-8fab-5cf0f2f22bcb)
+
+![nigerian-army-getty](https://github.com/user-attachments/assets/00f79211-4b56-4539-aa54-23fed992a885)
+
+![PMC](https://github.com/user-attachments/assets/a8a5f557-bcb6-484e-b927-568f767cfab9)
+
+![Private-Military-Contractor-Pay-Vs-Military-Pay](https://github.com/user-attachments/assets/7aff79d3-b602-4ee0-a7ba-e5892f36f599)
+
 ![shutterstock_2155030509-scaled](https://github.com/user-attachments/assets/9da21e70-4ada-4731-a56a-824a35238c58)
 
 ![Tutare-Website-Picture-Frame-1-1024x935](https://github.com/user-attachments/assets/c3a8a663-9fee-441d-922c-df54a9a6dd19)
