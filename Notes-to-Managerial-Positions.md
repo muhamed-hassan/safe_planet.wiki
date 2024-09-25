@@ -26,7 +26,7 @@
 
 ***
 
-# Sample of the bloody hell legendary authentic strongest 💪 [leaders](https://en.wikipedia.org/wiki/Leadership) over [history](https://en.wikipedia.org/wiki/History) (Science 📚 + Wisdom 🤔 + Justice ⚖ + Ultimate physical 💪 and mental 🧠 strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
+# Sample of the bloody hell legendary authentic strongest 💪 [commanders](https://en.wikipedia.org/wiki/Leadership) over [history](https://en.wikipedia.org/wiki/History) (Science 📚 + Wisdom 🤔 + Justice ⚖ + Ultimate physical 💪 and mental 🧠 strength) 🌎🌍🌏: [Umar Ben El khattab](https://en.wikipedia.org/wiki/Umar). 
 
 ***
 
