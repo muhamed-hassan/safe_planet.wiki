@@ -73,3 +73,7 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![df01ac2-c432-bc0a-d46b-a11e6f5aa746_soa](https://github.com/user-attachments/assets/6cf1cad0-f24b-43c6-bbae-de6790ff2109)
 
 ![fmars-09-806452-g002](https://github.com/user-attachments/assets/b3cb8d26-3ded-4542-a5b8-946edced0aa0)
+
+![SRE21-Jason-scaled](https://github.com/user-attachments/assets/7f637933-1d90-4f96-a7aa-e8069d07f18d)
+
+![chaos-eng-steps-6c8183152a84dfdaa7d5199e1e39a8fd](https://github.com/user-attachments/assets/e521584c-d061-412a-a60c-6f9d895bc0a2)
