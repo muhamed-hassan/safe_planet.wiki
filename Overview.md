@@ -39,7 +39,7 @@
   - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - [hackers](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
-    - [Hungary 🏳️‍🌈](https://www.youtube.com/watch?v=vKKM8J3y3G0) is a small countryside village claims that it is a country while it rejects the fact its belonging to Germany AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe. Even hungarian is a german dialact not a language on its own.
+    - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - zionists 💩
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
