@@ -1,3 +1,5 @@
+![prompt-Muslim-fighter-with-sword](https://github.com/user-attachments/assets/de219fdc-5c92-4e07-bd63-07a9b232d4db)
+
 First of all, you need to teach yourself how to be an approachable person using this [guide](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills).
 
 Having a clear vision over the contents AKA the bird's eye.
