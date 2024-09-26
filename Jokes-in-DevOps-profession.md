@@ -4,8 +4,6 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 
 # Check the below sample as a roadmap of failure:
 
-![68747470733a2f2f692e696d6775722e636f6d2f707967396d48312e706e67](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c7687303-548c-49fe-9c5d-a401cf77fbe2)
-
 ![devops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/13aea24b-a301-465b-9024-fd2e5b0abf2f)
 
 ![mlops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b43433d6-c443-45b7-86d6-2c06135b05da)
