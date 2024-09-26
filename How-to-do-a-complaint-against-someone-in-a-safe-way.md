@@ -1,3 +1,5 @@
+![hell_reclaimed_by_samitdigitalart_dhfdv3u-fullview](https://github.com/user-attachments/assets/16c1aafe-8d91-4771-b191-05503a2a7cdc)
+
 # How to handle mother fucker savage dogs of countryside if you do not have to evaporate them:
 
 If someone [mistreated](https://en.wikipedia.org/wiki/Abuse)/[harassed](https://en.wikipedia.org/wiki/Workplace_harassment)/[bullied](https://en.wikipedia.org/wiki/Workplace_bullying) you, whether during your onboarding process or after that, then you have to collect your thoughts and do a [**COMPLAINT**](https://en.wikipedia.org/wiki/Complaint) against that person in a written way whether using a paper or an email depending on the maturity of the organization where you work.
