@@ -4,7 +4,7 @@ Full-stack developer word is coined to recycle fake money from it into the local
 
 ***
 
-# Check the below sample as a roadmap of failure:
+# Check the below samples as a roadmap of failure:
 
 ![javascript_page-0001](https://github.com/user-attachments/assets/a459d31b-bf43-4371-9fbe-0a749bb665ac)
 
