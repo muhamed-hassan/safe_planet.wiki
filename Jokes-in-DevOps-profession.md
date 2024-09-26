@@ -8,6 +8,8 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 
 ![DevSecOps Engineer-roadmap](https://github.com/user-attachments/assets/880d231c-80be-4aeb-a607-1cb5bd5d9b7f)
 
+![Data Ops-roadmap](https://github.com/user-attachments/assets/70fcdae9-1cc8-41a4-a00a-f2322f4e6a8e)
+
 ![mlops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b43433d6-c443-45b7-86d6-2c06135b05da)
 
 ![4ff56bbe-9009-44d0-93fe-d6fd0bbe97df_Grafana+Long+Memo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f421c3a6-9ce0-4745-8c69-0752588f1a4a)
