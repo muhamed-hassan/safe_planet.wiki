@@ -1,3 +1,5 @@
+![ICkVJGD1Yio41YUH5hTU--gfnw8](https://github.com/user-attachments/assets/4ec79019-1c85-4f37-a37f-de2780b2858a)
+
 # Template:
 
 I'm a fresh graduate from faculty of `<facultyName>`, `<universityName>` university, `<majorName>` major, class `<graduatationYear>`.
