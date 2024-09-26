@@ -2,7 +2,7 @@ Having no computer science degree to recognize the meaning of **automated-softwa
 
 ***
 
-# Check the below sample as a roadmap of failure:
+# Check the below samples as a roadmap of failure:
 
 ![devops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/13aea24b-a301-465b-9024-fd2e5b0abf2f)
 
