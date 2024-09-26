@@ -6,11 +6,11 @@
 
 Shall have a department of **management** to produce those titles:
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
-  - Project's supervisor 
+  - A project's supervisor who works in an abstract manner regardless of the industry type of the project whether in the construction field, the software development field, ... etc.
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) 
-  - Project's supervisor 
+  - A project's supervisor who maintains good relationships with clients during the delivery process by showing them the progress of the developed software at the end of certain periods.
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master)
-  - People's supervisor 
+  - A people's supervisor
 
 ***
 ***
