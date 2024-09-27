@@ -10,3 +10,33 @@
     - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Do you order righteousness of the people and forget yourselves while you recite the Scripture? Then will you not reason?` [Sura Al-Baqara - Aya 44]
     - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 246 ) Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, "Send to us a king, and we will fight in the way of Allah "? He said, "Would you perhaps refrain from fighting if fighting was prescribed for you?" They said, "And why should we not fight in the cause of Allah when we have been driven out from our homes and from our children?" But when fighting was prescribed for them, they turned away, except for a few of them. And Allah is Knowing of the wrongdoers.` [Sura Al-Baqara - Aya 246]
     - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 70 ) We had already taken the covenant of the Children of Israel and had sent to them messengers. Whenever there came to them a messenger with what their souls did not desire, a party [of messengers] they denied, and another party they killed.` [Sura Al-Maaida - Aya 70]
+
+***
+***
+
+![image](https://github.com/user-attachments/assets/49830009-07b4-4f90-8f38-c069aa251975)
+
+![isis-fighters](https://github.com/user-attachments/assets/02a4e520-bd58-4094-b17a-1a5c9fdf7bf0)
+
+![ISISwomen_1fbfbf7c-6cfb-487b-8785-a664f437b68f](https://github.com/user-attachments/assets/642a481a-c2aa-47af-afc3-a94fa74d585c)
+
+![jfphram8cvcoo0wcww-1-1](https://github.com/user-attachments/assets/4654781a-f2f0-46af-a546-88eae6feb4cd)
+
+![Terrorism-in-Europe-The-greatest-threat-continues-to-come-from](https://github.com/user-attachments/assets/d5ca06ac-b373-47d2-9da7-df94a841c8fc)
+
+![إرهاب-داعش-في-الصومال-يشكل-تهديدًا-كبيرًا](https://github.com/user-attachments/assets/923ff580-18a7-4129-b5e2-671209103a2a)
+
+![اشتباكات-مسلحة-في-تعز-تعيد-جرائم-الإخوان-إلى-الواجهة_0_0 jpg](https://github.com/user-attachments/assets/e2f6f95b-5835-40d9-a09e-a9190db650ea)
+
+![أطفال-داعش-2-1](https://github.com/user-attachments/assets/911e734f-00fe-46db-a449-2bd18e32a66b)
+
+![1](https://github.com/user-attachments/assets/934e5210-8eec-4419-9c36-44181a73f642)
+
+![1bb2b91fdd85aef8d6459c5d40cb621d1665747663](https://github.com/user-attachments/assets/80784bbb-106c-4da4-8b16-f98061681ea4)
+
+![AP_659827969081](https://github.com/user-attachments/assets/1bf37dc7-ac64-457a-aede-7d4f1dbe5444)
+
+![cc4e52e0-1ba3-4c3c-84dd-75a97e5bd814](https://github.com/user-attachments/assets/85882749-a498-43dd-81da-407e5046c036)
+
+![chatgpt06](https://github.com/user-attachments/assets/f88fa06a-aeda-417d-9f34-afd863be4745)
+
