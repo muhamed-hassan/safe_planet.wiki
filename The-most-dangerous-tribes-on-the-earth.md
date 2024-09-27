@@ -14,7 +14,7 @@
 ***
 ***
 
-# The disbeliever hypocrites ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+# The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
 ![image](https://github.com/user-attachments/assets/49830009-07b4-4f90-8f38-c069aa251975)
 
