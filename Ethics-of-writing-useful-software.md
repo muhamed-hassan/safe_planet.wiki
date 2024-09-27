@@ -80,8 +80,6 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 ![326399929-c75dd076-c5a5-4c58-acf9-0496925e729e](https://github.com/muhamed-hassan/safe_planet/assets/17825804/7cbd67b4-6a01-460d-a6a7-c246284844f3)
 
-![aed473b330f9535ca4eaa98bbedba314142dfb4c_high](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9c95ca82-ec01-4c90-974b-7c3ed5b4fb5d)
-
 ![GettyImages-1202504608](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b8645e59-3c92-41ae-a0c6-8970a511275a)
 
 ![Crazy+Club+LOGO](https://github.com/muhamed-hassan/safe_planet/assets/17825804/13ccf0eb-0f20-47eb-981e-3144005dd50d)
