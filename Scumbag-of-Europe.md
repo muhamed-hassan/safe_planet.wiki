@@ -13,4 +13,35 @@ Just check that [story](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) for one 
 
 # kurvák a multinacionális vállalatoknál = whores at multinational corporations:
 
+![(m=eaSaaTbWx)(mh=yWlcleExTsFKqqgt)0](https://github.com/user-attachments/assets/4d70ed26-80ef-438f-92cd-6e9d35d1aaa4)
+
+![(m=q0QW5KUbeaSaaTbaAaaaa)(mh=5PA04DFuhuLDt0oF)0](https://github.com/user-attachments/assets/bbe1e60f-c342-4cee-ae15-d0da7b0660f1)
+
+![(m=q4Q_8VXbeaSaaTbaAaaaa)(mh=d1kCatP_su5Mqlo4)0](https://github.com/user-attachments/assets/e3bfe55f-0369-45af-9f67-e8df46b1b38d)
+
+![(m=q30O2GZbeaSaaTbaAaaaa)(mh=Gi4EHstIOxx8B3V7)0](https://github.com/user-attachments/assets/69de194f-2736-4300-992c-9cfcf5f62b58)
+
+![(m=qQSW4GZbeaSaaTbaAaaaa)(mh=UM41LYzI8-vh1aMt)0](https://github.com/user-attachments/assets/40575601-83b8-4424-b6db-a1b9f681aac5)
+
+![79d0fe3488b6b62038ab39fac320440c 27](https://github.com/user-attachments/assets/7bf945e4-be4d-4d0e-a882-92115c3e56be)
+
+![568f4ab7cd88120237de96a0996af241 15](https://github.com/user-attachments/assets/1774e6ac-0027-4a4b-b4d2-b6427acfca6b)
+
+![8342a709976da561cd85379a9c756a82 14](https://github.com/user-attachments/assets/ce2400fd-e8fa-4476-b760-da7335a43109)
+
+![aletta-ocean-1](https://github.com/user-attachments/assets/e7b034a4-f5ac-4b83-8519-939a5a28fdaa)
+
+![red-light-uni](https://github.com/user-attachments/assets/d8641c43-73b1-43ce-bd12-e71444d7a4fe)
+
+![suzanna-a-1920x1080](https://github.com/user-attachments/assets/1c377d8b-2abf-42df-9bbb-10f9564276e3)
+
+![tumblr_ofpu94tPVo1v9i25oo3_1280](https://github.com/user-attachments/assets/b7eb6c05-5f30-4a35-9283-1d7085565da5)
+
+![(m=eaSaaTbaAaaaa)(mh=FuT4MeaVCl9e_iVp)13](https://github.com/user-attachments/assets/262cd32f-09d5-4c2d-be0c-25d3396fef53)
+
+![(m=eaSaaTbaAaaaa)(mh=OV2UXaXWVBosOm84)9](https://github.com/user-attachments/assets/1b8d4802-b699-4bff-9091-f48798f36987)
+
+![(m=eaSaaTbWx)(mh=oC-BeY9tO6IFtKFQ)0](https://github.com/user-attachments/assets/1414d43a-ff54-489a-9c0f-6acd4a576694)
+
+![(m=eaSaaTbWx)(mh=oMRHuT-ykP-78cT0)7](https://github.com/user-attachments/assets/cd0dc295-c8b9-4854-99a9-74107b373e82)
 
