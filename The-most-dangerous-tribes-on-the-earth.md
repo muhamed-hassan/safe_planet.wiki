@@ -42,3 +42,14 @@
 
 ![chatgpt06](https://github.com/user-attachments/assets/f88fa06a-aeda-417d-9f34-afd863be4745)
 
+![2d64bbac-18b6-4e13-bbb7-6b58da6440b4_16x9_1200x676](https://github.com/user-attachments/assets/707f250c-0d95-4043-9dd7-8cf5ac61d7fb)
+
+![200304-taliban-afghanistan-mc-929](https://github.com/user-attachments/assets/76570fbe-49e8-440d-8925-85562b265952)
+
+![1495316586342](https://github.com/user-attachments/assets/2c76df53-9343-49d4-ac0e-f7ebad90f104)
+
+![AP22138113136996](https://github.com/user-attachments/assets/1d65e416-13bd-4c87-8c41-3df9bfbbdb26)
+
+![mag-ap21237449339138](https://github.com/user-attachments/assets/85d4c7ea-3206-4789-8dba-ff83e30740b1)
+
+![RTR3PM9N](https://github.com/user-attachments/assets/d76d73da-414e-4fd1-a0c4-4b222643a821)
