@@ -64,6 +64,8 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 
 ![-1x-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/42f30634-c389-4e8c-959c-1d9abf792a79)
 
+![steal-computer-data-businessman-thief-the-data-from-laptop-cyber-crime-and-fraud-online-concept-illustration-vector](https://github.com/user-attachments/assets/1fa269e1-afb8-42b0-8d2d-6cadd31db93c)
+
 ![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/60f13a15-7eff-4782-bdad-bccbb478ffb0)
 
 ![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/62ced9fd-c630-4b3b-b139-45377824b218)
@@ -87,5 +89,9 @@ ISIS the most dangerous tribes of terrorists on the planet installed surveillanc
 ![MV5BMzA1MmI0OGItODU3NS00ZTA0LWI2OTMtYjMyZDVmNjI2YzdlXkEyXkFqcGdeQXVyMTA0MTM5NjI2 _V1_FMjpg_UX1000_](https://github.com/user-attachments/assets/a978b518-3f4d-4a81-86b0-d3157d42257f)
 
 ![MV5BNmYwZjI5MzUtOGNlZS00NDhkLWI4MWEtZTJiZTQ2NmY1NmYwXkEyXkFqcGc@ _V1_](https://github.com/user-attachments/assets/537b6a12-a322-4a56-8322-cb8a7d1b4c4c)
+
+![CARTOON-NETWORK_Totally-Spies_Key-Art-1_Sunset_Landscape_RGB](https://github.com/user-attachments/assets/14313cbd-665e-4572-81fe-212d2b24022c)
+
+![Spies+VHX+Thumb](https://github.com/user-attachments/assets/98676806-e2e4-4de8-9394-c4eb82cdc42a)
 
 ![wp5401247](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1c0bb94c-566e-401b-8a29-fb7e972a7618)
