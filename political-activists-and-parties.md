@@ -1,4 +1,8 @@
-![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
+![divine_struggle___saint_michael_the_archangel_by_quantumreel_dgjkrk7-414w-2x](https://github.com/user-attachments/assets/ac870011-f4ba-4b78-b94c-05ec95458c15)
+
+![evil_wins_by_ninjeai_di4xsub-pre](https://github.com/user-attachments/assets/ab0cd523-37d3-4924-80a9-9ecc0ebbd062)
+
+***
 
 A group of mother fuckers 🖕 who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
 
@@ -9,6 +13,8 @@ They're living on a fake money AKA those pitches have no fucken purpose in life 
 * even selling their illegal wives and kids for cheap sex-games because of their level of terrorism and ignorance.
 
 Why the hell those pitches can not do legal work after legal education to make their country better, then globally ????
+
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
 
 ![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0ae816bd-d5cc-4106-8034-8367303407f5)
 
