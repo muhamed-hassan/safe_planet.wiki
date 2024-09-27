@@ -14,6 +14,8 @@
 ***
 ***
 
+# The disbeliever hypocrites ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+
 ![image](https://github.com/user-attachments/assets/49830009-07b4-4f90-8f38-c069aa251975)
 
 ![isis-fighters](https://github.com/user-attachments/assets/02a4e520-bd58-4094-b17a-1a5c9fdf7bf0)
