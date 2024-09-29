@@ -30,6 +30,4 @@ How a human brain can think via available science to build such shit for what pu
 
 ![56986_square](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ffba7b76-7b12-498b-8467-a3e11f0d1daa)
 
-![71953015-0-image-a-103_1686311284936](https://github.com/muhamed-hassan/safe_planet/assets/17825804/da1fef5c-cab9-4e9c-9f13-a2a782aee140)
-
 ![2019-07-19](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6d1743b1-8881-4f72-a3a2-c12245f92ab1)
