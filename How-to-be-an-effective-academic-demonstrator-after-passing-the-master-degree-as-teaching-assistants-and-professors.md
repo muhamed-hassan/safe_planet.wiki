@@ -8,7 +8,7 @@ Using wise communication skills to deliver the contents that will be developed l
 
 Always be to the point to avoid distracting your audience, unlike countryside savage dogs who get in to the organization using a bribe, so you can find them storytelling personal things as their last time they had sex on streets with their thugs.
 
-Using white background and pleasant colors with less words inside the pdf-presentation as much as you can AKA utilize the technology in your era, assholes, to avoid the brain distraction during the demonstration.
+Using white background and pleasant colors with less words inside the pdf-presentation as much as you can AKA utilize the technology in your era, assholes, to avoid the brain distraction during the demonstration. Besides using a reliable [sound-system](https://en.wikipedia.org/wiki/Sound_reinforcement_system) based on the number of the audience, so they can fucken hear what the hell you're talking about.
 
 Make sure that the students have their human rights given to them as proper [social distancing](https://en.wikipedia.org/wiki/Social_distancing) applied on desks besides good lighting and air conditioning.
 
