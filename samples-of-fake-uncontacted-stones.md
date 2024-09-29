@@ -31,3 +31,9 @@ How a human brain can think via available science to build such shit for what pu
 ![56986_square](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ffba7b76-7b12-498b-8467-a3e11f0d1daa)
 
 ![2019-07-19](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6d1743b1-8881-4f72-a3a2-c12245f92ab1)
+
+![IMG_5735](https://github.com/user-attachments/assets/3e67c903-d1b7-48bf-9abd-2874a21f8d3a)
+
+![Anubis-Egyptian-Book-of-the-Dead-dead-c-1275-bce](https://github.com/user-attachments/assets/3fd079e2-77b2-4d93-8178-124d1e961063)
+
+![France-000122_-_Luxor_Obelisk_(14524589927)](https://github.com/user-attachments/assets/502d8287-d3c8-490e-ad50-677cfcb60322)
