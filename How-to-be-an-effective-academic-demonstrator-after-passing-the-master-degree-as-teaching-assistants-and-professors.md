@@ -8,7 +8,7 @@ Using wise communication skills to deliver the contents that will be developed l
 
 Using white background and pleasant colors with less words inside the pdf-presentation as much as you can AKA utilize the technology in your era, assholes, to avoid the brain distraction during the demonstration.
 
-Make sure that the students have their human rights given to them as proper social distancing applied on desks besides good lighting and air conditioning.
+Make sure that the students have their human rights given to them as proper [social distancing](https://en.wikipedia.org/wiki/Social_distancing) applied on desks besides good lighting and air conditioning.
 
 Be on time as a demonstrator because it is a sign of a mutual respect to both the organization where you work and the students otherwise you can consider the demonstrator as a thief which does not belong to the place.
 
