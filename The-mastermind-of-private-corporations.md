@@ -27,3 +27,13 @@
 ![gay-wedding-suits-21587531497668](https://github.com/user-attachments/assets/14e83448-29f5-4fb7-ae72-a188fae5684b)
 
 ![Wedding-Suits-Tuxedos-For-LGBTQ-Women](https://github.com/user-attachments/assets/8b203431-067d-4785-884c-efe8d750574e)
+
+![drugs](https://github.com/user-attachments/assets/64007c8f-7743-4067-852a-4596be9d7fd7)
+
+![516856-prescription-drugs-controlled-chemicals-are-fuelling-indias-illicit-drug-trade-reports](https://github.com/user-attachments/assets/bbb2954e-547d-41fd-8482-e3b0f8be9b91)
+
+![detox-shutter602773445-illicit-drugs-min](https://github.com/user-attachments/assets/3052257f-9f59-47c3-9827-efaa56b89e83)
+
+![drug-classifications](https://github.com/user-attachments/assets/ef9158d9-8325-4445-bf6d-76a8c9b8058e)
+
+![Drug-Offenses](https://github.com/user-attachments/assets/1f5b5246-1f97-4e9c-9ad1-4221de9307ec)
