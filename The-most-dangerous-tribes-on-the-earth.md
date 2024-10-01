@@ -16,6 +16,10 @@
 
 # The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
+![e385f7149989484a832648588a021af4](https://github.com/user-attachments/assets/7014c2d7-c8c9-4864-86cd-4658c132c44a)
+
+![US_Navy_090813-N-7498L-032_Master-at-Arms_1st_Class_Larry_Hardison_assists_Gas_Turbine_System_Mechanic_3rd_Class_Alahnna_Taylor_in_removing_a_simulated_suicide_vest](https://github.com/user-attachments/assets/5707549d-6c4e-4fbd-b017-e8fa7aae000f)
+
 ![image](https://github.com/user-attachments/assets/49830009-07b4-4f90-8f38-c069aa251975)
 
 ![isis-fighters](https://github.com/user-attachments/assets/02a4e520-bd58-4094-b17a-1a5c9fdf7bf0)
