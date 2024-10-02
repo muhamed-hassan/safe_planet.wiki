@@ -22,3 +22,8 @@ Full-stack developer word is coined to recycle fake money from it into the local
 
 ![Akka_toolkit_logo svg](https://github.com/user-attachments/assets/2cd5494c-b652-4d87-828c-996fbcd229bb)
 
+![Apache-Struts-logo](https://github.com/user-attachments/assets/65972418-224e-45ed-bbc2-86656c855094)
+
+![EMTyQJ0WwAABxkR](https://github.com/user-attachments/assets/632272c6-7569-4f11-a177-13d2be41f531)
+
+![pngaaa com-1893720](https://github.com/user-attachments/assets/4f814c5b-1b2c-450f-aede-30caa97e09dd)
