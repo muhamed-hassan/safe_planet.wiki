@@ -16,6 +16,10 @@ Full-stack developer word is coined to recycle fake money from it into the local
 
 ![typescript_page-0001](https://github.com/user-attachments/assets/81944f24-6750-4c1d-a1e5-01025ecb82c0)
 
+![nodejs_page-0001](https://github.com/user-attachments/assets/1b4db91c-46cc-42ff-a470-4c29772ddd78)
+
+![angular_page-0001](https://github.com/user-attachments/assets/22059cdd-b720-48d5-9b61-9263da8bdf52)
+
 ![the-seo-guide-to-angular](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c1c07fe6-2714-4e40-a179-cd1c23d57ff8)
 
 ![logo-bootstrap-2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b7710302-86ff-4350-8922-883c9ad005d4)
