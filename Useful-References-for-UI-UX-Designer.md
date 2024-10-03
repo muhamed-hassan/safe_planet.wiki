@@ -46,3 +46,13 @@ Simply because we need to ease the usage of the systems that will be built by fi
 ![web-ui-elements-kit-copy-vector-27062601](https://github.com/muhamed-hassan/safe_planet/assets/17825804/27898815-7274-4149-9781-4c9a0e4c1b9d)
 
 ![basic-system-settings-ui-elements-kit-editable-isolated-components-navigation-web-design-widget-pack-for-mobile-app-software-with-light-theme-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a47f2def-a870-4ead-9d44-02136b4d8f4f)
+
+***
+***
+
+# Jokes section:
+
+![UI _ UX-roadmap](https://github.com/user-attachments/assets/282fbba2-f74a-4ae7-ac31-bf72a4cb3e10)
+
+![ux-design_page-0001](https://github.com/user-attachments/assets/616c2d58-a1df-430d-b468-b394dd3253ce)
+
