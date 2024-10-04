@@ -26,7 +26,7 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 * School
 
-* Equipped public gardens to do basic kind of sport
+* Equipped public gardens to do [a basic kind of sport](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program)
 
 * Postal office
 
