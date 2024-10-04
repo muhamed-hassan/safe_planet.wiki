@@ -12,6 +12,22 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 **`FYA/FYI:`** 🙃 😉 😇 Bought flat should be prepared in advance with utilities (Internet, Landline, Electricity, Water, Gas, ...) upon receiving using the name of the buyer. Unfortunately 🤮 not as the case now globally 🌍 when you buy one and wait the extra registration procedures of other utilities for about 2 years or so. Be aware that **ministry-of-housing** is responsible to provide reachable registration channels to buy such legal **`fully-equipped-flat`** from the government to avoid fucken-racism ❤️‍🔥 😈 🤮. Besides having an [elevator](https://github.com/muhamed-hassan/safe_planet/wiki/elevator-necessity) inside a building to facilitate your life a bit, if you can not use the stairs for yourself OR if you want to lift up heavy weights to your flat as furniture for instance without using the difficult traditional way.
 
+### Services that shall exist per neighborhood:
+
+* Police station
+
+* Grocery stores (food as fruits, vegetables, bread, meats, ...)
+
+* Clothes stores
+
+* Shoes stores
+
+* Hospital
+
+* School
+
+* Equipped public gardens to do basic kind of sport
+
 ### Flat model:
 
 * Flat components:
