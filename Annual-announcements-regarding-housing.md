@@ -30,6 +30,8 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 * Postal office
 
+* Multiple stations of [public transportation](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone#public-transport)
+
 ### Flat model:
 
 * Flat components:
