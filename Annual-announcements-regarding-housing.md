@@ -28,6 +28,8 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 * Equipped public gardens to do basic kind of sport
 
+* Postal office
+
 ### Flat model:
 
 * Flat components:
