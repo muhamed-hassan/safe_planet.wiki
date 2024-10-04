@@ -37,6 +37,8 @@ This kind of houses are not planned well and have a high rate of criminality/ter
     - each floor consists of 2 flats
   - be equipped with a mechanism to collect the trash from the fucken flat to a fucken container in the ground-floor to be collected later instead of throwing it in the streets
 
+* A street shall be equipped with a mechanism to withdraw the water resulted from heavy rains
+
 ### Flat model:
 
 * Flat components:
