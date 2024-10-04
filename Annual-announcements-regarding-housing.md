@@ -36,6 +36,8 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 * Flat components:
   - N number of rooms, 
+    - 1 room where 1 person lives alone
+    - [3 rooms where a family lives](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-)
   - 1 living, 
   - 1 kitchen, 
   - 1 bathroom, 
