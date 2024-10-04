@@ -12,6 +12,24 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 **`FYA/FYI:`** 🙃 😉 😇 Bought flat should be prepared in advance with utilities (Internet, Landline, Electricity, Water, Gas, ...) upon receiving using the name of the buyer. Unfortunately 🤮 not as the case now globally 🌍 when you buy one and wait the extra registration procedures of other utilities for about 2 years or so. Be aware that **ministry-of-housing** is responsible to provide reachable registration channels to buy such legal **`fully-equipped-flat`** from the government to avoid fucken-racism ❤️‍🔥 😈 🤮. Besides having an [elevator](https://github.com/muhamed-hassan/safe_planet/wiki/elevator-necessity) inside a building to facilitate your life a bit, if you can not use the stairs for yourself OR if you want to lift up heavy weights to your flat as furniture for instance without using the difficult traditional way.
 
+### Flat model:
+
+* Flat components:
+  - N number of rooms, 
+  - 1 living, 
+  - 1 kitchen, 
+  - 1 bathroom, 
+  - 1 balcony
+
+* Utilities:
+  - [Gas](https://en.wikipedia.org/wiki/Gas) subscription
+  - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription
+    - Do not follow the [rumors 🛡 ⚠ ⛔ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-clean-water) of countryside savage dogs about clean water, because the water of any legal-flat is already clean because the usage of a governmental service called [water-purification](https://en.wikipedia.org/wiki/Water_purification)-stations
+  - [Electricity 🔌 💡 ⚡](https://en.wikipedia.org/wiki/Electricity) subscription
+  - [Landline ☎ 📞](https://en.wikipedia.org/wiki/Landline) subscription
+  - [Internet](https://en.wikipedia.org/wiki/Internet) subscription via [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)
+  - [Heating system](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/heating-system) based on the coldness ❄ of the weather in your country
+
 ***
 ***
 
