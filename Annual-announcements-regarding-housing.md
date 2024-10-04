@@ -32,6 +32,8 @@ This kind of houses are not planned well and have a high rate of criminality/ter
 
 * Multiple stations of [public transportation](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone#public-transport)
 
+* A building shall be equipped with a mechanism to collect the trash from the fucken flat to a fucken container in the ground-floor to be collected later instead of throwing it in the streets
+
 ### Flat model:
 
 * Flat components:
