@@ -2,6 +2,8 @@
 
 The existence of [surveillance](https://en.wikipedia.org/wiki/Surveillance) cameras means the absence of security in the area which means the police and military can not make that place safe as old day besides it violates the [privacy](https://en.wikipedia.org/wiki/Privacy) of others.
 
+There is no job called surveillance camera monitor, because he/she will be a whore if he/she worked in it.
+
 ***
 ***
 
