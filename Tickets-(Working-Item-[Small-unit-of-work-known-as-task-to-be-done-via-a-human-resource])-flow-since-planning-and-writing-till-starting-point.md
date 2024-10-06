@@ -188,3 +188,5 @@ Ticket will be reopened back to Developers based on a certain [flow](https://git
 ***
 
 ### Mixture of single and parallel processing will be effective and efficient as applied in this [agile flow](https://www.linkedin.com/pulse/effective-delivery-civilized-educated-people-avoid-fights-hassan/). Just check your [human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit)) before start doing anything to avoid any loss AKA 0% loss which is not allowed by the way.
+
+![commission_knight_painting_by_entar0178_daca394-pre](https://github.com/user-attachments/assets/9ae198ae-3d29-46a2-abf0-5c258f2ab8e9)
