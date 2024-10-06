@@ -25,6 +25,4 @@ The existence of [surveillance](https://en.wikipedia.org/wiki/Surveillance) came
 
 ![the-best-office-cctv-cameras-1110x740](https://github.com/user-attachments/assets/32cf4686-cb60-401e-918a-3a2653366e0b)
 
-![unnamed](https://github.com/user-attachments/assets/26957bdd-72cc-4e60-a215-e1d4be39c191)
-
 ![Workplace-Surveillance-Laws-California](https://github.com/user-attachments/assets/d2f384c2-8be2-4d18-bd76-9a30d3502695)
