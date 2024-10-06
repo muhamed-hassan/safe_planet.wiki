@@ -20,6 +20,8 @@
 
 9. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
+10. [The Illegal existence of the surveillance cameras](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
+
 ***
 
 [Private-sector](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
