@@ -1,0 +1,1 @@
+The existence of surveillance cameras means the absence of security in the area which means the police and military can not make that place safe as old day besides it violates the privacy of others.
