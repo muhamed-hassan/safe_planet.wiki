@@ -6,7 +6,7 @@
 
 تلك المساكن تدعى المساكن العشوائية الغير مخططة على الإطلاق حيث ان نسبة الجرائم تكون فى الحد الأقصى لها هناك على عكس المناطق السكنية التى تقوم الدولة بتخطيطها التى توفر بها نسبة أمان عالى عن طريق وضع نقطة شرطة بنطاق معين.
 
-This kind of houses are not planned well and have a high rate of criminality/terrorism because it lacks the police existence unlike planned places by government that contains a police station or more based on the developed territory space.
+The kind of houses that are not planned well and have a high rate of criminality/terrorism lacks the police existence unlike planned territories by government that contains a police station or more based on the developed territory space.
 
 ***
 
