@@ -1,3 +1,5 @@
+![di352uy-51eaf76a-a8e3-44a9-9d33-48a2d7f92a6f](https://github.com/user-attachments/assets/a7c8f0ec-c919-47d5-bfec-6c028cbd6720)
+
 # [Social housing:](https://en.wikipedia.org/wiki/Public_housing)
 
 [Soft copy](https://www.dictionary.com/browse/soft-copy) of vacant flats with details mailed as a [package](https://en.wikipedia.org/wiki/Parcel_post) from the nearest postal-office in a [pdf format](https://en.wikipedia.org/wiki/PDF) on a [usb-drive](https://en.wikipedia.org/wiki/USB_flash_drive) via an annual subscription upon need.
