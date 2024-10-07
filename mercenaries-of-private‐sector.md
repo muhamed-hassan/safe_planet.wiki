@@ -1,4 +1,4 @@
-# private-military-contractors = private-security-corporates = mercenaries of private-sector (corporates) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# private-military-contractors = private-security-corporates = corrupted officers of official military and police per country = mercenaries of private-sector (corporates) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
 
