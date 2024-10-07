@@ -1,6 +1,6 @@
 ![di59qqm-9a07aa80-06c8-4b14-a943-958c7b07d268](https://github.com/user-attachments/assets/9cd2d3ca-dbf6-4aad-a192-a5de60eb980d)
 
-When you see a violation made by an instructor that can be a teacher, teaching assistant, professor, ... etc. As loud voice, hitting students, not being on time, frequent absence, bad smell, torn clothes, ... etc. Then you have to write the evidences down and report them to the nearest police station using the help of your parents.
+When you see a violation made by an instructor that can be a teacher, teaching assistant, professor, ... etc. As loud voice, hitting students, not being on time, frequent absence, bad smell, torn clothes, ... etc. Then you have to write the evidences down and [report them to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station) using the help of your parents.
 
 Those violent savage instructors SHOULD have the signs of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) and [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
 
