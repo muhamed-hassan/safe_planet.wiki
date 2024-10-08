@@ -6,6 +6,8 @@
 
 ![Holocaust_Memorial_Day_Trust_logo svg](https://github.com/user-attachments/assets/54d36e8d-6096-45c3-acc5-459d42ff684e)
 
+![gettyimages-1191946053_slide](https://github.com/user-attachments/assets/00798cc4-faf9-44f3-8c80-8d96de25056f)
+
 ![preview](https://github.com/user-attachments/assets/ac38468e-e7fc-486b-b089-8fe331b40a1e)
 
 ![094821C](https://github.com/user-attachments/assets/4ea30674-21d7-43cb-a293-3f53de648b7b)
