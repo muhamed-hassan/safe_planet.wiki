@@ -2,6 +2,10 @@
 
 ![Nazi_Swastika svg](https://github.com/user-attachments/assets/35bb8fee-fb31-462a-aee4-18335e2c83d3)
 
+![compressed_3f07e37b96360d55adc250fa2cd0ad29](https://github.com/user-attachments/assets/792421a7-515f-4e0a-ad3c-fc3c39ff8515)
+
+![Holocaust_Memorial_Day_Trust_logo svg](https://github.com/user-attachments/assets/54d36e8d-6096-45c3-acc5-459d42ff684e)
+
 ![preview](https://github.com/user-attachments/assets/ac38468e-e7fc-486b-b089-8fe331b40a1e)
 
 ![094821C](https://github.com/user-attachments/assets/4ea30674-21d7-43cb-a293-3f53de648b7b)
