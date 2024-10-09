@@ -13,7 +13,7 @@
 
 A produced software should be useful to the society utilizing its given services to users regardless of their type.
 
-Any software that is made for spying/hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are using them whether inside a governmental entities or economical entities or even for personal usage.
+Any software that is made for spying/hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) who are using them whether inside a governmental entities or economical entities or even for personal usage.
 
 Any kind of illegal unauthorized unacceptable surveillance by the law. Old school always fucks down to the grave or even ashes is better 😉.
 
@@ -24,7 +24,7 @@ Any kind of illegal unauthorized unacceptable surveillance by the law. Old schoo
 * spying on mobiles to hear what goes around in a certain perimeter, if a strange pitch get your mobile number and wants to play a whores game.
 * download the records of calls in a certain mobile.
 * controlling the hacked mobile to the extent that let the corrupted employee be able to open/close the camera and bring personal photos for [blackmailing](https://www.dictionary.com/browse/blackmail) purposes.
-* the mother fucker corrupted officer can hear what goes around the mobile within a certain perimeter.
+* [the mother fucker corrupted officer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) can hear what goes around the mobile within a certain perimeter.
 * ...
 
 Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of others which is considered a [cybercrime](https://en.wikipedia.org/wiki/Cybercrime).
