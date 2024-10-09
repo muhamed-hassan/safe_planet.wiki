@@ -16,7 +16,7 @@
   - [GERMAN-NAZI-PARTY => (prostitution club)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
     - zionists 💩
     - Tech corporations which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
-  - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit--) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
+  - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - la mafia
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
