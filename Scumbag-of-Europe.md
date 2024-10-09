@@ -8,6 +8,8 @@
 
 ![gettyimages-1191946053_slide](https://github.com/user-attachments/assets/00798cc4-faf9-44f3-8c80-8d96de25056f)
 
+![BCIUHI3R6VELLMM6KDCTNOSRGA](https://github.com/user-attachments/assets/3aea28c5-bd1c-4acb-976f-4eca7b996c6e)
+
 ![preview](https://github.com/user-attachments/assets/ac38468e-e7fc-486b-b089-8fe331b40a1e)
 
 ![094821C](https://github.com/user-attachments/assets/4ea30674-21d7-43cb-a293-3f53de648b7b)
