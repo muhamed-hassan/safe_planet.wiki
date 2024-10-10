@@ -24,6 +24,8 @@
 
 **Life wisdom:** Don't be a [savage dog 😡 🤓 💩 👿](https://en.wikipedia.org/wiki/Uncontacted_peoples) who has a [slavery](https://en.wikipedia.org/wiki/Slavery) attitude in managing people like using [micromanagement](https://en.wikipedia.org/wiki/Micromanagement) and having [immature personality disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder) which reflects the nature of yourself that get raised inside a sex-shop.
 
+Besides those violent savage signs of your attitude shows that you are one of [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
+
 [Science](https://en.wikipedia.org/wiki/Education) acquired via a **`mixture of physical 💪 and mental 🧠 strength`** NOT in the dance clubs mate 😇 which always win because it solves the complex problems of our world till the vanishment occurrence of the judgment day.
 
 ***
