@@ -73,3 +73,12 @@ A city consists of a set of neighborhoods.
 ![1393946620000-Butchart-Garden-Sunken-Garden-Credit-The-Butchart-Gardens](https://github.com/user-attachments/assets/0a268c32-1c07-445d-9beb-4a0832312dcf)
 
 ![Conifer-Garden-](https://github.com/user-attachments/assets/22cd79dc-882e-4650-a36a-233d04b06bc4)
+
+***
+***
+
+# Warning:
+
+In the lala land of mother fuckers, you can find them stealing others using the term of **property-renting** while they have illegal existence in a country.
+
+Regardless of the unorganized channels of selling the flats from the **`ministry-of-housing`** per country. They're still the ONLY legal-safe-form of housing unlike the other thugs neighborhoods that lack the existence of police safety, while they only visit them to fight the crimes over there.
