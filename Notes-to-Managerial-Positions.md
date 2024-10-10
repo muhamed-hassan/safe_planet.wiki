@@ -8,10 +8,6 @@
 
 ![big-data-technology-business-finance-concept](https://user-images.githubusercontent.com/17825804/220902427-24455fa9-a9d3-4228-a85f-5edf61b53107.jpg)
 
-![bigstock-Businessman-Analyze-Sales-Data-419941510](https://user-images.githubusercontent.com/17825804/220902454-70452d0e-009f-4f95-b12d-3ce1ecd8a269.png)
-
-![Cybersecurity_Tablet-Tech-scaled](https://user-images.githubusercontent.com/17825804/220902469-f6f23550-e28a-4a3f-8ee8-c023fbdb0f6e.jpg)
-
 ***
 
 [Allah](https://en.wikipedia.org/wiki/Allah) (The GOD of this universe) gives us the brain 🧠 to think and reasoning about everything to make our lives better.
