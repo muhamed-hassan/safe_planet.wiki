@@ -6,10 +6,6 @@
 
 ![wp1973372](https://user-images.githubusercontent.com/17825804/220902350-1b4a5367-9f00-41ef-8864-4b6b0c387144.png)
 
-![Frictionless-Digital-Payments](https://user-images.githubusercontent.com/17825804/220902377-84268a7a-7aa8-4b2d-aae0-1ec27bd9dc94.jpg)
-
-![1930779](https://user-images.githubusercontent.com/17825804/220902404-edd6907b-82f4-458a-a3c3-09fda4946913.png)
-
 ![big-data-technology-business-finance-concept](https://user-images.githubusercontent.com/17825804/220902427-24455fa9-a9d3-4228-a85f-5edf61b53107.jpg)
 
 ![bigstock-Businessman-Analyze-Sales-Data-419941510](https://user-images.githubusercontent.com/17825804/220902454-70452d0e-009f-4f95-b12d-3ce1ecd8a269.png)
