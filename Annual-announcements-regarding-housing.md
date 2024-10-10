@@ -77,8 +77,8 @@ A city consists of a set of neighborhoods.
 ***
 ***
 
-# Warning:
+# Warning ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-In the lala land of mother fuckers, you can find them stealing others using the term of **property-renting** while they have illegal existence in a country.
+In the lala land of mother fuckers, you can find them stealing others using the term of **property-renting ❌** while they have illegal existence in a country.
 
 Regardless of the unorganized channels of selling the flats from the **`ministry-of-housing`** per country. They're still the ONLY legal-safe-form of housing unlike the other thugs neighborhoods that lack the existence of police safety, while they only visit them to fight the crimes over there.
