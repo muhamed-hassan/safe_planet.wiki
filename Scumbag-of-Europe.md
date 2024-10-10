@@ -36,7 +36,7 @@
 
 # The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-Is a [small countryside village](https://www.youtube.com/watch?v=vKKM8J3y3G0) claims that it is a country while it rejects the fact its belonging to The scandals of the whore of Germany AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe. Even hungarian is a german dialact not a language on its own.
+Is a [small countryside village](https://www.youtube.com/watch?v=vKKM8J3y3G0) claims that it is a country while it rejects the fact its belonging to [Germany](https://github.com/muhamed-hassan/safe_planet/wiki/The-scandals-of-the-whore-of-Germany) AKA stolen lands via private-sector tribes. It's called Las Vegas of Europe. Even hungarian is a german dialact not a language on its own.
 
 ***
 
