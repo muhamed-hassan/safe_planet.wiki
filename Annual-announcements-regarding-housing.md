@@ -82,3 +82,10 @@ A city consists of a set of neighborhoods.
 In the lala land of mother fuckers, you can find them stealing others using the term of **property-renting ❌** while they have illegal existence in a country.
 
 Regardless of the unorganized channels of selling the flats from the **`ministry-of-housing`** per country. They're still the ONLY legal-safe-form of housing unlike the other thugs neighborhoods that lack the existence of police safety, while they only visit them to fight the crimes over there.
+
+![giphy-1](https://github.com/user-attachments/assets/677dc4ab-8811-4bb2-be9c-fdacaf146bfb)
+
+![giphy-2](https://github.com/user-attachments/assets/ad6be06b-02fe-4dff-ae45-50d6aa346b29)
+
+![giphy-3](https://github.com/user-attachments/assets/3b5ef01c-e4ad-4b06-bab4-6d1142313425)
+
