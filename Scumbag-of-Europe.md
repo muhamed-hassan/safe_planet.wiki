@@ -51,6 +51,8 @@ Just check that [story](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) for one 
 
 # kurvák a multinacionális vállalatoknál = whores at multinational corporations:
 
+![373860545-fbbe72bd-f701-4eb1-83f1-56fb12061a9f](https://github.com/user-attachments/assets/c7bff69d-872d-41ee-b658-c2a1627f29f1)
+
 ![(m=eaSaaTbWx)(mh=yWlcleExTsFKqqgt)0](https://github.com/user-attachments/assets/4d70ed26-80ef-438f-92cd-6e9d35d1aaa4)
 
 ![(m=q0QW5KUbeaSaaTbaAaaaa)(mh=5PA04DFuhuLDt0oF)0](https://github.com/user-attachments/assets/bbe1e60f-c342-4cee-ae15-d0da7b0660f1)
