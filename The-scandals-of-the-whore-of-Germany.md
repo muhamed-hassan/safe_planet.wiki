@@ -25,3 +25,6 @@
 ![World_Zionist_Organization](https://github.com/user-attachments/assets/c1023a77-9646-4f70-a4a7-a1b13a4ee886)
 
 ![F240303IR06](https://github.com/user-attachments/assets/9c41da28-1304-401f-aec5-a25e2075b4ee)
+
+![adolf-hitler-gettyimages-119505258](https://github.com/user-attachments/assets/4ec06281-301b-410d-b63d-6b7228578dd2)
+
