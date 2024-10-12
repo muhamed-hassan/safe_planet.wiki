@@ -14,6 +14,10 @@ They're living on a fake money AKA those pitches have no fucken purpose in life 
 
 Why the hell those pitches can not do legal work after legal education to make their country better, then globally ????
 
+[Political parties per country.](https://en.wikipedia.org/wiki/List_of_ruling_political_parties_by_country)
+
+***
+
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
 
 ![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0ae816bd-d5cc-4106-8034-8367303407f5)
