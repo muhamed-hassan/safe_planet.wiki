@@ -42,6 +42,8 @@ Nice to practice using strategic games to know how to use the underlying resourc
 
 It's nice to read a bit in your spare times about [`people's management`](https://en.wikipedia.org/wiki/People_Management)
 
+**`FYI / FYA:`** Manager (Supervisor) is an employee in the corporation but with different [JD](https://en.wikipedia.org/wiki/Job_description), so you have to [handle it properly](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way) by reporting it to the next level in the organization chart, if it made a violation.
+
 ***
 ***
 
