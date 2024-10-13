@@ -1,4 +1,4 @@
-* الفاشية الإسلامية (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية)
+* الفاشية الإسلامية (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية) - منافقين مرتدين ولاد متناكة
   - Sample of their agents as [employees ☠ inside a country](https://en.wikipedia.org/wiki/Muslim_Brotherhood) as their shit 💩 can be found in other countries as well.
 
 * داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
