@@ -53,6 +53,11 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 [**`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية](https://youtu.be/lU3CnE7GxZc?si=mkmJjSsf4bLC9_bg)
 
+### The motto in their illegal work because of the illegally installed surveillance system:
+
+* [M1](https://www.youtube.com/watch?v=JOz8CVQjTuA)
+* [M2](https://www.youtube.com/watch?v=Ad5KfP3r1lE)
+
 ![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/70b0d84a-2ef7-4757-9369-ea3d57ee097b)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1112503d-e80c-46ed-baf7-62616bde8785)
