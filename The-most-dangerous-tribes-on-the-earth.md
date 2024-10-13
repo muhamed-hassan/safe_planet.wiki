@@ -1,4 +1,5 @@
 * الفاشية الإسلامية (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية)
+  - Sample of being agents within [employees inside a country](https://en.wikipedia.org/wiki/Muslim_Brotherhood) as their shit can be found in other countries as well. 
 
 * داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
 
