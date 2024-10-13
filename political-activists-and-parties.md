@@ -28,5 +28,6 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fcc2d70d-4e87-443f-be10-0711b8314968)
 
-![340739240-e002b11f-9b4b-4ca0-b006-e4259b8b8ab8](https://github.com/user-attachments/assets/09dd1c57-0ec2-497d-9abb-5d107852d115)
+![373928844-09dd1c57-0ec2-497d-9abb-5d107852d115](https://github.com/user-attachments/assets/20d93d85-2e40-4f77-9f50-55cd10dbb39f)
+
 
