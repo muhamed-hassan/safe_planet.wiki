@@ -30,4 +30,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![373928844-09dd1c57-0ec2-497d-9abb-5d107852d115](https://github.com/user-attachments/assets/20d93d85-2e40-4f77-9f50-55cd10dbb39f)
 
+![Gay_Pride_Flag svg - Copy](https://github.com/user-attachments/assets/cc9f44a6-a65d-4f8d-a0e7-7eda20bb2d2f)
+
+![Gay_Pride_Flag svg](https://github.com/user-attachments/assets/89cac30d-3782-4d01-9640-f491df518d93)
 
