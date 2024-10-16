@@ -71,6 +71,10 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 **`FYA:`** if someone said that education and school is not necessary, then you can consider it as an ignorant terrorist who is living on fake money. 
 
+![giphy-1](https://github.com/user-attachments/assets/9d26cabf-754a-4409-89ae-236e80458e3f)
+
+![giphy-2](https://github.com/user-attachments/assets/674fc1e3-7a7f-4589-be78-7cb2e9114502)
+
 ***
 ***
 
