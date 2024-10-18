@@ -59,7 +59,7 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 [**`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية](https://youtu.be/lU3CnE7GxZc?si=mkmJjSsf4bLC9_bg)
 
-### The motto in their illegal work because of the illegally installed surveillance system:
+### [The motto in their illegal work because of the illegally installed surveillance system:](https://youtu.be/XqZsoesa55w)
 
 * [M1](https://www.youtube.com/watch?v=JOz8CVQjTuA)
 * [M2](https://www.youtube.com/watch?v=Ad5KfP3r1lE)
