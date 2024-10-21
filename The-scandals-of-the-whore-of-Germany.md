@@ -1,3 +1,5 @@
+![giphy-1](https://github.com/user-attachments/assets/7a316fcb-1f45-4866-8629-c3c9e69ed8b7)
+
 # Collected historically from different libraries about unfortunate biography of interaction with the opposite gender (Multiple female relationships = زير نساء):
 
 * Einstein himself had been unfaithful to his first wife, Mileva Maric, and eventually left her to marry his mistress, Elsa Einstein, who was also his cousin. After divorcing Mileva and marrying Elsa, he soon resumed having dalliances with numerous other women as well.
