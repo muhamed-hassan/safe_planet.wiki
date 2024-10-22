@@ -52,3 +52,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![1692261189-f3ccdd27d2000e3f9255a7e3e2c48800](https://github.com/user-attachments/assets/d558a77c-d9b8-4aa2-8ce0-bab5346f9721)
 
+***
+***
+
+# [Bad word](https://en.wikipedia.org/wiki/Social_class) that should not be taught to kids as it describes PORN contents: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
