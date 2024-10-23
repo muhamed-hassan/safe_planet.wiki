@@ -68,3 +68,8 @@ Why the hell those pitches can not do legal work after legal education to make t
 ![41598_2024_70067_Fig1_HTML](https://github.com/user-attachments/assets/c86fa670-184a-4337-9ce2-4b64932a6319)
 
 ![social-class-definition-and-examples](https://github.com/user-attachments/assets/31286de1-7bea-4a64-bd7e-59d204078452)
+
+***
+***
+
+# [Discrimination ❌](https://en.wikipedia.org/wiki/Discrimination) in work under the umbrella of this [bad word ❌](https://en.wikipedia.org/wiki/Social_class) as using those terms: [white-collar 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/White-collar_worker) and [blue-collar 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Blue-collar_worker)
