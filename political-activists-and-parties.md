@@ -73,3 +73,10 @@ Why the hell those pitches can not do legal work after legal education to make t
 ***
 
 # [Discrimination ❌](https://en.wikipedia.org/wiki/Discrimination) in work under the umbrella of this [bad word ❌](https://en.wikipedia.org/wiki/Social_class) as using those terms: [white-collar 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/White-collar_worker) and [blue-collar 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Blue-collar_worker)
+
+![Blue-Collar-or-White-Collar-863x1024](https://github.com/user-attachments/assets/dda33f05-95b3-4ad3-9b02-1078d4d91492)
+
+![What-Does-Blue-Collar-Mean](https://github.com/user-attachments/assets/2a8eb1c8-2980-467e-ae6c-43810ccd8476)
+
+![zpBn4vYx2RmKeJxLNjk1dJg3Aq9Vyl](https://github.com/user-attachments/assets/815149d9-3c6b-4963-8894-f475fa94d573)
+
