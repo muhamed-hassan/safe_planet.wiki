@@ -48,7 +48,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![aristocracy](https://github.com/user-attachments/assets/221a1d96-6eec-459a-9316-7e3d9ee5e7f3)
 
-![maxresdefault](https://github.com/user-attachments/assets/bfebdfec-9eae-4126-97ac-d47163d2edd7)
+![378885143-bfebdfec-9eae-4126-97ac-d47163d2edd7](https://github.com/user-attachments/assets/748d0a1d-99c0-4875-b229-3b1f62eb6f79)
 
 ![bourgeoisie-class0](https://github.com/user-attachments/assets/cc8de21c-4013-434d-a32d-08acb1f701a6)
 
