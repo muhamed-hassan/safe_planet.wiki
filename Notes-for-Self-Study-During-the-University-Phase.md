@@ -13,13 +13,7 @@
 * [HP](https://en.wikipedia.org/wiki/Hewlett-Packard), 
 * [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
 
-## For [Development Roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization):
-* Min 8 G RAM, Min i5 CPU, 250 G of disk storage is enough (HDD works fine, however it's preferred to get SSD if possible)
-* Windows OS pre-installed is better for ease usage
-
-## For [System administration Roles](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration):
-* Min 16 G RAM, i7 CPU, 250 G of disk storage is enough (HDD works fine, however it's preferred to get SSD if possible)
-* Windows OS pre-installed is better for ease usage
+For more details about required specs per title, you visit this [link](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers#sample-of-a-reliable-desktop-computer-to-start-working-effectively).
 
 ***
 
