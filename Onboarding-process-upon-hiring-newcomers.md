@@ -35,6 +35,14 @@
 
 # Sample of a reliable desktop-computer to start working effectively:
 
+### For [Development Roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization):
+* Min 8 G RAM, Min i5 CPU, 250 G of disk storage is enough (HDD works fine, however it's preferred to get SSD if possible)
+* Windows OS pre-installed is better for ease usage
+
+### For [System administration Roles](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration):
+* Min 16 G RAM, i7 CPU, 250 G of disk storage is enough (HDD works fine, however it's preferred to get SSD if possible)
+* Windows OS pre-installed is better for ease usage
+
 ![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
 
 ![0c8f8bedb9ee84534af96673247c6caa558153ce570f4007a5ea8cd0fb9e174f](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/6ff63054-ed93-48d3-8526-83d1f58a6e62)
