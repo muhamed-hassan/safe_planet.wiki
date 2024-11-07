@@ -4,7 +4,7 @@
 
 ***
 
-# [Linkedin](https://en.wikipedia.org/wiki/LinkedIn) or a Hiring system connected to university:
+# [Linkedin](https://en.wikipedia.org/wiki/LinkedIn):
 
 ### Search labels (mental model):
 
@@ -75,3 +75,10 @@
 * Project Manager
 
 * CTO/Engineering Manager/Head Of Software Development
+
+***
+***
+
+### Hiring system connected to university:
+
+In action, when a **`hiring system`** is established, you will use a drop-down-list (menu) to select the required title that is get filled from the **`ministry of manpower`**.
