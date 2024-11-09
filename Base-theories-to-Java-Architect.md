@@ -41,7 +41,9 @@
 
 # Useful references `upon need`:
 
-* [Messaging Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/).
+* [Fundamentals of Software Architecture](https://drive.google.com/file/d/19_Qy0Kib2ILpgchnwY9nDmd5oNLTrQwC/view?usp=sharing)
+
+* [Messaging Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/)
 
 * [Enterprise Integration Patterns - Designing, Building And Deploying Messaging Solutions - With Notes](https://github.com/muhamed-hassan/safe_planet/files/10516710/Addison.Wesley.-.Enterprise.Integration.Patterns.-.Designing.Building.And.Deploying.Messaging.Solutions.-.With.Notes.pdf)
 
