@@ -24,7 +24,7 @@
 
 ***
 
-[Private-sector](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
+### [Private-sector](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
 
 Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](https://en.wikipedia.org/wiki/Fertilizer), ... etc **`->`** 
 
