@@ -60,3 +60,5 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 ![shutterstock_557142946-scaled](https://github.com/user-attachments/assets/43f2c5c3-e780-467b-be94-0e723d6acbc5)
 
 ![Veggies-GettyImages-870915532_vp1](https://github.com/user-attachments/assets/2bc8a093-2337-4614-8c54-036c196751bc)
+
+![frontier-tillage-hero-r4d000207](https://github.com/user-attachments/assets/7c22cb85-60f4-45e8-b297-3248e29551b3)
