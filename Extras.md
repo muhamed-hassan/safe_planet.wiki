@@ -48,3 +48,15 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 ![FF+May+19+Wiggans+Farm+Pic+1](https://github.com/user-attachments/assets/39d09936-ec3e-4d0d-b6f9-7917092e50c8)
 
 ![GettyImages-482901353](https://github.com/user-attachments/assets/66755f0e-ac6b-4a6a-91e5-46d5c726e2d8)
+
+![Workers-potatoes-farm-Italy](https://github.com/user-attachments/assets/ed663cc7-23e6-4c69-a98c-3f16ec287554)
+
+![Header-ObstGemuese_72dpi](https://github.com/user-attachments/assets/aa4fcbf3-8cb2-459b-a7da-0ada6c638a8a)
+
+![hen-house](https://github.com/user-attachments/assets/960d12c4-01b2-45c6-9223-47da3b3853a4)
+
+![r4x002420_rrd-1365x768](https://github.com/user-attachments/assets/4397926e-1dbc-4f4b-94d2-6ac761378a96)
+
+![shutterstock_557142946-scaled](https://github.com/user-attachments/assets/43f2c5c3-e780-467b-be94-0e723d6acbc5)
+
+![Veggies-GettyImages-870915532_vp1](https://github.com/user-attachments/assets/2bc8a093-2337-4614-8c54-036c196751bc)
