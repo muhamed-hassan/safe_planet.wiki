@@ -38,3 +38,13 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 ![AdobeStock_229135297](https://github.com/user-attachments/assets/6e3eccfc-bac1-4a86-8257-7fd96f7929c4)
 
 ![Class-56](https://github.com/user-attachments/assets/c2ff515f-0ac2-4b2c-ab73-a404cfaef30f)
+
+![cowshed-cattle](https://github.com/user-attachments/assets/68cc5e25-5349-4432-8e24-f89acdd5cbd8)
+
+![download](https://github.com/user-attachments/assets/ba90a828-8ecd-426a-be24-7809cedf52cc)
+
+![EBB0A162-FFCA-4392-9F18-769F8DFC316C_1_105_c](https://github.com/user-attachments/assets/d3c05a73-04be-4ed8-b2cc-5527f45ec756)
+
+![FF+May+19+Wiggans+Farm+Pic+1](https://github.com/user-attachments/assets/39d09936-ec3e-4d0d-b6f9-7917092e50c8)
+
+![GettyImages-482901353](https://github.com/user-attachments/assets/66755f0e-ac6b-4a6a-91e5-46d5c726e2d8)
