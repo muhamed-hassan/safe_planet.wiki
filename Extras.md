@@ -30,3 +30,11 @@
 Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](https://en.wikipedia.org/wiki/Fertilizer), ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as [meats](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section), [vegetables](https://en.wikipedia.org/wiki/Vegetable), [fruits](https://en.wikipedia.org/wiki/Fruit), ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
 
 **Ministry of [Agriculture](https://en.wikipedia.org/wiki/Agriculture)** is held responsible about controlling and managing such thing.
+
+![2-2-2-3foodgroups_fruits_detailfeature](https://github.com/user-attachments/assets/5d7694b8-822e-457f-b076-74279e1f590e)
+
+![4431](https://github.com/user-attachments/assets/ad4e5f7f-395a-472a-a628-0a0fdb3aed8c)
+
+![AdobeStock_229135297](https://github.com/user-attachments/assets/6e3eccfc-bac1-4a86-8257-7fd96f7929c4)
+
+![Class-56](https://github.com/user-attachments/assets/c2ff515f-0ac2-4b2c-ab73-a404cfaef30f)
