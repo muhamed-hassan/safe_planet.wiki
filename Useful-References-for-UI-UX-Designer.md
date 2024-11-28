@@ -31,6 +31,8 @@ Simply because we need to ease the usage of the systems that will be built by fi
 
 ***
 
+# Some examples of web and mobile elements that shall be added in any web-page or mobile-screen to build a real world app:
+
 ![hand-drawn-elements-2-preview](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ed67cb48-c2b4-4432-9e0a-edb77b31034f)
 
 ![wireframe-element-collection-user-interface-icons-ui-kit-handwritten-web-elements-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/329007d1-60b2-41cc-9803-7f8847d415b0)
