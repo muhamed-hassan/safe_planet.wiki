@@ -107,7 +107,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 ***
 ***
 
-### Coding is a science not a talent acquired from prostitution-business-families 🤣
+### [Coding is a science not a talent acquired from prostitution-business-families 🤣](https://www.youtube.com/watch?v=CuQkvN4orU4)
 
 Code is written based on a science 📚 AKA [programming](https://en.wikipedia.org/wiki/Computer_programming) and is created based on [mathematics](https://en.wikipedia.org/wiki/Mathematics) utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count-by-hand 🖐 or even 1 + 1.
 
