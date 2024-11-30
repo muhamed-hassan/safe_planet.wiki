@@ -14,6 +14,8 @@ Some of the [fakely claimed design patterns of software architecture](https://ww
 
 For green-non-sense-health avoid those illogical terms as [AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world) or [BIG-DATA](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section#big-data-joke) or [non-sense shit 💩 in data-management](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) or similar wonders and explain always in simple human language. DO NOT MISS [SCHOOL](https://github.com/muhamed-hassan/necessary-information-technology-to-kids) 😇.
 
+![Overview_of_a_three-tier_application_vectorVersion svg](https://github.com/user-attachments/assets/32f2abb2-864c-4f06-94ab-e52f3de51f35)
+
 ![1_7LhhijyJ-w5wEFskbPXtMA](https://github.com/muhamed-hassan/safe_planet/assets/17825804/31d85d82-f27c-4029-a452-ba18596af6ab)
 
 ![77b2802c-f8de-458b-8de5-6485134d0adb_3474x1564](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cb7e25cc-c0b2-4091-a70e-71c0784227e8)
