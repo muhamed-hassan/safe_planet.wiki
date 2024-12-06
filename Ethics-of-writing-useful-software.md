@@ -35,6 +35,10 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
 
+![giphy-1](https://github.com/user-attachments/assets/d6a8d9df-2a9a-484f-82d6-82cb1e72ecf9)
+
+![giphy-2](https://github.com/user-attachments/assets/5867e899-4e30-4ee3-804e-859db74bc1ee)
+
 ***
 
 **`FYA/FYI:`** There is no legal way to install such nasty software whether inside a governmental organization or an economical organization or for personal usage. This is called [_corruption_](https://en.wikipedia.org/wiki/Corruption) that put the entire organization to justice upon identification and execution later.
