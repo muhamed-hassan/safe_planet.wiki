@@ -51,7 +51,7 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 * [Paperless office](https://en.m.wikipedia.org/wiki/Paperless_office)
 * [Meaning of Paperless](https://www.dictionary.com/browse/paperless)
 
-![tmp_XlZPRL_e257de06af666fe3_Bretman_BrianZiff_Shot_01_0115_A-WM-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5c1c49ab-6e22-4821-bc7a-34941b949eaf)
+![Gay_Pride_Flag svg](https://github.com/user-attachments/assets/2a982813-1eba-49c0-a131-ce1c4b5d8a57)
 
 ***
 
