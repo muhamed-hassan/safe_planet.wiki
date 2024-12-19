@@ -1,3 +1,5 @@
+![Islamic_State_flag svg](https://github.com/user-attachments/assets/0a696807-df11-4db4-a2ab-02469437e559)
+
 * الفاشية الإسلامية (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية) - منافقين مرتدين ولاد متناكة
   - Sample of their agents as [employees ☠ inside a country](https://en.wikipedia.org/wiki/Muslim_Brotherhood) as their shit 💩 can be found in other countries as well.
 
