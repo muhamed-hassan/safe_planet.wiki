@@ -56,10 +56,6 @@ Do not trust ⛔️ uneducated people who clean those electronic pieces using so
 
 ***
 
-`If you do not have a room cooler as fan or air conditioner, then you have to buy `[this accessory](https://github.com/muhamed-hassan/safe_planet/wiki/Laptop-Cooling-Pad)` along with the laptop`. 
-
-`If you can not control the `[touch-pad](https://en.wikipedia.org/wiki/Touchpad)`, then you have to buy a `[wired-usb-mouse](https://github.com/muhamed-hassan/safe_planet/wiki/Wired-USB-Mouse)` to be connected to the laptop and be used later instead of `[touch-pad](https://en.wikipedia.org/wiki/Touchpad).
-
 [`Why you might need to buy a tablet?`](https://github.com/muhamed-hassan/safe_planet/wiki/Tablet-usage)
 
 [`Suggested routers for home.`](https://github.com/muhamed-hassan/safe_planet/wiki/Wireless-Routers)
