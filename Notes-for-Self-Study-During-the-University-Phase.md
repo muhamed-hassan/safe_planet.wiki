@@ -41,7 +41,7 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 
 Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
 
-Upon identifying a malfunctioning in the laptop, then you have to go to the technical-support-branch directly that is related to the purchased brand as Dell, Hp, ... etc.
+Upon identifying a malfunctioning in the computer, then you have to go to the technical-support-branch directly that is related to the purchased brand as Dell, Hp, ... etc.
 
 Do not trust ⛔️ uneducated people who clean those electronic pieces using soap and water to claim later that those things got fixed by luck 😀.
 
