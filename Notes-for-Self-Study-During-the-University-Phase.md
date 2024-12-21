@@ -4,7 +4,7 @@
 
 ***
 
-# Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [laptops](https://en.wikipedia.org/wiki/Laptop) during [university phase](https://en.wikipedia.org/wiki/University).
+# Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [desktop computer](https://en.wikipedia.org/wiki/Desktop_computer) during [university phase](https://en.wikipedia.org/wiki/University).
 
 ***
 
