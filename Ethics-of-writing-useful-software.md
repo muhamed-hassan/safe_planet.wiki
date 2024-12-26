@@ -115,7 +115,9 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 ![81zhDlqAbZS _AC_SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e209545a-53bd-421c-abbc-1ef7db0a902d)
 
-![5765153896965273760](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f4ff77d7-0887-44ae-8bdc-5f7c9c67e469)
+![medium_02f96f57-0939-4e97-a60d-d5b347851f3e](https://github.com/user-attachments/assets/08676c1c-f709-4b91-a2a8-be70e02a78f8)
+
+![s-l1600_45_3024x](https://github.com/user-attachments/assets/330057ab-6d49-429f-bbc4-21a170c8a93f)
 
 ![326399808-106aab45-cce1-4b40-b8d5-e90ee2e52b14](https://github.com/muhamed-hassan/safe_planet/assets/17825804/806d4758-fc06-441c-a25b-0a6a4ac62da9)
 
