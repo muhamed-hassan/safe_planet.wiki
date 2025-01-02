@@ -26,4 +26,5 @@
 
 **New message example:**
 
-![image](https://user-images.githubusercontent.com/17825804/213648834-a9f63ea3-a1cb-4997-87bd-631b329eca91.png)
+![email components](https://github.com/user-attachments/assets/dd9240ed-737d-4e6d-9c83-298cdd0e78cd)
+
