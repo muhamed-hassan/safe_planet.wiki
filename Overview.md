@@ -18,22 +18,22 @@
     - Tech corporations which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
-    - la mafia
+    - [la mafia](https://en.wikipedia.org/wiki/Sicilian_Mafia)
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
-    - Группа Вагнера
+    - [Группа Вагнера](https://en.wikipedia.org/wiki/Wagner_Group)
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
-    - やくざ
-  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) [🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭](https://en.wikipedia.org/wiki/Joker_(character))
-  - [LESBIANS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👩‍❤️‍👩 ⚧
-    - masons
+    - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
+  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
+  - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧
+    - [masons](https://en.wikipedia.org/wiki/Freemasonry)
     - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 🧿 📿
-  - [GAYS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
+  - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - [hackers](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
     - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
-  - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
+  - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
   - they memorize the wrong business rules besides sometimes they [inventing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) it 😂, 
