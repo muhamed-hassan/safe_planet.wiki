@@ -22,6 +22,8 @@
 
 10. [The Illegal existence of the surveillance cameras](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
 
+11. [Public‐taxi‐service issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
+
 ***
 ***
 
