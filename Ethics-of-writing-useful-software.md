@@ -9,6 +9,8 @@
 
 ![Cybercrime-Illustration](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e8f6f218-0319-4d10-9092-f63d86238cf9)
 
+![giphy-1](https://github.com/user-attachments/assets/d67c496f-2e7b-416a-a05a-19e7ed3409bc)
+
 ***
 
 A produced software should be useful to the society utilizing its given services to users regardless of their type.
