@@ -32,7 +32,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 # Fake money can be recycled using the political parties that have no official existence 🖕 ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-![1663871272_3-titis-org-p-nude-beach-group-porn-porno-vontakte-3](https://github.com/user-attachments/assets/2f2b1e5a-ad69-4984-bd73-9d984eac670e)
+![378165644-2f2b1e5a-ad69-4984-bd73-9d984eac670e](https://github.com/user-attachments/assets/293bd4f4-7424-41a7-8aa2-d0be35f9a9d6)
 
 ![angel-spice-britney-2](https://github.com/user-attachments/assets/9f8d121c-3c66-4d86-8aa5-81955bc5b09e)
 
