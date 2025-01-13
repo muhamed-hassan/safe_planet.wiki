@@ -143,4 +143,6 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 ![Spies+VHX+Thumb](https://github.com/user-attachments/assets/98676806-e2e4-4de8-9394-c4eb82cdc42a)
 
+![wallpaper2you_434499](https://github.com/user-attachments/assets/d2c47781-c57e-4a00-b840-5abc49e37722)
+
 ![wp5401247](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1c0bb94c-566e-401b-8a29-fb7e972a7618)
