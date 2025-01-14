@@ -52,6 +52,9 @@ A city consists of a set of neighborhoods.
   - 1 living, 
   - 1 kitchen, 
   - 1 bathroom, 
+    - the bathroom should be divided into 2 sub-rooms: 
+      - One for having a shower only 
+      - One for relieving yourself and equipped with sink and mirror
   - 1 balcony
 
 * Utilities:
