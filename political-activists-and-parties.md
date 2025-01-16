@@ -60,7 +60,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![imperialism](https://github.com/user-attachments/assets/d40a8d55-3396-4d46-be57-be78871d47ae)
 
-![1692261189-f3ccdd27d2000e3f9255a7e3e2c48800](https://github.com/user-attachments/assets/d558a77c-d9b8-4aa2-8ce0-bab5346f9721)
+![378887027-d558a77c-d9b8-4aa2-8ce0-bab5346f9721](https://github.com/user-attachments/assets/79908c87-49e7-4b9a-a06a-b7c2c5dd8e4e)
 
 ***
 ***
