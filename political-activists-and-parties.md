@@ -32,7 +32,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 # Fake money can be recycled using the political parties that have no official existence 🖕 ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ besides [their slaves 🏳️‍🌈 (transgenders) in service intelligence (official army) per country](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software):
 
-### متلازمة - الفلاحين - الرعاع - الغجر - أحفاد الزنا - مجهولى النسب - السرسجية - القوادين - عديمى المأوى - الكفرة - الفجرة - المثليين - أحفاد القردة والخناير
+### متلازمة - الفلاحين - الرعاع - الغجر - أحفاد الزنا - مجهولى النسب - السرسجية - القوادين - عديمى المأوى - الكفرة - الفجرة - المثليين - أحفاد القردة والخناير - ولاد المشهورة (المره المفضوحة)
 
 ![378165644-2f2b1e5a-ad69-4984-bd73-9d984eac670e](https://github.com/user-attachments/assets/293bd4f4-7424-41a7-8aa2-d0be35f9a9d6)
 
