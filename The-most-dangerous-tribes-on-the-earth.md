@@ -19,7 +19,7 @@
 ***
 ***
 
-# The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+# [The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Islamic_State):
 
 ![e385f7149989484a832648588a021af4](https://github.com/user-attachments/assets/7014c2d7-c8c9-4864-86cd-4658c132c44a)
 
