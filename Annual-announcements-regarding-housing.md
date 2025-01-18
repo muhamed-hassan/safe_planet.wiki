@@ -86,6 +86,8 @@ In the lala land of mother fuckers, you can find them stealing others using the 
 
 Those illegal ❌ properties can be reached **directly** or via **brokerage agencies**.
 
+Besides violating the privacy 🛡 of tenants when renting such flats as monitoring them by small cameras ❌, as airbnb case.
+
 Regardless of the unorganized channels of selling the flats from the **`ministry-of-housing`** per country. They're still the ONLY legal-safe-form of housing unlike the other thugs neighborhoods that lack the existence of police safety, while they only visit them to fight the crimes over there.
 
 ![giphy-1](https://github.com/user-attachments/assets/677dc4ab-8811-4bb2-be9c-fdacaf146bfb)
