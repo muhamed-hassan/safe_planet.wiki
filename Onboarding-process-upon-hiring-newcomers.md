@@ -51,3 +51,4 @@
 
 ![dell-slim-wired-keyboard-original-used-kimo-store-1](https://github.com/user-attachments/assets/81cbbf0b-deaa-430e-a715-fef5b4e29cc9)
 
+![81qvlpWgapL _AC_SL1500_](https://github.com/user-attachments/assets/9293037a-4c39-445e-a2cb-1bc06f40d051)
