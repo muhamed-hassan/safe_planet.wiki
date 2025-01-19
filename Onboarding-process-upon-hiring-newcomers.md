@@ -20,7 +20,7 @@
 
 * Stuff from the [`Internal IT Unit`](https://github.com/muhamed-hassan/internal-it-unit):
   - Clean [desktop-computer](https://en.wikipedia.org/wiki/Desktop_computer) (Windows OS based) with [Keyboard layout](https://en.wikipedia.org/wiki/Keyboard_layout) in English language only with specs based on the [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) ready to start working effectively
-  - [Earphone](https://en.wikipedia.org/wiki/Headphones#Earphones) with high quality.
+  - [Headphone](https://en.wikipedia.org/wiki/Headphones) with high quality.
   - Access control according to his/her [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
 
 ***
