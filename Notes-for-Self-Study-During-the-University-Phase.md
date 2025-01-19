@@ -4,16 +4,7 @@
 
 ***
 
-# Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [desktop computer](https://en.wikipedia.org/wiki/Desktop_computer) during [university phase](https://en.wikipedia.org/wiki/University).
-
-***
-
-## Suggested Models: 
-* [Dell](https://en.wikipedia.org/wiki/Dell), 
-* [HP](https://en.wikipedia.org/wiki/Hewlett-Packard), 
-* [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
-
-For more details about required specs per title, you visit this [link](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers#sample-of-a-reliable-desktop-computer-to-start-working-effectively).
+# Recommendations for [self study](https://www.wikihow.com/Be-Self-Learning) [desktop computer](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers#sample-of-a-reliable-desktop-computer-to-start-working-effectively) during [university phase](https://en.wikipedia.org/wiki/University).
 
 ***
 
@@ -29,11 +20,12 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **installments payment method** upon availability.
 
+**`Suggested brand`** is [dell](https://en.wikipedia.org/wiki/Dell).
+
 **Main components:**
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
 * [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
 * Disk: [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
-
 
 ***
 
