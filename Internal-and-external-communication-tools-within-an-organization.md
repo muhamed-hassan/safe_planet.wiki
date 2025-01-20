@@ -24,3 +24,8 @@
 ![RE3etS7](https://github.com/user-attachments/assets/016194ee-ad59-42bf-a2d0-a70f578c547d)
 
 ![zoom-app](https://github.com/user-attachments/assets/c6c39953-da0f-4d49-b9d0-edab22fed37a)
+
+***
+***
+
+# [Fax machines](https://en.wikipedia.org/wiki/Fax):
