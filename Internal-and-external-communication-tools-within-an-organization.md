@@ -8,3 +8,13 @@
 ***
 
 # Apps that utilizes internet connection:
+
+![skypeforbizteamsdeadline](https://github.com/user-attachments/assets/1a9d7faf-eea4-4dbb-8221-9a775647b4af)
+
+![07td46ju7p6lLVb0QGwc5VF-19](https://github.com/user-attachments/assets/8add55b6-d799-46c1-a641-1e5077adb4a7)
+
+![class-built-on-microsoft-teams-gallery-view-mobile](https://github.com/user-attachments/assets/860b8121-bbf5-4d4c-a44e-708ebac9d102)
+
+![RE3etS7](https://github.com/user-attachments/assets/016194ee-ad59-42bf-a2d0-a70f578c547d)
+
+![zoom-app](https://github.com/user-attachments/assets/c6c39953-da0f-4d49-b9d0-edab22fed37a)
