@@ -102,6 +102,8 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 ![giphy-2](https://github.com/user-attachments/assets/674fc1e3-7a7f-4589-be78-7cb2e9114502)
 
+![giphy-x0](https://github.com/user-attachments/assets/3e44b722-861a-42ae-b2a4-75aab74c8797)
+
 ***
 ***
 
@@ -140,6 +142,8 @@ Besides that, those corrupted officers can access the data of the citizens in an
 ![MV5BNmYwZjI5MzUtOGNlZS00NDhkLWI4MWEtZTJiZTQ2NmY1NmYwXkEyXkFqcGc@ _V1_](https://github.com/user-attachments/assets/537b6a12-a322-4a56-8322-cb8a7d1b4c4c)
 
 ![CARTOON-NETWORK_Totally-Spies_Key-Art-1_Sunset_Landscape_RGB](https://github.com/user-attachments/assets/14313cbd-665e-4572-81fe-212d2b24022c)
+
+![737fdf7705b25f2852b7b6014dbe72c95d803cf03101eb3381762e686bfc9a](https://github.com/user-attachments/assets/c438dcdf-2cf7-41ec-b70e-217993dbfa82)
 
 ![Spies+VHX+Thumb](https://github.com/user-attachments/assets/98676806-e2e4-4de8-9394-c4eb82cdc42a)
 
