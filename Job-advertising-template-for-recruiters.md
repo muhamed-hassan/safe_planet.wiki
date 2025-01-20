@@ -13,3 +13,7 @@ Upon need, Just email us on HR_DEPARTMENT@COMPANY.COM
 ***
 
 `position name` => [reference to some titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model)
+
+***
+
+![mandalorian002_by_darthsteamvii_dia1jdd-fullview](https://github.com/user-attachments/assets/03bdb0b5-1b94-4fae-ab57-7386ce048a69)
