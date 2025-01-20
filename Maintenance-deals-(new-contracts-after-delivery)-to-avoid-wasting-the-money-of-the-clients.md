@@ -1,7 +1,5 @@
 ![468978](https://user-images.githubusercontent.com/17825804/220904575-11ff1a21-4290-42ba-a243-d15c7ebe26af.jpg)
 
-![contract-agreement-sign-ss-1920](https://user-images.githubusercontent.com/17825804/220904633-717723f1-3b95-4669-8150-45a98074d8da.jpg)
-
 ![service-computer-software-maintenance-repair-219896894](https://user-images.githubusercontent.com/17825804/220904646-8e47223b-ed78-4447-9123-4601b5cf6c24.jpg)
 
 ***
