@@ -25,3 +25,5 @@ Thanks,
 ***
 
 [Attach](https://www.wikihow.com/Add-Attachments-on-Gmail) your resume as an attachment in the email before pressing SEND.
+
+![dif8243-80fa9b6d-d290-4dab-b049-5fb2876031e8](https://github.com/user-attachments/assets/85b0db4d-c5d6-44ff-b7f3-3dd41a2459ff)
