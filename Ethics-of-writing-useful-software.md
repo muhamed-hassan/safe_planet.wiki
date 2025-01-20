@@ -61,7 +61,7 @@ Simply those mother fuckers violates the [privacy law](https://en.wikipedia.org/
 
 Besides that, those corrupted officers can access the data of the citizens in an illegal manner as a service for his whores to do the same bullshit.
 
-**`Manufacturing source:`** PRIVATE-SECTOR-OF-ISIS
+**`Manufacturing source:`** [PRIVATE-SECTOR 🙌](https://www.youtube.com/watch?v=pRpeEdMmmQ0)
 
 [**`Installation location per country:`** Military (Intelligence service division) || (الجيش (قطاع الاستخبارات الحربية](https://youtu.be/lU3CnE7GxZc?si=mkmJjSsf4bLC9_bg)
 
