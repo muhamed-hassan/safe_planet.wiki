@@ -182,3 +182,7 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
     <td></td>
   </tr>
 </table>
+
+***
+
+![knight_by_myrstal_dgrdxiq-fullview](https://github.com/user-attachments/assets/da248ecb-1263-4f19-a879-7ccd428368d6)
