@@ -13,7 +13,7 @@
 ***
 ***
 
-# Apps that utilizes internet connection:
+# Apps that utilizes internet connection (emails, audio calls, video calls, group meetings, messaging, ..., etc):
 
 ![skypeforbizteamsdeadline](https://github.com/user-attachments/assets/1a9d7faf-eea4-4dbb-8221-9a775647b4af)
 
@@ -29,3 +29,8 @@
 ***
 
 # [Fax machines](https://en.wikipedia.org/wiki/Fax):
+
+![old-time-fax-machine-1290x801-1](https://github.com/user-attachments/assets/675c512e-7387-4f44-9ef8-11b5f02d91d7)
+
+![shutterstock_1117599305-100941225-orig](https://github.com/user-attachments/assets/08445aee-d94d-4396-9edf-e2cc8f24f783)
+
