@@ -1,3 +1,5 @@
+![diy5tsw-a749b36f-c290-4efd-8fe9-6a7769c25328](https://github.com/user-attachments/assets/190c2b61-eb40-4161-bca7-07c8dfd2268b)
+
 1. **[`HR screening (face to face)`](https://en.wikipedia.org/wiki/Job_interview)` time window:`** 45 minutes to 1 hour
 
 
