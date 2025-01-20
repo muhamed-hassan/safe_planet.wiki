@@ -53,3 +53,7 @@ Do not trust ⛔️ uneducated people who clean those electronic pieces using so
 [`Suggested routers for home.`](https://github.com/muhamed-hassan/safe_planet/wiki/Wireless-Routers)
 
 [`You might need to buy a printer.`](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
+
+***
+
+![jeh7-SYr_8Ium_1024](https://github.com/user-attachments/assets/148e3e9c-dee5-4753-9be5-0dadc93dce24)
