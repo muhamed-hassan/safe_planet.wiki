@@ -1,0 +1,9 @@
+Due to the bad level of education globally 🌍, this amount is added here per need. 
+
+**`FYI / FYA:`** You shall have such amount with practical experience during your education whether you're a `vocational education graduate` or a `university graduate`.
+
+# Necessary content:
+
+* [Level 1](https://github.com/muhamed-hassan/necessary-information-technology-to-kids)
+
+* [Level 2](https://github.com/muhamed-hassan/l2-of-information-technology)
