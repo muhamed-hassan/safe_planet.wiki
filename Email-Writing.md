@@ -24,7 +24,7 @@
 
 ***
 
-**New message example:**
+# New message example:
 
 ![email components](https://github.com/user-attachments/assets/dd9240ed-737d-4e6d-9c83-298cdd0e78cd)
 
