@@ -16,12 +16,10 @@ Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the
 
 ***
 
-# Example on Dell-printer-E310dw
+# Example on HP printer:
 
-[dell-printer-e310dw_user's guide](https://github.com/muhamed-hassan/safe_planet/files/14730948/dell-printer-e310dw_user.s.guide.pdf)
+![c07603062_1750x1285](https://github.com/user-attachments/assets/dc423136-afae-4062-b8ef-4835926bf49e)
 
-![384035-printersregular-dell-e310dw](https://github.com/muhamed-hassan/safe_planet/assets/17825804/8852ded8-7ce0-4f18-adfb-831e1ea069ca)
+![71Ui3dxCZ9L _AC_SL1500_](https://github.com/user-attachments/assets/99a7fd04-418e-456f-9384-46e0323cb122)
 
-![81x6JPbg82L _AC_SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d6fcc5f4-18a4-472a-ac8e-6ff507326df7)
-
-![71mFGN146rL _AC_SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6c6db5e2-f566-4323-8624-ea94ce29f3d4)
+![194850740626](https://github.com/user-attachments/assets/e29723a0-f878-4494-9285-0b20c042ce10)
