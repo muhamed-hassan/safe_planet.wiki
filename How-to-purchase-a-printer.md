@@ -1,5 +1,7 @@
 # What is a [printer](https://en.wikipedia.org/wiki/Printer_(computing))?
 
+**`What to say to the sales-person:`** I need to buy a wired usb HP printer that prints black and white paper only.
+
 **Paper type:** [A4](https://en.wikipedia.org/wiki/ISO_216#A_series) => purchased as a package from the nearest [stationary](https://en.wikipedia.org/wiki/Stationery)
 
 **Ink type:** black and white => purchased from the nearest technology mall as a `toner-package`
