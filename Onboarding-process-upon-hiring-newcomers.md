@@ -51,6 +51,6 @@
 
 ![logitech-studio-series-gaming-mouse-pad-kimo-store-8_1024x](https://github.com/user-attachments/assets/651639f0-6389-403d-b61e-e71cc0b080a8)
 
-![dell-slim-wired-keyboard-original-used-kimo-store-1](https://github.com/user-attachments/assets/81cbbf0b-deaa-430e-a715-fef5b4e29cc9)
+![F7950930-01](https://github.com/user-attachments/assets/8a81e47d-accb-4073-b615-150528ff90b0)
 
 ![81qvlpWgapL _AC_SL1500_](https://github.com/user-attachments/assets/9293037a-4c39-445e-a2cb-1bc06f40d051)
