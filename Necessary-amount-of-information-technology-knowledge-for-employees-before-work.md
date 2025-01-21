@@ -9,3 +9,5 @@ Due to the bad level of education globally 🌍, this amount is added here per n
 * [Level 1](https://github.com/muhamed-hassan/necessary-information-technology-to-kids)
 
 * [Level 2](https://github.com/muhamed-hassan/l2-of-information-technology)
+
+![ict](https://github.com/user-attachments/assets/d4e85d54-6ad2-4e12-8266-418529ef3c75)
