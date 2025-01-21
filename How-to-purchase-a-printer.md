@@ -10,7 +10,11 @@ Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the
 
 ***
 
-[How to print a document?](https://www.wikihow.com/Print-a-Document). `Choose windows-os one`
+# Choose windows-os one:
+
+[How to set up a printer?](https://www.wikihow.com/Set-Up-a-Printer)
+
+[How to print a document?](https://www.wikihow.com/Print-a-Document). 
 
 **`FYI/FYA:`** The same way of thinking can be applied on similar application as pdf-reader for instance.
 
