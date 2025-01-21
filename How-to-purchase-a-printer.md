@@ -22,6 +22,8 @@ Buy a new [toner](https://en.wikipedia.org/wiki/Toner) upon need which means the
 
 # Example on HP printer:
 
+[HP printer - manual](https://github.com/user-attachments/files/18487861/HP.printer.-.manual.pdf)
+
 ![c07603062_1750x1285](https://github.com/user-attachments/assets/dc423136-afae-4062-b8ef-4835926bf49e)
 
 ![71Ui3dxCZ9L _AC_SL1500_](https://github.com/user-attachments/assets/99a7fd04-418e-456f-9384-46e0323cb122)
