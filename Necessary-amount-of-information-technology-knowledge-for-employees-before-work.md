@@ -1,6 +1,6 @@
 Due to the bad level of education globally 🌍, this amount is added here per need. 
 
-**`FYI / FYA:`** You shall have such amount with practical experience during your education whether you're a `vocational education graduate` or a `university graduate`.
+**`FYI / FYA:`** You shall have such amount with practical experience during your education whether you're a `vocational education graduate` or a `university graduate`. At the end you will be qualified as a `general-computer-user` 😇 🎅 regardless of your `real-life-specialization` 💪.
 
 # Necessary content:
 
