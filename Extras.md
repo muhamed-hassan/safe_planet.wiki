@@ -14,15 +14,13 @@
 
 6. [syndicates love stories](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
 
-7. [Global Internet 🌐 Issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue)
+7. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
-8. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
+8. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
-9. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
+9. [The Illegal existence of the surveillance cameras](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
 
-10. [The Illegal existence of the surveillance cameras](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
-
-11. [Public‐taxi‐service issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
+10. [Public‐taxi‐service issue 🏳️‍🌈 ⚠️ 🤡 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
 
 ***
 ***
