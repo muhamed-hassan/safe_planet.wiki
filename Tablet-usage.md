@@ -8,6 +8,14 @@ You will need to buy a tablet saver as well.
 
 ***
 
+### Also you can use the tablet model to have a full review about it before buying as the below example:
+
+
+
+Used text in searching youtube: <Tablet Model> review
+
+***
+
 ![8bee6fc0-eef9-11ed-bbeb-100c1c169cac cf](https://github.com/muhamed-hassan/safe_planet/assets/17825804/60f217ed-2814-4513-bd36-fd5d543bcbb7)
 
 ![pixel-tablet-docked-scaled](https://github.com/muhamed-hassan/safe_planet/assets/17825804/54ceff36-7f0f-47cb-ab1e-f8dafc37ef71)
