@@ -2,7 +2,7 @@
 
 Due to the bad level of education globally 🌍, this amount is added here per need. 
 
-**`FYI / FYA:`** You shall have such amount with practical experience during your education whether you're a `vocational education graduate` or a `university graduate`. At the end you will be qualified as a `general-computer-user` 😇 🎅 regardless of your `real-life-specialization` 💪. Besides it's also useful when you start interacting with digital governmental services (as paying internet subscription online), [doing online shopping](https://en.wikipedia.org/wiki/Online_shopping), ..., etc.
+**`FYI / FYA:`** You shall have such amount with practical experience during your education whether you're a `vocational education graduate` or a `university graduate`. At the end you will be qualified as a `general-computer-user` 😇 🎅 regardless of your `real-life-specialization` 💪. Besides it's also useful when you start interacting with [the digital governmental services](https://en.wikipedia.org/wiki/E-government) (as paying internet subscription online), [doing online shopping](https://en.wikipedia.org/wiki/Online_shopping), ..., etc.
 
 # Necessary content:
 
