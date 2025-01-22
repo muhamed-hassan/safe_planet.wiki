@@ -4,7 +4,7 @@ It's considered a lightweight laptop, and can be used in isolated areas that mig
 
 You will need to buy a tablet saver as well.
 
-**`Those recommended brands are android-os based ones:`** Samsung Tab, Pixel Tablet.
+**`One of the recommended android-os based brand:`** Samsung Tab.
 
 ***
 
@@ -27,9 +27,5 @@ Used text in searching youtube: **`Tablet-Model`** review
 ![gts9s](https://github.com/user-attachments/assets/db554547-3ca9-4e3c-9326-9e909b33b946)
 
 ![s9-Galaxy](https://github.com/user-attachments/assets/b75052b9-be2f-4e4c-bf07-3e34487aa41c)
-
-![pixel-tablet-docked-scaled](https://github.com/muhamed-hassan/safe_planet/assets/17825804/54ceff36-7f0f-47cb-ab1e-f8dafc37ef71)
-
-![PixelTablet-TurtleSkin-Black](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c10897ce-5aec-4348-a4a0-f2978746281d)
 
 ![714+49QUhML _AC_UF1000,1000_QL80_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/699d1091-3152-4c17-9925-397b5be11ad5)
