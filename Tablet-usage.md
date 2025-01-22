@@ -10,9 +10,9 @@ You will need to buy a tablet saver as well.
 
 ### Also you can use the tablet model to have a full review about it before buying as the below example:
 
+[Galaxy Tab S9 Series: Official Unboxing | Samsung](https://www.youtube.com/watch?v=ZmG5uguDC0c)
 
-
-Used text in searching youtube: <Tablet Model> review
+Used text in searching youtube: (Tablet-Model) review
 
 ***
 
