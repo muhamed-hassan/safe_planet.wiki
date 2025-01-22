@@ -6,6 +6,12 @@ Which means, no need to current useless wires who causes a lot of fake downtime 
 
 Internet lines are corrupted globally and too slow due to the lazy asses who added them over landlines which shall be separated and each one shall be charged in an individual manner upon need.
 
+Acceptable Internet experience is when you can open a website as accessing a folder on your computer's desktop.
+
+In simple English no fucken misery lagging.
+
+Stable communication in landlines and cell phones. There is no fucken shit called no-telecommunication-coverage for landline or cell phone.
+
 ### FYI:
 * [Cellular-lines 📱](https://en.wikipedia.org/wiki/Cellular_network) are the evolvement of [landlines ☎️](https://en.wikipedia.org/wiki/Landline).
 * [Landlines ☎️](https://en.wikipedia.org/wiki/Landline) should be established via wireless-technologies since the beginning using certain mechanisms similar to [Cellular-lines 📱](https://en.wikipedia.org/wiki/Cellular_network).
