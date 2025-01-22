@@ -12,7 +12,7 @@ Use the **`model name`** to search for the technical specifications in [GSM-aren
 
 ### Technical specifications from GSM-arena:
 
-* [Samsung galaxy tab s9](https://www.gsmarena.com/samsung_galaxy_tab_s9-12439.php)
+[Samsung galaxy tab s9](https://www.gsmarena.com/samsung_galaxy_tab_s9-12439.php)
 
 ***
 
