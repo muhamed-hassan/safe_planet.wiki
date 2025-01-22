@@ -1,6 +1,6 @@
 # What is a [tablet](https://en.wikipedia.org/wiki/Tablet_computer)?
 
-Can be used in isolated areas that might have Internet connectivity as a lightweight laptop.
+It's considered a lightweight laptop, and can be used in isolated areas that might have internet connectivity as military units in the desert.
 
 You will need to buy a tablet saver as well.
 
