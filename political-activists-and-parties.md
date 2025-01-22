@@ -75,6 +75,8 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![social-class-definition-and-examples](https://github.com/user-attachments/assets/31286de1-7bea-4a64-bd7e-59d204078452)
 
+![dangH169-keepaway__64118](https://github.com/user-attachments/assets/24eb7726-3c4c-4319-9585-a0f0988c8697)
+
 ***
 ***
 
