@@ -24,7 +24,9 @@ Used text in searching youtube: **`Tablet-Model`** review
 
 ***
 
-![Samsung_Galaxy_Tab_S9_Plus-11](https://github.com/user-attachments/assets/8fa1b098-9965-47f8-87e6-f1021e50d066)
+![gts9s](https://github.com/user-attachments/assets/db554547-3ca9-4e3c-9326-9e909b33b946)
+
+![s9-Galaxy](https://github.com/user-attachments/assets/b75052b9-be2f-4e4c-bf07-3e34487aa41c)
 
 ![pixel-tablet-docked-scaled](https://github.com/muhamed-hassan/safe_planet/assets/17825804/54ceff36-7f0f-47cb-ab1e-f8dafc37ef71)
 
