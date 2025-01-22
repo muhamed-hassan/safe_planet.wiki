@@ -4,7 +4,7 @@ It's considered a lightweight laptop, and can be used in isolated areas that mig
 
 You will need to buy a tablet saver as well.
 
-**`Those recommended brands are android-os based ones:`** Samsung Tab, Galaxy Tab, Pixel Tablet.
+**`Those recommended brands are android-os based ones:`** Samsung Tab, Pixel Tablet.
 
 ***
 
