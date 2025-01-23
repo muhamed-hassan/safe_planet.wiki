@@ -17,9 +17,13 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ## Phone wall jack:
 
+![9-Ways-To-Transform-Your-Old-Wall-Mounted-Phone-Jack](https://github.com/user-attachments/assets/45f29bf5-4513-45a4-aaf4-ddf10f4140bc)
+
 ***
 
 ## Phone cable:
+
+![front](https://github.com/user-attachments/assets/9e7e82da-0091-4334-9c00-5f6bb7921915)
 
 ***
 
