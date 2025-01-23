@@ -15,6 +15,14 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 ***
 ***
 
+## Phone wall jack:
+
+***
+
+## Phone cable:
+
+***
+
 ## You'll need a [splitter](https://en.wikipedia.org/wiki/DSL_filter) as well in order to operate your landline along with the internet line in the current global chaos till it fully separated in the future.
 
 ![512gQlnXgLL _SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9b5d5f16-b1df-49a9-8195-dad24bbdee9e)
