@@ -43,5 +43,8 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ***
 
-![611XnX0RokL _SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f2d16936-a904-408c-be5f-29d30417a786)
+## Minimal home internet-connection setup:
+
+![Minimal home internet-connection setup](https://github.com/user-attachments/assets/07174747-f266-46ff-bb36-3b39ba73b503)
+
 
