@@ -19,5 +19,17 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ![512gQlnXgLL _SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/9b5d5f16-b1df-49a9-8195-dad24bbdee9e)
 
+***
+
+## Ethernet cable (connects the router with the computer via the ethernet port):
+
+![81QJh4IlW2L _AC_SL1500_](https://github.com/user-attachments/assets/1cca3efe-de58-43e9-b503-332361beab65)
+
+![61FVkXei+KL _AC_SL1000_](https://github.com/user-attachments/assets/dfc95147-6209-48b3-9d07-b39207c2988d)
+
+![71w271MvEeL _AC_SL1500_](https://github.com/user-attachments/assets/d36719d0-fdbc-4a15-8030-f1a72d43c357)
+
+***
+
 ![611XnX0RokL _SL1500_](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f2d16936-a904-408c-be5f-29d30417a786)
 
