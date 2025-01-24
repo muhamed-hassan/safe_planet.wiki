@@ -7,7 +7,7 @@ There is no job called surveillance camera monitor, because he/she will be a who
 ***
 ***
 
-# Samples of violating the privacy of others globally:
+# Samples of violating ❌ the privacy 🛡 of others globally 🌍:
 
 ![9890f6b4-eae7-4d4c-b440-012d96fd96fe](https://github.com/user-attachments/assets/2a00ea63-a570-4978-979a-69e0c56ec3a1)
 
