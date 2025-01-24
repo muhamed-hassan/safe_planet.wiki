@@ -2,7 +2,7 @@
 
 The existence of [surveillance ❌](https://en.wikipedia.org/wiki/Surveillance) / [spying ❌](https://en.wikipedia.org/wiki/Espionage) cameras means the absence of security in the area which means the police and military can not fulfil their job properly besides it violates the [privacy 🛡](https://en.wikipedia.org/wiki/Privacy) of others.
 
-There is no job called surveillance camera monitor, because he/she will be a whore if he/she worked in it.
+There is no job called **surveillance camera monitor ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌**, because he/she will be a whore if he/she worked in it.
 
 ***
 ***
