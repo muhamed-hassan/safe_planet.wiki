@@ -1,6 +1,6 @@
 ![You’ve-Probably-Never-Heard-Of-This-Female-Badass-Warriors](https://github.com/user-attachments/assets/56d88704-91a5-4be7-857a-c44fdd439444)
 
-The existence of [surveillance ❌](https://en.wikipedia.org/wiki/Surveillance) / [spying ❌](https://en.wikipedia.org/wiki/Espionage) cameras means the absence of security in the area which means the police and military can not fulfil their job properly besides it violates the [privacy](https://en.wikipedia.org/wiki/Privacy) of others.
+The existence of [surveillance ❌](https://en.wikipedia.org/wiki/Surveillance) / [spying ❌](https://en.wikipedia.org/wiki/Espionage) cameras means the absence of security in the area which means the police and military can not fulfil their job properly besides it violates the [privacy 🛡](https://en.wikipedia.org/wiki/Privacy) of others.
 
 There is no job called surveillance camera monitor, because he/she will be a whore if he/she worked in it.
 
