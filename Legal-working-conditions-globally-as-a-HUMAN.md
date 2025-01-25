@@ -28,7 +28,7 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ### Finger print machine is used to capture the check-in and check-out of an employee AKA computing the 8 hours of work in an `automated manner`:
 
-
+![71mLzVMb2NL _AC_SL1500_](https://github.com/user-attachments/assets/8ba32dd8-b0f1-4444-af57-af604f85989a)
 
 ***
 
