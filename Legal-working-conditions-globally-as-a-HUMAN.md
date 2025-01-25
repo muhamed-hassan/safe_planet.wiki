@@ -26,6 +26,10 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 * 8 hours per day
 * 5 days per week
 
+### Finger print machine is used to capture the check-in and check-out of an employee AKA computing the 8 hours of work in an `automated manner`:
+
+
+
 ***
 
 You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
