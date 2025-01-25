@@ -18,7 +18,7 @@ Due to the bad level of education globally 🌍, this amount is added here per n
 ***
 ***
 
-# Bullshit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ of information technology literacy:
+# [Bullshit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ of information technology literacy](https://en.wikipedia.org/wiki/International_Computer_Driving_Licence):
 
 why this content is not taught within the different education phases in a practical manner that fit the real world need not a fucken fantasy one with more money on some shitty mcq questions  ???!!! 🤡 🤓 💩 🤪
 
