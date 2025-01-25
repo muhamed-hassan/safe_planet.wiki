@@ -14,3 +14,11 @@ Due to the bad level of education globally 🌍, this amount is added here per n
 ***
 
 ![ict](https://github.com/user-attachments/assets/d4e85d54-6ad2-4e12-8266-418529ef3c75)
+
+***
+***
+
+# Bullshit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ of information technology literacy
+
+why this content is not taught within the different education phases in a practical manner that fit the real world need not a fucken fantasy one with more money on some shitty mcq questions  ???!!! 🤡 🤓 💩 🤪
+
