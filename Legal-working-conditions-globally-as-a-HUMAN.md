@@ -30,6 +30,10 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ![71mLzVMb2NL _AC_SL1500_](https://github.com/user-attachments/assets/8ba32dd8-b0f1-4444-af57-af604f85989a)
 
+### Using `employee-access-card` is another mechanism to computer the time attendance: 
+
+
+
 ***
 
 You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
