@@ -32,7 +32,7 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ### Using `employee-access-card` is another mechanism to computer the time attendance: 
 
-
+![How to organize key and access card inventories](https://github.com/user-attachments/assets/b6384b1c-b991-4c9d-8b5e-de034e60de07)
 
 ***
 
