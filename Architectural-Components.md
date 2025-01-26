@@ -100,3 +100,9 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 ***
 
 When you become a bloody-hell-authentic-strong-architect 💪 😇, then you can depend on this [**`tool`**](https://github.com/muhamed-hassan/skeleton-initializer_of_java-backend-component) to start initiating the services properly without wasting a lot of time on manual-work.
+
+***
+***
+
+![di6lc7q-d6184f17-590f-40ed-83f1-baffdfa0b3b2](https://github.com/user-attachments/assets/626d87e1-e7d5-4f6f-adde-c9c1733b44bd)
+
