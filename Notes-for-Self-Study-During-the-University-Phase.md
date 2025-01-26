@@ -29,7 +29,7 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 
 ### Example on the purchasing process from an information technology mall: `[Ask the sales-person as below]`
 
-I need [DELL computer-case](https://en.wikipedia.org/wiki/Dell_OptiPlex) that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases.
+I need [DELL computer-case](https://en.wikipedia.org/wiki/Dell_OptiPlex) that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases which means you do not have to install the windows-os yourself.
 
 Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and headphone.
 
