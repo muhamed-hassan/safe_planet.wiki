@@ -27,6 +27,12 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 * [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
 * Disk: [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SDD](https://en.wikipedia.org/wiki/Solid-state_drive)
 
+### Example on purchasing process from an information technology mall: [Ask the sales-person as below]
+
+I need [DELL computer-case](https://en.wikipedia.org/wiki/Dell_OptiPlex) that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall assume windows-os is pre-installed on such type of pre-compiled computer cases.
+
+I need a keyboard, mouse, mousepad, monitor, and headphone.
+
 ***
 
 **Life Wisdom:** 
