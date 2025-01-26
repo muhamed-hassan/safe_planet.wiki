@@ -33,9 +33,11 @@ I need [DELL computer-case](https://en.wikipedia.org/wiki/Dell_OptiPlex) that ha
 
 Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and headphone.
 
+![20240316-123352](https://github.com/user-attachments/assets/1d6ff63a-e520-434e-9b71-bc85b18c03ad)
+
 ***
 
-**Life Wisdom:** 
+### Life Wisdom:
 
 Use your fucken resources like CASH wisely 🧠, DON'T mentally block yourself if you didn't buy the max of all things in the market. It's not a fucken magical show son/daughter.
 
