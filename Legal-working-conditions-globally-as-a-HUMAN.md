@@ -22,9 +22,17 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ***
 
-[Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
+# [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
+
 * 8 hours per day
+
 * 5 days per week
+
+### Manual mechanism of recording the check-in and check-out of an employee:
+
+![attendance](https://github.com/user-attachments/assets/2d395c6a-8634-49bf-80a4-02dfc96f13be)
+
+![Sign-in-Sign-out-Sheet-3](https://github.com/user-attachments/assets/db9056bc-df1d-4a50-8bd3-bf19d3457806)
 
 ### Finger print machine is used to capture the check-in and check-out of an employee AKA computing the 8 hours of work in an `automated manner`:
 
