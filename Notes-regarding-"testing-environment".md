@@ -15,9 +15,9 @@ Draw connectors between those components according to your plan.
 * MB
 * DS
 
-Where RS is defined as a REST API service
+Where RS is defined as a REST API service that represents some sort of business activity
  
-Where SJ is defined as a Scheduled Job
+Where SJ is defined as a Scheduled Job that represents some sort of business activity
 
 Where MB is defined as a message-broker that can hold n of queues
 
