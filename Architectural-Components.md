@@ -15,7 +15,7 @@
 ***
 ***
 
-# `Clean Laptop (Windows OS based) with minimum specs of 32 G RAM, i7 CPU and 250 G SSD`
+# `Desktop computer (Windows OS based) with 32 G RAM, i7 CPU and 250 G SSD`
 
 ***
 ***
@@ -34,7 +34,7 @@ Think about [Lego cubes 🏗 ⚙](https://en.wikipedia.org/wiki/Lego) for a sec 
 
 **To students for playing:** 
 
-You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers (A0 size) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products). 
+You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers [(A0 size)](https://en.wikipedia.org/wiki/ISO_216#Dimensions_of_A,_B_and_C_series) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products). 
 
 ***
 
