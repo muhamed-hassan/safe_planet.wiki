@@ -25,13 +25,14 @@
     - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
   - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧
-    - [masons](https://en.wikipedia.org/wiki/Freemasonry)
+    - [masons 🤡](https://en.wikipedia.org/wiki/Freemasonry)
     - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)
     - [PMC 🏳️‍🌈](https://en.wikipedia.org/wiki/List_of_private_military_contractors)
+    - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 🧿 📿
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
-    - [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
-    - [hackers](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
+    - [political activists and parties 🏳️‍🌈 🏴‍☠️](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
+    - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
     - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
