@@ -22,7 +22,7 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 
 **`Suggested brand (model)`** is [Dell OptiPlex](https://en.wikipedia.org/wiki/Dell_OptiPlex) which is a good one for desktop types.
 
-Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20form%20factor) to check your needs before going to the information technology mall if you want.
+Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20form%20factor) to check your needs before purchasing it from the information technology mall if you want.
 
 **Main components:**
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
