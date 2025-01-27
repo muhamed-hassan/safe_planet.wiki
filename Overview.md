@@ -13,8 +13,8 @@
   - **client** (governmental or non like retails) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who got finished software as a black-box regarding the [executable](https://en.wikipedia.org/wiki/Executable) who runs over a [stable production hardware environment](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase) beside [future steady maintenance](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients) after delivery and 
   - [**specialized software development company**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
-  - [GERMAN-NAZI-PARTY => (prostitution club)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
-    - [zionists 💩](https://en.wikipedia.org/wiki/Zionism)
+  - [GERMAN-NAZI-PARTY ✡️ => (prostitution club)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏳️‍🌈 🏴‍☠️
+    - [zionists ✡️ 💩](https://en.wikipedia.org/wiki/Zionism)
     - Tech corporations which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
@@ -33,7 +33,7 @@
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [political activists and parties 🏳️‍🌈 🏴‍☠️](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
-    - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
+    - [Hungary ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
