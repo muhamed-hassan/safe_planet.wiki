@@ -20,7 +20,9 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **installments payment method** upon availability.
 
-**`Suggested brand`** is [dell](https://en.wikipedia.org/wiki/Dell).
+**`Suggested brand (model)`** is [dell](https://en.wikipedia.org/wiki/Dell_OptiPlex).
+
+Just use their [`website`](https://www.dell.com/en-us/search/optiplex%20small%20form%20factor) to check your needs before going to the information technology mall if you want.
 
 **Main components:**
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
@@ -29,11 +31,9 @@ In case of [cash 💷](https://en.wikipedia.org/wiki/Cash) shortage, choose **in
 
 ### Example on the purchasing process from an information technology mall: `[Ask the sales-person as below]`
 
-I need [DELL computer-case](https://en.wikipedia.org/wiki/Dell_OptiPlex) from the model of "OptiPlex [Small Form Factor](https://en.wikipedia.org/wiki/Small_form_factor_PC)" that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases which means you do not have to install the windows-os yourself.
+I need DELL computer-case from the model of "OptiPlex [Small Form Factor](https://en.wikipedia.org/wiki/Small_form_factor_PC)" that has 8 G RAM, i5 CPU, 250 G of disk storage of type HDD. You shall find windows-os is pre-installed in such type of pre-compiled computer cases which means you do not have to install the windows-os yourself.
 
 Then ask him/her on getting a keyboard, mouse, mousepad, monitor, and headphone.
-
-![20240316-123352](https://github.com/user-attachments/assets/1d6ff63a-e520-434e-9b71-bc85b18c03ad)
 
 ***
 
