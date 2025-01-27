@@ -40,8 +40,8 @@ A city consists of a set of neighborhoods.
   - be consisted of **4 floors** without the ground one that is not suitable for living and shall be used for operations purposes of the building
     - each floor consists of 2 flats
   - be equipped with a mechanism to collect the trash from the fucken flat to a fucken container in the ground-floor to be collected later instead of throwing it in the streets
-  - be well secured with an electric-locked door 🔐 that can be opened only from inside like using a button in the [intercom device](https://en.wikipedia.org/wiki/Intercom) per flat
-  - be equipped with a cupboard of post boxes (labeled post box using the flat information)
+  - be well secured with an electric-locked door 🔐 that can be opened only from inside like using a button in the [intercom device](https://github.com/muhamed-hassan/safe_planet/wiki/Optimal-building-components#intercom) per flat
+  - be equipped with a wall mounted [post boxes (labeled post box using the flat information)](https://github.com/muhamed-hassan/safe_planet/wiki/Optimal-building-components#post-box)
 
 * A street shall be equipped with a mechanism to withdraw the water resulted from heavy rains
 
