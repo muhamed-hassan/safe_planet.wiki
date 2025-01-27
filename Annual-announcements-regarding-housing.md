@@ -59,7 +59,7 @@ A city consists of a set of neighborhoods.
       - One for relieving yourself and equipped with sink and mirror
   - 1 balcony
 
-* Utilities:
+* Utilities: [meters shall be installed outside the building in a safe manner where the responsible employees can read them safely and claiming the owners in a monthly manner via the postal office where a bill for each kind of utility is send and how it can be paid]
   - [Gas](https://en.wikipedia.org/wiki/Gas) subscription
   - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription
     - Do not follow the [rumors 🛡 ⚠ ⛔ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-clean-water) of countryside savage dogs about clean water, because the water of any legal-flat is already clean because the usage of a governmental service called [water-purification](https://en.wikipedia.org/wiki/Water_purification)-stations
