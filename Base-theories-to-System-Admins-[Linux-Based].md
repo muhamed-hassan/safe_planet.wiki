@@ -100,7 +100,7 @@ Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wi
 ## You have to pick up from 2 options based on plans.
 
 ### If [virtualization](https://en.wikipedia.org/wiki/Virtualization) technology is adopted:
-* [vmware](https://www.vmware.com/support/pubs/)
+* [vmware](https://www.vmware.com/home)
 * [Ubuntu](https://ubuntu.com/core/docs)
 
 ### If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) technology is adopted:
