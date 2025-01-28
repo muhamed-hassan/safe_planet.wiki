@@ -10,3 +10,5 @@
 
 [The illegal weapons they have](https://github.com/muhamed-hassan/safe_planet/wiki/The-illegal-weapons-they-have)
 
+[Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
+
