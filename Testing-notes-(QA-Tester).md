@@ -12,6 +12,10 @@
 
 ***
 
+# `Desktop computer (Windows OS based) with 8 G RAM, i5 CPU and 250 G SSD`
+
+***
+
 Shall start testing by the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) upon deployment to `testing environment` to verify the correctness of agreed deliverables periodically using the frontend channels UI (WEB | MOBILE) as a final end user.
 
 ***
