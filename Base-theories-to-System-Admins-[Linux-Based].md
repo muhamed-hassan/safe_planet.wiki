@@ -84,6 +84,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - Handling files via SSH keys as copy, move, ...
       - [File system](https://en.wikipedia.org/wiki/File_system)
   - [Add users to your system](https://help.ubuntu.com/community/AddUsersHowto#Command-line)
+  - Working with Ubuntu server class
+    - [Where to get it?](https://ubuntu.com/download/server#manual-install)
+    - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
+    - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
 
 ***
 
