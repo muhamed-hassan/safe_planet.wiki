@@ -61,6 +61,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Computer Systems. A Programmer's Perspective](https://github.com/muhamed-hassan/safe_planet/files/11124210/Computer.Systems.A.Programmer.s.Perspective.pdf)
 
+* [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
+
 ***
 
 # Useful hands-on-experience starting from `Junior Level`:
