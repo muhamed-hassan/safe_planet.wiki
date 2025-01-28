@@ -50,3 +50,5 @@
 ***
 
 Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution). And follow [social distancing rules 🛡](https://en.wikipedia.org/wiki/Social_distancing) during making conversations with others to avoid negative impression which might kill you or put you in prison 😇.
+
+![knight_by_trangiahung158_dhm3tl8-414w-2x](https://github.com/user-attachments/assets/8df3f03d-0ab6-4733-9e03-fdb0b7e24f00)
