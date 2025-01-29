@@ -27,7 +27,6 @@
   - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧
     - [masons 🤡](https://en.wikipedia.org/wiki/Freemasonry)
     - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)
-    - [PMC 🏳️‍🌈](https://en.wikipedia.org/wiki/List_of_private_military_contractors)
     - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 🧿 📿
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
