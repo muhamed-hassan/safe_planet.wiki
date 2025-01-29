@@ -12,4 +12,6 @@
 
 [Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
 
+[What the mother fuckers have delivered so far !!!???](https://en.wikipedia.org/wiki/List_of_economic_crises)
+
 ![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
