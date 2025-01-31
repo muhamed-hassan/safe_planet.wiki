@@ -2,16 +2,18 @@
 
 ### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
 
-[The mastermind of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-mastermind-of-private-corporations)
+* [political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
 
-[The dogs of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-dogs-of-private-corporations)
+* [The mastermind of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-mastermind-of-private-corporations)
 
-[The signs of their whores](https://github.com/muhamed-hassan/safe_planet/wiki/The-signs-of-their-whores)
+* [The dogs of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-dogs-of-private-corporations)
 
-[The illegal weapons they have](https://github.com/muhamed-hassan/safe_planet/wiki/The-illegal-weapons-they-have)
+* [The signs of their whores](https://github.com/muhamed-hassan/safe_planet/wiki/The-signs-of-their-whores)
 
-[Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
+* [The illegal weapons they have](https://github.com/muhamed-hassan/safe_planet/wiki/The-illegal-weapons-they-have)
 
-[What the mother fuckers have delivered so far !!!???](https://en.wikipedia.org/wiki/List_of_economic_crises)
+* [Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
+
+* [What the mother fuckers have delivered so far !!!???](https://en.wikipedia.org/wiki/List_of_economic_crises)
 
 ![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
