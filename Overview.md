@@ -30,7 +30,6 @@
     - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
   - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 🧿 📿
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
-    - [political activists and parties 🏳️‍🌈 🏴‍☠️](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties) ❌
     - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
     - [Hungary ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
