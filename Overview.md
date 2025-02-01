@@ -27,13 +27,16 @@
   - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧
     - [masons 🤡](https://en.wikipedia.org/wiki/Freemasonry)
     - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)
-    - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
-  - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 🧿 📿
+  - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧ 
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
-    - [Hungary ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
+    - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
+  - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
+    - [Islamic 🧿 📿 terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Islamic_terrorism)
+    - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
+    - [Jewish ✡️ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Jewish_terrorism)
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
   - they memorize the wrong business rules besides sometimes they [inventing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) it 😂, 
