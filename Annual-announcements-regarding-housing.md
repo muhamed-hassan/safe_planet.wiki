@@ -20,7 +20,7 @@ A city consists of a set of neighborhoods.
 
 * Police station
 
-* Grocery stores (food as fruits, vegetables, bread, meats, ...)
+* Grocery stores (food: as fruits, vegetables, bread, meat, poultry, ...)
 
 * Clothes stores
 
@@ -30,7 +30,7 @@ A city consists of a set of neighborhoods.
 
 * School
 
-* Equipped public gardens to do [a basic kind of sport](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program)
+* Equipped public gardens to do [a basic kind of sport](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program#samples-of-free-outdoor-gyms-globally)
 
 * Postal office
 
