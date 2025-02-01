@@ -1,6 +1,6 @@
 ![Islamic_State_flag svg](https://github.com/user-attachments/assets/0a696807-df11-4db4-a2ab-02469437e559)
 
-* [الفاشية الإسلامية](https://en.wikipedia.org/wiki/Islamic_terrorism) (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية) - منافقين مرتدين ولاد متناكة
+* الفاشية الإسلامية (تجمع الكفرة تحت غطاء دينى لتحقيق أهداف إرهابية) - منافقين مرتدين ولاد متناكة
   - Sample of their agents as [employees ☠ inside a country](https://en.wikipedia.org/wiki/Muslim_Brotherhood) as their shit 💩 can be found in other countries as well.
 
 * داعش - القاعدة - الـأخوان وأمثالها من الجهات الإرهابية المجرمة التى تأخذ قناع الإيمان بالرب لتحقيق أغراضها القذرة
@@ -19,7 +19,7 @@
 ***
 ***
 
-# The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+# [The disbeliever hypocrites (pagans) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Islamic_State):
 
 ![e385f7149989484a832648588a021af4](https://github.com/user-attachments/assets/7014c2d7-c8c9-4864-86cd-4658c132c44a)
 
