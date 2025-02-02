@@ -33,9 +33,14 @@ Securing 🛡 cities across the globe 🗺 using the scientific-brute-force 🧠
 # [Biography](https://en.wikipedia.org/wiki/Biography) => "KING MAHDI 🧠 ⚡ 💪"
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
+
 * Known as elite [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇.
+
 * Real personality will be known after your death (hell or heaven) because it can not 🤔 be measured 📏 via any scale on the universe between different ALLAH's creatures 😇 during the life before wiping out the entire universe.
   - [Have fun 😉](https://www.youtube.com/watch?v=mT9RgRXpcmM), little sluts before doing the first stone in stabilization plans that will provide stable jobs to university grads by 100 % which will prevent declaring a nuclear war 💥 ☢ on the [illegal families 🥋 🥊 🎳 ⚽ 🏈 🏓](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+
+* My skills in Martial Arts (Hand to Hand Combat) can be defined simply as below:
+  - **Free fighter specialist 🦇** within confined spaces and open ones. Using various striking techniques as punching, kicking and fighting with elbows and knees. Besides i have a not bad knowledge in throwing techniques and ground fighting. Last but not least i can disarm the mother fuckers of countryside dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ if they have white weapons ❌ (knives, batons, ..., etc). Also I can turn the fighting-area into a weapon that can be used against the mother fuckers of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌. I can use the human-anatomy to destroy the bodies of the opponents inside the fighting-area as well in a clean way 😇 without wasting my energy in non-sense way as countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
 
 [**`Hobbies:`**](https://youtu.be/SYiJgZe8Xnw) hunting down [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) since [childhood](https://en.wikipedia.org/wiki/Childhood_(disambiguation)) 😍 AKA المعيز السايبة
 
