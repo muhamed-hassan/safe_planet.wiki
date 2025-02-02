@@ -172,3 +172,6 @@ Besides that, those corrupted officers can access the data of the citizens in an
 
 ![UW-Violet-G-Baby-Cries-as-Soon-as-Put-Down-scaled](https://github.com/user-attachments/assets/6b8e83de-ac1b-425f-b467-6021f5b86e78)
 
+![when-do-babies-cry-tears-hero-stocksy-3779791](https://github.com/user-attachments/assets/f5508866-7821-4a02-bd88-40f916be0cd3)
+
+![maxresdefault (1)](https://github.com/user-attachments/assets/005d1007-e767-4836-8511-f2de0fd70473)
