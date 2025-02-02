@@ -23,3 +23,12 @@ why this [**content**](https://github.com/user-attachments/files/18546349/ICDL-W
 
 ![صورة شهادة icdl](https://github.com/user-attachments/assets/bc73bc86-14c8-4411-9897-de03c51e29d1)
 
+***
+***
+
+![9c36c311d2754435acf9a9786f5b70a1](https://github.com/user-attachments/assets/17f4c413-216b-472d-b72c-00281c4e0926)
+
+![DELL-Optiplex-7040-Desktop-Computer-PC-Intel-Quad-Core-i5-2TB-HDD-8GB-DDR3-RAM-Windows-10-Pro-DVD-WIFI-19in-Monitor-USB-Keyboard-Mouse](https://github.com/user-attachments/assets/9487ff89-28fc-4ad9-9bb4-d097b5b4fa2f)
+
+![wallpapersden com_club-computers-row_2924x1951](https://github.com/user-attachments/assets/524d49f1-37d3-4396-9390-5573927c9ff0)
+
