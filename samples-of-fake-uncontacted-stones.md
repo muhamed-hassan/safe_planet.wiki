@@ -37,3 +37,6 @@ How a human brain can think via available science to build such shit for what pu
 ![Anubis-Egyptian-Book-of-the-Dead-dead-c-1275-bce](https://github.com/user-attachments/assets/3fd079e2-77b2-4d93-8178-124d1e961063)
 
 ![France-000122_-_Luxor_Obelisk_(14524589927)](https://github.com/user-attachments/assets/502d8287-d3c8-490e-ad50-677cfcb60322)
+
+![temple](https://github.com/user-attachments/assets/7b101544-9d5a-4a9a-914a-61c9c59c85b4)
+
