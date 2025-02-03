@@ -1,5 +1,7 @@
 # [Necessary skills for life](https://en.wikipedia.org/wiki/Soft_skills)
 
+## The optimal skills to utilize in a business environment (work) whether you're working in governmental entities or economical entities:
+
 * [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
 
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
