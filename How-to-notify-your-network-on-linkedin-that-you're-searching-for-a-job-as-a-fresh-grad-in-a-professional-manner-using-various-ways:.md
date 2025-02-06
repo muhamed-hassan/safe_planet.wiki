@@ -27,9 +27,11 @@ You can check this [reference](https://github.com/muhamed-hassan/safe_planet/wik
 ***
 ***
 
+# Raising the flag of #Open_to_work mentioning your personal preferences
+
+***
+***
+
 # Updating the about-section in your profile
 
-***
-***
-
-# Raising the flag of #Open_to_work mentioning your personal preferences
+Write in this section what you need about your future position, then remove it when you found a suitable one.
