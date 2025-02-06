@@ -1,4 +1,4 @@
-# Do a post
+# 1. Do a post
 
 ### Example:
 
@@ -27,12 +27,12 @@ You can check this [reference](https://github.com/muhamed-hassan/safe_planet/wik
 ***
 ***
 
-# Raising the flag of #Open_to_work mentioning your personal preferences
+# 2. Raising the flag of #Open_to_work mentioning your personal preferences
 
 ***
 ***
 
-# Updating the about-section in your profile
+# 3. Updating the about-section in your profile
 
 Write in this section what you need about your future position, then remove it when you found a suitable one.
 
