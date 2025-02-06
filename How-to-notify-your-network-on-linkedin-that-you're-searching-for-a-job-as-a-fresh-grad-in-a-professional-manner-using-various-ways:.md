@@ -35,3 +35,10 @@ You can check this [reference](https://github.com/muhamed-hassan/safe_planet/wik
 # Updating the about-section in your profile
 
 Write in this section what you need about your future position, then remove it when you found a suitable one.
+
+***
+***
+***
+***
+
+![dird4gx-e0883d17-474f-45dc-8aac-4e7203bb438e](https://github.com/user-attachments/assets/353cfa4c-45ec-48e4-8d87-88d51c8f4f48)
