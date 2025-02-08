@@ -18,4 +18,10 @@
 
 * [What is a financial crisis?](https://en.wikipedia.org/wiki/Financial_crisis)
 
+* [Education and the LGBTQ community](https://en.wikipedia.org/wiki/Education_and_the_LGBTQ_community)
+  - [welcoming schools](https://welcomingschools.org/resources/lgbtq)
+  - []()
+  - []()
+  - []()
+
 ![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
