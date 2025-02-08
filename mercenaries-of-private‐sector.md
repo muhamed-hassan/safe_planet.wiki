@@ -20,8 +20,7 @@
 
 * [Education and the LGBTQ community](https://en.wikipedia.org/wiki/Education_and_the_LGBTQ_community)
   - [welcoming schools](https://welcomingschools.org/resources/lgbtq)
-  - []()
-  - []()
-  - []()
+  - [teaching lgbtq topics](https://www.prideandlessprejudice.org/blog/teaching-lgbtq-topics)
+  - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
 
 ![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
