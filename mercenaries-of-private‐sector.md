@@ -23,4 +23,17 @@
   - [teaching lgbtq topics](https://www.prideandlessprejudice.org/blog/teaching-lgbtq-topics)
   - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
 
-![407740](https://user-images.githubusercontent.com/17825804/224315664-6c0312bd-7ce8-4baa-bab0-0666ff94c215.jpg)
+
+![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
+
+![All-about-the-promotion-of-LGBTQ](https://github.com/user-attachments/assets/e15d3a69-4818-4574-ad6a-287df1844e14)
+
+![educating-the-next-generation-lgbtq-topics-in-schools-scott-dylan-3](https://github.com/user-attachments/assets/5dabd596-8f8d-46e4-b745-187bdc481743)
+
+![il_fullxfull 1307229358_hiis](https://github.com/user-attachments/assets/07e4b16c-719a-4f61-abe3-73424d8f3256)
+
+![LGBTQ-books](https://github.com/user-attachments/assets/56c8e8f2-b627-4a36-9d27-4ff33db295c4)
+
+![OFSS_Posters_2021 We Welcome YOU](https://github.com/user-attachments/assets/fd62b5f8-b777-4e15-97df-a082abd014a1)
+
+
