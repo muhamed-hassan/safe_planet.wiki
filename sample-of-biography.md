@@ -30,6 +30,8 @@ Securing 🛡 cities across the globe 🗺 using the scientific-brute-force 🧠
 ***
 ***
 
+![6lo50gfwgyhz](https://github.com/user-attachments/assets/94b4f6e3-36d0-4c71-8771-25ae5d95e818)
+
 # [Biography](https://en.wikipedia.org/wiki/Biography) => "KING MAHDI 🧠 ⚡ 💪"
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
