@@ -48,6 +48,10 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 
 ***
 
+# [Suggested references in java backend development](https://github.com/muhamed-hassan/references-in-java-backend):
+
+***
+
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [Spring-Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
