@@ -3,7 +3,7 @@
 ### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
 
 * [Political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
-  - Imperialism ❌ is a bad word that is considered a disgrace to both united kingdom and united states, this fucken word shall not be tied to those countries because their name is clean from the doings of the gangs of imperialism. Just watch their contribution under the umbrella of united nations as any other country.
+  - Imperialism ❌ is a bad word that is considered a disgrace to both united kingdom ✅ and united states ✅, this fucken word shall not be tied to those countries because their name is clean from the doings of the gangs of imperialism. Just watch their contribution under the umbrella of united nations as any other country.
   - Sluts of imperialism that are living in a fantasy world that beaten up upon identification like crazy homeless gangs:
     - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
     - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
