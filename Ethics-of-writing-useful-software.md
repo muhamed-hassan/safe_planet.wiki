@@ -91,6 +91,7 @@ Besides that, those corrupted officers can access the data of the citizens in an
 * [M22](https://www.youtube.com/watch?v=_6X2Nq-9Uo8)
 * [M23](https://www.youtube.com/watch?v=ukcd0dsvSxY)
 * [M24](https://www.youtube.com/watch?v=Y4jx7uY4qks)
+* [M25](https://www.youtube.com/watch?v=V4FvnanrUl8)
 
 ![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/70b0d84a-2ef7-4757-9369-ea3d57ee097b)
 
