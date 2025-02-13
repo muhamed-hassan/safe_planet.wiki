@@ -36,7 +36,7 @@ Securing 🛡 cities across the globe 🗺 using the scientific-brute-force 🧠
 
 We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
 
-* Known as an elite of the [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇 as [commando](https://en.wikipedia.org/wiki/Commando) in video games because its skills can not be measured on human scale 😊.
+* Known as an elite of the [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇 as [commando](https://en.wikipedia.org/wiki/Commando) or [black-ops](https://simple.wikipedia.org/wiki/Black_operation) in video games because its skills can not be measured on human scale 😊.
 
 * Real personality will be known after your death (hell or heaven) because it can not 🤔 be measured 📏 via any scale on the universe between different ALLAH's creatures 😇 during the life before wiping out the entire universe.
   - [Have fun 😉](https://www.youtube.com/watch?v=mT9RgRXpcmM), little sluts before doing the first stone in stabilization plans that will provide stable jobs to university grads by 100 % which will prevent declaring a nuclear war 💥 ☢ on the [illegal families 🥋 🥊 🎳 ⚽ 🏈 🏓](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
