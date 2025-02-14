@@ -31,13 +31,14 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 * Cleaning phase:
   - Kill the running app
-  - Remove the old app-server directory
+  - Remove the old [app-server](https://en.wikipedia.org/wiki/Application_server) directory
 
-* app-server
-  - Move an archived version into target-deployment-machine
+* Preparing the app-server phase:
+  - Archive the app-server that includes the latest version of the [deployment-package](https://en.wikipedia.org/wiki/WAR_(file_format))
+  - Move the archived file into the target-deployment-machine
   - Unarchive it
 
-* deployment-package
-  - Move it into target-deployment-machine
-  - Deploy it inside the app-server using related commands based on the app-server specs
+* Start up the deployment-package phase:
+  - Open the terminal, then navigate to the app-server directory
+  - Use app-server specific commands to start it up properly whether you're working apache-tomcat or glassfish
 
