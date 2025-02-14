@@ -36,7 +36,6 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 * app-server
   - Move an archived version into target-deployment-machine
   - Unarchive it
-  - Ignite it
 
 * deployment-package
   - Move it into target-deployment-machine
