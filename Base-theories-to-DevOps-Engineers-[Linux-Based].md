@@ -52,4 +52,10 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 ***
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
+
 * [Jenkins](https://www.jenkins.io/doc/book/)
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories) is recommended in action
