@@ -17,3 +17,8 @@
 * [The PMI Guide to BUSINESS ANALYSIS](https://github.com/muhamed-hassan/safe_planet/files/10520784/The.PMI.Guide.to.BUSINESS.ANALYSIS.pdf)
 
 * [Introduction to Computer Information Systems](https://en.wikibooks.org/wiki/Introduction_to_Computer_Information_Systems/Print_version)
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories) is recommended in action
