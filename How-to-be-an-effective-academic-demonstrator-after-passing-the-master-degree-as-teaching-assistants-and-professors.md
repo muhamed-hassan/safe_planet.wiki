@@ -2,6 +2,8 @@
 
 First of all, you need to teach yourself how to be an approachable person using this [guide](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills).
 
+What is a [lecture](https://en.wikipedia.org/wiki/Lecture)?
+
 Having a clear vision over the contents AKA the bird's eye.
 
 Using wise communication skills to deliver the contents that will be developed later via the students subconsciously without putting them under stress as proper voice tone and the smooth flow of points under demonstration AKA the logical connections between points otherwise you can consider the demonstrator as a thief which does not belong to the place.
