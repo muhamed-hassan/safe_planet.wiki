@@ -63,3 +63,8 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 * [web-frontend-example-3](https://github.com/muhamed-hassan/web-frontend-example-3)
 
 * [web-frontend-poc-in-js](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories) is recommended in action
