@@ -91,3 +91,7 @@ Could you please VERB-OF-REQUEST?
 * [Ja'far](https://en.wikipedia.org/wiki/Ja%27far_ibn_Abi_Talib)
 
 * [Abd al Rahman](https://en.wikipedia.org/wiki/Abd_al-Rahman_ibn_Awf)
+
+![thumb-1920-393811](https://github.com/user-attachments/assets/73530e74-82c1-4a0d-8fca-58b2ade1ee3c)
+
+
