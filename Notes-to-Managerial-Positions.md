@@ -1,9 +1,3 @@
-![getty_644338590_366916](https://user-images.githubusercontent.com/17825804/220902256-56cdf17a-cc51-4342-8fde-41aa5009eb09.jpg)
-
-![doodles-on-project-management-xwvsyosv7rb5my5r](https://user-images.githubusercontent.com/17825804/220902297-442f47b6-c10c-4b6b-8efa-3b0425d5d6c0.jpg)
-
-![modern-creative-communication-internet-network-connect-smart-city-1-scaled](https://user-images.githubusercontent.com/17825804/220902322-89b1b9ec-425a-463b-a66e-db70bb2f4c96.jpg)
-
 ![wp1973372](https://user-images.githubusercontent.com/17825804/220902350-1b4a5367-9f00-41ef-8864-4b6b0c387144.png)
 
 ![big-data-technology-business-finance-concept](https://user-images.githubusercontent.com/17825804/220902427-24455fa9-a9d3-4228-a85f-5edf61b53107.jpg)
