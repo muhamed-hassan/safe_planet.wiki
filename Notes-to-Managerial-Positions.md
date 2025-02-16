@@ -70,4 +70,24 @@ Could you please VERB-OF-REQUEST?
 ***
 ***
 
-# This is a humble list of fearless warriors over history that can act as a commander upon need:
+# This is a humble list of fearless [warrior](https://en.wikipedia.org/wiki/Warrior)s over history that can act as a [commander](https://en.wikipedia.org/wiki/Commander) upon need:
+
+* [Hamza](https://en.wikipedia.org/wiki/Hamza_ibn_Abd_al-Muttalib)
+
+* [Sa'd](https://en.wikipedia.org/wiki/Sa%27d_ibn_Abi_Waqqas)
+
+* [Uthman](https://en.wikipedia.org/wiki/Uthman)
+
+* [Amr](https://en.wikipedia.org/wiki/Amr_ibn_al-As)
+
+* [Abu Bakr](https://en.wikipedia.org/wiki/Abu_Bakr)
+
+* [Khalid](https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid)
+
+* [Ali](https://en.wikipedia.org/wiki/Ali)
+
+* [Usama](https://en.wikipedia.org/wiki/Usama_ibn_Zayd)
+
+* [Ja'far](https://en.wikipedia.org/wiki/Ja%27far_ibn_Abi_Talib)
+
+* [Abd al Rahman](https://en.wikipedia.org/wiki/Abd_al-Rahman_ibn_Awf)
