@@ -66,3 +66,8 @@ Could you please VERB-OF-REQUEST?
 **`FYI / FYA:`** In work within a country under the law not with the RABBLES, there is something called **instructions** that get distributed from higher levels from the organization chart to the lower levels to be executed not **ABSOLUTE-ORDERS** to be done as it is. The countryside savage dogs have mis-understanding regarding the work because they call them orders. This issue can be found in any entity in a country whether it is a a governmental entity as military or an economical entity as banks. You have to [fight](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way) those countryside savage dogs upon identification 😇.
 
 ![keeper_of_the_kingdom_by_alyskan_dg3q3w3-pre](https://github.com/user-attachments/assets/1c737f5e-63ff-41ab-a621-4c6804c32994)
+
+***
+***
+
+# This is a humble list of fearless warriors over history that can act as a commander upon need:
