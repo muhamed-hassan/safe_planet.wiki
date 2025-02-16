@@ -61,3 +61,8 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 # Examples:
 
 * [RESTful API](https://github.com/muhamed-hassan/customer-service-api)
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories) is recommended in action
