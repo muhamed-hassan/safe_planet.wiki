@@ -80,3 +80,8 @@ Besides manufacturing small-[touch-screen](https://en.wikipedia.org/wiki/Touchsc
 * Military/Police vehicles.
 * Air-planes in general.
 * ... etc
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories) is recommended in action
