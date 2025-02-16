@@ -58,3 +58,7 @@ Simply because we need to ease the usage of the systems that will be built by fi
 
 ![ux-design_page-0001](https://github.com/user-attachments/assets/616c2d58-a1df-430d-b468-b394dd3253ce)
 
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/User-interface-design-theories) is recommended in action
