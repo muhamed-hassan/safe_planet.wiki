@@ -35,3 +35,8 @@ If a malfunction found via any reopened ticket, then upon resolving the issue th
 ***
 
 Note that you shall be given a **`real data`** to simulate actual scenarios on a system under-construction.
+
+***
+***
+
+# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Software-testing-theories) is recommended in action
