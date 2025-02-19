@@ -26,3 +26,12 @@ The main objective is to produce good citizens later NOT raising young terrorist
 ***
 
 # How you shall point to the presentation: 
+
+![61Wvpefi-PL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/7d868a7f-dbe9-45e8-b21e-cd21a89eee66)
+
+![af894ba2-fa08-4ebe-aaaa-c71e1e198f4a](https://github.com/user-attachments/assets/1e74968f-63f1-4f9a-9ef1-380ef36da23c)
+
+![31RifjL2aTL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/195a4af5-e5f3-4b5b-9813-c519146748b2)
+
+![41O5QVQkmsL _AC_SL1000_](https://github.com/user-attachments/assets/247c4536-dd23-417d-ba22-3ce3f351ddce)
+
