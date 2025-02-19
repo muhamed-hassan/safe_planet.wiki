@@ -21,3 +21,8 @@ Wearing human clothes not other than that as whores and uneducated people.
 Check the [Self-care guideline](https://github.com/muhamed-hassan/self-care) to be professional in your life and not be treated as thieves and terrorists.
 
 The main objective is to produce good citizens later NOT raising young terrorists, pitches.
+
+***
+***
+
+# How you shall point to the presentation: 
