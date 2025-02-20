@@ -34,9 +34,9 @@
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
   - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
   - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
-    - [Islamic 🧿 📿 terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Islamic_terrorism)
-    - [christian ✝ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Christian_terrorism)
-    - [Jewish ✡️ terrorism ❌ 🤡 💩](https://en.wikipedia.org/wiki/Jewish_terrorism)
+    - [Islamic 🧿 📿 terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Islamic_terrorism)
+    - [Christian ✝ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Christian_terrorism)
+    - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
   - they memorize the wrong business rules besides sometimes they [inventing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) it 😂, 
