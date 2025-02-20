@@ -8,9 +8,9 @@
     - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
     - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
     - [Homeless people 🏳️‍🌈](https://en.wikipedia.org/wiki/Homelessness)
-    - [Peasants 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
-    - [Gangs that misuse the name of US 🏳️‍🌈](https://en.wikipedia.org/wiki/U.S._imperialism)
-    - [Gangs that misuse the name of UK 🏳️‍🌈](https://en.wikipedia.org/wiki/British_Empire)
+    - [Peasants ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
+    - [Gangs that misuse the name of US ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/U.S._imperialism)
+    - [Gangs that misuse the name of UK ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/British_Empire)
 
 * [The mastermind of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-mastermind-of-private-corporations)
 
