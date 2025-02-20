@@ -31,7 +31,6 @@
   - [teaching lgbtq topics](https://www.prideandlessprejudice.org/blog/teaching-lgbtq-topics)
   - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
 
-
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
 ![All-about-the-promotion-of-LGBTQ](https://github.com/user-attachments/assets/e15d3a69-4818-4574-ad6a-287df1844e14)
@@ -44,4 +43,7 @@
 
 ![OFSS_Posters_2021 We Welcome YOU](https://github.com/user-attachments/assets/fd62b5f8-b777-4e15-97df-a082abd014a1)
 
+![1678993641_ddeva-info-p-porn-lgbt-sex-at-home-16](https://github.com/user-attachments/assets/908a8ad7-a2ce-4179-830e-51e240b90b6d)
+
+![preview](https://github.com/user-attachments/assets/7ddb7445-fb2e-4236-bb1b-1da366abb95f)
 
