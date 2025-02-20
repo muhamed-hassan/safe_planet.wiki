@@ -20,7 +20,7 @@
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - [la mafia](https://en.wikipedia.org/wiki/Sicilian_Mafia)
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
-    - [Группа Вагнера](https://en.wikipedia.org/wiki/Wagner_Group)
+    - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
     - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
