@@ -18,7 +18,7 @@
     - [Tech corporations ✡️ 💩](https://en.wikipedia.org/wiki/Zionism) which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
-    - [la mafia](https://en.wikipedia.org/wiki/Sicilian_Mafia)
+    - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
   - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
     - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
