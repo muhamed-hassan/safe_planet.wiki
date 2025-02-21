@@ -33,13 +33,23 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ***
 
-## Ethernet cable (connects the router with the computer via the ethernet port):
+# You have 2 options at this point whether you use a wired connection or a wireless one:
+
+## Option 1: Ethernet cable (connects the router with the computer via the ethernet port) [WIRED CONNECTION]
 
 ![81QJh4IlW2L _AC_SL1500_](https://github.com/user-attachments/assets/1cca3efe-de58-43e9-b503-332361beab65)
 
 ![61FVkXei+KL _AC_SL1000_](https://github.com/user-attachments/assets/dfc95147-6209-48b3-9d07-b39207c2988d)
 
 ![71w271MvEeL _AC_SL1500_](https://github.com/user-attachments/assets/d36719d0-fdbc-4a15-8030-f1a72d43c357)
+
+## Option 2: Utilizing a wireless USB adapter,  [WIRELESS CONNECTION]
+
+![NPMER-MU6H_1024x1024](https://github.com/user-attachments/assets/8fea61a6-bf1e-4368-a0f2-2d44f75a2f13)
+
+![DWA137C12](https://github.com/user-attachments/assets/a5cf1a21-d480-4f34-a8f9-ba1c9202cb23)
+
+![Image_1](https://github.com/user-attachments/assets/a0c7b075-f9d1-414d-919c-886bc1445e97)
 
 ***
 
