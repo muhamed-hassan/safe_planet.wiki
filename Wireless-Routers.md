@@ -67,4 +67,5 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ## Wireless connection:
 
+![Minimal home internet-connection setup - wireless connection](https://github.com/user-attachments/assets/cd7c92dd-a80c-4d82-8d7e-e4937074f6aa)
 
