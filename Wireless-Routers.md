@@ -35,7 +35,7 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 # You have 2 options at this point whether you use a wired connection or a wireless one:
 
-## Option 1: Ethernet cable (connects the router with the computer via the ethernet port) [WIRED CONNECTION]
+## `Option 1:` Ethernet cable (connects the router with the computer via the ethernet port) [WIRED CONNECTION]
 
 ![81QJh4IlW2L _AC_SL1500_](https://github.com/user-attachments/assets/1cca3efe-de58-43e9-b503-332361beab65)
 
@@ -43,7 +43,7 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ![71w271MvEeL _AC_SL1500_](https://github.com/user-attachments/assets/d36719d0-fdbc-4a15-8030-f1a72d43c357)
 
-## Option 2: Utilizing a wireless USB adapter [WIRELESS CONNECTION]
+## `Option 2:` Utilizing a wireless USB adapter [WIRELESS CONNECTION]
 
 ![NPMER-MU6H_1024x1024](https://github.com/user-attachments/assets/8fea61a6-bf1e-4368-a0f2-2d44f75a2f13)
 
@@ -61,11 +61,11 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 # Minimal home internet-connection setup:
 
-## Wired connection:
+## `Option 1:` Wired connection:
 
 ![Minimal home internet-connection setup - wired connection](https://github.com/user-attachments/assets/aa8453de-07f1-4b5b-9b46-721b840b8b33)
 
-## Wireless connection:
+## `Option 2:` Wireless connection:
 
 ![Minimal home internet-connection setup - wireless connection](https://github.com/user-attachments/assets/cd7c92dd-a80c-4d82-8d7e-e4937074f6aa)
 
