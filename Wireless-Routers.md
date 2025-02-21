@@ -59,8 +59,12 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ***
 
-## Minimal home internet-connection setup:
+# Minimal home internet-connection setup:
 
-![Minimal home internet-connection setup](https://github.com/user-attachments/assets/07174747-f266-46ff-bb36-3b39ba73b503)
+## Wired connection:
+
+![Minimal home internet-connection setup - wired connection](https://github.com/user-attachments/assets/aa8453de-07f1-4b5b-9b46-721b840b8b33)
+
+## Wireless connection:
 
 
