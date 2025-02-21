@@ -43,13 +43,19 @@ It's nice to have a look at [this](https://github.com/muhamed-hassan/internal-it
 
 ![71w271MvEeL _AC_SL1500_](https://github.com/user-attachments/assets/d36719d0-fdbc-4a15-8030-f1a72d43c357)
 
-## Option 2: Utilizing a wireless USB adapter,  [WIRELESS CONNECTION]
+## Option 2: Utilizing a wireless USB adapter [WIRELESS CONNECTION]
 
 ![NPMER-MU6H_1024x1024](https://github.com/user-attachments/assets/8fea61a6-bf1e-4368-a0f2-2d44f75a2f13)
 
 ![DWA137C12](https://github.com/user-attachments/assets/a5cf1a21-d480-4f34-a8f9-ba1c9202cb23)
 
 ![Image_1](https://github.com/user-attachments/assets/a0c7b075-f9d1-414d-919c-886bc1445e97)
+
+![New-SSID-Memo](https://github.com/user-attachments/assets/19424038-f122-4003-b31b-670437c6f35c)
+
+![XXXUntitled](https://github.com/user-attachments/assets/0891370b-8bf5-4fbb-ba67-92f72d00ea1b)
+
+![Android-SSID](https://github.com/user-attachments/assets/ca7eb764-2ce3-4f9b-b5e6-2044ee9fa708)
 
 ***
 
