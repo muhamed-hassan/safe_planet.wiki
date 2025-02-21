@@ -30,6 +30,7 @@
   - [welcoming schools](https://welcomingschools.org/resources/lgbtq)
   - [teaching lgbtq topics](https://www.prideandlessprejudice.org/blog/teaching-lgbtq-topics)
   - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
+  - [Diversity, equity, and inclusion of lesbians and gays at work 🏳️‍🌈](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
 
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
