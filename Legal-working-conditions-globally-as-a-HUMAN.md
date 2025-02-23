@@ -30,17 +30,17 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 * 2 days as a civilian shall be off for effective recovery till next week of work unlike military employees from both army and police that has another work-schedule, please do not confuse yourself with their work conditions.
 
-### Manual mechanism of recording the check-in and check-out of an employee:
+## Manual mechanism of recording the check-in and check-out of an employee:
 
 ![attendance](https://github.com/user-attachments/assets/2d395c6a-8634-49bf-80a4-02dfc96f13be)
 
 ![Sign-in-Sign-out-Sheet-3](https://github.com/user-attachments/assets/db9056bc-df1d-4a50-8bd3-bf19d3457806)
 
-### Finger print machine is used to capture the check-in and check-out of an employee AKA computing the 8 hours of work in an `automated manner`:
+## Finger print machine is used to capture the check-in and check-out of an employee AKA computing the 8 hours of work in an `automated manner`:
 
 ![71mLzVMb2NL _AC_SL1500_](https://github.com/user-attachments/assets/8ba32dd8-b0f1-4444-af57-af604f85989a)
 
-### Using `employee-access-card` is another mechanism to computer the time attendance: 
+## Using `employee-access-card` is another mechanism to computer the time attendance: 
 
 ![How to organize key and access card inventories](https://github.com/user-attachments/assets/b6384b1c-b991-4c9d-8b5e-de034e60de07)
 
