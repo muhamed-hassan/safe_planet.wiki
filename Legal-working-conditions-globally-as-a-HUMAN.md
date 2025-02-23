@@ -28,6 +28,8 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 * 5 days per week
 
+* 2 days as a civilian shall be off for effective recovery till next week of work unlike military employees from both army and police that has another work-schedule, please do not confuse yourself with their work conditions.
+
 ### Manual mechanism of recording the check-in and check-out of an employee:
 
 ![attendance](https://github.com/user-attachments/assets/2d395c6a-8634-49bf-80a4-02dfc96f13be)
