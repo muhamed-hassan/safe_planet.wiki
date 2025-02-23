@@ -68,9 +68,11 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ***
 
-[Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
+# [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
 
 **`FYI / FYA:`** you deserve this kind of **monthly pension** based on a monthly deduction during your work. It is called **social-insurance**.
+
+![20240905063059_Retirement-planning](https://github.com/user-attachments/assets/7b88f7f4-9b33-4b23-96ef-6f6da172ff83)
 
 ***
 
