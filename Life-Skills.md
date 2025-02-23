@@ -41,13 +41,10 @@
   - [Recognize a toxic relationship](https://www.wikihow.com/Recognize-a-Toxic-Relationship)
   - [How to tell whether you're in a toxic relationship?](https://www.wikihow.life/Tell-Whether-You%27re-In-a-Toxic-Relationship)
 
-* Being a [`general-computer-user`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
+* Being a [`general-computer-user`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits.
 
-* [Charity activities](https://github.com/muhamed-hassan/safe_planet) to the [society](https://en.wikipedia.org/wiki/Earth) as a tech person
-  - You'll never grow up and feel fully satisfied 😊 ✅ during filling your spare times ⌛ wisely 🧠 unless you taught yourself to re-use the science 📚 📄 🖊 📝 to benefit yourself and the surrounding society upon capability. The other negative direction will fucken evaporate you and will bring you down to your knees 😇.
+* Recommended guide of [self-care](https://github.com/muhamed-hassan/self-care).
 
 ***
-
-Always teach 📚 yourself keeping your [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries). Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ... etc AKA don't be a [mother fucker crazy criminal as harley and joker](https://en.wikipedia.org/wiki/Prostitution). And follow [social distancing rules 🛡](https://en.wikipedia.org/wiki/Social_distancing) during making conversations with others to avoid negative impression which might kill you or put you in prison 😇.
 
 ![knight_by_trangiahung158_dhm3tl8-414w-2x](https://github.com/user-attachments/assets/8df3f03d-0ab6-4733-9e03-fdb0b7e24f00)
