@@ -46,11 +46,13 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ***
 
-# You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee.
+# You have the right to get [medical-insurance](https://en.wikipedia.org/wiki/Health_insurance) as an employee, and you shall get a [paid sick leave](https://en.wikipedia.org/wiki/Sick_leave) upon approval ✅ from the hospital 🏥 about your condition beside giving you a medicine.
 
 ![Health Insurance](https://github.com/user-attachments/assets/6def476b-53b3-4141-8e0d-23722f689331)
 
 ![medical-insurance-card-service-concept-vector-23726741](https://github.com/user-attachments/assets/7a468a7a-e348-4dca-b8bc-ff50b4a9ef41)
+
+![iStock-1337232946-scaled](https://github.com/user-attachments/assets/84de0e90-f8e2-4814-90a9-133be8f06327)
 
 ***
 
