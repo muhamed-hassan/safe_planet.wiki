@@ -12,6 +12,8 @@ Salary is paid in **local currency per country**, if other that is found, then y
 
 [List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
 
+![compensation-vs-salary](https://github.com/user-attachments/assets/a372e270-73a5-4179-a402-9aa5b78e97a4)
+
 ***
 
 Abiding by non-harmful laws of **Labour-Bureau** as fucken [human-rights](https://en.wikipedia.org/wiki/Human_rights)
