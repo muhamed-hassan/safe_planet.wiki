@@ -55,8 +55,14 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 ***
 
 Don't forget your right: 
+
 * in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
+
 * and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
+
+![how-do-bank-holidays-affect-trading-prices](https://github.com/user-attachments/assets/f7e28c11-9fba-47f2-8ee2-93454357e5b2)
+
+![Annual-leave-23617-1568x1176](https://github.com/user-attachments/assets/0681bd3e-92b4-4b5e-854f-b83d29a14d6c)
 
 ***
 
