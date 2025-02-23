@@ -44,7 +44,6 @@
 * Conversational level of [English language](https://github.com/muhamed-hassan/references-in-english) because it's globally used among different countries as an intermediate if [school](https://en.wikipedia.org/wiki/Education) knowledge is degraded a bit
 
 * Being a [`general-computer-user`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work) to eliminate the [illiteracy](https://en.wikipedia.org/wiki/Literacy#Functional_illiteracy) regarding the usage of information technology in our life and its benefits
-  - [Email writing](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
 
 * [Charity activities](https://github.com/muhamed-hassan/safe_planet) to the [society](https://en.wikipedia.org/wiki/Earth) as a tech person
   - You'll never grow up and feel fully satisfied 😊 ✅ during filling your spare times ⌛ wisely 🧠 unless you taught yourself to re-use the science 📚 📄 🖊 📝 to benefit yourself and the surrounding society upon capability. The other negative direction will fucken evaporate you and will bring you down to your knees 😇.
