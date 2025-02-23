@@ -54,7 +54,7 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ***
 
-Don't forget your right: 
+# Don't forget your right: 
 
 * in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) based on your job nature.
 
