@@ -84,6 +84,8 @@ Adhering to the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of the 
 
 **`FYI / FYA:`** you have to report employees to the police who violates this privacy law because they're considered as dangerous terrorists who put a country in a danger.
 
+![Data-Privacy-Laws](https://github.com/user-attachments/assets/8709b86d-53cd-4c0e-be5e-004279612059)
+
 ***
 ***
 
@@ -92,8 +94,11 @@ Adhering to the [privacy law](https://en.wikipedia.org/wiki/Privacy_law) of the 
 ***
 
 ![giphy (3)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1eac1f97-d687-4e2e-b7f7-3545a0d85031)
+
 ![giphy (4)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/266a191f-d97c-40e2-b958-1a93909d47f6)
+
 ![giphy (1)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/373db115-2659-45aa-b467-6aabe91a6115)
+
 ![giphy (2)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b1e35f5f-5eb9-45a1-916b-ab3623d07e5a)
 
 ![giphy (5)](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fc3b8023-d031-4690-9fe2-ac69d56caa72)
