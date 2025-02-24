@@ -9,9 +9,12 @@
 
 2. Self study concepts in your [specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization#3-different-specializations-to-eliminate-the-dirty-business-and-manipulation-which-are-done-via-mother-fuckers-thieves-terrorists-who-steals-the-mental-efforts-of-human-resources-and-kill-them-later-when-they-become-old---also-this-way-of-specialization-the-human-resource-will-grow-steady-in-hisher-career-path-so-the-depth-and-breadth-will-grow-up-proportional-with-time-in-the-proper-direction-besides-becoming-stable-in-hisher-life-and-benefits-hisher-society) you have acquired along the time regardless of your background AKA [university degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree).
 
-### Examples regarding which concepts shall be mentioned:
+### Examples regarding which concepts shall be demonstrated to show your level of understanding of those concepts besides your manners during work:
+
 * OOP -> Object Oriented Programming Concepts
+
 * CRUD -> Operations with data storage as **C**reate, **R**ead, **U**pdate, **D**elete
+
 * ...
 
 ***
