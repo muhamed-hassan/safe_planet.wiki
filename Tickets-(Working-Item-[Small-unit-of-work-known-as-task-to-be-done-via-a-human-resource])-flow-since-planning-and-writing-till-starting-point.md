@@ -29,9 +29,13 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 
 ***
 
+![AdobeStock_170135481](https://github.com/user-attachments/assets/d24cfce7-7ec3-4266-8e3b-e488c027a906)
+
 # Project is controlled/managed via a [Project manager](https://en.wikipedia.org/wiki/Project_manager) via a science called project management:
 
 Suggested [references](https://github.com/muhamed-hassan/safe_planet/wiki/Project-Management-References) in project management.
+
+![GettyImages-1411195926-scaled](https://github.com/user-attachments/assets/ef746e3e-e859-422b-81c1-945f46a986b0)
 
 ***
 
