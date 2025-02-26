@@ -58,6 +58,20 @@
 
 ![age-of-empires-2-definitive-edition-looks-great-but-still-has-to-compete-against-itself-1561469173320](https://github.com/muhamed-hassan/safe_planet/assets/17825804/252215d8-405a-4dad-9e1c-d5f6d4e0deb2)
 
+***
+***
+
+# Does those tools fulfil the real world need ???!!!
+
+![Jira-Software-Free-Trial](https://github.com/user-attachments/assets/e4a72032-9ee2-45ba-9570-97e94804b7ab)
+
+![screenshot_AI-jsw-search-issues](https://github.com/user-attachments/assets/2ab7e20a-dc02-4694-bbef-9a718bc8af1d)
+
+![2fc68b947460e09ffa3856c99b76ad7d](https://github.com/user-attachments/assets/e84b40c7-6174-44ab-88c9-03e444c3e9e5)
+
+![Jira-Roadmap](https://github.com/user-attachments/assets/a434d543-89fc-4af1-ab72-98b5a45cb78a)
+
+![jira-software-example](https://github.com/user-attachments/assets/f9794d4c-ece4-4e73-8766-de578ab7cb3f)
 
 
 
