@@ -87,3 +87,17 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![grasp-patterns-general-responsibility-assignment-software-patterns-l](https://github.com/user-attachments/assets/946dbf91-003a-4443-9ddf-c3f1431c51e2)
 
 ![GSc3lj7WoAA7hFo](https://github.com/user-attachments/assets/8c39974e-9238-4056-b33c-f123a1addbad)
+
+![consumer-group-kafka](https://github.com/user-attachments/assets/f5debd19-766f-4289-b2dc-67db1b7f5614)
+
+![deploy_clsuterjsp_adminconsole](https://github.com/user-attachments/assets/d492dc7f-2918-441d-aa2b-460263a49ec1)
+
+![exchanges-topic-fanout-direct](https://github.com/user-attachments/assets/1dcc449d-7277-45d9-8417-7fd1265ee575)
+
+![IBM-WebSphere-Application-Server-1](https://github.com/user-attachments/assets/66b00ea2-2568-4142-98f5-0f421dd413fe)
+
+![slide_9](https://github.com/user-attachments/assets/b7d41a12-7c68-4d8a-a9fb-bee5200a5d4b)
+
+![wildfly-05-01](https://github.com/user-attachments/assets/073bd360-07d4-4f38-9770-640a53dac1a2)
+
+
