@@ -41,3 +41,6 @@ The main objective is to produce good citizens later NOT raising young terrorist
 ***
 
 # Having the knowledge about something is not enough ⚠ to be able to demonstrate it effectively ✅ 🌍 💯 whether textually or verbally as the current bullshit 💩 globally:
+
+![DALL·E-2024-09-30-23 40 40-A-prof](https://github.com/user-attachments/assets/6ce6140e-5ad6-4aaf-82ed-8fe03de4dd9d)
+
