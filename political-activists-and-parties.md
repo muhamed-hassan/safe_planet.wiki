@@ -78,6 +78,12 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![imperialism](https://github.com/user-attachments/assets/d40a8d55-3396-4d46-be57-be78871d47ae)
 
+![Africa-Imperialism](https://github.com/user-attachments/assets/d529b9e1-96f9-48db-9128-8e42304d701f)
+
+![Copy-of-the-4-types-of-imperialism](https://github.com/user-attachments/assets/4f7297a5-7b59-45a1-ba18-5bf9e034a90d)
+
+![RobberBarons](https://github.com/user-attachments/assets/ed8ae168-394f-4748-8c27-6cc2688584dd)
+
 ![378887027-d558a77c-d9b8-4aa2-8ce0-bab5346f9721](https://github.com/user-attachments/assets/79908c87-49e7-4b9a-a06a-b7c2c5dd8e4e)
 
 ![FC1455445414-BLOG-guide_to_vegas_6](https://github.com/user-attachments/assets/325dbfaa-792b-4e13-ae26-1f6fe47b38bf)
