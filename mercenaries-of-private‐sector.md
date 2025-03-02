@@ -7,6 +7,7 @@
   - Sluts of imperialism that are living in a fantasy world that beaten up upon identification like crazy homeless gangs:
     - [Transgenders 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Transgenders)
       - [Peasants ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
+      - [Concert dancers 💩 🤡](https://github.com/muhamed-hassan/safe_planet/wiki/Concert-dancers)
     - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
     - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
     - [Homeless people 🏳️‍🌈](https://en.wikipedia.org/wiki/Homelessness)
