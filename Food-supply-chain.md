@@ -1,4 +1,4 @@
-# [Private-sector](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
+# [Private-sector 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
 
 Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](https://en.wikipedia.org/wiki/Fertilizer), ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as [meats](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section), [vegetables](https://en.wikipedia.org/wiki/Vegetable), [fruits](https://en.wikipedia.org/wiki/Fruit), ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
 
