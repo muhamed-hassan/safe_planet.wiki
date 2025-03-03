@@ -66,3 +66,14 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 ![frontier-tillage-hero-r4d000207](https://github.com/user-attachments/assets/7c22cb85-60f4-45e8-b297-3248e29551b3)
 
 ## Rumors about fertilizing the farm made by countryside savage dogs ☠ 🏳️‍🌈 🛡 ⚠ 🚫 ❌ => [USING MANURE 💩](https://en.wikipedia.org/wiki/Manure)
+
+![ManureInWheelbarrow-7MSNRanch](https://github.com/user-attachments/assets/d8d771ef-f162-4c3e-ad62-696f606376e7)
+
+![manure-manufacturing](https://github.com/user-attachments/assets/c760cf24-8ae6-426c-95e9-34fd4648ff60)
+
+![plyty-obornikowe](https://github.com/user-attachments/assets/3cb33188-eeea-4be3-809c-c3306b1e5a89)
+
+![composted_manure_in_wheelbarrow_by_gabort_adobestock_432198367](https://github.com/user-attachments/assets/7d963eb5-2788-486d-9265-54a96319f473)
+
+![d2manure_2400x_4fce3309-0382-4c39-9514-6b029866f065](https://github.com/user-attachments/assets/ade08d55-0e84-4d8e-a8ff-781091480179)
+
