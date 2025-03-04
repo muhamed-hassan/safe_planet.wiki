@@ -97,5 +97,3 @@
 ![gina-devine-lola-myluv-3](https://github.com/user-attachments/assets/868c22b1-ace8-4413-bcaa-251d49bd31ed)
 
 ![preview](https://github.com/user-attachments/assets/84bf134c-3419-473c-a222-60cb601ae0ca)
-
-![unnamed](https://github.com/user-attachments/assets/b5d083bc-24fb-4fa2-b257-3bcf93f89318)
