@@ -84,6 +84,14 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![RobberBarons](https://github.com/user-attachments/assets/ed8ae168-394f-4748-8c27-6cc2688584dd)
 
+![1_-ds7pZrzxrbR32q7aBsJCA](https://github.com/user-attachments/assets/cd2b33e0-bd8f-494a-bdcb-1242884e2bdd)
+
+![1677471142451](https://github.com/user-attachments/assets/97993d22-931c-41de-a5f3-7036d02f1136)
+
+![pasted+image+0](https://github.com/user-attachments/assets/0aff728f-ab55-44e7-8b82-c3b819135eba)
+
+![slaves-on-slave-ship-color-1600x900-1](https://github.com/user-attachments/assets/bbbfcb32-9f64-451b-a579-8f6a63ad8d36)
+
 ![378887027-d558a77c-d9b8-4aa2-8ce0-bab5346f9721](https://github.com/user-attachments/assets/79908c87-49e7-4b9a-a06a-b7c2c5dd8e4e)
 
 ![FC1455445414-BLOG-guide_to_vegas_6](https://github.com/user-attachments/assets/325dbfaa-792b-4e13-ae26-1f6fe47b38bf)
