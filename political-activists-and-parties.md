@@ -86,6 +86,8 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 ![1_-ds7pZrzxrbR32q7aBsJCA](https://github.com/user-attachments/assets/cd2b33e0-bd8f-494a-bdcb-1242884e2bdd)
 
+![IBD-Type-of-Investor-Are-You_01](https://github.com/user-attachments/assets/909b1115-eeb8-4f4e-ac08-f9f143c38238)
+
 ![1677471142451](https://github.com/user-attachments/assets/97993d22-931c-41de-a5f3-7036d02f1136)
 
 ![pasted+image+0](https://github.com/user-attachments/assets/0aff728f-ab55-44e7-8b82-c3b819135eba)
