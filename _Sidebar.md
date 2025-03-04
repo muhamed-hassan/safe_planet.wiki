@@ -13,14 +13,13 @@
 13. [Human Resources Planning to the Software-Development-Unit](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit))
 14. [Possible future moves of Human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources)
 15. [Notes to Managerial Positions](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-to-Managerial-Positions)
-16. [Notes for Self Study During the University Phase](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase)
-17. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
-18. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
-19. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
-20. [Ethics of writing useful software](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software)
-21. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
-22. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
-23. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
+16. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
+17. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
+18. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
+19. [Ethics of writing useful software](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software)
+20. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
+21. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
+22. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
 ***
 
