@@ -36,6 +36,18 @@
 
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
+![50-years-of-LGBTQ-pride](https://github.com/user-attachments/assets/1b88f53f-1eb9-4637-8b81-8504eb1e2f99)
+
+![230625-pride-parade-nyc-jm-1408-b45d16](https://github.com/user-attachments/assets/6fe46712-20ab-43ab-a537-964ce34ba2a4)
+
+![220627131036-01-parents-lgbtq-mental-health-support-wellness-top](https://github.com/user-attachments/assets/896ba679-b7ec-42ba-86dd-5d61aab08fbc)
+
+![GettyImages-1174493827](https://github.com/user-attachments/assets/51861551-7bcf-4d6c-a433-81205a8bdec7)
+
+![lgbtq_2154646053](https://github.com/user-attachments/assets/e07ed3d3-c96e-40ab-bcbb-8972c14cf1ae)
+
+![WebsiteStaffPride](https://github.com/user-attachments/assets/4e326bf7-c06d-47b8-829d-d3b8716b3dd1)
+
 ![All-about-the-promotion-of-LGBTQ](https://github.com/user-attachments/assets/e15d3a69-4818-4574-ad6a-287df1844e14)
 
 ![educating-the-next-generation-lgbtq-topics-in-schools-scott-dylan-3](https://github.com/user-attachments/assets/5dabd596-8f8d-46e4-b745-187bdc481743)
