@@ -17,12 +17,11 @@
 17. [Notes for Self Study During the University Phase](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase)
 18. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
 19. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
-20. [Email-Writing](https://github.com/muhamed-hassan/safe_planet/wiki/Email-Writing)
-21. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
-22. [Ethics of writing useful software](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software)
-23. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
-24. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
-25. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
+20. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
+21. [Ethics of writing useful software](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software)
+22. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
+23. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
+24. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
 ***
 
