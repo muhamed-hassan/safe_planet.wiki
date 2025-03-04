@@ -72,11 +72,13 @@
 
 ![All-about-the-promotion-of-LGBTQ](https://github.com/user-attachments/assets/e15d3a69-4818-4574-ad6a-287df1844e14)
 
-![educating-the-next-generation-lgbtq-topics-in-schools-scott-dylan-3](https://github.com/user-attachments/assets/5dabd596-8f8d-46e4-b745-187bdc481743)
-
 ![il_fullxfull 1307229358_hiis](https://github.com/user-attachments/assets/07e4b16c-719a-4f61-abe3-73424d8f3256)
 
-![LGBTQ-books](https://github.com/user-attachments/assets/56c8e8f2-b627-4a36-9d27-4ff33db295c4)
+![1ca229fc-92ee-0d81-1212-b638cd10524d-1024x768](https://github.com/user-attachments/assets/3fd22695-01cc-4bc5-95ae-30c1b3cfde25)
+
+![female-teacher-holding-up-a-book-in-front-of-her-JDM4TKX-scaled](https://github.com/user-attachments/assets/4ce67188-8a3a-435a-a975-be23b17942ae)
+
+![video-teacher-kids-pledge-allegiance-pride-flag-scaled](https://github.com/user-attachments/assets/e6079e67-31ed-4730-98be-9ff0701d0150)
 
 ![OFSS_Posters_2021 We Welcome YOU](https://github.com/user-attachments/assets/fd62b5f8-b777-4e15-97df-a082abd014a1)
 
