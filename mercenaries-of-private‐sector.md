@@ -80,8 +80,6 @@
 
 ![video-teacher-kids-pledge-allegiance-pride-flag-scaled](https://github.com/user-attachments/assets/e6079e67-31ed-4730-98be-9ff0701d0150)
 
-![OFSS_Posters_2021 We Welcome YOU](https://github.com/user-attachments/assets/fd62b5f8-b777-4e15-97df-a082abd014a1)
-
 ![1678993641_ddeva-info-p-porn-lgbt-sex-at-home-16](https://github.com/user-attachments/assets/908a8ad7-a2ce-4179-830e-51e240b90b6d)
 
 ![preview](https://github.com/user-attachments/assets/7ddb7445-fb2e-4236-bb1b-1da366abb95f)
