@@ -107,7 +107,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 ***
 ***
 
-### [Coding is a science not a talent acquired from prostitution-business-families 🤣](https://www.youtube.com/watch?v=CuQkvN4orU4)
+# [Coding is a science not a talent acquired from prostitution-business-families 🤣](https://www.youtube.com/watch?v=CuQkvN4orU4)
 
 Code is written based on a science 📚 AKA [programming](https://en.wikipedia.org/wiki/Computer_programming) and is created based on [mathematics](https://en.wikipedia.org/wiki/Mathematics) utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count-by-hand 🖐 or even 1 + 1.
 
@@ -116,3 +116,9 @@ So if you try learn how to code in a certain specialization ✅, you should not 
 In real life you SHOULD know how to run a usable meaningful code via the IDE in the first not on a meat's paper 😇 mates before generating the binary-standalone-code.
 
 ![image-9240340-9608851d4827cb54834d0fda1c76d156-8-ways-kids-seem-to-be-naughty-but-actually-aren-t1_3](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1304c774-6f96-4901-9bf1-1700e658a8ef)
+
+### Clearing the misconception about equations and formulas:
+
+Read a bit about the [equations](https://en.wikipedia.org/wiki/Equation) in mathematics.
+
+Also, you can read a bit about the [formulas](https://en.wikipedia.org/wiki/Formula). 
