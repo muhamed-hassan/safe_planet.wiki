@@ -34,6 +34,8 @@
   - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
   - [Diversity, equity, and inclusion of lesbians and gays at work 🏳️‍🌈](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
 
+![CFR_Terrorism_Image01_0](https://github.com/user-attachments/assets/059322af-d244-4c11-8685-f630106b9b14)
+
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
 ![50-years-of-LGBTQ-pride](https://github.com/user-attachments/assets/1b88f53f-1eb9-4637-8b81-8504eb1e2f99)
