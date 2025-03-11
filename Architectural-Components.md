@@ -42,7 +42,7 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 ![Tiered SOA architecture](https://github.com/user-attachments/assets/f77a68c4-b735-4021-ad8a-9b2eef083cac)
 
-# Common components: 
+# Used components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
 * [RESTful API service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): 
