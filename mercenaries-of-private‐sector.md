@@ -36,6 +36,10 @@
 
 ![CFR_Terrorism_Image01_0](https://github.com/user-attachments/assets/059322af-d244-4c11-8685-f630106b9b14)
 
+![201605-overtime-vid-fb](https://github.com/user-attachments/assets/4f1008d5-ff9d-4f02-833c-deb74ec63625)
+
+![2024_CANDI_blog_Overtime_Pay_1280x660](https://github.com/user-attachments/assets/045b942b-5505-4eb7-bcd8-ae851c04f264)
+
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
 ![50-years-of-LGBTQ-pride](https://github.com/user-attachments/assets/1b88f53f-1eb9-4637-8b81-8504eb1e2f99)
