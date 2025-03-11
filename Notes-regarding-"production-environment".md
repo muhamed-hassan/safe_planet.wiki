@@ -10,13 +10,13 @@ Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
-* LB_1, LB_2, ...
+* LB_1, LB_2, .., a ; Where a is the total number of RS
 * RS-x_1, .., RS-x_N, RS-y_1, .., RS-y_N, ...
 * SJ-x, SJ-y, ...
 * MB
 * DS
 
-Where LB is defined as Load balancer.
+Where LB is defined as Load balancer
 
 Where RS is defined as a REST API service that represents some sort of business activity => ( [2 - N] Replicas )
 
