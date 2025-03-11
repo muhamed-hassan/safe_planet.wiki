@@ -1,3 +1,5 @@
+![one_hero_fighting_a_whole_army_alone_by_3agall_dhnkcav-fullview](https://github.com/user-attachments/assets/1cd3f40f-5de8-45ec-991b-ab8f11a4500d)
+
 ![Personal-Branding](https://user-images.githubusercontent.com/17825804/229191947-7c8f6531-8c7e-40ca-9a20-da286e8ced32.jpeg)
 
 # What is [portfolio](https://en.wikipedia.org/wiki/Career_portfolio)?
