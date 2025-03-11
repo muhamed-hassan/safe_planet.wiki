@@ -4,6 +4,62 @@
 
 ***
 
+## Branding can include:
+
+* Github portfolio based on your specialization
+  - Java backend development
+  - C# backend development
+  - JavaScript web-frontend development
+  - Java mobile-frontend development
+  - C++ hardware development
+  - Linux servers administration
+  - Windows servers administration
+  - Linux based devops 
+
+* Blog to demonstrate your ability in explaining topics related to your specialization  (list them)
+  - Java backend development
+  - C# backend development
+  - JavaScript web-frontend development
+  - Java mobile-frontend development
+  - C++ hardware development
+  - Linux servers administration
+  - Windows servers administration
+  - Linux based devops 
+  - Software testing
+  - Software analysis
+  - User interface design
+  - Network engineering 
+
+* YouTube channel to demonstrate your ability in explaining topics related to your specialization (list them)
+  - Java backend development
+  - C# backend development
+  - JavaScript web-frontend development
+  - Java mobile-frontend development
+  - C++ hardware development
+  - Linux servers administration
+  - Windows servers administration
+  - Linux based devops 
+  - Software testing
+  - Software analysis
+  - User interface design
+  - Network engineering
+
+* Posting over [linkedIn](https://www.linkedin.com/) or [twitter](https://x.com/) things related to information technology industry.
+  - Java backend development
+  - C# backend development
+  - JavaScript web-frontend development
+  - Java mobile-frontend development
+  - C++ hardware development
+  - Linux servers administration
+  - Windows servers administration
+  - Linux based devops 
+  - Software testing
+  - Software analysis
+  - User interface design
+  - Network engineering
+
+***
+
 ## What to demonstrate:
 
 * Lab tasks/exercises during university education if you're enrolled in technology colleges as [Engineering](https://github.com/muhamed-hassan/faculty_of_engineering).
