@@ -16,7 +16,7 @@
   - Windows servers administration
   - Linux based devops 
 
-* Blog to demonstrate your ability in explaining topics related to your specialization  (list them)
+* Blog to demonstrate your ability in explaining topics related to your specialization
   - Java backend development
   - C# backend development
   - JavaScript web-frontend development
@@ -30,7 +30,7 @@
   - User interface design
   - Network engineering 
 
-* YouTube channel to demonstrate your ability in explaining topics related to your specialization (list them)
+* YouTube channel to demonstrate your ability in explaining topics related to your specialization
   - Java backend development
   - C# backend development
   - JavaScript web-frontend development
