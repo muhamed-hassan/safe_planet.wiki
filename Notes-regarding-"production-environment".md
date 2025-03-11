@@ -11,7 +11,7 @@ Draw connectors between those components according to your plan.
 * Frontend (WEB and MOBILE)
 * Proxy
 * LB_1, LB_2, .., a ; Where a is the total number of RS
-* RS_1-1, .., RS_1-R, RS_2-1, .., RS_2-R, .., n ; Where n is the number of business activities ; Where R is the number of replicas of a certain type of a service
+* RS_1-1, .., RS_1-r, RS_2-1, .., RS_2-r, .., n ; Where n is the number of business activities ; Where r is the number of replicas of a certain type of a service
 * SJ_1, SJ_2, .., x
 * MB
 * DS
