@@ -1,11 +1,3 @@
-![688548](https://user-images.githubusercontent.com/17825804/220939633-b80eac92-7ccf-4183-817a-e414062d511f.png)
-
-![508827](https://user-images.githubusercontent.com/17825804/220939673-3d1f6cd5-9f8f-45a2-b0f1-94b7e66d5538.png)
-
-![908017](https://user-images.githubusercontent.com/17825804/220939719-a4ce2f1c-3527-4d1d-8dea-cecfbd1554a0.jpg)
-
-![6346830](https://user-images.githubusercontent.com/17825804/220939811-fc72fb6e-9115-48bd-b26b-25338b9f7e78.jpg)
-
 ![wp2350527](https://user-images.githubusercontent.com/17825804/220939839-6ac8bb65-3677-40d5-b1f4-5e3b2c0864ba.jpg)
 
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
