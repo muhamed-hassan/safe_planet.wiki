@@ -10,8 +10,8 @@ Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
-* RS-x, RS-y, ...
-* SJ-x, SJ-y, ...
+* RS_1, RS_2, .., n ; Where n is the number of business activities 
+* SJ_1, SJ_2, .., x
 * MB
 * DS
 
@@ -27,6 +27,7 @@ Where DS is defined as a data storage that utilizes a relational-database
 
 ### **`Abstract Example:`**
 
-![Testing Environment](https://github.com/muhamed-hassan/safe_planet/assets/17825804/29f7b34e-c032-40fe-88ed-1353152c95ba)
+![Testing Environment](https://github.com/user-attachments/assets/5b2079dc-e711-4807-82b0-8319c1f3c4d3)
+
 
 
