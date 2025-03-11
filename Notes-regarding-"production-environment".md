@@ -20,7 +20,7 @@ Where LB is defined as Load balancer
 
 Where RS is defined as a REST API service that represents some sort of business activity => ( [2 - N] Replicas )
 
-Where SJ is defined as a Scheduled Job that represents some sort of business activity => ( 1 Replica )
+Where SJ is defined as a Scheduled Job => ( 1 Replica )
 
 Where MB is defined as a message-broker that can hold n of queues
 
