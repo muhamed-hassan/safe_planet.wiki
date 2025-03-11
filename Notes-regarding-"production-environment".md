@@ -30,4 +30,5 @@ Where DS is defined as a data storage that utilizes a relational-database
 
 ### **`Abstract Example:`**
 
-![Production Environment](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a448d9ce-f72b-4561-8137-f1ec6534341a)
+![Production Environment](https://github.com/user-attachments/assets/81eea786-682d-4dd5-8509-0ec5d74e0009)
+
