@@ -20,6 +20,7 @@
 20. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
 21. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
 22. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
+23. [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
 
 ***
 
