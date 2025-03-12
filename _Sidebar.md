@@ -1,4 +1,4 @@
-# [Legal working conditions globally as a HUMAN ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
+# [Legal working conditions globally as a HUMAN ✅ 💯 🌍 💪 👌 😇 🎅](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
 
 ***
 ***
