@@ -95,6 +95,8 @@ Besides manufacturing small-[touch-screen](https://en.wikipedia.org/wiki/Touchsc
 
 ![WA65C_002-scaled](https://github.com/user-attachments/assets/063cc6af-362a-4d80-b5c8-cc027c6d24cf)
 
+![sygic-banner4-1023](https://github.com/user-attachments/assets/d954be91-01b4-4bcd-b166-921d633cc603)
+
 ***
 ***
 
