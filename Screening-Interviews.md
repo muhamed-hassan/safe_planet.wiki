@@ -87,3 +87,8 @@
 Not based on the fucken-ass 🤡 which is used via the [sick team](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) as the case now globally 🌍 which is called [nepotism](https://en.wikipedia.org/wiki/Nepotism) and in [Arabic](https://en.wikipedia.org/wiki/Arabic) تعريص. 
 
 [Reacting in Arabic.](https://youtu.be/CYsdFUlLVas)
+
+***
+***
+
+# [How to notify your network on linkedin that you're searching for a job as a fresh grad in a professional manner using various ways ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-notify-your-network-on-linkedin-that-you're-searching-for-a-job-as-a-fresh-grad-in-a-professional-manner-using-various-ways:)
