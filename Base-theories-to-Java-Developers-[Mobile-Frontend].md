@@ -71,7 +71,9 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 ***
 ***
 
-### Another usages to android technology:
+### Samples of usage to android technology:
+
+Android development can be applied to android based devices as [mobiles](https://en.wikipedia.org/wiki/Smartphone), [tablets](https://en.wikipedia.org/wiki/Tablet_computer), ..., etc.
 
 Can be used to replace [old boards](https://en.wikipedia.org/wiki/Blackboard) in education phases with [touch-screen](https://en.wikipedia.org/wiki/Touchscreen) from different sizes. Also any kind of demonstration-boards in workplace.
 
