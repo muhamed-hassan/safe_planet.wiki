@@ -10,8 +10,8 @@ Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
-* RS_1, RS_2, .., n ; Where n is the number of business activities 
-* SJ_1, SJ_2, .., x
+* RS_1, .., RS_n ; Where n is the number of business activities 
+* SJ_1, .., SJ_x ; Where x is the number of the scheduled jobs
 * MB
 * DS
 
