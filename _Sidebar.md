@@ -1,3 +1,8 @@
+# [Legal working conditions globally as a HUMAN ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
+
+***
+***
+
 1. [Overview](https://github.com/muhamed-hassan/safe_planet/wiki/Overview)
 2. [Architectural Components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 3. [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
