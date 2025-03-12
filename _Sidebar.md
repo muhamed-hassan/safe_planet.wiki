@@ -27,6 +27,7 @@
 22. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 23. [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
 24. [Information Technology Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
+25. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
 ***
 
