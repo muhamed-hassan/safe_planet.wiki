@@ -16,9 +16,7 @@
 
 7. [Public‐taxi‐service issue ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
 
-8. [How to notify your network on linkedin that you're searching for a job as a fresh grad in a professional manner using various ways ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-notify-your-network-on-linkedin-that-you're-searching-for-a-job-as-a-fresh-grad-in-a-professional-manner-using-various-ways:)
-
-9. [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
+8. [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
 
 
 
