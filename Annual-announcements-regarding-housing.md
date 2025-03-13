@@ -91,7 +91,25 @@ A city consists of a set of neighborhoods.
 
 ![TW-Multifamily-TheLane-Exterior](https://github.com/user-attachments/assets/1e930828-5841-459d-8876-bb19a441de01)
 
+![04-Baths-WSQ-5](https://github.com/user-attachments/assets/51478f64-850c-477c-9265-0ffa858f3e52)
 
+![1723200045](https://github.com/user-attachments/assets/4dd897c6-7580-44e6-a627-63ebe35197cf)
+
+![DSC_5979](https://github.com/user-attachments/assets/9b88c7c4-1398-409c-bdcc-46ab5b535bde)
+
+![duomo-luxury-apartments-milano-duomo-panoramic-penthouse-5](https://github.com/user-attachments/assets/165d6bed-c77b-4562-be5b-856a7d3af144)
+
+![fe849fb1-1458-4276-afca-a023c9ba03d6 1](https://github.com/user-attachments/assets/76310313-ae63-4c9c-bd70-f4788ea1fe8e)
+
+![Francis+York+Geoffrey+Benoit+John+Taylor+Luxury+Apartment+in+Paris+Overlooking+the+Eiffel+Tower++6](https://github.com/user-attachments/assets/7f21ecd8-3b4c-4d5a-b051-125a9a39e424)
+
+![hanover-republic-square-luxury-apartment](https://github.com/user-attachments/assets/d51ce15e-116a-41f0-8287-12c423754cd8)
+
+![home_3_26b8f37d80](https://github.com/user-attachments/assets/52ed5092-753f-4f5e-a721-66329f7ab0dc)
+
+![London-893-20190926](https://github.com/user-attachments/assets/7d354e34-e887-460d-82cb-9498014017a7)
+
+![Modern-design-kitchen-in-Shanghai_Valcucine](https://github.com/user-attachments/assets/7af5d030-306b-475b-a1c5-f01704266af3)
 
 ![1393946620000-Butchart-Garden-Sunken-Garden-Credit-The-Butchart-Gardens](https://github.com/user-attachments/assets/0a268c32-1c07-445d-9beb-4a0832312dcf)
 
