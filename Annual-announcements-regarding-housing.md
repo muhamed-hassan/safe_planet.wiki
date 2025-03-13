@@ -71,6 +71,28 @@ A city consists of a set of neighborhoods.
 ***
 ***
 
+![Untitled-design-28](https://github.com/user-attachments/assets/f29c3310-cc1f-4dd2-b5b0-8a79e2da0d9b)
+
+![Aussenansicht_5](https://github.com/user-attachments/assets/0d1cb222-bd2e-46b7-be50-5bc36616c0e5)
+
+![b15 wide ext dusk - copy](https://github.com/user-attachments/assets/ed30d81a-23d9-44a4-b446-9bc041ceabdc)
+
+![DJI_0362 jpg-SMALL-scaled](https://github.com/user-attachments/assets/3ba8bb9d-822d-4eec-9be8-f17d8da244e2)
+
+![ECHO_Home_Hero](https://github.com/user-attachments/assets/bfdd000c-60bd-486c-a22e-5d03a97779b3)
+
+![exterior_new-scaled-e1616805070908-2048x1024](https://github.com/user-attachments/assets/6c6a3d83-5cfa-45c3-9378-cd299f1c1876)
+
+![Park-Place-Luxury-Apartments](https://github.com/user-attachments/assets/d84102ba-638c-4918-9f30-40f56af5474a)
+
+![slide-2](https://github.com/user-attachments/assets/675b6b41-8ebc-4518-9b57-cb7a401ef82c)
+
+![The-Park_Full-Building_Final](https://github.com/user-attachments/assets/25ec6cf5-5830-434e-b688-aaa226bf2f93)
+
+![TW-Multifamily-TheLane-Exterior](https://github.com/user-attachments/assets/1e930828-5841-459d-8876-bb19a441de01)
+
+
+
 ![1393946620000-Butchart-Garden-Sunken-Garden-Credit-The-Butchart-Gardens](https://github.com/user-attachments/assets/0a268c32-1c07-445d-9beb-4a0832312dcf)
 
 ![Conifer-Garden-](https://github.com/user-attachments/assets/22cd79dc-882e-4650-a36a-233d04b06bc4)
