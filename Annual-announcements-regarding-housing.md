@@ -71,10 +71,6 @@ A city consists of a set of neighborhoods.
 ***
 ***
 
-![1200px-Wohnsiedlung-Wassertorplatz-Bergfriedstr-Berlin-Kreuzberg-Okt-2016](https://github.com/muhamed-hassan/safe_planet/assets/17825804/5e7a4406-2195-492d-929b-ff306d648796)
-
-![233531333_4204466853001994_6137904789485555698_n-1024x768](https://github.com/muhamed-hassan/safe_planet/assets/17825804/93f909dc-c925-441f-bbd5-53d4f4027a9b)
-
 ![1393946620000-Butchart-Garden-Sunken-Garden-Credit-The-Butchart-Gardens](https://github.com/user-attachments/assets/0a268c32-1c07-445d-9beb-4a0832312dcf)
 
 ![Conifer-Garden-](https://github.com/user-attachments/assets/22cd79dc-882e-4650-a36a-233d04b06bc4)
