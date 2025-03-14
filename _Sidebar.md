@@ -21,13 +21,12 @@
 16. [Screening Interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
 17. [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
 18. [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
-19. [Ethics of writing useful software](https://github.com/muhamed-hassan/safe_planet/wiki/Ethics-of-writing-useful-software)
-20. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
-21. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
-22. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
-23. [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
-24. [Information Technology Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
-25. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
+19. [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
+20. [Internal and external communication tools within an organization](https://github.com/muhamed-hassan/safe_planet/wiki/Internal-and-external-communication-tools-within-an-organization)
+21. [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
+22. [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
+23. [Information Technology Ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
+24. [Self intro for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
 ***
 
