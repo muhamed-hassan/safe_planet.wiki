@@ -27,7 +27,7 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ***
 ***
 
-### Manual software deployment mechanism that made via the `linux system admin`:
+# Manual software deployment mechanism that made via the `linux system admin`:
 
 * Cleaning phase:
   - Kill the running app on the target-deployment-machine
