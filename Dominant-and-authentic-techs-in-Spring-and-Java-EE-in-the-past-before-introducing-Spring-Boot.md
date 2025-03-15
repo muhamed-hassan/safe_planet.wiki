@@ -29,6 +29,8 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 # Manual software deployment mechanism that made via the `linux system admin`:
 
+### Open your terminal.
+
 * Cleaning phase:
   - Kill the running app on the target-deployment-machine
   - Remove the old [app-server](https://en.wikipedia.org/wiki/Application_server) directory
@@ -39,6 +41,6 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
   - Unarchive it
 
 * Start up the deployment-package phase:
-  - Open the terminal, then navigate to the app-server directory
+  - Navigate to the app-server directory
   - Use app-server specific commands to start it up properly whether you're working apache-tomcat or glassfish
 
