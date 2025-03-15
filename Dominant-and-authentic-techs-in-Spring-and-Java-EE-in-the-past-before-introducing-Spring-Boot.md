@@ -35,6 +35,8 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 * Unarchive it
 
+* Configure it
+
 * Set an environment variable in the system that refers to the app-server directory path that you already unarchived:
   - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
   - `GLASSFISH_HOME` refers to the path of app-server directory
@@ -56,7 +58,15 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 ***
 
-### Deploy a WAR file to tomcat:
+# Tomcat:
+
+### Undeploy a WAR file
+
+```
+
+```
+
+### Deploy a WAR file
 
 ```
 cp <DEPLOYMENT_PACKAGE_NAME>.war $TOMCAT_HOME/webapps
@@ -64,7 +74,15 @@ cd $TOMCAT_HOME/bin
 ./catalina.sh start
 ```
 
-### Deploy a WAR file to glassfish:
+# Glassfish:
+
+### Undeploy a WAR file
+
+```
+
+```
+
+### Deploy a WAR file
 
 ```
 cd $GLASSFISH_HOME/bin
