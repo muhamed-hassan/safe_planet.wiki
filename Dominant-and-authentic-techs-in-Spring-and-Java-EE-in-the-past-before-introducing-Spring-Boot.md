@@ -27,28 +27,36 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ***
 ***
 
+# Preparing the target-deployment-machine that made via the `linux system admin`:
+
+* Open your terminal, then navigates to the target-deployment-machine
+
+* Download the [app-server](https://en.wikipedia.org/wiki/Application_server) archive from its official website whether you're working with apache-tomcat or glassfish
+
+* Unarchive it
+
+* Set an environment variable in the system that refers to the app-server directory path that you already unarchived:
+  - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
+  - `GLASSFISH_HOME` refers to the path of app-server directory
+
 # Manual software deployment mechanism that made via the `linux system admin`:
 
-### Open your terminal.
+* Open your terminal, then navigates to the target-deployment-machine
 
 * Cleaning phase:
-  - Kill the running app on the target-deployment-machine
-  - Remove the old [app-server](https://en.wikipedia.org/wiki/Application_server) directory
+  - Undeploy the running app from the app-server whether you're working with apache-tomcat or glassfish
 
-* Preparing the app-server phase:
-  - Archive the app-server that includes the latest version of the [deployment-package](https://en.wikipedia.org/wiki/WAR_(file_format))
-  - Move the archived file into the target-deployment-machine
-  - Unarchive it
+* Moving the latest version of deployment-package ([WAR file](https://en.wikipedia.org/wiki/WAR_(file_format))) into the target-deployment-machine phase:
+  - Generate the WAR file
+  - Move it into the target-deployment-machine
 
 * Start up the deployment-package phase:
   - Navigate to the app-server directory
-  - Use app-server specific commands to start it up properly whether you're working apache-tomcat or glassfish
+  - Use app-server specific commands to start it up properly whether you're working with apache-tomcat or glassfish
 
 ***
 
 ### Deploy a WAR file to tomcat:
-
-Environment variable of `TOMCAT_HOME` refers to the path of app-server directory
 
 ```
 cp <DEPLOYMENT_PACKAGE_NAME>.war $TOMCAT_HOME/webapps
@@ -58,7 +66,6 @@ cd $TOMCAT_HOME/bin
 
 ### Deploy a WAR file to glassfish:
 
-Environment variable of `GLASSFISH_HOME` refers to the path of app-server directory
 ```
 cd $GLASSFISH_HOME/bin
 ./asadmin deploy ../../<DEPLOYMENT_PACKAGE_NAME>.war
