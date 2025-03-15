@@ -48,6 +48,8 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 
 ### Deploy a WAR file to tomcat:
 
+Environment variable of `TOMCAT_HOME` refers to the path of app-server directory
+
 ```
 cp <DEPLOYMENT_PACKAGE_NAME>.war $TOMCAT_HOME/webapps
 cd $TOMCAT_HOME/bin
@@ -56,6 +58,7 @@ cd $TOMCAT_HOME/bin
 
 ### Deploy a WAR file to glassfish:
 
+Environment variable of `GLASSFISH_HOME` refers to the path of app-server directory
 ```
 cd $GLASSFISH_HOME/bin
 ./asadmin deploy ../../<DEPLOYMENT_PACKAGE_NAME>.war
