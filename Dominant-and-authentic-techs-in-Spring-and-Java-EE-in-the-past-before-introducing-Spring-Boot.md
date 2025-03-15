@@ -63,7 +63,8 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ### Undeploy a WAR file
 
 ```
-
+cd $TOMCAT_HOME/bin
+./catalina.sh undeploy
 ```
 
 ### Deploy a WAR file
@@ -79,7 +80,8 @@ cd $TOMCAT_HOME/bin
 ### Undeploy a WAR file
 
 ```
-
+cd $GLASSFISH_HOME/bin
+./asadmin undeploy 
 ```
 
 ### Deploy a WAR file
