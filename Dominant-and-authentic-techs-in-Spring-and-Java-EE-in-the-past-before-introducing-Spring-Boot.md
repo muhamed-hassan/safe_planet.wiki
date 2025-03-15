@@ -57,6 +57,7 @@ cd $TOMCAT_HOME/bin
 ### Deploy a WAR file to glassfish:
 
 ```
-
+cd $GLASSFISH_HOME/bin
+./asadmin deploy ../../<DEPLOYMENT_PACKAGE_NAME>.war
 ```
 
