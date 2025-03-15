@@ -49,6 +49,7 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ### Deploy a WAR file to tomcat:
 
 ```
+cp <DEPLOYMENT_PACKAGE_NAME>.war $TOMCAT_HOME/webapps
 cd $TOMCAT_HOME/bin
 ./catalina.sh start
 ```
