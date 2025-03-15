@@ -44,3 +44,18 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
   - Navigate to the app-server directory
   - Use app-server specific commands to start it up properly whether you're working apache-tomcat or glassfish
 
+***
+
+### Deploy a WAR file to tomcat:
+
+```
+cd $TOMCAT_HOME/bin
+./catalina.sh start
+```
+
+### Deploy a WAR file to glassfish:
+
+```
+
+```
+
