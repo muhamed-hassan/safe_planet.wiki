@@ -13,6 +13,7 @@
 * [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+  - [Software quality](https://en.wikipedia.org/wiki/Software_quality)
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
