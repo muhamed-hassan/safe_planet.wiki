@@ -49,6 +49,12 @@
 
 ***
 
+![linuxthree](https://github.com/user-attachments/assets/f0dd96b3-123b-4951-aaef-654637f198e0)
+
+![f875c1d3e935897d0d638d25903de964f6e8b098](https://github.com/user-attachments/assets/90b1cf4d-e746-444e-90e9-3f315a6600c8)
+
+***
+
 System administration tools ([VMware](https://www.vmware.com), [Docker](https://www.docker.com), [Kubernetes](https://kubernetes.io/), [Jenkins](https://www.jenkins.io)) and their associated configurations shall be used/tested/verified **LOCALLY** before moving to a real traffic environment like [`testing environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22#abstract-example) or [`production environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22#abstract-example) and having a full control over them, then shut them down if they are not needed to avoid a lot of [computer's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) consumption.
 
 ***
