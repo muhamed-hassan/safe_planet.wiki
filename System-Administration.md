@@ -107,6 +107,10 @@ The resistance of a wire is directly proportional to its length and inversely pr
 
 ![473JE](https://github.com/user-attachments/assets/941bde8f-5424-4b88-b3a1-6fec4a906255)
 
+***
+
+![jenkins-modern-look-2](https://github.com/user-attachments/assets/572d2653-8165-45b2-b1c2-1b8868075c4f)
+
 
 
 
