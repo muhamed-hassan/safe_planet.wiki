@@ -96,10 +96,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
     - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
 
-![linuxthree](https://github.com/user-attachments/assets/f0dd96b3-123b-4951-aaef-654637f198e0)
-
-![f875c1d3e935897d0d638d25903de964f6e8b098](https://github.com/user-attachments/assets/90b1cf4d-e746-444e-90e9-3f315a6600c8)
-
 ***
 
 Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) for jokes 🤣 to avoid being a naive
