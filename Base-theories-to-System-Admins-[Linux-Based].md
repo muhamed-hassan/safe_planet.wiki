@@ -83,6 +83,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
     - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
+    - [SSH docs](https://man7.org/linux/man-pages/man1/ssh.1.html)
     - How to create SSH key?
       - Link between client machine and server machine
     - Login to remote machines via SSH keys
