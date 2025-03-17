@@ -1,6 +1,6 @@
 # You have to pick up from 2 options based on plans:
 
-### `If `[virtualization](https://en.wikipedia.org/wiki/Virtualization)` technology is adopted:`
+## `If `[virtualization](https://en.wikipedia.org/wiki/Virtualization)` technology is adopted:`
 
 ![VMware-logo](https://user-images.githubusercontent.com/17825804/232705560-d34ddc9f-2a07-4dab-9cfb-1b1982b4f10f.png)
 
@@ -8,7 +8,7 @@
 
 ***
 
-### `If `[containerization](https://en.wikipedia.org/wiki/Containerization_(computing))` technology is adopted:`
+## `If `[containerization](https://en.wikipedia.org/wiki/Containerization_(computing))` technology is adopted:`
 
 ![232705693-2d4a14f8-5cc8-42a0-bb11-bd432e6f1377](https://user-images.githubusercontent.com/17825804/236137809-7199aeda-6b53-4c68-b196-287c42fc8f49.png)
 
@@ -94,6 +94,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Where to get it?](https://ubuntu.com/download/server#manual-install)
     - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
     - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
+
+![linuxthree](https://github.com/user-attachments/assets/f0dd96b3-123b-4951-aaef-654637f198e0)
+
+![f875c1d3e935897d0d638d25903de964f6e8b098](https://github.com/user-attachments/assets/90b1cf4d-e746-444e-90e9-3f315a6600c8)
 
 ***
 
