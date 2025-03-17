@@ -1,5 +1,3 @@
-![1038679-symmetry-technology-interior-design-server-data-center-line-hall](https://user-images.githubusercontent.com/17825804/220926086-578d1933-cc18-4d00-92d4-ee4bbccca296.jpg)
-
 # [Machine specifications of server class](https://github.com/muhamed-hassan/safe_planet/wiki/Machine-specifications-of-server-class)
 
 ***
