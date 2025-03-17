@@ -99,6 +99,14 @@ The resistance of a wire is directly proportional to its length and inversely pr
 
 ![word-image-7](https://github.com/user-attachments/assets/5c637392-3682-48bb-9a20-33e281c3a3fa)
 
+***
+
+![Kubernetes-Architecture](https://github.com/user-attachments/assets/59458c7e-1576-403a-a8a2-b8109d269b1f)
+
+![kubernetes-dashboard](https://github.com/user-attachments/assets/c92d6c1b-037a-4f71-a331-9b0be51a0c0e)
+
+![473JE](https://github.com/user-attachments/assets/941bde8f-5424-4b88-b3a1-6fec4a906255)
+
 
 
 
