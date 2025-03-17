@@ -87,6 +87,10 @@ The resistance of a wire is directly proportional to its length and inversely pr
 
 ***
 
+![VMware-Workstation-11-Unmatched-OS-Support](https://github.com/user-attachments/assets/cf23b4b7-5944-480a-b782-e88415832040)
+
+***
+
 ![TB1u0l0IcfpK1RjSZFOXXa6nFXa-2336-906 png_](https://user-images.githubusercontent.com/17825804/204989298-bbadae14-a43e-43e3-91da-fbd205853afb.png)
 
 ***
