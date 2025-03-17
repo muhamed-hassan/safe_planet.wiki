@@ -27,9 +27,12 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ***
 ***
 
+Assuming you have the username of a sys-admin role to the target-deployment-machine.
+
 # Preparing the target-deployment-machine that made via the `linux system admin`:
 
 * Open your terminal, then navigates to the target-deployment-machine
+  - `ssh <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>`
 
 * Download the [app-server](https://en.wikipedia.org/wiki/Application_server) archive from its official website whether you're working with apache-tomcat or glassfish
 
@@ -44,6 +47,7 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 # Manual software deployment mechanism that made via the `linux system admin`:
 
 * Open your terminal, then navigates to the target-deployment-machine
+  - `ssh <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>`
 
 * Cleaning phase:
   - Undeploy the running app from the app-server whether you're working with apache-tomcat or glassfish
@@ -51,6 +55,7 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 * Moving the latest version of deployment-package ([WAR file](https://en.wikipedia.org/wiki/WAR_(file_format))) into the target-deployment-machine phase:
   - Generate the WAR file
   - Move it into the target-deployment-machine
+    - `scp /SOURCE_PATH_OF_WAR_FILE <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>:/DESTINATION_PATH_OF_WAR_FILE`
 
 * Start up the deployment-package phase:
   - Navigate to the app-server directory
