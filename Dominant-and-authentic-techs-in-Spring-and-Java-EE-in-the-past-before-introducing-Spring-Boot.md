@@ -65,6 +65,10 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
 
 * Moving the latest version of deployment-package ([WAR file](https://en.wikipedia.org/wiki/WAR_(file_format))) into the target-deployment-machine phase:
   - Generate the WAR file
+    - configure maven's pom.xml
+      - add this xml element `<packaging>war</packaging>` that has `project` xml element as a parent
+    - run `mvn clean package`
+      - check the "target" directory under the project's directory, you shall find `appName.war` file get generated
   - Move it into the target-deployment-machine
     - `scp /SOURCE_PATH_OF_WAR_FILE <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>:/DESTINATION_PATH_OF_WAR_FILE`
 
