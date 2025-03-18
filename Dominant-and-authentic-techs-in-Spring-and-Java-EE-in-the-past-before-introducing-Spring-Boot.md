@@ -71,6 +71,8 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
 * Start up the deployment-package phase:
   - Navigate to the app-server directory
   - Use app-server specific commands to start it up properly whether you're working with apache-tomcat or glassfish
+    - `$TOMCAT_HOME/bin/catalina.sh start` **`OR`**
+    - `$GLASSFISH_HOME/bin/asadmin start-domain`
 
 ***
 
