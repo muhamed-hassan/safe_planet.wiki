@@ -81,6 +81,7 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
 ```
 cd $TOMCAT_HOME/bin
 ./catalina.sh undeploy
+./catalina.sh stop
 ```
 
 ### Deploy a WAR file
