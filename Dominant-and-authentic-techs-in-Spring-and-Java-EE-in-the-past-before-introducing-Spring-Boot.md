@@ -34,7 +34,9 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
 * Open your terminal, then navigates to the target-deployment-machine
   - `ssh <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>`
 
-* Download the [app-server](https://en.wikipedia.org/wiki/Application_server) archive from its official website whether you're working with apache-tomcat or glassfish
+* Download the [app-server](https://en.wikipedia.org/wiki/Application_server) archive from its official website whether you're working with apache-tomcat or glassfish using [**wget**](https://www.gnu.org/software/wget/manual/wget.html)
+  - `wget <DOWNLOAD_URL_OF_APACHE_TOMCAT_ARCHIVE>` **`OR`**
+  - `wget <DOWNLOAD_URL_OF_GLASSFISH_ARCHIVE>`
 
 * Unarchive it
 
