@@ -110,3 +110,9 @@ cd $GLASSFISH_HOME/bin
 ./asadmin deploy ../../<DEPLOYMENT_PACKAGE_NAME>.war
 ```
 
+***
+***
+
+![ubuntu1](https://github.com/user-attachments/assets/2bfec47a-ceae-4ce4-8f8e-9ce0daf2106e)
+
+
