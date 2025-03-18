@@ -47,8 +47,12 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `cp <GLASSFISH_DIRECTORY_PATH> /opt`
 
 * Set an environment variable in the system that refers to the app-server directory path that you already unarchived:
-  - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
-  - `GLASSFISH_HOME` refers to the path of app-server directory
+  - `sudo nano /etc/environment` open the **/etc/environment** file as root-user using nano
+    - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
+      - `TOMCAT_HOME="/opt/APACHE_TOMCAT_DIRECTORY"` write this environment variable, then save and exit the file
+    - `GLASSFISH_HOME` refers to the path of app-server directory
+      - `GLASSFISH_HOME="/opt/GLASSFISH_DIRECTORY"` write this environment variable, then save and exit the file
+    - `source /etc/environment` reload the environment
 
 # Manual software deployment mechanism that made via the `linux system admin`:
 
