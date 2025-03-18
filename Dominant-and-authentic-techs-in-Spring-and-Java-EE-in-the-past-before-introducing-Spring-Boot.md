@@ -42,8 +42,6 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `tar xf <APACHE_TOMCAT_ARCHIVE>.tar`
   - `unzip <GLASSFISH_ARCHIVE>.zip`
 
-* Configure it
-
 * Set an environment variable in the system that refers to the app-server directory path that you already unarchived:
   - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
   - `GLASSFISH_HOME` refers to the path of app-server directory
