@@ -38,7 +38,9 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `wget <DOWNLOAD_URL_OF_APACHE_TOMCAT_ARCHIVE>` **`OR`**
   - `wget <DOWNLOAD_URL_OF_GLASSFISH_ARCHIVE>`
 
-* Unarchive it
+* Unarchive it using [**tar**](https://www.commandlinux.com/man-page/man1/tar.1.html) or [**unzip**](https://linux.die.net/man/1/unzip)
+  - `tar xf <APACHE_TOMCAT_ARCHIVE>.tar`
+  - `unzip <GLASSFISH_ARCHIVE>.zip`
 
 * Configure it
 
