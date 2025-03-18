@@ -39,8 +39,12 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `wget <DOWNLOAD_URL_OF_GLASSFISH_ARCHIVE>`
 
 * Unarchive it using [**tar**](https://www.commandlinux.com/man-page/man1/tar.1.html) or [**unzip**](https://linux.die.net/man/1/unzip)
-  - `tar xf <APACHE_TOMCAT_ARCHIVE>.tar`
+  - `tar xf <APACHE_TOMCAT_ARCHIVE>.tar` **`OR`**
   - `unzip <GLASSFISH_ARCHIVE>.zip`
+
+* Copy the unarchived app-server into **`/opt`** directory
+  - `cp <APACHE_TOMCAT_DIRECTORY_PATH> /opt` **`OR`**
+  - `cp <GLASSFISH_DIRECTORY_PATH> /opt`
 
 * Set an environment variable in the system that refers to the app-server directory path that you already unarchived:
   - `TOMCAT_HOME` refers to the path of app-server directory **`OR`**
