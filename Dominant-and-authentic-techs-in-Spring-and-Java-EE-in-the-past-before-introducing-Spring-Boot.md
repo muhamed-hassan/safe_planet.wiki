@@ -27,9 +27,11 @@ Beside [**Maven**](https://en.wikipedia.org/wiki/Apache_Maven) as a dependency m
 ***
 ***
 
+# `Linux system admin` task:
+
 Assuming you have the username of a sys-admin role to the target-deployment-machine.
 
-# Preparing the target-deployment-machine that made via the `linux system admin`:
+## Preparing the target-deployment-machine:
 
 * Open your terminal, then navigates to the target-deployment-machine
   - `ssh <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>`
@@ -55,7 +57,7 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
       - `GLASSFISH_HOME="/opt/GLASSFISH_DIRECTORY"` write this environment variable, then save and exit the file
   - `source /etc/environment` reload the environment
 
-# Manual software deployment mechanism that made via the `linux system admin`:
+## Manual software deployment mechanism:
 
 * Open your terminal, then navigates to the target-deployment-machine
   - `ssh <EXAMPLE_USERNAME>@<IP_ADDRESS_OF_TARGET_DEPLOYMENT_MACHINE>`
