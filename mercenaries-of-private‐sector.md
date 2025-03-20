@@ -34,10 +34,9 @@
   - [lgbtq in schools](https://blog.schoolsandacademiesshow.co.uk/lgbtq-in-schools)
   - [Diversity, equity, and inclusion of lesbians and gays at work 🏳️‍🌈](https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion)
 
-
 متلازمة-أصحاب-البلد (متلازمة أسياد البلد زى العربجية اللى بحمار فى الشارع) => الحرامية اللى قاعدين بلطجة فى أراضى الدولة وضع-يد بدون الشكل القانونى عالمياً وهو [حق الإنتفاع عن طريق تملك وحدة سكنية كاملة بالمرافق من الدولة بالحجز منها](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) وليس الإستيلاء عليها بالبلطجة كقبائل رجال الأعمال البدوية
 
-[**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the [business-owners-nomadic-tribes-thugs](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
+[**Country-owners-syndrome**](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--) AKA the business-owners-nomadic-tribes-thugs who stole the country's lands without using their right in getting a flat with utilities via buying from the government not stealing.
 
 قول الصواب والخطأ فى وقت واحد تعبر عن عدم أهلية الشخص فى الاندماج فى الحياة ولابد من عزله فى مصحة عقلية للعلاج فورا وعدم اخذ كلامه فى الحسبان
 
