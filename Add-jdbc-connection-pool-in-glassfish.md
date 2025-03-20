@@ -5,3 +5,7 @@ asadmin create-jdbc-connection-pool --datasourceclassname com.mysql.jdbc.jdbc2.o
 
 asadmin create-jdbc-connection-pool --connectionpoolid mysql_db_pool jdbc/JNDI_dataSource_name
 ```
+
+***
+
+For more information about this argument `create-jdbc-connection-pool`, run `asadmin create-jdbc-connection-pool --help`
