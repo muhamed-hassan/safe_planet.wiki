@@ -1,6 +1,4 @@
-1. add the jar of **mysql-jdbc-driver** under this directory `$TOMCAT_HOME/common/lib`
-
-2. modify **context.xml** file that can be found in this directory `$TOMCAT_HOME/conf/context.xml`
+### modify **context.xml** file that can be found in this directory `$TOMCAT_HOME/conf/context.xml`
 
 ```
 <Context>
