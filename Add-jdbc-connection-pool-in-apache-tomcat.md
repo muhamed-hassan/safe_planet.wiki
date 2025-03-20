@@ -1,4 +1,4 @@
-### modify **context.xml** file that can be found in this directory `$TOMCAT_HOME/conf/context.xml`
+### Modify **context.xml** file that can be found in this directory `$TOMCAT_HOME/conf/context.xml`
 
 ```
 <Context>
