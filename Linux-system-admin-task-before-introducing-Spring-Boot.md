@@ -17,9 +17,6 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `cp <APACHE_TOMCAT_DIRECTORY_PATH> /opt` **`OR`**
   - `cp <GLASSFISH_DIRECTORY_PATH> /opt`
 
-* [Download mysql-jdbc-driver](https://github.com/user-attachments/files/19336102/mysql-connector-java-5.1.49.tar.gz)
-  - `tar xf <mysql-jdbc-driver>.tar.gz`
-
 * Add jdbc connection pool in:
   - [apache tomcat](https://github.com/muhamed-hassan/safe_planet/wiki/Add-jdbc-connection-pool-in-apache-tomcat)
 
