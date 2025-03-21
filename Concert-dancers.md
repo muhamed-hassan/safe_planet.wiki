@@ -84,8 +84,6 @@
 
 ![preview_720p mp4](https://github.com/user-attachments/assets/8d6f8652-5193-4d6e-9559-d3b5410e30fa)
 
-![unnamed](https://github.com/user-attachments/assets/58e190dc-f265-4a79-a5a6-b12519ec8dc2)
-
 ![1e37c1af10045610f86de4e9f868b37e 22](https://github.com/user-attachments/assets/005e76db-46ed-4207-a047-3409a492dd3d)
 
 ![32d58bacefad1aa456b9a1f17efce9e9 30](https://github.com/user-attachments/assets/688757ae-0ef3-4ec4-a166-ae8165925430)
