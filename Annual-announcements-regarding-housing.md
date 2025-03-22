@@ -73,7 +73,11 @@ A city consists of a set of neighborhoods.
 
 # [Samples of modern buildings that should be built by a government 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-modern-buildings-that-should-be-built-by-a-government)
 
-## [Samples of grocery stores 🌍 that should be added closely to neighborhoods instead of commuting to them via public transportation](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-grocery-stores)
+## Instead of commuting via public transportation for a long distance, you should find such stores near by your neighborhood: 🌍
+
+* [Samples of grocery stores](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-grocery-stores)
+
+* [Samples of clothes stores](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-clothes-stores)
 
 ***
 ***
