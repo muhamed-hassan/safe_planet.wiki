@@ -28,6 +28,6 @@
 
 ***
 
-No need for fucken kindergarten 🌍, you need to enroll the kid when it reaches 6 years in 1st primary level of school.
+No need for fucken kindergarten 🌍, you need to enroll the kid when it reaches 6 years in 1st primary level of school that teaches kids in their native language not a wrong foreign language as the global misery now.
 
 Prior that age, the parents have to raise their kid well to avoid turning it to a countryside savage dogs as the case globally 🌍, unfortunately. 
