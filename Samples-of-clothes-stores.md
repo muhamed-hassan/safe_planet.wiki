@@ -12,8 +12,6 @@
 
 ![Decathlon-Stevenage-Photo-2](https://github.com/user-attachments/assets/543860ba-b78b-43fc-a59e-c6ce9531fc5e)
 
-![QVNIMTE5Nzk4MDc5](https://github.com/user-attachments/assets/bfc57a61-5aad-4782-b717-16fc27e52f51)
-
 ![0_Inside-the-new-Decathlon-Store-on-Church-St-Liverpool](https://github.com/user-attachments/assets/0b1a8c2e-8525-4bba-b0e2-ff14bf54ad8d)
 
 ![211029_ahc_instore_decathlon-image1](https://github.com/user-attachments/assets/b0e89ba5-ddc6-4f76-9e20-81f4f181a54f)
