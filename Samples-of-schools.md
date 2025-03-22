@@ -14,10 +14,10 @@
 
 ### Winter clothes:
 
-**Works for both males and females:** jacket, pullover, long sleeve t-shirt, and jeans pants.
+`Works for both males and females:` jacket, pullover, long sleeve t-shirt, and jeans pants.
 
 ### Summer clothes:
 
-**Males:** t-shirt, and jeans pants.
+`Males:` t-shirt, and jeans pants.
 
-**Females:** long sleeve t-shirt, and jeans pants.
+`Females:` long sleeve t-shirt, and jeans pants.
