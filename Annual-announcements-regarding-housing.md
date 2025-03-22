@@ -79,6 +79,8 @@ A city consists of a set of neighborhoods.
 
 * [Samples of clothes stores](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-clothes-stores)
 
+* [Samples of schools](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-schools)
+
 * [Samples of hospitals](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-hospitals)
 
 ***
