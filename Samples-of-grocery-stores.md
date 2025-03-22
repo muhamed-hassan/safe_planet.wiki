@@ -17,3 +17,10 @@
 ![25b760ad5ac0ee3d048b2016c1d86d0d847abbff70bb7008b2887dd8d1c9f4a3](https://github.com/user-attachments/assets/9696d36a-99d0-4f5e-b926-2dcc167ffdde)
 
 ![65a5692f81b74 image](https://github.com/user-attachments/assets/2cf310aa-5759-4652-b5d4-7f341d055d0f)
+
+
+
+![2017-decades-long-supermarket-battle-979076623_268d80](https://github.com/user-attachments/assets/6f599238-d6fc-4f9a-9694-00ae4b013fba)
+
+![WalmartCheckOutLanesjpg-185b345695ce428284b7c66b5313b2d1](https://github.com/user-attachments/assets/ed903b0a-e283-4014-9072-4ef232abe1f8)
+
