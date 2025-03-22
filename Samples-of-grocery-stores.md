@@ -5,3 +5,15 @@
 ![grocery-1232944_1920](https://github.com/user-attachments/assets/58ab83cb-86bc-46c5-90b4-64fdc96c8cf2)
 
 ![shutterstock-1214816179___06140700913](https://github.com/user-attachments/assets/e0face4f-f8f7-41dc-89ff-fdc384726e88)
+
+![lekkerland-frischwerk-c-store-at-one-esso-site-in-hamburg-standard-scaled](https://github.com/user-attachments/assets/745efcb1-6533-4efe-9917-96e6b106ae3d)
+
+![lidl-bakery-and-baked-goods-FT-BLOG0118-290e8e00fb384227ade7867c9c8717ee](https://github.com/user-attachments/assets/348fd855-fac6-46e5-800f-669688108f50)
+
+![LRM_EXPORT_72518160469967_20190627_074936140-scaled](https://github.com/user-attachments/assets/ee105fd6-5f3f-43bb-ac56-ebef5dadc570)
+
+![rewepflanzlich3_1200x675_m24_full_m36_1025](https://github.com/user-attachments/assets/dfa6364e-8917-4ced-839a-73ed37fda20b)
+
+![25b760ad5ac0ee3d048b2016c1d86d0d847abbff70bb7008b2887dd8d1c9f4a3](https://github.com/user-attachments/assets/9696d36a-99d0-4f5e-b926-2dcc167ffdde)
+
+![65a5692f81b74 image](https://github.com/user-attachments/assets/2cf310aa-5759-4652-b5d4-7f341d055d0f)
