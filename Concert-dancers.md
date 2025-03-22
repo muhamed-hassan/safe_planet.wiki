@@ -1,6 +1,6 @@
 # What the fuck is this [bullshit 💩](https://en.wikipedia.org/wiki/Concert_dance)?
 
-## [The most powerful style in martial arts](https://github.com/muhamed-hassan/safe_planet/wiki/KARATE)
+## [The most powerful style in martial arts](https://github.com/muhamed-hassan/safe_planet/wiki/KARATE) 🤪 🤡 🏳️‍🌈 😾
 
 ![zumba-classes-at-jcc](https://github.com/user-attachments/assets/5237e086-42a5-4e9c-988b-a9f78bffa66a)
 
