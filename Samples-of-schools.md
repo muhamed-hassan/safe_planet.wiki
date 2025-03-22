@@ -8,6 +8,10 @@
 
 ![How-to-Find-the-Best-Elementary-Schools-in-Canada-for-Your-Children-As-a-New-Immigrant-1](https://github.com/user-attachments/assets/388f8d45-e2cb-4c53-bbb4-79bc3817ab7c)
 
+![gulf+shores+new+school+1](https://github.com/user-attachments/assets/d9084207-76f8-4a50-9e38-e1b9523665fe)
+
+![gulf-international-school-2798152_1280](https://github.com/user-attachments/assets/fbc12063-9ab7-4827-92e9-f0f0c345835f)
+
 ***
 
 # Unified uniform 🌍 shall be manufactured from comfortable material as cotton ones for both genders of males and females.
@@ -21,3 +25,9 @@
 `Males:` t-shirt, jeans pants, belt, socks, and sneakers.
 
 `Females:` long sleeve t-shirt, jeans pants, belt, socks, and sneakers.
+
+***
+
+No need for fucken kindergarten 🌍, you need to enroll the kid when it reaches 6 years in 1st primary level of school.
+
+Prior that age, the parents have to raise their kid well to avoid turning it to a countryside savage dogs as the case globally 🌍, unfortunately. 
