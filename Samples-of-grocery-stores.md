@@ -18,6 +18,10 @@
 
 ![65a5692f81b74 image](https://github.com/user-attachments/assets/2cf310aa-5759-4652-b5d4-7f341d055d0f)
 
+![Science_lowcarbon_GettyImages-1212813684](https://github.com/user-attachments/assets/f62f92fe-99db-4225-be52-f8df3e52c5c2)
+
+![Baguettes-for-sale-French-boulangerie-bakery-France-bread](https://github.com/user-attachments/assets/fae1dcec-da6d-4704-97d1-e68483864096)
+
 ![78393294007-usatsi-21947412](https://github.com/user-attachments/assets/7f431a21-35a0-468d-8194-097f0aef3bc0)
 
 ![2017-decades-long-supermarket-battle-979076623_268d80](https://github.com/user-attachments/assets/6f599238-d6fc-4f9a-9694-00ae4b013fba)
