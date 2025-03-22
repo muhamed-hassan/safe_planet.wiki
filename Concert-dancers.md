@@ -1,5 +1,7 @@
 # What the fuck is this [bullshit 💩](https://en.wikipedia.org/wiki/Concert_dance)?
 
+## [The most powerful style in martial arts](https://github.com/muhamed-hassan/safe_planet/wiki/KARATE)
+
 ![zumba-classes-at-jcc](https://github.com/user-attachments/assets/5237e086-42a5-4e9c-988b-a9f78bffa66a)
 
 ![38a4d5c6-d2fe-45f6-92a7-6982f6a91281](https://github.com/user-attachments/assets/2b5fdc21-f7b2-4246-aafa-566e15171b96)
@@ -20,13 +22,9 @@
 
 ![convert](https://github.com/user-attachments/assets/900e507a-591d-49e6-96a0-e3ef8def40e0)
 
-![crf29zj3vasbaf02kchf](https://github.com/user-attachments/assets/e06414dd-bfae-4148-81fb-b45d601494e4)
-
 ![download](https://github.com/user-attachments/assets/b4f82c49-36b8-46d6-ba7e-779e963d6b17)
 
 ![Female-muay-Thai-fighters-1500x1129](https://github.com/user-attachments/assets/4809b577-9c53-48b8-93db-c4974afac4a1)
-
-![j1sfphb9tbebb5zc7vap](https://github.com/user-attachments/assets/fd37d06a-e042-4c19-baa6-bae2241d4de1)
 
 ![jumping-dancers-scaled](https://github.com/user-attachments/assets/4d9a5e72-3257-4505-81b5-1fd4e7d83691)
 
@@ -72,19 +70,11 @@
 
 ![Home_01](https://github.com/user-attachments/assets/85b1f11b-5723-4547-9563-8e73eb82b91e)
 
-![0222044-2608-tubezzz net](https://github.com/user-attachments/assets/87c8323c-38ae-4016-a821-45e048429eb1)
-
-![821339](https://github.com/user-attachments/assets/94488af4-2303-4685-acc5-8ddc9e61d642)
-
 ![Abella-Danger-mma-porn](https://github.com/user-attachments/assets/9f51630b-f8c5-45a7-9f0d-33173996f4f6)
 
 ![karate_girl_nude_by_datschoof_dggocnl-fullview](https://github.com/user-attachments/assets/0aca4240-e652-43b2-94b7-7e344ea8ba09)
 
 ![karate_girl_nude_by_datschoof_dgo797s-fullview](https://github.com/user-attachments/assets/fe4b7cf6-c625-45e1-a108-3538989dbe4c)
-
-![preview_720p mp4](https://github.com/user-attachments/assets/8d6f8652-5193-4d6e-9559-d3b5410e30fa)
-
-![1e37c1af10045610f86de4e9f868b37e 22](https://github.com/user-attachments/assets/005e76db-46ed-4207-a047-3409a492dd3d)
 
 ![32d58bacefad1aa456b9a1f17efce9e9 30](https://github.com/user-attachments/assets/688757ae-0ef3-4ec4-a166-ae8165925430)
 
