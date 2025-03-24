@@ -85,8 +85,6 @@ Besides manufacturing small-[touch-screen](https://en.wikipedia.org/wiki/Touchsc
 
 ![61ruKkvVIxL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/4df04531-bb9e-4be8-bdd9-feb9da200863)
 
-![Google_Pixel_7](https://github.com/user-attachments/assets/a3a42c09-67a9-46c6-afd8-d7cd14db0a07)
-
 ![google-pixel-tablet-4f7a1edeffe84adfbe81e33d6bcce76b](https://github.com/user-attachments/assets/92bc6ba1-49fb-4917-a421-891eeee9911c)
 
 ![Latest-QPR-beta-includes-a-clue-telling-us-that-the-Pixel-Tablet-2-is-being-prepped](https://github.com/user-attachments/assets/eb08e066-55ee-4307-9896-f3185ae2433d)
