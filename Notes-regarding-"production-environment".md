@@ -4,9 +4,9 @@ At this moment the successful developed verified software shall be **replicated*
 
 ***
 
-# Planned components in `production environment`:
+# Mathematical definition of microservices architecture in `production environment`:
 
-Draw connectors between those components according to your plan.
+### Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
