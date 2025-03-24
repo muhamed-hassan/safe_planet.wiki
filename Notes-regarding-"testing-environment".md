@@ -6,7 +6,7 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 
 # Mathematical definition of microservices architecture in `testing environment`:
 
-Draw connectors between those components according to your plan.
+### Draw connectors between those components according to your plan.
 
 * Frontend (WEB and MOBILE)
 * Proxy
