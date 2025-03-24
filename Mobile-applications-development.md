@@ -24,6 +24,8 @@
 
 ***
 
+![Android Studio - Social](https://github.com/user-attachments/assets/2f826e3f-95f0-43d9-ae67-2fb53c886438)
+
 ![Android studio](https://github.com/user-attachments/assets/0dd75b27-ee86-468c-b263-81aca1e8e422)
 
 ![Emulator](https://github.com/user-attachments/assets/31592b42-04c5-4324-80e9-ac42d5a889cd)
