@@ -23,3 +23,9 @@
 ![mobile-promo](https://github.com/user-attachments/assets/4405f221-6312-4fce-a9ba-b438e45d8809)
 
 ***
+
+![Android studio](https://github.com/user-attachments/assets/0dd75b27-ee86-468c-b263-81aca1e8e422)
+
+![Emulator](https://github.com/user-attachments/assets/31592b42-04c5-4324-80e9-ac42d5a889cd)
+
+
