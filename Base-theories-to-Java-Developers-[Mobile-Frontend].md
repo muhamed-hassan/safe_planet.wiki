@@ -46,6 +46,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+# [Mobile applications development](https://github.com/muhamed-hassan/safe_planet/wiki/Mobile-applications-development)
+
+***
+
 Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-mobile-software-development) for jokes 🤣 to avoid being a naive
 
 ***
