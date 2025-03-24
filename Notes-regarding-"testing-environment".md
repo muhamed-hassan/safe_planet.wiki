@@ -4,7 +4,7 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 
 ***
 
-# Planned components in `testing environment`:
+# Mathematical definition of microservices architecture in `testing environment`:
 
 Draw connectors between those components according to your plan.
 
