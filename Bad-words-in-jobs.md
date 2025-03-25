@@ -8,4 +8,12 @@
 
 ![social-class-definition-and-examples](https://github.com/user-attachments/assets/31286de1-7bea-4a64-bd7e-59d204078452)
 
+![social-hierarchy-example-and-definition](https://github.com/user-attachments/assets/9e20525e-f580-4d1e-a713-f8dea87261db)
+
+![social-status-definition-types-examples](https://github.com/user-attachments/assets/03d43664-a9bd-4d95-9976-2442a82b04c9)
+
+![Social Class classification table JPEG](https://github.com/user-attachments/assets/4e5c8176-ec45-4cc2-80a0-66734699571c)
+
+![Social-Classes-and-Buying-Patterns-min](https://github.com/user-attachments/assets/314f1478-83ba-440a-8b9c-60b57e1fdc71)
+
 ![dangH169-keepaway__64118](https://github.com/user-attachments/assets/24eb7726-3c4c-4319-9585-a0f0988c8697)
