@@ -111,7 +111,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 ***
 ***
 
-# [Bad word](https://en.wikipedia.org/wiki/Social_class) that should not be taught to kids as it describes PORN contents: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# [Social class ☠](https://en.wikipedia.org/wiki/Social_class), [Social status ☠](https://en.wikipedia.org/wiki/Social_status), and others are bad words that should not be taught to kids as they describe PORN contents: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![destina-curvy-naked-chick-in-the-office-12](https://github.com/user-attachments/assets/1ae7cf61-2322-45af-9600-583c13c67dfb)
 
