@@ -52,7 +52,7 @@ A city consists of a set of neighborhoods.
     - 1 room where 1 person lives alone
     - [3 rooms where a family lives](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-)
   - 1 living, 
-  - 1 kitchen, 
+  - 1 kitchen equipped with [wall mount range hood](https://en.wikipedia.org/wiki/Kitchen_hood), 
   - 1 bathroom, 
     - should be divided into 2 sub-rooms: 
       - One for having a shower only 
