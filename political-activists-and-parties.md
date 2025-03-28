@@ -18,6 +18,9 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 [Political parties per country.](https://en.wikipedia.org/wiki/List_of_ruling_political_parties_by_country)
 
+![What-is-a-political-party](https://github.com/user-attachments/assets/3bf2e9e3-2d3d-43d9-93f4-10f36353899d)
+
+***
 ***
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/86053138-71d1-48e6-8bee-c928d70367d0)
