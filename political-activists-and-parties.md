@@ -44,3 +44,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 
 # [Discrimination in work](https://github.com/muhamed-hassan/safe_planet/wiki/Discrimination-in-work) ☠ 🏳️‍🌈
 
+***
+***
+
+# Do we have a stable [parliament](https://en.wikipedia.org/wiki/Parliament) per country !!!???
