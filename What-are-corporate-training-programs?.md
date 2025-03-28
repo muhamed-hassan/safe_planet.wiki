@@ -7,6 +7,8 @@ Those self-training programs shall be given in university as mentioned before in
 
 # Examples in this account:
 
+* [Training programs in soft skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+
 * [Training programs in different software development specializations](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 
 * [Training programs in linux system administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
