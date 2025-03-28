@@ -51,3 +51,7 @@ Why the hell those pitches can not do legal work after legal education to make t
 ***
 
 # Do we have a stable [parliament](https://en.wikipedia.org/wiki/Parliament) per country !!!???
+
+* Can they suggest innovative ideas 💡 😂 that will solve the unemployment issue !!!???
+* Can they suggest innovative ideas 💡 😂 about the stolen corporates !!!???
+* ...
