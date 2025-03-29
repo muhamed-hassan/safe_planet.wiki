@@ -13,11 +13,15 @@
   - JSON file represents a data exchange model. 
   - Besides [data types](https://en.wikipedia.org/wiki/Data_type) per language in bits representation shall be known in advance to do the proper mapping upon implementation.
 
+* Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
+
 * [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): [Maven](https://en.wikipedia.org/wiki/Apache_Maven)
   - [Download maven](https://maven.apache.org/download.cgi) => **Binary zip archive**
   - Add maven tool to system-path, so you can be able to invoke it from the command prompt
     - Unarchive maven tool
     - Move the unarchived maven folder into `C: partition`
     - Add `bin` folder of this unarchived maven folder into system path
+      - ![image](https://github.com/user-attachments/assets/56a4c96b-2c2c-42a1-a59f-2e5e8b7231b5)
 
-* Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
+
+
