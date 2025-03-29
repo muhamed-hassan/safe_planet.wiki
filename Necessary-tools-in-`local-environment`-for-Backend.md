@@ -1,15 +1,11 @@
 # Tools:
 
 * [Eclipse IDE](https://en.wikipedia.org/wiki/Eclipse_(software))
-  - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
-  - **Usage:** `Windows > Show View > Terminal`
 
-* To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
+* Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
+  - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 
-* [Git](https://en.wikipedia.org/wiki/Git) 
-  - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
-  - don't use unnecessary commands, just what fits the need to get the job done. 
-  - configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server as [Github](https://en.wikipedia.org/wiki/GitHub)
+* [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
 * Connectors with other DBs and Message Brokers shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of [computer's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) consumption
 
