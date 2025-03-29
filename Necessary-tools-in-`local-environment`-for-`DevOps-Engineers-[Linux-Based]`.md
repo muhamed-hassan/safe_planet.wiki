@@ -1,10 +1,17 @@
 # Tools:
 
-* [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code)
-  - master [terminal-view](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
-  - [Docs](https://code.visualstudio.com/docs)
-* [Git](https://en.wikipedia.org/wiki/Git) 
-  - master [terminal](https://en.wikipedia.org/wiki/Terminal_emulator) to have full control over time. 
-  - don't use unnecessary commands, just what fits the need to get the job done. 
-  - configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server as [Github](https://en.wikipedia.org/wiki/GitHub)
+* VS Code IDE
+
+* [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
+
 * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
+
+***
+
+![visual-studio-code-logo-png-transparent](https://user-images.githubusercontent.com/17825804/219605387-faa9902c-01ab-4c93-8eb3-3badc57446b6.png)
+
+# [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code):
+
+### [Download link](https://code.visualstudio.com/download)
+
+![image](https://github.com/user-attachments/assets/e81db6bc-90d4-4b22-9c1c-0bd49f77f571)
