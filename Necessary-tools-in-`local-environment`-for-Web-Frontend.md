@@ -7,9 +7,7 @@
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
   - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 
-* [Chrome](https://en.wikipedia.org/wiki/Google_Chrome)
-  - master [web-development-tools](https://en.wikipedia.org/wiki/Web_development_tools) to have full control over time. 
-    - `Chrome > Developer Tools` 
+* [Chrome](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Working-with-VS-Code#embedded-web-development-tools-inside-the-web-browser)
 
 * [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
