@@ -5,7 +5,7 @@
 ![167-1679477_cyber-security](https://user-images.githubusercontent.com/17825804/220919211-a7522c7c-7f46-4052-8fef-3d9a5920da8f.jpg)
 
 # `VERY IMPORTANT`: 
-* Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_deployment) and be used later upon need under the supervision of the `CTO` and `Java Architect`. 
+* Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_documentation) and be used later upon need under the supervision of the `CTO` and `Java Architect`. 
 
 * Another [`unit (Department)`](https://github.com/muhamed-hassan/internal-it-unit) should be responsible for giving the [Access control **`(Permission)`**](https://en.wikipedia.org/wiki/Access_control) to those [titles](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model) using the assistance of **`Help Desk`** clerk.
 
