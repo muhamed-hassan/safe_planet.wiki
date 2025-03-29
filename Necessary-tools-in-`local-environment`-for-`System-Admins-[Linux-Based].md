@@ -2,6 +2,8 @@
 
 * VS Code IDE
 
+* Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
+
 * [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
 ***
