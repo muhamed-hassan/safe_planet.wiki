@@ -1,6 +1,8 @@
-### [Download maven](https://maven.apache.org/download.cgi) => **Binary zip archive**
+# [Download maven](https://maven.apache.org/download.cgi) => **Binary zip archive**
 
-### Add maven tool to system-path, so you can be able to invoke it from the command prompt
+* ![image 1-a](https://github.com/user-attachments/assets/54969e33-0e17-41e2-a826-62e213a3e41e)
+
+# Add maven tool to system-path, so you can be able to invoke it from the command prompt
   
 * Unarchive maven tool
 
