@@ -1,6 +1,6 @@
 # Tools:
 
-* [Eclipse IDE](https://en.wikipedia.org/wiki/Eclipse_(software))
+* [Eclipse IDE](https://github.com/muhamed-hassan/Foundation/wiki/Eclipse-IDE)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
   - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
