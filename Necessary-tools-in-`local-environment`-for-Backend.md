@@ -23,6 +23,7 @@
     - Add `bin` folder of this unarchived maven folder into system path
       - ![image 1](https://github.com/user-attachments/assets/56a4c96b-2c2c-42a1-a59f-2e5e8b7231b5)
       - ![image 2](https://github.com/user-attachments/assets/7de9045b-4005-47e5-831e-0f05605853e3)
+      - ![image 3](https://github.com/user-attachments/assets/e66b7bd5-63cf-48b6-bc72-cd4cf924d5e3)
 
 
 
