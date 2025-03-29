@@ -11,9 +11,7 @@
   - master [web-development-tools](https://en.wikipedia.org/wiki/Web_development_tools) to have full control over time. 
     - `Chrome > Developer Tools` 
 
-* [Git](https://en.wikipedia.org/wiki/Git) 
-  - don't use unnecessary commands, just what fits the need to get the job done.
-  - configure [ssh](https://en.wikipedia.org/wiki/Secure_Shell) for connectivity with [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server as [Github](https://en.wikipedia.org/wiki/GitHub)
+* [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
 * Connectors with backend apps shall be with an http-client that is built locally based on the [interface integration contract](https://github.com/muhamed-hassan/system_integration_poc/wiki/Interface-integration-contract) made of [JSON](https://en.wikipedia.org/wiki/JSON) 
   - JSON file represents a data exchange model. 
