@@ -17,5 +17,7 @@
   - [Download maven](https://maven.apache.org/download.cgi) => **Binary zip archive**
   - Add maven tool to system-path, so you can be able to invoke it from the command prompt
     - Unarchive maven tool
+    - Move the unarchived maven folder into `C: partition`
+    - Add `bin` folder of this unarchived maven folder into system path
 
 * Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
