@@ -24,8 +24,9 @@
 
 * [private-sector ☠ 🏳️‍🌈 💩 🤡](https://en.wikipedia.org/wiki/Private_sector)
   - [Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
-  - [What the mother fuckers have delivered so far !!!???](https://en.wikipedia.org/wiki/List_of_economic_crises)
   - [What is a financial crisis?](https://en.wikipedia.org/wiki/Financial_crisis)
+  - [What the mother fuckers have delivered so far !!!???](https://en.wikipedia.org/wiki/List_of_economic_crises)
+  - [Inflation](https://en.wikipedia.org/wiki/Inflation)
   - [The private-sector ☠ brings people under the threshold of poverty unlike the legal and ethical rules of a government](https://github.com/muhamed-hassan/safe_planet/wiki/Poverty-threshold)
 
 * [Education and the LGBTQ community](https://en.wikipedia.org/wiki/Education_and_the_LGBTQ_community)
