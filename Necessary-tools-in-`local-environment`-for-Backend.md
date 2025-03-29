@@ -14,5 +14,8 @@
   - Besides [data types](https://en.wikipedia.org/wiki/Data_type) per language in bits representation shall be known in advance to do the proper mapping upon implementation.
 
 * [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): [Maven](https://en.wikipedia.org/wiki/Apache_Maven)
+  - [Download maven](https://maven.apache.org/download.cgi) => **Binary zip archive**
+  - Add maven tool to system-path, so you can be able to invoke it from the command prompt
+    - Unarchive maven tool
 
 * Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
