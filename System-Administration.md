@@ -49,10 +49,6 @@
 
 ***
 
-LINUX CHEAT SHEET
-
-***
-
 System administration tools ([VMware](https://www.vmware.com), [Docker](https://www.docker.com), [Kubernetes](https://kubernetes.io/), [Jenkins](https://www.jenkins.io)) and their associated configurations shall be used/tested/verified **LOCALLY** before moving to a real traffic environment like [`testing environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22#abstract-example) or [`production environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22#abstract-example) and having a full control over them, then shut them down if they are not needed to avoid a lot of [computer's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) consumption.
 
 ***
