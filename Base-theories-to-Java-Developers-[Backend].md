@@ -28,8 +28,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
-* [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-
 * [Database Systems](https://en.wikipedia.org/wiki/Database)
 
 * [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
