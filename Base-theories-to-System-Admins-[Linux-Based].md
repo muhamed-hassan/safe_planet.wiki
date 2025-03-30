@@ -103,7 +103,7 @@ Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wi
 
 ### If [virtualization](https://en.wikipedia.org/wiki/Virtualization) technology is adopted:
 * [vmware](https://www.vmware.com/home)
-* [Ubuntu](https://ubuntu.com/core/docs)
+* [Ubuntu](https://documentation.ubuntu.com/server/)
 
 ### If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) technology is adopted:
 * [Kubernetes](https://kubernetes.io/docs/home/)
