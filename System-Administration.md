@@ -49,7 +49,7 @@
 
 ***
 
-![linuxthree](https://github.com/user-attachments/assets/f0dd96b3-123b-4951-aaef-654637f198e0)
+LINUX CHEAT SHEET
 
 ***
 
