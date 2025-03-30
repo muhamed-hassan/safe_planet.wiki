@@ -80,6 +80,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Examples](https://help.ubuntu.com/community/AptGet/Howto)
   - How to use [nano](https://help.ubuntu.com/community/Nano) as a file editor from the terminal?
   - Manage services via [**`systemctl`**](https://github.com/muhamed-hassan/safe_planet/wiki/systemctl)
+  - Use the [ping command](https://en.wikipedia.org/wiki/Ping_(networking_utility)) to find out whether a server using its [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) or [IP-address](https://en.wikipedia.org/wiki/IP_address) exist or not within the same network 
   - Check the liveness of remotely installed apps using [**`telnet`**](https://github.com/muhamed-hassan/safe_planet/wiki/telnet)
   - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
     - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
