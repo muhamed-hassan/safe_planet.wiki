@@ -29,6 +29,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+  - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
 
 * [Web-Frontend](https://en.wikipedia.org/wiki/Front-end_web_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
