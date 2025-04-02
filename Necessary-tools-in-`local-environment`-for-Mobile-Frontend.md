@@ -9,4 +9,5 @@
   - JSON file represents a data exchange model. 
   - Besides [data types](https://en.wikipedia.org/wiki/Data_type) per language in bits representation shall be known in advance to do the proper mapping upon implementation.
 
-* [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): [Gradle](https://en.wikipedia.org/wiki/Gradle)
+* [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): 
+  - [Gradle](https://en.wikipedia.org/wiki/Gradle)
