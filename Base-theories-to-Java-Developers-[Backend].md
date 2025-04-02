@@ -14,27 +14,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Theories:
-
-* [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
-
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
-
-* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
-
-* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
-
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Database Systems](https://en.wikipedia.org/wiki/Database)
-
-* [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
-
-***
-
-# Useful hands-on-experience starting from `Junior Level`:
+# Foundation of a `Junior Level` in java backend development:
 
 * [Foundation in Java Programming Langauage](https://github.com/muhamed-hassan/Foundation)
 
@@ -42,12 +22,23 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-Java%E2%80%90backend%E2%80%90development) for jokes 🤣 to avoid being a naive
+# Useful references `upon need`:
+
+* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+
+* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
+
+* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+
+* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Java backend development](https://github.com/muhamed-hassan/references-in-java-backend)
 
 ***
 
-# [Suggested references in java backend development](https://github.com/muhamed-hassan/references-in-java-backend):
+Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-Java%E2%80%90backend%E2%80%90development) for jokes 🤣 to avoid being a naive
 
+***
 ***
 
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
