@@ -77,7 +77,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - Use [**`ping`**](https://en.wikipedia.org/wiki/Ping_(networking_utility)) to find out whether a server using its [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) or [IP-address](https://en.wikipedia.org/wiki/IP_address) exist or not within the same network 
   - Check the liveness of remotely installed apps using [**`telnet`**](https://github.com/muhamed-hassan/safe_planet/wiki/telnet)
   - To list all running processes use [**`ps aux`**](https://en.wikipedia.org/wiki/Ps_(Unix))
-  - To terminate a process by its id use [**`kill <pid>`**](https://en.wikipedia.org/wiki/Kill_(command))
+  - To terminate a process by its id use [**`kill`**](https://en.wikipedia.org/wiki/Kill_(command))
   - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
     - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
