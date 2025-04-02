@@ -14,5 +14,3 @@
 ![logo](https://github.com/user-attachments/assets/1487a759-cc33-408e-acf2-fcd2ffa12efe)
 
 ### [Download link](https://code.visualstudio.com/download)
-
-![image](https://github.com/user-attachments/assets/e81db6bc-90d4-4b22-9c1c-0bd49f77f571)
