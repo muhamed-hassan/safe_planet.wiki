@@ -1,7 +1,3 @@
-![maxresdefault](https://user-images.githubusercontent.com/17825804/233274770-30d895ae-9cba-42ef-b638-dca492737272.jpg)
-
-***
-
 1. [Faculty of Commerce ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
 
 2. [University scientific materials ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/University-Scientific-Materials)
