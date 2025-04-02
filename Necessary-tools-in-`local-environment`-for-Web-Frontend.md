@@ -1,7 +1,7 @@
 * [NodeJS](https://nodejs.org/en)
   - Download Node.js (LTS)
 
-* [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code)
+* [VS Code IDE](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Working-with-VS-Code)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
   - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
