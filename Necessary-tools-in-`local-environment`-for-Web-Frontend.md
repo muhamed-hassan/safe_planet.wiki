@@ -1,4 +1,5 @@
-* [NodeJS](https://en.wikipedia.org/wiki/Node.js)
+* [NodeJS](https://nodejs.org/en)
+  - Download Node.js (LTS)
 
 * [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 
