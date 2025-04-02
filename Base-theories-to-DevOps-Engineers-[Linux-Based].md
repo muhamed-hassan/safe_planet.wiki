@@ -43,7 +43,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
     - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
     - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
-    - [Shell Programming](https://en.wikibooks.org/wiki/Shell_Programming)
 
 ***
 
