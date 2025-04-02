@@ -20,7 +20,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   
 ***
 
-# Theories:
+# Useful references `upon need`:
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
