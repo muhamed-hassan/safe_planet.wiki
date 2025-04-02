@@ -14,8 +14,8 @@
 
 Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [lego cubes 🏗 ⚙](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
 
-1. Internal System for employees [[Microsoft technologies](https://en.wikipedia.org/wiki/Microsoft) plays here].
-2. External System which externalize services for end users [[Sun technologies](https://en.wikipedia.org/wiki/Sun_Microsystems) plays here].
+1. Internal System for employees [Microsoft technologies plays here].
+2. External System which externalize services for end users [Sun technologies plays here].
 
 Finally there an integration between those 2 systems to consider an entity is full automated, then there an integration between multiple entities.
 
