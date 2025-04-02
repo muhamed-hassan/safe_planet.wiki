@@ -2,8 +2,6 @@
 
 ![FinTech_report](https://user-images.githubusercontent.com/17825804/220938329-123e7d19-d1ba-4302-b862-4e287eedd9a4.png)
 
-![57-life-moto-code](https://user-images.githubusercontent.com/17825804/220938424-97a15b46-a675-4039-b149-d6e01408245d.jpg)
-
 ![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780690-64a389a7-9bae-4498-a318-058ddef8d9ec.jpg)
 
 # Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
