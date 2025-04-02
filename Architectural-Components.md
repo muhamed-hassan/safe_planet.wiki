@@ -36,7 +36,7 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 # Used components: 
 * [Proxy](https://github.com/muhamed-hassan/safe_planet/wiki/Proxy-Guideline)
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
-* [RESTful API service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)): 
+* [RESTful API service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)) 
 * [Scheduled Job](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 * [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline): 
   - vertical [cylinder](https://en.wikipedia.org/wiki/Cylinder)
