@@ -14,35 +14,31 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Theories:
+# Foundation of a `Junior Level` in DevOps [Linux based]:
 
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* What is a [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD)
 
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Information Security](https://en.wikipedia.org/wiki/Information_security)
+* Make it part of your body mate 😇
+  - [What is the CLI?](https://en.wikipedia.org/wiki/Command-line_interface)
+  - [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+    - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
+    - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
+    - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
 
 ***
 
 # Useful references `upon need`:
 
-* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
+* [Operating Systems - wiki](https://en.wikipedia.org/wiki/Operating_system)
+  - [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
+  - [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
 
-* [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
+* [Information technology benefits and usages in our life - wiki](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Information Security - wiki](https://en.wikipedia.org/wiki/Information_security)
 
 * [Effective DevOps. Building a Culture of Collaboration, Affinity, and Tooling at Scale](https://github.com/muhamed-hassan/safe_planet/files/10715665/Effective.DevOps.Building.a.Culture.of.Collaboration.Affinity.and.Tooling.at.Scale.pdf)
-
-* [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
-
-***
-
-# Useful hands-on-experience starting from `Junior Level`:
-
-* Make it part of your body mate 😇
-  - [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
-    - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
-    - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
-    - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
+  - [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
 
 ***
 
