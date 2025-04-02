@@ -41,13 +41,15 @@
 ***
 ***
 
-**Followed pattern to define a developer: `Seniority Level` > `Programming Language` > `Specialization`**
+# Followed pattern to define a developer: 
 
-* (Junior or Senior) [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) Developer [Backend]
+### `Seniority Level` > `Programming Language` > `Specialization`
 
-* (Junior or Senior) [JavaScript](https://en.wikipedia.org/wiki/JavaScript) Developer [Web-Frontend]
+* (Junior or Senior) Java Developer [Backend]
 
-* (Junior or Senior) [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) Developer [Mobile-Frontend]
+* (Junior or Senior) JavaScript Developer [Web-Frontend]
+
+* (Junior or Senior) Java Developer [Mobile-Frontend]
 
 
 ![Software_Development_Specialization.png](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
