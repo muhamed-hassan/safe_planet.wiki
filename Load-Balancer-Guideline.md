@@ -1,4 +1,4 @@
-# Guide:
+![nginx-0ef5e820eb45d12f414f831b613d1d52](https://github.com/user-attachments/assets/44a2ee12-038a-43a6-adbb-40119de3e790)
 
 * Useful with replication upon the usage of [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out)
 
