@@ -1,4 +1,4 @@
-# Guide:
+![vertical cylinder](https://github.com/user-attachments/assets/e73ab8ca-d563-4c87-ab6e-6d3f5020870a)
 
 It's recommended to install the DB-Server-App (Example: [MySQL Server](https://en.wikipedia.org/wiki/MySQL)) inside a Linux [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS 64 bits version`](https://en.wikipedia.org/wiki/Ubuntu) installation regardless of the model which has been adopted via the `Java Architect` whether it'll be a [virtualization](https://en.wikipedia.org/wiki/Virtualization) or a [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)).  
 
