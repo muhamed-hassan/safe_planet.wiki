@@ -24,13 +24,13 @@
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
-* [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
-
 * [Essence of Computer Programming](https://en.wikipedia.org/wiki/Computer_programming)
 
 * [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
 
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
+  - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
+  - [Software architecture](https://en.wikipedia.org/wiki/Software_architecture)
   - [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
     - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
     - [Fundamentals of Software Architecture](https://drive.google.com/file/d/19_Qy0Kib2ILpgchnwY9nDmd5oNLTrQwC/view?usp=sharing)
