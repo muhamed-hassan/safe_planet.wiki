@@ -14,16 +14,20 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Theories:
+# Foundation of a `Junior Level` in mobile-frontend development:
 
-* [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+* [Foundation in Java Programming Langauage](https://github.com/muhamed-hassan/Foundation)
+
+* [Overview about mobile applications development](https://github.com/muhamed-hassan/safe_planet/wiki/Mobile-applications-development)
+
+***
+
+# Useful references `upon need`:
 
 * [Android OS](https://en.wikipedia.org/wiki/Android_(operating_system))
   - [Android SDK](https://en.wikipedia.org/wiki/Android_SDK)
 
 * [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
@@ -40,17 +44,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [XML](https://en.wikipedia.org/wiki/XML)
   - [Mobile elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-UI-UX-Designer#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
 
-***
-
-# Useful hands-on-experience starting from `Junior Level`:
-
-* [Foundation in Java Programming Langauage](https://github.com/muhamed-hassan/Foundation)
-
-* [Android Development Basics](https://github.com/muhamed-hassan/safe_planet/wiki/Android-Development-Basics)
-
-***
-
-# [Mobile applications development](https://github.com/muhamed-hassan/safe_planet/wiki/Mobile-applications-development)
+* [Android development](https://github.com/muhamed-hassan/safe_planet/wiki/Android-Development-Basics)
 
 ***
 
