@@ -7,5 +7,8 @@ It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org
 ***
 
 [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) theories and laws shall be taken into consideration during the planning phase regarding data collection regardless of your location on the map 🗺:
+
 * Collect 📝 (WRITE) what is needed to get the job done.
 * Display 🖥 (READ) data according to a certain authorization-level OR it's just belongs to the user itself.
+
+![maxresdefault](https://user-images.githubusercontent.com/17825804/229341053-35f823a6-1c6a-4081-9f4e-cd99fd9c6db7.jpg)
