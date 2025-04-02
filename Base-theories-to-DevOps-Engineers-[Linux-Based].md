@@ -24,6 +24,16 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
     - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
     - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
+  - Using package-manager to install/uninstall packages (Apps as Jenkins) via [**`apt-get`**](https://manpages.ubuntu.com/manpages/bionic/man8/apt-get.8.html)
+    - [Examples](https://help.ubuntu.com/community/AptGet/Howto)
+  - Use [**`ping`**](https://en.wikipedia.org/wiki/Ping_(networking_utility)) to find out whether a server using its [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) or [IP-address](https://en.wikipedia.org/wiki/IP_address) exist or not within the same network
+  - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
+    - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
+  - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
+    - [SSH docs](https://man7.org/linux/man-pages/man1/ssh.1.html)
+    - Login to remote machines via SSH keys
+    - Handling files via SSH keys as copy, move, ...
+      - [File system](https://en.wikipedia.org/wiki/File_system)
 
 ***
 
