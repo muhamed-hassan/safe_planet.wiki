@@ -14,15 +14,17 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Theories:
+# Foundation of a `Junior Level` in web-frontend development:
 
-* [JavaScript Programming Language](https://en.wikipedia.org/wiki/JavaScript)
+* [Foundation in JavaScript Programming Language for Web Frontend Development Purposes](https://github.com/muhamed-hassan/javascript-dev-foundation)
+  
+***
+
+# Theories:
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
 * [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
 * [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
 
@@ -40,12 +42,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [CSS](https://en.wikipedia.org/wiki/CSS)
   - [Web elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-UI-UX-Designer#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
 
-***
-
-# Useful hands-on-experience starting from `Junior Level`:
-
-* [Foundation in JavaScript Programming Language for Web Frontend Development Purposes](https://github.com/muhamed-hassan/javascript-dev-foundation)
-  
 ***
 
 Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-JavaScript%E2%80%90web_frontend%E2%80%90development) for jokes 🤣 to avoid being a naive
