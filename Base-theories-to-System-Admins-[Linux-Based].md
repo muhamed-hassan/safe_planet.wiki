@@ -67,7 +67,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Bash_Shell_Scripting](https://en.wikibooks.org/wiki/Bash_Shell_Scripting)
     - [lc3_learning_the_shell](https://linuxcommand.org/lc3_learning_the_shell.php)
     - [lc3_writing_shell_scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php)
-    - [Shell Programming](https://en.wikibooks.org/wiki/Shell_Programming)
   - Using package-manager to install/uninstall packages (Apps as MySQL-Server) via [**`apt-get`**](https://manpages.ubuntu.com/manpages/bionic/man8/apt-get.8.html)
     - [Examples](https://help.ubuntu.com/community/AptGet/Howto)
   - How to use [**`nano`**](https://help.ubuntu.com/community/Nano) as a file editor from the terminal?
