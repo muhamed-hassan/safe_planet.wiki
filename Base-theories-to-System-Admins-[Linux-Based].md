@@ -49,8 +49,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
-* [Using and administering Linux](https://github.com/muhamed-hassan/safe_planet/files/10715666/Using.And.Administering.Linux.pdf)
-
 * [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
 
 * [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
