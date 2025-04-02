@@ -2,7 +2,7 @@ If you have enough theoretical background, then you can utilize this component t
 
 ***
 
-**`Hint:`** 
+### Hint:
 
 * Replication is NOT ALLOWED with this component. Just **1 replica** fits the business need besides it is effective and efficient 👌, so we conclude from that this component type is not subject to [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out)
 
@@ -14,7 +14,7 @@ If you have enough theoretical background, then you can utilize this component t
 
 ***
 
-**Examples:** 
+### Examples: 
 
 * Divide emails into batches, then iterate over each batch. On each iteration launch a batch request to the mail server. Check their APIs docs first or even contact them to maximize the effectiveness and efficiency. Sleep the main thread for 5 secs [`Hint: Thread.sleep(5000)`](https://github.com/muhamed-hassan/safe_planet/wiki/sleep(-)) between each batch request `(lighten the load over the mail server)` to avoid something like DDOS attack on the mail server because it'll bring the mail server down
 
@@ -28,3 +28,7 @@ If you have enough theoretical background, then you can utilize this component t
 ***
 
 **Usage:** 1 component per business function. Just follow [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle). Keep it always clean and follow [KISS](https://en.wikipedia.org/wiki/KISS_principle).
+
+***
+
+![hexagon-6-color-silhouette-000000-lg](https://github.com/user-attachments/assets/e2f864f8-9821-4276-ac8b-80d6f54e31ec)
