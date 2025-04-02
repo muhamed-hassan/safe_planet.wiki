@@ -41,7 +41,7 @@
 ***
 ***
 
-# Followed pattern to define a developer: 
+# Followed pattern to define a software developer: 
 
 ### `Seniority Level` > `Programming Language` > `Specialization`
 
