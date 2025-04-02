@@ -1,5 +1,3 @@
-![3632664](https://user-images.githubusercontent.com/17825804/220917233-b2ae1fc5-40fc-45ad-8021-711d54530c75.png)
-
 ![1908261](https://user-images.githubusercontent.com/17825804/220917280-dd414a17-1aba-463d-bdc9-2107e66ddd5e.jpg)
 
 ![blog-24_6bcd0d8524197c6dd9e305692ac92fc9_2000](https://user-images.githubusercontent.com/17825804/220917326-0df4dd3e-ba95-4517-b1b2-acd5f8ad8cbd.jpg)
