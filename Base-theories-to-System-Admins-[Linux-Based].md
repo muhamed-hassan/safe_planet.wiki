@@ -59,7 +59,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Useful hands-on-experience starting from `Junior Level`:
+# Foundation of a `Junior Level` in linux-server administration:
 
 * Make it part of your body mate 😇
   - [What is the CLI?](https://en.wikipedia.org/wiki/Command-line_interface)
