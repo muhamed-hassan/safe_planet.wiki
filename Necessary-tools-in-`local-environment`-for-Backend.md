@@ -15,7 +15,8 @@
 
 * Nice website to generate [`Spring-Boot project skeleton`](https://start.spring.io/)
 
-* [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): [Maven](https://en.wikipedia.org/wiki/Apache_Maven)
+* [Building tool](https://en.wikipedia.org/wiki/Software_build#Build_tools): 
+  - [Maven](https://en.wikipedia.org/wiki/Apache_Maven)
   - [Prepare maven building tool in development environment](https://github.com/muhamed-hassan/safe_planet/wiki/Prepare-maven-building-tool-in-development-environment)
 
 
