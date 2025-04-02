@@ -1,3 +1,5 @@
+![logo](https://github.com/user-attachments/assets/1487a759-cc33-408e-acf2-fcd2ffa12efe)
+
 # Tools:
 
 * [Notepad ++](https://notepad-plus-plus.org/)
@@ -8,9 +10,9 @@
 
 ***
 
-![logo](https://github.com/user-attachments/assets/1487a759-cc33-408e-acf2-fcd2ffa12efe)
+### [Download link](https://notepad-plus-plus.org/downloads/) => Get the latest version
 
-### [Download link](https://code.visualstudio.com/download)
+![image](https://github.com/user-attachments/assets/17cef465-a971-4373-8f25-0ca8c6475cff)
 
 ***
 ***
