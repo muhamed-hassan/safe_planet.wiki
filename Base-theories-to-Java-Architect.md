@@ -1,4 +1,4 @@
-# Theories:
+# Useful references `upon need`:
 
 * [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
   - [Thread](https://en.wikibooks.org/wiki/Java_Programming/Threads_and_Runnables)
@@ -7,6 +7,7 @@
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
   - [Thread](https://en.wikipedia.org/wiki/Thread_(computing))
+  - [Linux](https://en.wikipedia.org/wiki/Linux)
 
 * [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
@@ -17,15 +18,9 @@
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
-* [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-
 * [Database Systems](https://en.wikipedia.org/wiki/Database)
 
-* [Linux](https://en.wikipedia.org/wiki/Linux)
-
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
-
-* [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
@@ -37,17 +32,9 @@
 
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
   - [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
-
-***
-
-# Useful references `upon need`:
-
-* [Fundamentals of Software Architecture](https://drive.google.com/file/d/19_Qy0Kib2ILpgchnwY9nDmd5oNLTrQwC/view?usp=sharing)
-
-* [Messaging Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/)
-
-* [Enterprise Integration Patterns - Designing, Building And Deploying Messaging Solutions - With Notes](https://github.com/muhamed-hassan/safe_planet/files/10516710/Addison.Wesley.-.Enterprise.Integration.Patterns.-.Designing.Building.And.Deploying.Messaging.Solutions.-.With.Notes.pdf)
-
-* [Service-Oriented Architecture. Analysis and Design for Services and Microservices](https://github.com/muhamed-hassan/safe_planet/files/10516767/Erl.T.-.Service-Oriented.Architecture.Analysis.and.Design.for.Services.and.Microservices.-.2017.PDF)
-
-* [Microservices Patterns With examples in Java](https://github.com/user-attachments/files/17904386/Microservices.Patterns.With.examples.in.Java.pdf)
+    - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+    - [Fundamentals of Software Architecture](https://drive.google.com/file/d/19_Qy0Kib2ILpgchnwY9nDmd5oNLTrQwC/view?usp=sharing)
+    - [Messaging Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/)
+    - [Enterprise Integration Patterns - Designing, Building And Deploying Messaging Solutions - With Notes](https://github.com/muhamed-hassan/safe_planet/files/10516710/Addison.Wesley.-.Enterprise.Integration.Patterns.-.Designing.Building.And.Deploying.Messaging.Solutions.-.With.Notes.pdf)
+    - [Service-Oriented Architecture. Analysis and Design for Services and Microservices](https://github.com/muhamed-hassan/safe_planet/files/10516767/Erl.T.-.Service-Oriented.Architecture.Analysis.and.Design.for.Services.and.Microservices.-.2017.PDF)
+    - [Microservices Patterns With examples in Java](https://github.com/user-attachments/files/17904386/Microservices.Patterns.With.examples.in.Java.pdf)
