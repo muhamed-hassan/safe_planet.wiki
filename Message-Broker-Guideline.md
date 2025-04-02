@@ -1,4 +1,4 @@
-# Guide:
+![horizontal cylinder](https://github.com/user-attachments/assets/abd52f5a-0ea5-43af-8cd0-74fa897cab74)
 
 What is a [message broker](https://en.wikipedia.org/wiki/Message_broker)?
 
