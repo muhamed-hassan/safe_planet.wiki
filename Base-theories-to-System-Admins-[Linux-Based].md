@@ -29,36 +29,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Theories:
-
-* [Computer Architecture](https://en.wikipedia.org/wiki/Computer_architecture)
-
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
-
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Linux](https://en.wikipedia.org/wiki/Linux)
-
-* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
-* [Information Security](https://en.wikipedia.org/wiki/Information_security)
-
-***
-
-# Useful references `upon need`:
-
-* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
-
-* [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
-
-* [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
-
-* [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
-
-* [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
-
-***
-
 # Foundation of a `Junior Level` in linux-server administration:
 
 * Make it part of your body mate 😇
@@ -89,6 +59,26 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Where to get it?](https://ubuntu.com/download/server#manual-install)
     - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
     - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
+
+***
+
+# Useful references `upon need`:
+
+* [Operating Systems - wiki](https://en.wikipedia.org/wiki/Operating_system)
+  - [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
+  - [Linux - wiki](https://en.wikipedia.org/wiki/Linux)
+  - [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
+  - [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
+
+* [Information technology benefits and usages in our life - wiki](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Computer Networks - wiki](https://en.wikipedia.org/wiki/Computer_network)
+
+* [Information Security - wiki](https://en.wikipedia.org/wiki/Information_security)
+
+* VMware
+  - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
+  - [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
 
 ***
 
