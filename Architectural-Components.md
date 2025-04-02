@@ -12,7 +12,7 @@
 ***
 ***
 
-Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as [lego cubes 🏗 ⚙](https://en.wikipedia.org/wiki/Lego) whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
+Think about [architectural components](https://en.wikipedia.org/wiki/Software_architecture) as **lego cubes 🏗 ⚙** whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
 
 1. Internal System for employees [Microsoft technologies plays here].
 2. External System which externalize services for end users [Sun technologies plays here].
