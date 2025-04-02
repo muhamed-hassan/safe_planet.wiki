@@ -48,10 +48,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# [Download android‐studio IDE](https://github.com/muhamed-hassan/safe_planet/wiki/Download-android%E2%80%90studio-IDE)
-
-***
-
 Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-mobile-software-development) for jokes 🤣 to avoid being a naive
 
 ***
