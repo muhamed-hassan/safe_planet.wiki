@@ -19,7 +19,7 @@ Think about [architectural components](https://en.wikipedia.org/wiki/Software_ar
 
 Finally there an integration between those 2 systems to consider an entity is full automated, then there an integration between multiple entities.
 
-Think about [Lego cubes 🏗 ⚙](https://en.wikipedia.org/wiki/Lego) for a sec mate 😇.
+Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 ***
 
