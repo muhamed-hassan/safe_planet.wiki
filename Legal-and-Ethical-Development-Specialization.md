@@ -51,7 +51,6 @@
 
 * (Junior or Senior) Java Developer [Mobile-Frontend]
 
-
 ![Software_Development_Specialization.png](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
 
 ***
@@ -60,20 +59,20 @@
 # Necessary tools in `local environment`:
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend) for `Backend` 
-  - [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) MIN 8 to be able to use Spring-Boot and MAX 11 till the cow boys toys get investigated and vanished, 
-  - with [Spring-Boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) as a Framework
+  - Java MIN 8 to be able to use Spring-Boot and MAX 11 till the cow boys toys get investigated and vanished, 
+  - with Spring-Boot as a development framework
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend) for `Web Frontend`
-  - [JavaScript](https://en.wikipedia.org/wiki/JavaScript), 
-  - with [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) as a Framework
+  - JavaScript, 
+  - with React as a development framework
 
 * [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend) for `Mobile Frontend`
-  - [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) MIN 8 and MAX 11 till the cow boys toys get investigated and vanished, 
-  - with [Android](https://en.wikipedia.org/wiki/Android_software_development) as a Framework
+  - Java MIN 8 and MAX 11 till the cow boys toys get investigated and vanished, 
+  - with Android as a development framework
 
 ***
 
-[**`Hint:`**](https://en.wikipedia.org/wiki/Microkernel): Use IDE's plugins upon need to get more functionality.
+### Use IDE's plugins upon need to get more functionality.
 
 ***
 
@@ -103,7 +102,7 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
 ***
 ***
 
-# [Coding is a science not a talent acquired from prostitution-business-families 🤣](https://www.youtube.com/watch?v=CuQkvN4orU4)
+# [Coding is a science ✅ not a talent 💩 acquired from prostitution-business-families 🤣](https://www.youtube.com/watch?v=CuQkvN4orU4)
 
 Code is written based on a science 📚 AKA [programming](https://en.wikipedia.org/wiki/Computer_programming) and is created based on [mathematics](https://en.wikipedia.org/wiki/Mathematics) utilizing its various disciplines since home-kindergarten 🏡 level not as assholes who do not know how to count-by-hand 🖐 or even 1 + 1.
 
