@@ -39,13 +39,9 @@
 
 # Necessary tools in `local environment`:
 
-* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D) for `Systems Admins [Linux Based]`
+* `Systems Admins [Linux Based]` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D)
 
-* [**`Tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60DevOps-Engineers-%5BLinux-Based%5D%60) for `DevOps Engineers [Linux Based]`
-
-***
-
-[**`Hint:`**](https://en.wikipedia.org/wiki/Microkernel) Use IDE's plugins upon need to get more functionality.
+* `DevOps Engineers [Linux Based]` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60DevOps-Engineers-%5BLinux-Based%5D%60)
 
 ***
 
