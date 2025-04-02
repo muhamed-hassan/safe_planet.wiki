@@ -1,6 +1,4 @@
-# Tools:
-
-* [Android Studio IDE](https://en.wikipedia.org/wiki/Android_Studio)
+* [Android Studio IDE](https://github.com/muhamed-hassan/safe_planet/wiki/Download-android%E2%80%90studio-IDE)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
   - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
