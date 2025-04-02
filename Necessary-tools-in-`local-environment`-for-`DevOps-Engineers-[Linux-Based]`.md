@@ -1,6 +1,6 @@
 # Tools:
 
-* VS Code IDE
+* [Notepad ++](https://notepad-plus-plus.org/)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
 
