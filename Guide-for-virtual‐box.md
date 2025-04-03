@@ -5,3 +5,8 @@
 ***
 
 # [User manual](https://github.com/user-attachments/files/19587572/User.manual.pdf)
+
+***
+***
+
+![virtualbox-maquina-virtual](https://github.com/user-attachments/assets/b4da16e8-5d1a-4779-b994-d89fa8ea0652)
