@@ -47,6 +47,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - To terminate a process by its id use [**`kill`**](https://en.wikipedia.org/wiki/Kill_(command))
   - [Basic directories and files management](https://help.ubuntu.com/community/UsingTheTerminal#File_.26_Directory_Commands)
     - [Directory and file permissions](https://help.ubuntu.com/community/FilePermissions)
+  - [Working with environment variables](https://github.com/muhamed-hassan/safe_planet/wiki/Working-with-environment-variables)
   - [Secure Shell Protocol (SSH)](https://en.wikipedia.org/wiki/Secure_Shell)
     - [SSH docs](https://man7.org/linux/man-pages/man1/ssh.1.html)
     - How to create SSH key?
