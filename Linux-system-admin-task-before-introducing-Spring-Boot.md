@@ -13,9 +13,9 @@ Assuming you have the username of a sys-admin role to the target-deployment-mach
   - `tar xf <APACHE_TOMCAT_ARCHIVE>.tar` **`OR`**
   - `unzip <GLASSFISH_ARCHIVE>.zip`
 
-* Copy the unarchived app-server into **`/opt`** directory
-  - `cp <APACHE_TOMCAT_DIRECTORY_PATH> /opt` **`OR`**
-  - `cp <GLASSFISH_DIRECTORY_PATH> /opt`
+* Move the unarchived app-server into **`/opt`** directory
+  - `mv <APACHE_TOMCAT_DIRECTORY_PATH> /opt` **`OR`**
+  - `mv <GLASSFISH_DIRECTORY_PATH> /opt`
 
 * Add [jdbc connection pool](https://github.com/muhamed-hassan/safe_planet/wiki/JDBC-connection-pool) in:
   - [apache tomcat](https://github.com/muhamed-hassan/safe_planet/wiki/Add-jdbc-connection-pool-in-apache-tomcat)
