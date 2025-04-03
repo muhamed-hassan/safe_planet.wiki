@@ -85,6 +85,10 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+# [Guide for virtual-box [SELF STUDY - ONLY]](https://github.com/muhamed-hassan/safe_planet/wiki/Guide-for-virtual%E2%80%90box) for students, in real enterprises you shall use vmware
+
+***
+
 Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) for jokes 🤣 to avoid being a naive
 
 ***
