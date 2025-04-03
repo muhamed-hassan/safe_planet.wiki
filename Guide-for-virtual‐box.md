@@ -4,4 +4,4 @@
 
 ***
 
-# [User guide](https://www.virtualbox.org/manual/):
+# [User manual](https://github.com/user-attachments/files/19587572/User.manual.pdf)
