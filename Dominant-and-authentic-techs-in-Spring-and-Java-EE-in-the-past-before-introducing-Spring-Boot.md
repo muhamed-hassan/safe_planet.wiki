@@ -2,6 +2,7 @@
 ![Apache_Tomcat_logo svg](https://user-images.githubusercontent.com/17825804/232981378-393762f8-ee88-4a6f-be3b-12e379cbc034.png)
 
 # [Spring](https://en.wikipedia.org/wiki/Spring_Framework) over [Tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat):
+
 * [spring-web-mvc](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#web.servlet), 
 * [spring-data-jpa](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#data.sql.jpa-and-spring-data), 
 * [spring-jms](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#messaging.jms)
@@ -12,11 +13,19 @@
 ![GlassFish_logo svg](https://user-images.githubusercontent.com/17825804/232981398-7a29cb5b-f716-4f36-8400-c58072b38d1b.png)
 
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE) over [Glassfish](https://en.wikipedia.org/wiki/GlassFish):
+
 * [JAX-RS](https://en.wikipedia.org/wiki/Jakarta_RESTful_Web_Services), 
 * [EJB](https://en.wikipedia.org/wiki/Enterprise_JavaBean), 
 * [JPA](https://en.wikipedia.org/wiki/Java_Persistence_API),
 * [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)
  
+***
+***
+
+Another version of Eclipse IDE for Enterprise Java Developers will be needed unlike the version you had started with it in the foundation level.
+
+It gives you more support in the enterprise environment. However in spring-boot, you'll not need such level of an IDE, just the basic one as in the foundation level will be enough.
+
 ***
 ***
 
