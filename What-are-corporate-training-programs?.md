@@ -5,7 +5,7 @@ Those self-training programs shall be given in university as mentioned before in
 ***
 ***
 
-![bb](https://github.com/user-attachments/assets/c87cc704-4e08-4a63-a86e-a1955657f2ba)
+![Engineering-Internships](https://github.com/user-attachments/assets/d8b15d28-d361-4f9f-ab3e-aa536660dd14)
 
 # Examples in this account:
 
