@@ -82,3 +82,4 @@ Those self-training programs shall be given in university as mentioned before in
 
 ![how-to-land-your-first-job-after-college-2059853_v2-fdc541e368af4aeba60b54653af05cc5](https://github.com/user-attachments/assets/554d9292-3dee-4e80-b302-042114655e6f)
 
+![so-youre-planning-to-attend-a-job-fair-10byppkk_-w9kgyzki1otfq](https://github.com/user-attachments/assets/32b8ac98-33ec-4731-aa91-00479091d467)
