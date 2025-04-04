@@ -5,6 +5,8 @@ Those self-training programs shall be given in university as mentioned before in
 ***
 ***
 
+![bb](https://github.com/user-attachments/assets/c87cc704-4e08-4a63-a86e-a1955657f2ba)
+
 # Examples in this account:
 
 * [Training programs in soft skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
