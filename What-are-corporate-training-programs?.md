@@ -50,5 +50,28 @@ Those self-training programs shall be given in university as mentioned before in
 
 ![66f12561ee68dfb55be8f8db_66f124d0d2669a72bec70b](https://github.com/user-attachments/assets/33eb3047-7dfd-4693-a0a9-ef89f6476bce)
 
+![2 3-How-and-Where-to-Find-Great-Internship-Opportunities-Image-by-fauxels-from-Pexels](https://github.com/user-attachments/assets/308ca45d-46fe-4312-8cfd-92cf633001b8)
+
+![04-1521-A3-1](https://github.com/user-attachments/assets/2d60a165-47ea-4d1b-8b8e-2cf799549183)
+
+![5f883eeb1b168b3cc498c9e1_awards](https://github.com/user-attachments/assets/b4fa17f2-01b1-4a00-96c6-1deeb4cec5f9)
+
+![100722_HACU_day_2_top_edits-5 - Copy 2](https://github.com/user-attachments/assets/72532de7-eb03-41a1-9cfd-88b8e0b90497)
+
+![1717448868323-1200x800](https://github.com/user-attachments/assets/21bc8557-88b5-4f35-be19-d5759578e2eb)
+
+![Customizable_Blue_Internship_Certificate_Template_to_Get_for_Free_Landscape_87d11024c2](https://github.com/user-attachments/assets/803c0492-6f4e-4bde-9cbb-e06de607b7ee)
+
+![Employee-Story-Template](https://github.com/user-attachments/assets/4730f131-f090-4177-ae5b-52129058e704)
+
+![glsVhsEOm](https://github.com/user-attachments/assets/8cda52d4-7c66-45a3-a23e-229b4bf06745)
+
+![Healthineers_image_collage-1713279629913](https://github.com/user-attachments/assets/02275dfe-98bc-4496-bcc2-517739ae8b37)
+
+![Hometest 1080x900](https://github.com/user-attachments/assets/18f58784-07f0-4efd-81ad-088add057f33)
+
+![Thumbnail_How-internships-shape-career-1](https://github.com/user-attachments/assets/7fefedad-8775-4542-a8c2-a30dc2fc9320)
+
+![virtual-social-visa-interns-1920x720](https://github.com/user-attachments/assets/39921e1f-15e5-459a-b421-37622a02b5c8)
 
 
