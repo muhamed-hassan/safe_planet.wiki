@@ -1,6 +1,6 @@
-This github-account contains safe-training programs as a self-study materials.
+This github-account 🌍 contains safe-training ✅ programs as a self-study materials ✅.
 
-Those self-training programs shall be given in university as mentioned before instead of the [stolen wrong training ones in private corporates](https://en.wikipedia.org/wiki/Corporate_education).
+Those self-training programs shall be given in university as mentioned before instead of the [stolen wrong training ones in private corporates ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Corporate_education).
 
 ***
 ***
