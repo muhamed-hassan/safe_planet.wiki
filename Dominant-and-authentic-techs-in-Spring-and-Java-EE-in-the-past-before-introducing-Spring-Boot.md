@@ -22,6 +22,8 @@
 ***
 ***
 
+![Eclipse-IDE-Logo](https://user-images.githubusercontent.com/17825804/219604991-3bb1e471-26bf-40d3-a4f7-29ef5b3a2810.jpg)
+
 Another version of [`Eclipse IDE for Enterprise Java Developers`](https://www.eclipse.org/downloads/packages/release/2020-06/r/eclipse-ide-enterprise-java-developers) will be needed unlike the version you had started with it in the foundation level.
 
 It gives you more support in the enterprise environment. However in spring-boot, you'll not need such level of an IDE, just the basic one as in the foundation level will be enough.
