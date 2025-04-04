@@ -1,4 +1,4 @@
-This github-account 🌍 contains safe-training ✅ programs as a self-study materials ✅.
+# This github-account 🌍 contains safe-training ✅ programs as a self-study materials ✅.
 
 Those self-training programs shall be given in university as mentioned before instead of the [stolen wrong training ones in private corporates ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Corporate_education).
 
@@ -6,6 +6,8 @@ Those self-training programs shall be given in university as mentioned before in
 ***
 
 ![Engineering-Internships](https://github.com/user-attachments/assets/d8b15d28-d361-4f9f-ab3e-aa536660dd14)
+
+![snow-white-and-the-seven-dwarfs-wallpaper-snow-white-and-the-seven-dwarfs-6496592-1024-768](https://github.com/user-attachments/assets/94347958-69fb-45b7-a9f1-e5489684a86f)
 
 # Examples in this account:
 
