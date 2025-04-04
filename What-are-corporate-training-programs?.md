@@ -76,4 +76,9 @@ Those self-training programs shall be given in university as mentioned before in
 
 ![virtual-social-visa-interns-1920x720](https://github.com/user-attachments/assets/39921e1f-15e5-459a-b421-37622a02b5c8)
 
+![1](https://github.com/user-attachments/assets/739bd5fa-01a1-47fe-b81c-7a5821078b9d)
+
+![5-job-hunting-tips-1](https://github.com/user-attachments/assets/c232fa7c-aaeb-41d9-bef8-b6abf243caf0)
+
+![how-to-land-your-first-job-after-college-2059853_v2-fdc541e368af4aeba60b54653af05cc5](https://github.com/user-attachments/assets/554d9292-3dee-4e80-b302-042114655e6f)
 
