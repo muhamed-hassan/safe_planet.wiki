@@ -42,5 +42,5 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 
 علية القوم تطلق على مجموعات البلطجية الحثالة ولاد المتناكة المعرصين حيث أنهم يعتقدون أنهم فوق البشر لمجرد تملكهم لنقود مزورة لا قيمة لها.
 
-
+![World_Zionist_Organization](https://github.com/user-attachments/assets/2917d128-876c-4ae6-89a8-bb3a5db1ca92)
 
