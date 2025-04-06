@@ -16,6 +16,7 @@
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
   - [GERMAN-NAZI-PARTY ✡️ => (prostitution club)](https://en.wikipedia.org/wiki/Nazi_Party) 🏳️‍🌈 🏴‍☠️
     - [Tech corporations ✡️ 💩](https://en.wikipedia.org/wiki/Zionism) which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
+    - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
