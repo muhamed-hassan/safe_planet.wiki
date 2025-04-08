@@ -74,4 +74,8 @@
 
 ![32d58bacefad1aa456b9a1f17efce9e9 30](https://github.com/user-attachments/assets/688757ae-0ef3-4ec4-a166-ae8165925430)
 
+![e427c1b8657a7bd00459ad4119b7e859](https://github.com/user-attachments/assets/7d93f63d-e490-4e65-8824-69b6dc623e10)
+
+![self-defense-krav-maga](https://github.com/user-attachments/assets/cba1ab23-89ae-43bc-85a9-7ef8515b1254)
+
 
