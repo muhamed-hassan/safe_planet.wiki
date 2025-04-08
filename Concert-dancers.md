@@ -32,10 +32,6 @@
 
 ![pexels-photo-8436719](https://github.com/user-attachments/assets/785e8684-18ad-40e5-b715-b620861fa34b)
 
-![premium_photo-1682089706055-d5ef14dc14e4](https://github.com/user-attachments/assets/83e6ef28-811d-4bde-9952-4557a529e7a9)
-
-![Who-is-the-Best-Dancer-in-the-World-img](https://github.com/user-attachments/assets/fc165b61-fcdb-4a91-84b1-56dfe69ead01)
-
 ![Women's Judo CROP](https://github.com/user-attachments/assets/3221bf57-7a12-4d5e-8000-cf8aba304e4a)
 
 ![XxjpseE007754_20230925_PEPFN0A001](https://github.com/user-attachments/assets/8bbe5b29-b7db-4b6f-9357-d92ae2093bdb)
