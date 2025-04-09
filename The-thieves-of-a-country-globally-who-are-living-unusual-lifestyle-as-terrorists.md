@@ -16,6 +16,10 @@
 
 ![0x0bb](https://github.com/user-attachments/assets/5788df78-04e1-4ab3-95cb-1a0ce1cb5665)
 
+![amarin_beach_parties_cssffullarticle](https://github.com/user-attachments/assets/644bafca-9789-4769-a47a-34dd3de02cad)
+
+![How-to-Plan-a-Perfect-Beach-Party](https://github.com/user-attachments/assets/024cbcef-7829-48cb-a71a-72cc9a550ada)
+
 ![F30i_0dW0AAdh_P](https://github.com/user-attachments/assets/2dd3e30f-84c5-4e1f-8ee5-4055bb1e88ac)
 
 ![Inveraray_Castle](https://github.com/user-attachments/assets/4b045d1c-5d1a-4b92-93cf-4f42609a6d75)
