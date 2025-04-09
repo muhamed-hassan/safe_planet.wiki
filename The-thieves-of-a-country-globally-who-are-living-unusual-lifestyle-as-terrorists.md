@@ -1,8 +1,8 @@
 # Funders of terrorism for political gains globally
 
-## How real terrorism is formed
+# How real terrorism is formed
 
-## Gangs of uneducated thugs
+# Gangs of uneducated thugs
 
 ![l66620240123210108](https://github.com/user-attachments/assets/b6877db6-11e3-4a91-8554-0abcf2e1177c)
 
