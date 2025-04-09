@@ -30,6 +30,12 @@
 
 ![ob_6b9f7c_nikolai-pavlenko2](https://github.com/user-attachments/assets/1b22f66b-a765-4dab-9d2c-4e9c05098cd3)
 
+![v2-k6tkq-7s15p](https://github.com/user-attachments/assets/0adebf23-1d23-49a4-a8d0-18c544e4a2e8)
+
+![20220521_185935-scaled-e1653414615410](https://github.com/user-attachments/assets/7da6510d-e6e2-420c-aa41-3c5ddc4f38a5)
+
+![untitled-design-48](https://github.com/user-attachments/assets/5dcdfac6-021c-415f-b790-f0a007848899)
+
 ![F30i_0dW0AAdh_P](https://github.com/user-attachments/assets/2dd3e30f-84c5-4e1f-8ee5-4055bb1e88ac)
 
 ![Inveraray_Castle](https://github.com/user-attachments/assets/4b045d1c-5d1a-4b92-93cf-4f42609a6d75)
