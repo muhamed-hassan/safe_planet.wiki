@@ -22,6 +22,8 @@
 
 * [The illegal weapons they have](https://github.com/muhamed-hassan/safe_planet/wiki/The-illegal-weapons-they-have)
 
+* [The thieves of a country globally ❌ ✡️ 💩 🏳️‍🌈 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/The-thieves-of-a-country-globally-who-are-living-unusual-lifestyle-as-terrorists)
+
 * [private-sector ☠ 🏳️‍🌈 💩 🤡](https://en.wikipedia.org/wiki/Private_sector)
   - [Fake economical growth plans that get forced by spreading ignorance](https://en.wikipedia.org/wiki/Private_sector_development)
   - [What is a financial crisis?](https://en.wikipedia.org/wiki/Financial_crisis)
