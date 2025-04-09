@@ -82,4 +82,5 @@
 
 ![blog-featured-image-min](https://github.com/user-attachments/assets/af1ffc1b-2c3e-4ad9-8745-aabe8c681609)
 
+![iStock-135787341XXX](https://github.com/user-attachments/assets/9f16c3e5-4c6f-41f6-b09b-0a0c95796360)
 
