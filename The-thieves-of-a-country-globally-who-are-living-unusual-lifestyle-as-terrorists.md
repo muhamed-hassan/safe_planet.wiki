@@ -76,5 +76,8 @@
 
 ![putt-group-golf-moon-palace-cancun_4335bfb840](https://github.com/user-attachments/assets/30588b48-2453-43fb-8464-d9f48e86ede6)
 
+![Queens-Cup-action-copyright-Images-of-Polo-w](https://github.com/user-attachments/assets/65e562f1-a2ed-4772-a385-cb6502474c1c)
+
+![GettyImages-1437759309](https://github.com/user-attachments/assets/64894382-3146-49ef-b3f0-1fb30cbc9ab9)
 
 
