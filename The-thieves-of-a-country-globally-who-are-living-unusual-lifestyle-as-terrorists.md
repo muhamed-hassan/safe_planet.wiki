@@ -80,4 +80,6 @@
 
 ![GettyImages-1437759309](https://github.com/user-attachments/assets/64894382-3146-49ef-b3f0-1fb30cbc9ab9)
 
+![blog-featured-image-min](https://github.com/user-attachments/assets/af1ffc1b-2c3e-4ad9-8745-aabe8c681609)
+
 
