@@ -14,7 +14,7 @@
     - Eye contact notes:
       - It shall be pointed towards the face of the other person during communication ✅ 🌍. 
       - It will be considered a criminal attitude ❌ as countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ do, If it includes :
-        - looking to the body ❌ of the other person,
+        - [looking to the body ❌ of the other person](https://en.wikipedia.org/wiki/Sexual_harassment),
         - looking to the ground ❌,
         - staring ❌ to the other person.
 
