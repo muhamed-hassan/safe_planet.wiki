@@ -15,8 +15,7 @@
   - [**specialized software development company**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
 * They act as below in the meantime, once they evaporated then we can use the information technology theories which get acquired from universities worldwide to have a better life (in the future 😎). They have toys mate 😂. They don't know how to use the theory to automate the manual mate 😂: 
   - [GERMAN-NAZI-PARTY ✡️ => (prostitution club)](https://en.wikipedia.org/wiki/Nazi_Party) 🏳️‍🌈 🏴‍☠️
-    - [Tech corporations ✡️ 💩](https://en.wikipedia.org/wiki/Zionism) which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.
-    - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
+    - [Tech corporations ✡️ 💩](https://en.wikipedia.org/wiki/Zionism) which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.    
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
   - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
     - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
@@ -39,6 +38,7 @@
     - [Christian ✝ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Christian_terrorism)
       - [Knights ✝ templar 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Knights_Templar)
     - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
+      - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
   - they memorize the wrong business rules besides sometimes they [inventing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) it 😂, 
