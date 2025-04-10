@@ -17,15 +17,10 @@
   - [GERMAN-NAZI-PARTY ✝ => (prostitution club)](https://en.wikipedia.org/wiki/Nazi_Party) 🏳️‍🌈 🏴‍☠️
     - Tech corporations ✡️ 🏳️‍🌈 💩 which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.    
   - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
-  - [ITALIAN-MAFIA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
-    - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
-  - [RUSSIAN-WAGNER-GROUP](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🏴‍☠️ 🏩 🎠
-    - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
     - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
-  - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧
-    - [masons ✝ 🤡](https://en.wikipedia.org/wiki/Freemasonry)
+  - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧    
     - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)   
   - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
@@ -37,6 +32,9 @@
       - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧
     - [Christian ✝ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Christian_terrorism)
       - [Knights ✝ templar 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Knights_Templar)
+      - [masons ✝ 🤡](https://en.wikipedia.org/wiki/Freemasonry)
+      - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
+      - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
     - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
       - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
       - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
