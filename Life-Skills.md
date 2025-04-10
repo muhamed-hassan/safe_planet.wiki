@@ -11,6 +11,12 @@
 * [Communication skills](https://en.wikipedia.org/wiki/Communication) 
   - Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
   - [Effective usage of body language](https://en.wikipedia.org/wiki/Body_language) to avoid being a pitch as ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+    - Eye contact notes:
+      - It shall be pointed towards the face of the other person during communication ✅ 🌍. 
+      - It will be considered a criminal attitude ❌ as countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ do, If it includes :
+        - looking to the body ❌ of the other person,
+        - looking to the ground ❌,
+        - staring ❌ to the other person.
 
 * [Presentation skills](https://en.wikipedia.org/wiki/Presentation)
 
