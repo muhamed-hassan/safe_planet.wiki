@@ -26,7 +26,6 @@
     - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
     - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - [mercenaries of private-sector 🏳️‍🌈 💩](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
-  - [SOUTH-AMERICA-DRUG-CARTELS](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
   - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
     - [Islamic 🧿 📿 terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Islamic_terrorism)
       - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) 🏴‍☠️ ⚧
@@ -35,6 +34,7 @@
       - [masons ✝ 🤡](https://en.wikipedia.org/wiki/Freemasonry)
       - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
       - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
+      - [CÁRTELES DE LA DROGA EN SUDAMÉRICA ✝](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
     - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
       - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
       - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
