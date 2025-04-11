@@ -6,6 +6,8 @@
 
 ![inflation_FINAL-07c9440bae2741efa403550ec6041987](https://github.com/user-attachments/assets/d8803d02-1808-4d57-9063-1a2e8671986f)
 
+![deadline-management](https://github.com/user-attachments/assets/8e0e8f97-c282-4f46-a430-f0622dfe3446)
+
 ![201605-overtime-vid-fb](https://github.com/user-attachments/assets/4f1008d5-ff9d-4f02-833c-deb74ec63625)
 
 ![2024_CANDI_blog_Overtime_Pay_1280x660](https://github.com/user-attachments/assets/045b942b-5505-4eb7-bcd8-ae851c04f264)
