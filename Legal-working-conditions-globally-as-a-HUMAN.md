@@ -26,7 +26,7 @@ Doing **one job** at a time based on a mutual legally written agreement between 
 
 ***
 
-# [Legal/Ethical working conditions based on JOB-NATURE can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
+# [Legal/Ethical working conditions based on JOB-NATURE as a civilian can be flexible, fixed or shift based:](https://www.wikihow.com/Category:Work-Life-Balance)
 
 * 8 hours per day
 
