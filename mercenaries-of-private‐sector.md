@@ -46,3 +46,8 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 
 ![World_Zionist_Organization](https://github.com/user-attachments/assets/2917d128-876c-4ae6-89a8-bb3a5db1ca92)
 
+![giphy](https://github.com/user-attachments/assets/b29899c9-11a8-477c-af23-658cde6bf9fa)
+
+![Worms-1](https://github.com/user-attachments/assets/1c892352-4dbd-4c02-bd7b-1093c4813081)
+
+![91zRe4HJr0S](https://github.com/user-attachments/assets/134ea0f3-5ee3-4e10-8026-1d91b272d509)
