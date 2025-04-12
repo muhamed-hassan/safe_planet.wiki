@@ -37,6 +37,8 @@
       - [CÁRTELES DE LA DROGA EN SUDAMÉRICA ✝](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
     - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
       - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
+      - Why they use this [term ✡️ 🤡](https://en.wikipedia.org/wiki/Royal_family) to describe themselves per country if they are not obvious to the citizen if it !!!???
+        - Do they have a registration papers as citizen do !!!???
       - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
 * `FUNNY REAL FACTS` till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
   - they memorize the code without knowing its internal working mechanism or what's is the concept behind 🤐 🙈 🙉 🙊 🐏 also 
