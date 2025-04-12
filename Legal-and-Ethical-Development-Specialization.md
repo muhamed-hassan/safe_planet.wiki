@@ -106,6 +106,8 @@ So if you try learn how to code in a certain specialization ✅, you should not 
 
 In real life you SHOULD know how to run a usable meaningful code via the IDE in the first not on a meat's paper 😇 mates before generating the binary-standalone-code.
 
+![giphy (1)](https://github.com/user-attachments/assets/b6faddf4-b0ed-48f3-ba6a-472095f675ae)
+
 ![image-9240340-9608851d4827cb54834d0fda1c76d156-8-ways-kids-seem-to-be-naughty-but-actually-aren-t1_3](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1304c774-6f96-4901-9bf1-1700e658a8ef)
 
 ### Clearing the misconception about equations and formulas:
