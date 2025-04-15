@@ -76,7 +76,9 @@ Medical-insurance should be added ✅ to your package as an employee not to be f
 
 # [Monthly pension](https://en.wikipedia.org/wiki/Pension) after retirement till your death.
 
-**`FYI / FYA:`** you deserve this kind of **monthly pension** based on a monthly deduction during your work. It is called **social-insurance**.
+**`FYI / FYA:`** you deserve this kind of **monthly pension** based on a monthly deduction during your work. It is called [**social-insurance**](https://en.wikipedia.org/wiki/Social_insurance).
+
+Social-insurance should be added ✅ to your package as an employee not to be fucken considered a deduction ❌ from your salary.
 
 ![20240905063059_Retirement-planning](https://github.com/user-attachments/assets/7b88f7f4-9b33-4b23-96ef-6f6da172ff83)
 
