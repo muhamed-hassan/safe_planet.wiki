@@ -1,6 +1,6 @@
 * Re-iterate over [senior level questions](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BBackend%5D-Screening)
 
-* What are the practical [architectural components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#common-components) besides explaining each one of them?
+* What are the [architectural components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#common-components) besides explaining each one of them?
 
 * What is the difference between [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizontal_or_scale_out) and [vertical-scaling](https://en.wikipedia.org/wiki/Scalability#Vertical_or_scale_up)?
 
