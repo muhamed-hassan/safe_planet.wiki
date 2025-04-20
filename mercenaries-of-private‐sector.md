@@ -13,6 +13,7 @@
     - [Homeless people 🏳️‍🌈](https://en.wikipedia.org/wiki/Homelessness)
     - [Gangs that misuse the name of US ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/U.S._imperialism)
     - [Gangs that misuse the name of UK ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/British_Empire)
+    - [Drug dealers 🚬 🏳️‍🌈](https://en.wikipedia.org/wiki/Illegal_drug_trade)
 
 * [The mastermind of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-mastermind-of-private-corporations)
 
