@@ -106,6 +106,8 @@
 
 ![blog-featured-image-min](https://github.com/user-attachments/assets/af1ffc1b-2c3e-4ad9-8745-aabe8c681609)
 
+![6dec1c49-0001-0004-0000-000000268383_w1200_r1 778_fpx73 27_fpy44 99](https://github.com/user-attachments/assets/9a18d126-1676-495b-ba7c-cd5c142a5f6c)
+
 ![iStock-135787341XXX](https://github.com/user-attachments/assets/9f16c3e5-4c6f-41f6-b09b-0a0c95796360)
 
 ![ddc98393-5792-4108-a460-f6822e7aca8f](https://github.com/user-attachments/assets/3f1baf5d-6624-44e8-9666-8aed70f289cf)
