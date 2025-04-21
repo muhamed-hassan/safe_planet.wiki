@@ -12,6 +12,8 @@
 
 * [Criminality ☠](https://en.wikipedia.org/wiki/Crime)
 
+* [Corruption ☠](https://en.wikipedia.org/wiki/Corruption)
+
 * [Workplace Bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying)
 
 * [Racism ☠](https://en.wikipedia.org/wiki/Racism)
