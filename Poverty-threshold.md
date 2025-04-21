@@ -6,6 +6,8 @@
 
 * [Unemployment ☠](https://en.wikipedia.org/wiki/Unemployment)
 
+* [Starvation ☠](https://en.wikipedia.org/wiki/Starvation)
+
 * [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance)
 
 * [Extremism ☠](https://en.wikipedia.org/wiki/Extremism)
