@@ -1,5 +1,7 @@
 # What is a [poverty threshold](https://en.wikipedia.org/wiki/Poverty_threshold)?
 
+* [Slavery ☠](https://en.wikipedia.org/wiki/Slavery)
+
 * [Poverty ☠](https://en.wikipedia.org/wiki/Poverty)
 
 * [Unemployment ☠](https://en.wikipedia.org/wiki/Unemployment)
