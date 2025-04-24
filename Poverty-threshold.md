@@ -4,6 +4,8 @@
 
 * [Poverty ☠](https://en.wikipedia.org/wiki/Poverty)
 
+* [Inflation ☠](https://en.wikipedia.org/wiki/Inflation)
+
 * [Unemployment ☠](https://en.wikipedia.org/wiki/Unemployment)
 
 * [Starvation ☠](https://en.wikipedia.org/wiki/Starvation)
