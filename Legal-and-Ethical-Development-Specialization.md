@@ -59,7 +59,7 @@
 # Necessary tools in `local environment`:
 
 * `Backend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend)
-  - Java MIN 8 to be able to use Spring-Boot and MAX 11 till the cow boys toys get investigated and vanished, 
+  - Java, 
   - with Spring-Boot as a development framework
 
 * `Web Frontend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend)
@@ -67,7 +67,7 @@
   - with React as a development framework
 
 * `Mobile Frontend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
-  - Java MIN 8 and MAX 11 till the cow boys toys get investigated and vanished, 
+  - Java, 
   - with Android as a development framework
 
 ***
