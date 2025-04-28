@@ -1,7 +1,5 @@
 ![Untitled-design-28](https://github.com/user-attachments/assets/f29c3310-cc1f-4dd2-b5b0-8a79e2da0d9b)
 
-![Aussenansicht_5](https://github.com/user-attachments/assets/0d1cb222-bd2e-46b7-be50-5bc36616c0e5)
-
 ![b15 wide ext dusk - copy](https://github.com/user-attachments/assets/ed30d81a-23d9-44a4-b446-9bc041ceabdc)
 
 ![DJI_0362 jpg-SMALL-scaled](https://github.com/user-attachments/assets/3ba8bb9d-822d-4eec-9be8-f17d8da244e2)
