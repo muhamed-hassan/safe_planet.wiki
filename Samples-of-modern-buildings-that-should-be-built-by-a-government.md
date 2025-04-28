@@ -2,8 +2,6 @@
 
 ![b15 wide ext dusk - copy](https://github.com/user-attachments/assets/ed30d81a-23d9-44a4-b446-9bc041ceabdc)
 
-![DJI_0362 jpg-SMALL-scaled](https://github.com/user-attachments/assets/3ba8bb9d-822d-4eec-9be8-f17d8da244e2)
-
 ![ECHO_Home_Hero](https://github.com/user-attachments/assets/bfdd000c-60bd-486c-a22e-5d03a97779b3)
 
 ![exterior_new-scaled-e1616805070908-2048x1024](https://github.com/user-attachments/assets/6c6a3d83-5cfa-45c3-9378-cd299f1c1876)
