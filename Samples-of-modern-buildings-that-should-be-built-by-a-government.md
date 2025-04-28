@@ -6,8 +6,6 @@
 
 ![exterior_new-scaled-e1616805070908-2048x1024](https://github.com/user-attachments/assets/6c6a3d83-5cfa-45c3-9378-cd299f1c1876)
 
-![Park-Place-Luxury-Apartments](https://github.com/user-attachments/assets/d84102ba-638c-4918-9f30-40f56af5474a)
-
 ![slide-2](https://github.com/user-attachments/assets/675b6b41-8ebc-4518-9b57-cb7a401ef82c)
 
 ![The-Park_Full-Building_Final](https://github.com/user-attachments/assets/25ec6cf5-5830-434e-b688-aaa226bf2f93)
