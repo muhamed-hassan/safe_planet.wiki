@@ -155,4 +155,6 @@ It can steal real-weapons or important documents under the cover of that plate a
 
 ***
 
+# A global emergency ⚠ situation that let civilians work as military employees under tough military circumstances
+
 The whores who call themselves business-families (private-sector) along with their mercenaries stole from the governments, the plans and specifications to initiate corporations to support the surrounding societies by having BOTH university and vocational education graduates under the umbrella of legal employment. Instead of employing the universities graduates as specialized military/police officers and this is not enough by 100%.
