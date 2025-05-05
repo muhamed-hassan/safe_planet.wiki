@@ -53,3 +53,11 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 ![Worms-1](https://github.com/user-attachments/assets/1c892352-4dbd-4c02-bd7b-1093c4813081)
 
 ![91zRe4HJr0S](https://github.com/user-attachments/assets/134ea0f3-5ee3-4e10-8026-1d91b272d509)
+
+***
+
+# Those mother fuckers ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need immediate disinfection ✅ 🌍 
+
+![513iGm6+Q8L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/78ca1811-fb1b-488f-8c0e-3cb88d16bda1)
+
+![6815128c5fd71e603bb3a72a](https://github.com/user-attachments/assets/9b268feb-ca14-46d2-8929-8d5053248e32)
