@@ -20,9 +20,7 @@ Those self-training programs shall be given in university as mentioned before in
   - [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
   - [C++ hardware development](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
 
-* Training programs in Linux system administration:
-  - [Linux system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
-  - [DevOps engineering [Linux based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-DevOps-Engineers-%5BLinux-Based%5D)
+* [Training program in Linux system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
 
 * [Training program in quality assurance](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
 
