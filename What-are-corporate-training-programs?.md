@@ -13,14 +13,18 @@ Those self-training programs shall be given in university as mentioned before in
 
 * [Training programs in soft skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* [Training programs in different software development specializations](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
+* Training programs in different software development specializations:
+  - [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
+  - [C# backend development](https://github.com/muhamed-hassan/c-sharp-dev-foundation) 
+  - [Javascript web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
+  - [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
+  - [C++ hardware development](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
 
-* [Training programs in linux system administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-  - [Training programs in software deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
+* Training programs in Linux system administration:
+  - [Linux system administration](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
+  - [DevOps engineering [Linux based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-DevOps-Engineers-%5BLinux-Based%5D)
 
 * [Training program in quality assurance](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-
-* [Training program in software project management](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
 
 * [Training program in literacy of information technology](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
