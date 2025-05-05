@@ -1,6 +1,6 @@
 1. [Faculty of Commerce ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
 
-2. [Useful references for commerce undergraduates](https://github.com/muhamed-hassan/useful-references-for-commerce-undergraduates)
+2. [Useful references for commerce undergraduates ✅ 💯 🌍](https://github.com/muhamed-hassan/useful-references-for-commerce-undergraduates)
 
 3. [University scientific materials ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/University-Scientific-Materials)
 
