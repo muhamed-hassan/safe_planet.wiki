@@ -44,6 +44,10 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 ***
 
+# [Architecture per application](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
+
+***
+
 Justification identifies terrorists (thieves) which resides inside the industry worldwide when they try to misuse those components on the cost of human lives without using the theories which get acquired from universities worldwide.
 
 Those terrorists (thieves) are building fucken toys 😨 which are the opposite of all the theories which get taught via universities worldwide that are supported by governments ([civilization](https://en.wikipedia.org/wiki/Civilization)) worldwide. Which means waste of resources in both human and money level.
