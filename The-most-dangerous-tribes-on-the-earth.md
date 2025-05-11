@@ -22,7 +22,11 @@
 
 ![e385f7149989484a832648588a021af4](https://github.com/user-attachments/assets/7014c2d7-c8c9-4864-86cd-4658c132c44a)
 
-![US_Navy_090813-N-7498L-032_Master-at-Arms_1st_Class_Larry_Hardison_assists_Gas_Turbine_System_Mechanic_3rd_Class_Alahnna_Taylor_in_removing_a_simulated_suicide_vest](https://github.com/user-attachments/assets/5707549d-6c4e-4fbd-b017-e8fa7aae000f)
+![US_Navy_090813-N-7498L-032_Master](https://github.com/user-attachments/assets/5707549d-6c4e-4fbd-b017-e8fa7aae000f)
+
+![Emblem_of_the_Muslim_Brotherhood svg](https://github.com/user-attachments/assets/066df9bd-eab8-4864-8dc3-92bc2a8e8c64)
+
+![78346](https://github.com/user-attachments/assets/87f5e96d-5e38-448b-863b-756db672dd34)
 
 ![image](https://github.com/user-attachments/assets/49830009-07b4-4f90-8f38-c069aa251975)
 
