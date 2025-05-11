@@ -39,7 +39,8 @@ A city consists of a set of neighborhoods.
 * A building shall 
   - be consisted of **5 floors** without the ground one that is not suitable for living and shall be used for operations purposes of the building
     - each floor consists of 2 flats
-  - be equipped with a mechanism to collect the trash from the fucken flat to a fucken container in the ground-floor to be collected later instead of throwing it in the streets
+  - be equipped with a mechanism to collect the trash from the fucken flat to a fucken container in the ground-floor to be collected later instead of throwing it in the streets 💩
+    - a tube connected from the kitchen of each flat to a container in the ground floor to deliver the trash bags effectively using a specific size of trash bags to avoid blocking the tube.
   - be well secured with an electric-locked door 🔐 that can be opened only from inside like using a button in the [intercom device](https://github.com/muhamed-hassan/safe_planet/wiki/Optimal-building-components#intercom) per flat
   - be equipped with a wall mounted [post boxes (labeled post box using the flat information)](https://github.com/muhamed-hassan/safe_planet/wiki/Optimal-building-components#post-box)
 
