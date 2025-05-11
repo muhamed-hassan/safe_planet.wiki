@@ -62,11 +62,11 @@ Medical-insurance should be added ✅ to your package as an employee not to be f
 
 ***
 
-# Don't forget your right: 
+# Don't forget your right as a civilian: 
 
-* in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country) as a civilian.
+* in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country).
 
-* and having [annual-paid-leaves](https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country) upon need.
+* and consuming the yearly **21 days**.
 
 ![how-do-bank-holidays-affect-trading-prices](https://github.com/user-attachments/assets/f7e28c11-9fba-47f2-8ee2-93454357e5b2)
 
