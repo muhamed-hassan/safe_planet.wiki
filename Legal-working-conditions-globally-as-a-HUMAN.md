@@ -66,7 +66,7 @@ Medical-insurance should be added ✅ to your package as an employee not to be f
 
 * in having [official holidays](https://en.wikipedia.org/wiki/List_of_holidays_by_country).
 
-* and consuming the yearly **21 days**.
+* and consuming the annual leave of **21 days** per year.
 
 ![how-do-bank-holidays-affect-trading-prices](https://github.com/user-attachments/assets/f7e28c11-9fba-47f2-8ee2-93454357e5b2)
 
