@@ -92,6 +92,8 @@ Could you please VERB-OF-REQUEST?
 
 * [Abd al Rahman](https://en.wikipedia.org/wiki/Abd_al-Rahman_ibn_Awf)
 
+* [Salah ad-Din](https://en.wikipedia.org/wiki/Saladin)
+
 ![thumb-1920-393811](https://github.com/user-attachments/assets/73530e74-82c1-4a0d-8fca-58b2ade1ee3c)
 
 
