@@ -94,6 +94,8 @@ Could you please VERB-OF-REQUEST?
 
 * [Salah ad-Din](https://en.wikipedia.org/wiki/Saladin)
 
+* [Uqba](https://en.wikipedia.org/wiki/Uqba_ibn_Nafi)
+
 ![thumb-1920-393811](https://github.com/user-attachments/assets/73530e74-82c1-4a0d-8fca-58b2ade1ee3c)
 
 
