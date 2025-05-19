@@ -4,8 +4,6 @@
 
 ![hockerty_black_suit_and_black_shoes_businessman_business_pictur_f020a39c-5889-4642-b9e9-3b114900d119](https://github.com/user-attachments/assets/302ef171-38f0-43d1-ac9c-d7c7e8c83613)
 
-![61PZrhvkc1L _AC_SX466_](https://github.com/user-attachments/assets/34d54bf9-728b-40a3-9e8f-550a8949ce19)
-
 ![a7ded410faaafdfaf413b40413ff0b24](https://github.com/user-attachments/assets/8ff328fd-5f6c-44d3-b5fa-42de3f3c8281)
 
 ![61aB5PsuZsL _AC_SX466_](https://github.com/user-attachments/assets/28551f87-7ae2-4e17-941a-2ec0f40ca3a8)
