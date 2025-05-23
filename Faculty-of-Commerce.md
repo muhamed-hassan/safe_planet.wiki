@@ -6,9 +6,6 @@
 
 * (Junior | Senior) [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
 
-* [Project Manager](https://en.wikipedia.org/wiki/Project_manager)
-  - A project's [supervisor](https://en.wikipedia.org/wiki/Supervision) who works in an abstract manner regardless of the industry type of the project whether in the construction field, the software development field, ... etc.
-
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) 
   - A project's [supervisor](https://en.wikipedia.org/wiki/Supervision) who maintains good relationships with clients during the delivery process by showing them the progress of the developed software at the end of certain periods.
 
