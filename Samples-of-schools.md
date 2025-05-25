@@ -1,7 +1,3 @@
-![engaged-learning-environment-in-a-math-class-tsqoppvwjzx22y7u](https://github.com/user-attachments/assets/a129152e-7625-4c29-8096-aa2da9c575cb)
-
-***
-
 ![isf-international-school-frankfurt-rhein-main37915327-l](https://github.com/user-attachments/assets/01210aa9-382b-49f1-996c-5fe563b9f1c3)
 
 ![Hibbing_High_School_2014](https://github.com/user-attachments/assets/a3341326-3995-4a42-bc44-78233ac4aa9f)
@@ -9,8 +5,6 @@
 ![How-to-Find-the-Best-Elementary-Schools-in-Canada-for-Your-Children-As-a-New-Immigrant-1](https://github.com/user-attachments/assets/388f8d45-e2cb-4c53-bbb4-79bc3817ab7c)
 
 ![gulf+shores+new+school+1](https://github.com/user-attachments/assets/d9084207-76f8-4a50-9e38-e1b9523665fe)
-
-![gulf-international-school-2798152_1280](https://github.com/user-attachments/assets/fbc12063-9ab7-4827-92e9-f0f0c345835f)
 
 ***
 
@@ -32,7 +26,9 @@ Since first year of primary school, the kid shall receive a [tablet ✅](https:/
 
 ***
 
-Each class shall be equipped with an interactive board ✅ 🌍.
+# Each class shall be equipped with an interactive board ✅ 🌍.
+
+![Classroom_2-min](https://github.com/user-attachments/assets/c2a5abfb-df1d-4538-a875-6fa0983bbffb)
 
 ***
 
