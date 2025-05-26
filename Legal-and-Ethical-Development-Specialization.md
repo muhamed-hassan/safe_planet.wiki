@@ -92,8 +92,10 @@ Don't be afraid if you're a newcomer to the industry. The University-education i
     - Unlike [those old technologies](https://github.com/muhamed-hassan/safe_planet/wiki/Dominant-and-authentic-techs-in-Spring-and-Java-EE-in-the-past-before-introducing-Spring-Boot) which forces you to deploy the generated [bytecode](https://en.wikipedia.org/wiki/Bytecode) into an [application server](https://en.wikipedia.org/wiki/Application_server)
   - Just think about the code and easy configuration to get the system up an running and how it works, so you can consider [`Spring-Boot`](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) the most dominant now.
 
-* Don't go like a fucken sheep [🦄 🐑 🦚 🐭 🐷 🙈 🙉 🙊 🐍 🐁](https://en.wikipedia.org/wiki/Joker_(character)) after mother fuckers thieves who wants to make money as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) by upgrading a version without knowing the reason. The science taught inside the university is enough. Upgrading a version shall always be internally implicit because the explicit features shall be reused as long as it get exposed to the user regardless of his/her level (from 0/1 - on/off till developer level). It's nice to check how a [programming language is baked inside a university before see the light](https://en.wikipedia.org/wiki/Compiler) 👴♂👵♀💪👌📚📊🤲.
-  - Bloody hell 😉 💪 reference to check if you got some free time mate 😇 => [`Compiler Construction`](https://en.wikibooks.org/wiki/Compiler_Construction)
+* Don't go like a fucken sheep [🦄 🐑 🦚 🐭 🐷 🙈 🙉 🙊 🐍 🐁](https://en.wikipedia.org/wiki/Joker_(character)) after mother fucker thieves who wants to make money as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) by upgrading a version without knowing the reason. The science taught inside the university is enough. Upgrading a version shall always be internally implicit because the explicit features shall be reused as long as it get exposed to the user regardless of his/her level (from 0/1 - on/off till developer level). It's nice to check how a programming language is developed inside a researches and development center over the planet via real bloody hell PHD holders 👴♂👵♀💪👌📚📊🤲.
+  - Bloody hell 😉 💪 references to check if you got some free time mate 😇
+    - [Compiler](https://en.wikipedia.org/wiki/Compiler)
+    - [Compiler Construction](https://en.wikibooks.org/wiki/Compiler_Construction)
 
 ***
 ***
