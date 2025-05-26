@@ -2,11 +2,12 @@
 
 ### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
 
-* [Political activists and parties](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
+* 
   - [Imperialism ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://en.wikipedia.org/wiki/Imperialism) is a bad word ⚠ that is considered a disgrace 💩 to both [united kingdom ✅](https://en.wikipedia.org/wiki/United_Kingdom) and [united states ✅](https://en.wikipedia.org/wiki/United_States), this fucken word shall not be tied to those countries because their name is clean ✅ 🌍 💯 from the doings of the gangs of imperialism. Just watch their contribution under the umbrella of [united nations 🌍](https://en.wikipedia.org/wiki/United_Nations) as any other country whether on civilian or military level.
   - Sluts of imperialism that are living in a fantasy world that beaten up upon identification like crazy homeless gangs:
     - [Transgenders 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Transgenders)
       - [Peasants ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
+      - [Political activists and parties ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
       - [Concert dancers 💩 🤡](https://github.com/muhamed-hassan/safe_planet/wiki/Concert-dancers)
     - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
     - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
