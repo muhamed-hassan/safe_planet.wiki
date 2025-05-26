@@ -6,7 +6,7 @@
 
 # [Political party](https://en.wikipedia.org/wiki/Political_party)
 
-A group of mother fuckers 🖕 who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
+A [group of mother fuckers](https://en.wikipedia.org/wiki/Politician) 🖕 who are seeking hardly to disrupt the stability of a country, then globally after brining a country down using their fucken lies and non-sense bullshit.
 
 They're living on a fake money AKA those pitches have no fucken purpose in life as:
 
