@@ -17,6 +17,7 @@
         - [looking to the body ❌ of the other person](https://en.wikipedia.org/wiki/Sexual_harassment),
         - looking to the ground ❌,
         - staring ❌ to the other person.
+    - Pointing by finger 👈 to others while explaining something is considered an aggressive sign ❌ that is made all the time by countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌. Instead, you shall use your entire hand ✋ to visualize the topics that you're talking about as much as you can ✅ 🌍.
 
 * [Presentation skills](https://en.wikipedia.org/wiki/Presentation)
 
