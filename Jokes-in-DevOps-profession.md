@@ -12,6 +12,8 @@ Having **no computer science degree ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌** 
 
 ![mlops_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b43433d6-c443-45b7-86d6-2c06135b05da)
 
+![1_e1vUM6KI9AGsD-rPJB8o6A](https://github.com/user-attachments/assets/82889f05-e37e-4b79-8fd7-07dc6d9dd5dd)
+
 ![4ff56bbe-9009-44d0-93fe-d6fd0bbe97df_Grafana+Long+Memo](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f421c3a6-9ce0-4745-8c69-0752588f1a4a)
 
 ![2560px-Terraform_Logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/6e15e344-4cf2-473b-b4b4-ac986c402da8)
