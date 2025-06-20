@@ -98,6 +98,8 @@ Could you please VERB-OF-REQUEST?
 
 * [Tariq](https://en.wikipedia.org/wiki/Tariq_ibn_Ziyad)
 
+* [Qutuz](https://en.wikipedia.org/wiki/Qutuz)
+
 ![thumb-1920-393811](https://github.com/user-attachments/assets/73530e74-82c1-4a0d-8fca-58b2ade1ee3c)
 
 
