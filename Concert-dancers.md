@@ -78,4 +78,7 @@
 
 ![self-defense-krav-maga](https://github.com/user-attachments/assets/cba1ab23-89ae-43bc-85a9-7ef8515b1254)
 
+![210365a2ce186bf5637ebf7625984f06](https://github.com/user-attachments/assets/1a7d5ccb-8a71-4dc2-82ef-1cd441f634ba)
+
+![Jenny-padwork-sitjemam-muaythai-pai](https://github.com/user-attachments/assets/692578cd-0f1f-4f2a-85a0-56efdf276a68)
 
