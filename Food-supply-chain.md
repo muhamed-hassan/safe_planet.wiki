@@ -4,7 +4,7 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ..
 
 Ministry of [agriculture ✅](https://en.wikipedia.org/wiki/Agriculture) is held responsible about controlling and managing such thing.
 
-# [vegetables](https://en.wikipedia.org/wiki/Vegetable) and [fruits](https://en.wikipedia.org/wiki/Fruit):
+# [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [fruits](https://en.wikipedia.org/wiki/Fruit):
 
 ![Header-ObstGemuese_72dpi](https://github.com/user-attachments/assets/aa4fcbf3-8cb2-459b-a7da-0ada6c638a8a)
 
