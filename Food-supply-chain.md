@@ -1,6 +1,6 @@
 # [Private-sector 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
 
-Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](https://en.wikipedia.org/wiki/Fertilizer), ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as meat, poultry, [vegetables](https://en.wikipedia.org/wiki/Vegetable), [fruits](https://en.wikipedia.org/wiki/Fruit), ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
+Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as meat, poultry, [vegetables](https://en.wikipedia.org/wiki/Vegetable), [fruits](https://en.wikipedia.org/wiki/Fruit), ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
 
 ## Ministry of [agriculture ✅](https://en.wikipedia.org/wiki/Agriculture) is held responsible about controlling and managing such thing.
 
@@ -12,10 +12,6 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 
 ![4431](https://github.com/user-attachments/assets/ad4e5f7f-395a-472a-a628-0a0fdb3aed8c)
 
-![Class-56](https://github.com/user-attachments/assets/c2ff515f-0ac2-4b2c-ab73-a404cfaef30f)
-
-![download](https://github.com/user-attachments/assets/ba90a828-8ecd-426a-be24-7809cedf52cc)
-
 ![EBB0A162-FFCA-4392-9F18-769F8DFC316C_1_105_c](https://github.com/user-attachments/assets/d3c05a73-04be-4ed8-b2cc-5527f45ec756)
 
 ![Workers-potatoes-farm-Italy](https://github.com/user-attachments/assets/ed663cc7-23e6-4c69-a98c-3f16ec287554)
@@ -23,6 +19,12 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 ![shutterstock_557142946-scaled](https://github.com/user-attachments/assets/43f2c5c3-e780-467b-be94-0e723d6acbc5)
 
 ![Veggies-GettyImages-870915532_vp1](https://github.com/user-attachments/assets/2bc8a093-2337-4614-8c54-036c196751bc)
+
+# [Fertilizers](https://en.wikipedia.org/wiki/Fertilizer):
+
+![Class-56](https://github.com/user-attachments/assets/c2ff515f-0ac2-4b2c-ab73-a404cfaef30f)
+
+![download](https://github.com/user-attachments/assets/ba90a828-8ecd-426a-be24-7809cedf52cc)
 
 # [Livestock](https://en.wikipedia.org/wiki/Livestock):
 
