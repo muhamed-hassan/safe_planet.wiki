@@ -1,8 +1,10 @@
 # [Private-sector 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) SHOULD NOT control anything before its evaporation as food-supply-chain that is explained simply below:
 
-Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as meat, poultry, [vegetables](https://en.wikipedia.org/wiki/Vegetable), [fruits](https://en.wikipedia.org/wiki/Fruit), ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
+Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ... etc **`=>`** [farm](https://en.wikipedia.org/wiki/Farm) as well planned lands with underlying infrastructure as water, electricity and others for food production as meat, poultry, vegetables, fruits, ... etc **`=>`** preparation phase as packaging for final usage **`=>`** distribution channels to citizens with reasonable prices as well organized shops prepared for that purpose not by ignorance.
 
-## Ministry of [agriculture ✅](https://en.wikipedia.org/wiki/Agriculture) is held responsible about controlling and managing such thing.
+Ministry of [agriculture ✅](https://en.wikipedia.org/wiki/Agriculture) is held responsible about controlling and managing such thing.
+
+# [vegetables](https://en.wikipedia.org/wiki/Vegetable) and [fruits](https://en.wikipedia.org/wiki/Fruit):
 
 ![Header-ObstGemuese_72dpi](https://github.com/user-attachments/assets/aa4fcbf3-8cb2-459b-a7da-0ada6c638a8a)
 
