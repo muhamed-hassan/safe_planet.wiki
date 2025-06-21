@@ -6,13 +6,9 @@ Ministry of [agriculture ✅](https://en.wikipedia.org/wiki/Agriculture) is held
 
 # [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [fruits](https://en.wikipedia.org/wiki/Fruit):
 
-![Header-ObstGemuese_72dpi](https://github.com/user-attachments/assets/aa4fcbf3-8cb2-459b-a7da-0ada6c638a8a)
-
 ![EWL-290638-low-carb-fruits-ranked-from-lowest-to-highest-carbs-hero](https://github.com/user-attachments/assets/82151aaa-b37a-4752-b861-46b85734c2ab)
 
 ![1632778035320](https://github.com/user-attachments/assets/1a0b6989-2aa9-4445-86bf-59e4e822a3de)
-
-![Workers-potatoes-farm-Italy](https://github.com/user-attachments/assets/ed663cc7-23e6-4c69-a98c-3f16ec287554)
 
 ![Veggies-GettyImages-870915532_vp1](https://github.com/user-attachments/assets/2bc8a093-2337-4614-8c54-036c196751bc)
 
