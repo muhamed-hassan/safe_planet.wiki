@@ -44,6 +44,10 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ..
 
 ![frontier-tillage-hero-r4d000207](https://github.com/user-attachments/assets/7c22cb85-60f4-45e8-b297-3248e29551b3)
 
+![pexels-pixabay-163752-scaled](https://github.com/user-attachments/assets/be0f24e0-9118-44fa-858b-4e46847b61b9)
+
+![premium_photo-1661833381528-8ab4bfaf71cb](https://github.com/user-attachments/assets/9519f823-cc6b-4d62-8073-e7b54ad6afde)
+
 # Farm samples:
 
 ![Farms-1400x850](https://github.com/user-attachments/assets/d76ff7f0-407f-457b-8b0b-80e5f7bc20b9)
