@@ -6,7 +6,9 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), [fertilizers](h
 
 ![Header-ObstGemuese_72dpi](https://github.com/user-attachments/assets/aa4fcbf3-8cb2-459b-a7da-0ada6c638a8a)
 
-![2-2-2-3foodgroups_fruits_detailfeature](https://github.com/user-attachments/assets/5d7694b8-822e-457f-b076-74279e1f590e)
+![EWL-290638-low-carb-fruits-ranked-from-lowest-to-highest-carbs-hero](https://github.com/user-attachments/assets/82151aaa-b37a-4752-b861-46b85734c2ab)
+
+![1632778035320](https://github.com/user-attachments/assets/1a0b6989-2aa9-4445-86bf-59e4e822a3de)
 
 ![4431](https://github.com/user-attachments/assets/ad4e5f7f-395a-472a-a628-0a0fdb3aed8c)
 
