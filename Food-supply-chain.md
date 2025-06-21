@@ -38,7 +38,7 @@ Initial supplies as [seeds](https://en.wikipedia.org/wiki/Seed), fertilizers, ..
 
 ![AdobeStock_229135297](https://github.com/user-attachments/assets/6e3eccfc-bac1-4a86-8257-7fd96f7929c4)
 
-# Samples of farm machines:
+# [Agricultural machinery](https://en.wikipedia.org/wiki/Agricultural_machinery):
 
 ![r4x002420_rrd-1365x768](https://github.com/user-attachments/assets/4397926e-1dbc-4f4b-94d2-6ac761378a96)
 
