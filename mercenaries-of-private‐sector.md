@@ -9,6 +9,7 @@
     - [Peasants ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
     - [Political activists and parties ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
     - [Concert dancers 💩 🤡](https://github.com/muhamed-hassan/safe_planet/wiki/Concert-dancers)
+    - [Atheists ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Atheists)
   - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
   - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
   - [Homeless people 🏳️‍🌈](https://en.wikipedia.org/wiki/Homelessness)
