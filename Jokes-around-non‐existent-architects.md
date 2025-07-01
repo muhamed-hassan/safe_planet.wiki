@@ -26,10 +26,6 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 
 ![gof-design-patterns-l](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ce9332dc-e862-4d5e-ab27-2a543f13a165)
 
-![software-architect_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0a206ed6-ba4d-49e3-9772-048fd1266c8c)
-
-![Cloud Computing Expert-roadmap](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c0c7c49c-e506-4192-95e4-6522db092014)
-
 ![100-explicit-architecture-svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/4a8e9ad1-8bf6-4b0a-9c39-df5a0003a6eb)
 
 ![39235549-c466f50a-4893-11e8-914c-ac17af314731](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b6c18d0d-9991-4dba-a117-cc78cf5259e4)
@@ -41,22 +37,6 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 ![1683194882044](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d03f9f60-1cd3-40b4-a3e8-f66b65420350)
 
 ![1676517964517](https://github.com/muhamed-hassan/safe_planet/assets/17825804/21ce80b4-d762-48b0-b209-c308896d0563)
-
-![aws-1](https://github.com/user-attachments/assets/e0ca0b9e-e07c-4c6e-9974-e393e49b5525)
-
-![Azure Cloud Engineer-roadmap](https://github.com/user-attachments/assets/56e0005a-46cc-4be3-8fcf-0ddccf6d7aaa)
-
-![backend-1](https://github.com/user-attachments/assets/a9b4c056-d966-4cd9-ad61-011765e9c8fc)
-
-![devops-1](https://github.com/user-attachments/assets/4c7b652d-e8e1-4e9d-940c-3deac5873a7b)
-
-![GCP Cloud Architect-roadmap](https://github.com/user-attachments/assets/a5af7566-6d1d-4fce-a425-56b2a2dfcae6)
-
-![Code Quality-roadmap](https://github.com/user-attachments/assets/d13e248a-a9dc-49bb-be99-849a3f897c0a)
-
-![system-design-1](https://github.com/user-attachments/assets/c18e8537-2ba4-4905-b459-6e6c2fc28a2c)
-
-![Software Testing-roadmap](https://github.com/user-attachments/assets/5525ac1a-6ec0-4cfd-9f2e-3acc67728f2c)
 
 ![hp-soa-ref-arch](https://github.com/user-attachments/assets/dd09824b-a0cf-4fc2-8d97-70dc8d9d479b)
 
