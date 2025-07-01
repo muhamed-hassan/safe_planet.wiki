@@ -1,5 +1,7 @@
 You do not have to be certified in order to be an architect. Just start on a stable ground. Know what you're building for what project. 
 
+Beware of the [bullshit 💩 of java architect roadmaps 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Bullshit-of-java-architect-roadmaps).
+
 **`FYI/FYA:`** stable ground means starting as a REAL **Junior Java developer [Backend]** as below diagram depicts:
 
 ![image](https://github.com/muhamed-hassan/safe_planet/assets/17825804/f4e441a1-1b0e-434f-9f5c-ae7ae9c204c4)
