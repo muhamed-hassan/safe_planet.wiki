@@ -2,7 +2,11 @@
 
 ![overview on software manufacturing process](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e187eaab-4cb1-405e-bad7-04d0de2a0594)
 
-**`Hint:`** The process can be enhanced further by moving out the working-time of both `system analysis` and `UI design` into another **specialized corporate** that can provide such service to eliminate the idle time of the human resources who are working on such kind of tasks. 
+### The process can be enhanced further by extracting out some work to a more specialized corporates: 
+
+* System analysis
+* UI/UX design for web frontend => web-frontend development
+* UI/UX design for mobile frontend => mobile-frontend development
 
 ***
 ***
