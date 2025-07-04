@@ -12,6 +12,10 @@
 
 ![2024_CANDI_blog_Overtime_Pay_1280x660](https://github.com/user-attachments/assets/045b942b-5505-4eb7-bcd8-ae851c04f264)
 
+![How-to-Stay-Calm-at-Work](https://github.com/user-attachments/assets/14d7762e-1660-44d4-9aa9-a20866aa58e5)
+
+![aeb622d7-767a-4a2c-8bdd-bc61f3b4f5d](https://github.com/user-attachments/assets/4133bf67-482c-4fc9-bf3a-0f2a3a783ef5)
+
 ![071521-lgbtq-students-ap-bs](https://github.com/user-attachments/assets/2e5fe873-65c3-484f-88db-13d784468b95)
 
 ![50-years-of-LGBTQ-pride](https://github.com/user-attachments/assets/1b88f53f-1eb9-4637-8b81-8504eb1e2f99)
