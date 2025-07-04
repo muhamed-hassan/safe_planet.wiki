@@ -1,0 +1,3 @@
+Structuring the component's layers => Organizing [code files](https://en.wikipedia.org/wiki/Java_class_file) using directories (folders) in a good way following good mental model for following-up purposes and aligning with other teammates during the development phase.
+
+Fetching data is based on data limiting techniques to avoid pagination over the large data volumes over the RAM directly and bringing it down AKA app crash. Lazy loading controlled technique AKA Fetching the data upon need.
