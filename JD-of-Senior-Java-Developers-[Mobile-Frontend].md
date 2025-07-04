@@ -1,6 +1,8 @@
 ### [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
-* applying technical design tasks delivered to him/her via the `Java Architect` like connecting mobile-frontend-component to backend components and structuring the mobile-frontend-component's layers without mentioning details, also mention to him/her that this is a [presentation concern](https://en.wikipedia.org/wiki/User_interface) which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
+* applying technical design tasks delivered to him/her via the `Java Architect` like connecting mobile-frontend-component to backend components
+* structuring the mobile-frontend-component's layers without mentioning details, also mention to him/her that this is a [presentation concern](https://en.wikipedia.org/wiki/User_interface) which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
+* configuring the mobile-frontend-component
 * adding new features to the system under construction and 
 * doing [code review](https://github.com/muhamed-hassan/code_review_guideline) to other `Senior Java Developers [Mobile Frontend]` and `Junior Java Developers [Mobile Frontend]` beside 
 * [mentoring](https://en.wikipedia.org/wiki/Mentorship) `Junior Java Developers [Mobile Frontend]` 
