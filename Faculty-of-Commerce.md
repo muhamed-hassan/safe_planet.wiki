@@ -6,7 +6,7 @@
 
 * (Junior | Senior) [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
 
-* [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) 
+* [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) [Delivery Manager]
   - A project's [supervisor](https://en.wikipedia.org/wiki/Supervision) who maintains good relationships with clients during the delivery process by showing them the progress of the developed software at the end of certain periods.
 
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master)
