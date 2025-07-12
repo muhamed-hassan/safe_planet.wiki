@@ -21,3 +21,9 @@
 ![amarin_beach_parties_cssffullarticle](https://github.com/user-attachments/assets/644bafca-9789-4769-a47a-34dd3de02cad)
 
 ![How-to-Plan-a-Perfect-Beach-Party](https://github.com/user-attachments/assets/024cbcef-7829-48cb-a71a-72cc9a550ada)
+
+![v2-k6tkq-7s15p](https://github.com/user-attachments/assets/0adebf23-1d23-49a4-a8d0-18c544e4a2e8)
+
+![20220521_185935-scaled-e1653414615410](https://github.com/user-attachments/assets/7da6510d-e6e2-420c-aa41-3c5ddc4f38a5)
+
+![untitled-design-48](https://github.com/user-attachments/assets/5dcdfac6-021c-415f-b790-f0a007848899)
