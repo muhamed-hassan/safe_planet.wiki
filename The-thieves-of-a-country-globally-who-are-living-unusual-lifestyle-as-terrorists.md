@@ -25,9 +25,3 @@
 ![1_152](https://github.com/user-attachments/assets/019634d4-cb85-4f33-bc6a-349889b9cd12)
 
 ![andandand0017_multicolored_gemstones_hyperrealistic_-ar_169__97bf8646-8839-4b76-a51c-70a1168b50c7_0](https://github.com/user-attachments/assets/1dfbaba7-24ef-4c7c-b15b-7aa3f6274c4e)
-
-![Alcoholic-Beverages -Wines-and-Spirit-In-Lagos](https://github.com/user-attachments/assets/86737190-f9f9-4dde-9d4c-fed20c837627)
-
-![montes-cigar-guide](https://github.com/user-attachments/assets/a2f3b524-a2b3-4bb7-8098-59309094398a)
-
-![most-addictive-drugs-scaled](https://github.com/user-attachments/assets/160663a8-f217-4a10-aaa3-09874a1f5273)
