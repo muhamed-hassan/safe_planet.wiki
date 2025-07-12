@@ -8,8 +8,6 @@
 
 ![HowtoBuyGoldBarsGettyImages-1689908174-dd1c5db2500f4b62a6620a1749beee7d](https://github.com/user-attachments/assets/1ff675d5-694f-4895-96a3-41b9efdfae6f)
 
-![ddc98393-5792-4108-a460-f6822e7aca8f](https://github.com/user-attachments/assets/3f1baf5d-6624-44e8-9666-8aed70f289cf)
-
 ![Monique_Lhuillier_diamond_ring_collection_a022c518-6e3e-4152-9c0c-05cfed11744e](https://github.com/user-attachments/assets/34802eb6-5c8c-42fb-a267-30ac2f186475)
 
 ![1_152](https://github.com/user-attachments/assets/019634d4-cb85-4f33-bc6a-349889b9cd12)
