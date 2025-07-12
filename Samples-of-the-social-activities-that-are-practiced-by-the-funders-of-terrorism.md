@@ -22,6 +22,8 @@
 
 ![GettyImages-1437759309](https://github.com/user-attachments/assets/64894382-3146-49ef-b3f0-1fb30cbc9ab9)
 
+![2Maia_lunge_Cairo-2021_JWC-1](https://github.com/user-attachments/assets/2afdb606-709c-4c02-b727-6e6d45cfc529)
+
 ![blog-featured-image-min](https://github.com/user-attachments/assets/af1ffc1b-2c3e-4ad9-8745-aabe8c681609)
 
 ![italian-motorcycle-championship-custom-bike-show](https://github.com/user-attachments/assets/06e06600-6718-48ee-bdc3-2aa6fab7da51)
