@@ -10,6 +10,8 @@
 
 # [Samples of the social activities that are practiced by the funders of terrorism](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-the-social-activities-that-are-practiced-by-the-funders-of-terrorism)
 
+# [Samples of the precious possessions that are owned by the funders of terrorism](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-the-precious-possessions-that-are-owned-by-the-funders-of-terrorism)
+
 ![F30i_0dW0AAdh_P](https://github.com/user-attachments/assets/2dd3e30f-84c5-4e1f-8ee5-4055bb1e88ac)
 
 ![FwAS76kWcAIuzek](https://github.com/user-attachments/assets/d689b274-3519-42e5-bf00-63e24072ebee)
