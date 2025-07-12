@@ -13,3 +13,15 @@
 ![1_152](https://github.com/user-attachments/assets/019634d4-cb85-4f33-bc6a-349889b9cd12)
 
 ![andandand0017_multicolored_gemstones_hyperrealistic_-ar_169__97bf8646-8839-4b76-a51c-70a1168b50c7_0](https://github.com/user-attachments/assets/1dfbaba7-24ef-4c7c-b15b-7aa3f6274c4e)
+
+![1_classic-jewellery_3-stone-ring-hero-shorter](https://github.com/user-attachments/assets/424d1c49-7c17-4f59-91e4-571cdcb4fa97)
+
+![105756564](https://github.com/user-attachments/assets/5bc16bf9-130f-4fc5-b60a-46e49e7b2d02)
+
+![ancient-jewelry](https://github.com/user-attachments/assets/96b39acd-98c0-43de-8063-c51571c8646a)
+
+![december_2022_engagement_rings_banner](https://github.com/user-attachments/assets/ece7078d-21d2-4244-8e2d-d2c1506b4db0)
+
+![pm10213995gold_bangles _pu-mr](https://github.com/user-attachments/assets/fd3c8807-410c-4589-a485-7e47507a0d7a)
+
+![rare-beautiful-gemstone-jewelry-gift-overview](https://github.com/user-attachments/assets/bf1f6718-161f-4381-9490-554d93fd9a7d)
