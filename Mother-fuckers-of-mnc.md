@@ -1,0 +1,1 @@
+# WTF is a [multinational corporation](https://en.wikipedia.org/wiki/Multinational_corporation)?
