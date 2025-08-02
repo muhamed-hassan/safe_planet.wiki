@@ -82,7 +82,7 @@ v
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details
 * `Java Architect`: Technical type tasks 
   - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
-  - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior DevOps Engineers [Linux Based]**, 
+  - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior System Admins [Linux Based]**, 
   - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**, 
   - filling the app's skeleton and connecting the web-frontend-component which are done via **Senior JavaScript Developers [Web-Frontend]**, 
   - filling the app's skeleton and connecting the mobile-frontend-component which are done via **Senior Java Developers [Mobile-Frontend]**.
@@ -99,7 +99,7 @@ v
 
 * **Implementers:**
   - **Senior System Admins [Linux Based]**
-  - `If automation model is applied:` **Senior DevOps Engineers [Linux Based]**
+  - `If automation model is applied:` **Senior System Admins [Linux Based]**
   - **Senior Java Developers [Backend]**
   - **Senior JavaScript Developers [Web-Frontend]**
   - **Senior Java Developers [Mobile-Frontend]**
