@@ -8,8 +8,6 @@
 
 * [(Junior | Senior) System Admins [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
 
-* [(Junior | Senior) DevOps Engineers [Linux Based]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-DevOps-Engineers-%5BLinux-Based%5D)
-
 ***
 ***
 
