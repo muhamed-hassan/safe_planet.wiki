@@ -95,7 +95,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-Please visit those links: [`link-1`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) and [`link-2`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-DevOps-profession) for jokes 🤣 to avoid being a naive
+Please visit those links: [`link-1`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) and [`link-2`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-system%E2%80%90administration-profession) for jokes 🤣 to avoid being a naive
 
 ***
 
