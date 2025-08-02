@@ -18,7 +18,7 @@
 
 # Roles:
 
-* `Senior System Admins [Linux Based]` are responsible to: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) 
+* `Senior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) 
 
 * `Junior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-System-Admins-%5BLinux-Based%5D) 
 
