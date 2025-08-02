@@ -35,15 +35,10 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 * `Senior Java Developer [Mobile Frontend]` => 5
 * `Junior Tester [QA]` => 5
 * `Senior Tester [QA]` => 5
-* `Junior System Admin [Linux Based]` => 5
-* `Senior System Admin [Linux Based]` => 5
+* `Junior System Admin [Linux Based]` => 10
+* `Senior System Admin [Linux Based]` => 10
 
 ***
-
-### If automated deployment is adopted, then we need to have the below human resources as well:
-* `Junior DevOps Engineer [Linux Based]` => 5
-* `Senior DevOps Engineer [Linux Based]` => 5
-
 ***
 
 # [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
