@@ -61,6 +61,9 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
     - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
 
+* Deployment automation:
+  - What is a [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD)
+
 ***
 
 # Useful references `upon need`:
@@ -83,13 +86,16 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
   - [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
 
+* [Effective DevOps. Building a Culture of Collaboration, Affinity, and Tooling at Scale](https://github.com/muhamed-hassan/safe_planet/files/10715665/Effective.DevOps.Building.a.Culture.of.Collaboration.Affinity.and.Tooling.at.Scale.pdf)
+  - [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
+
 ***
 
 # [Guide for virtual-box [SELF STUDY - ONLY]](https://github.com/muhamed-hassan/safe_planet/wiki/Guide-for-virtual%E2%80%90box) for students, in real enterprises you shall use vmware
 
 ***
 
-Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) for jokes 🤣 to avoid being a naive
+Please visit those links: [`link-1`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-section-in-data-centers) and [`link-2`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-DevOps-profession) for jokes 🤣 to avoid being a naive
 
 ***
 
@@ -98,12 +104,24 @@ Please visit this [`link`](https://github.com/muhamed-hassan/internal-it-unit/wi
 ## You have to pick up from 2 options based on plans.
 
 ### If [virtualization](https://en.wikipedia.org/wiki/Virtualization) technology is adopted:
+
 * [vmware](https://www.vmware.com/home)
+
 * [Ubuntu](https://documentation.ubuntu.com/server/)
 
 ### If [containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) technology is adopted:
+
 * [Kubernetes](https://kubernetes.io/docs/home/)
+
 * [Docker](https://docs.docker.com/reference/)
+
+## Deployment automation tool:
+
+* [Jenkins](https://www.jenkins.io/doc/book/)
+
+***
+
+![How-to-Fix-CorePlague-Vulnerabilities-in-Jenkins-Server-And-Update-Center](https://user-images.githubusercontent.com/17825804/230326855-5d5309f7-4c7a-4787-9c9d-fe08f2181d97.png)
 
 ***
 ***
