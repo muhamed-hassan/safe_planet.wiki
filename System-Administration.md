@@ -16,10 +16,6 @@
 ***
 ***
 
-### `2 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society`
-
-***
-
 # Roles:
 
 * `Senior System Admins [Linux Based]` are responsible to: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) 
@@ -32,8 +28,6 @@
 # Necessary tools in `local environment`:
 
 * `Systems Admins [Linux Based]` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D)
-
-* `DevOps Engineers [Linux Based]` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60DevOps-Engineers-%5BLinux-Based%5D%60)
 
 ***
 
