@@ -18,8 +18,6 @@
 
 * (Junior | Senior) System Admins [Linux Based] => `Linux`
 
-* (Junior | Senior) DevOps Engineers [Linux Based] => `DevOps`
-
 * (Junior | Senior) Testers [QA] => `Tester`, `QA`
 
 * Business Analyst => `Business Analyst`
@@ -55,10 +53,6 @@
 * Senior System Admin [Linux Based]
 
 * Junior System Admin [Linux Based]
-
-* Senior DevOps Engineer [Linux Based]
-
-* Junior DevOps Engineer [Linux Based]
 
 * Junior Tester [QA]
 
