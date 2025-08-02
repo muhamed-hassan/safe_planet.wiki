@@ -26,7 +26,7 @@
 
 # `4 - Applying technical design tasks:`
 
-![4 Applying technical design tasks](https://github.com/muhamed-hassan/safe_planet/assets/17825804/168e5a92-1c49-4a70-b2e7-f73e058d902c)
+![4 - Applying technical design tasks](https://github.com/user-attachments/assets/00f9ac2b-5ec3-4b69-a96b-818b78cba1a5)
 
 ***
 
