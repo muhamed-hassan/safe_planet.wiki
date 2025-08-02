@@ -2,8 +2,6 @@
 
 ![access_control](https://user-images.githubusercontent.com/17825804/220919206-ea295551-d7fa-410d-8835-8e1a4459cd1f.jpg)
 
-![167-1679477_cyber-security](https://user-images.githubusercontent.com/17825804/220919211-a7522c7c-7f46-4052-8fef-3d9a5920da8f.jpg)
-
 # `VERY IMPORTANT`: 
 * Deactivate the access of all titles upon completing and delivering a project AKA end of deal, to act as a live [documentation](https://en.wikipedia.org/wiki/Software_documentation) and be used later upon need under the supervision of the `CTO` and `Java Architect`. 
 
@@ -49,15 +47,17 @@
 * Access to web-frontend component which are made of JavaScript with React
 * Access to other configurations files like Nginx, ...
 * If **[containerization](https://en.wikipedia.org/wiki/Containerization_(computing)) model is adopted**, then he/she shall have access to used `Dockerfile` and `Kubernetes` configurations files 
+* if **[automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted**, then he/she shall have access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD periodical deployment delivery pipeline in `testing environment`
 
-**`Hint:`** `Dockerfile` and `Kubernetes` configurations files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
+### `Hint:` 
+
+* `Dockerfile` and `Kubernetes` configurations files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
+
+* `Jenkinsfile` configurations files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
 
 ***
 
-# (Junior | Senior) DevOps Engineers [Linux Based]: if [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) model is adopted
-* Access to `Jenkinsfile` which is known as Jenkins configurations which are responsible of CI/CD periodical deployment delivery pipeline in `testing environment`
-  
-**`Hint:`** `Jenkinsfile` configurations files shall have a specific repository to maintain the version history before moving and applying to other components for centralization controlling purposes
+![167-1679477_cyber-security](https://user-images.githubusercontent.com/17825804/220919211-a7522c7c-7f46-4052-8fef-3d9a5920da8f.jpg)
 
 
 
