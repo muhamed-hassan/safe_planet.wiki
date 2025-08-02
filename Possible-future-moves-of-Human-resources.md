@@ -168,21 +168,6 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
     <td></td>
   </tr>
 
-  <tr>
-    <td>Junior DevOps Engineer [Linux Based]</td>
-    <td>Senior DevOps Engineer [Linux Based]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-  </tr>
-
-  <tr>
-    <td>Senior DevOps Engineer [Linux Based]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
 </table>
 
 ***
