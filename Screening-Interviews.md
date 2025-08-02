@@ -45,7 +45,6 @@
 * Senior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 * Senior Tester [QA] [**`Hint`**](https://en.wikipedia.org/wiki/Software_testing)
 * [Senior System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-System-Admin-%5BLinux-Based%5D-Screening)
-* Senior DevOps Engineer [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-DevOps-Engineer-%5BLinux-Based%5D-Screening)
 
 ***
 
@@ -71,11 +70,6 @@
 
 `Senior System Admin [Linux Based]` is responsible to interview the:
 * Junior System Admin [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-System-Admin-%5BLinux-Based%5D-Screening)
-
-***
-
-`Senior DevOps Engineer [Linux Based]` is responsible to interview the:
-* Junior DevOps Engineer [Linux Based] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-DevOps-Engineer-%5BLinux-Based%5D-Screening)
 
 ***
 ***
