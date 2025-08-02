@@ -26,10 +26,6 @@
 
 * `Junior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-System-Admins-%5BLinux-Based%5D) 
 
-* `Senior DevOps Engineers [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-DevOps-Engineers-%5BLinux-Based%5D) 
-
-* `Junior DevOps Engineers [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-DevOps-Engineers-%5BLinux-Based%5D) 
-
 ***
 ***
 
