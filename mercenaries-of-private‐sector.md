@@ -8,6 +8,7 @@
   - [Mother fuckers of MNC ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Mother-fuckers-of-mnc)
   - [Transgenders 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Transgenders)
     - [Peasants ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Peasant)
+      - [Celebrities ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/c)
     - [Political activists and parties ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
     - [Concert dancers 💩 🤡](https://github.com/muhamed-hassan/safe_planet/wiki/Concert-dancers)
     - [Atheists ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Atheists)
