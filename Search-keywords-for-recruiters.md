@@ -18,8 +18,6 @@
 
 * (Junior | Senior) System Admins [Linux Based] => `Linux`
 
-* (Junior | Senior) Testers [QA] => `Tester`, `QA`
-
 * Business Analyst => `Business Analyst`
 
 * UI/UX Designer => `UI/UX Designer`
