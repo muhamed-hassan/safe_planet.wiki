@@ -1,6 +1,6 @@
 # Overview on software manufacturing process:
 
-![overview on software manufacturing process](https://github.com/muhamed-hassan/safe_planet/assets/17825804/e187eaab-4cb1-405e-bad7-04d0de2a0594)
+![overview on software manufacturing process](https://github.com/user-attachments/assets/d1b42f2d-462a-40b5-8b41-70360956af75)
 
 ### The process can be enhanced further by extracting out some work to a more specialized corporates: 
 
