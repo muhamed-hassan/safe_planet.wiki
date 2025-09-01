@@ -152,8 +152,6 @@ The ticket state is **`TO DO`** upon assigning.
   - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` for reviewing
   - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]`
   - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` according to his/her specialization
-  - The ticket state is **`In Test`** upon start working on it via the `(Junior | Senior) Tester (QA Stuff)`
-  - The ticket state is **`Pass`** upon completion and marked via the `(Junior | Senior) Tester (QA Stuff)`
   - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 * **Negative Scenario:** 
@@ -191,10 +189,6 @@ When the ticket's state is **`Done`**, then a human resource can have a new tick
 ***
 
 Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
-
-Ticket will be reopened back to Developers based on a certain [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
-
-`Testers (QA Stuff)`: They test/verify the system under construction from the frontend channels as a final end user using the **UI (WEB | MOBILE)** due to finished tickets from the developers, also it has a certain flow. 
 
 ***
 ***
