@@ -19,8 +19,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 
 * Junior System Admin
 
-* Junior Tester
-
 * Junior C++ Developer
 
 * Junior Network Engineer
@@ -47,9 +45,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
   - linux-server administration
     - CI/CD pipeline administration
   - windows-server administration
-
-* Junior Tester
-  - software testing
 
 * Junior C++ Developer
   - hardware development
