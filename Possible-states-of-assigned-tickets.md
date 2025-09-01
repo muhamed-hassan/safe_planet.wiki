@@ -36,7 +36,7 @@
 
 # `5-b Adding features to frontend-side:`
 
-![5-b Adding features to frontend-side](https://github.com/muhamed-hassan/safe_planet/assets/17825804/16d064e4-614f-4584-a83d-8a0dfa33eafd)
+![5-b Adding features to frontend-side](https://github.com/user-attachments/assets/7fd51f41-a4a1-4d5c-a8f2-70d7ad68a449)
 
 ***
 
