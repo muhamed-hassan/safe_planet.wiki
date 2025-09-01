@@ -137,22 +137,6 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td>Junior Tester [QA]</td>
-    <td>Senior Tester [QA]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-  </tr>
-
-  <tr>
-    <td>Senior Tester [QA]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
-
-  <tr>
     <td>Junior System Admin [Linux Based]</td>
     <td>Senior System Admin [Linux Based]</td>
     <td>CTO</td>
