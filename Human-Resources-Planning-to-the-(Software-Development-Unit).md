@@ -33,8 +33,6 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 * `Senior JavaScript Developer [Web Frontend]` => 5
 * `Junior Java Developer [Mobile Frontend]` => 5
 * `Senior Java Developer [Mobile Frontend]` => 5
-* `Junior Tester [QA]` => 5
-* `Senior Tester [QA]` => 5
 * `Junior System Admin [Linux Based]` => 10
 * `Senior System Admin [Linux Based]` => 10
 
