@@ -52,10 +52,6 @@
 
 * Junior System Admin [Linux Based]
 
-* Junior Tester [QA]
-
-* Senior Tester [QA]
-
 * Business Analyst
 
 * UI/UX Designer
