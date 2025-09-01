@@ -13,8 +13,6 @@
   - JavaScript Developers [Web Frontend]
   - Java Developers [Mobile Frontend]
 
-* (Junior | Senior) Testers [QA]
-
 ***
 
 Its recommended to held the [Daily standups](https://en.wikipedia.org/wiki/Stand-up_meeting) at the [EOD](https://en.wikipedia.org/wiki/End_of_day) to let the team aligned together regarding the software under construction besides solving the team's blockers and managing them wisely via an online meeting tool like ([MS-Teams](https://en.wikipedia.org/wiki/Microsoft_Teams), [Skype](https://en.wikipedia.org/wiki/Skype), [Google meets](https://en.wikipedia.org/wiki/Google_Meet), ...) for **1 hour max** time slot.
