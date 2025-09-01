@@ -24,8 +24,6 @@ Those self-training programs shall be given in university as mentioned before in
   - [Windows server administration](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
   - [Linux server administration](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-System-Admins-%5BLinux-Based%5D)
 
-* [Training program in quality assurance](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
-
 * [Training program in literacy of information technology](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
 * [Training program in introducing yourself briefly as a fresh graduate in information technology industry](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
