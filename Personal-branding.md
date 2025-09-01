@@ -16,7 +16,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Linux based devops 
 
 * Blog to demonstrate your ability in explaining topics related to your specialization
   - Java backend development
@@ -26,8 +25,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Linux based devops 
-  - Software testing
   - Software analysis
   - User interface design
   - Network engineering 
@@ -40,8 +37,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Linux based devops 
-  - Software testing
   - Software analysis
   - User interface design
   - Network engineering
@@ -54,8 +49,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Linux based devops 
-  - Software testing
   - Software analysis
   - User interface design
   - Network engineering
