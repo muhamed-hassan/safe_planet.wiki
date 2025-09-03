@@ -28,3 +28,15 @@ There is no job called **surveillance camera monitor ☠ 💩 🏳️‍🌈 �
 ![the-best-office-cctv-cameras-1110x740](https://github.com/user-attachments/assets/32cf4686-cb60-401e-918a-3a2653366e0b)
 
 ![Workplace-Surveillance-Laws-California](https://github.com/user-attachments/assets/d2f384c2-8be2-4d18-bd76-9a30d3502695)
+
+![61yBnQR73qL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/4a519dfd-d738-4de0-86d4-9e5095df8be7)
+
+![655c2e94ddbe6f45fa3aec8d-rnemite-amo-fpv-drone-kit-brushless](https://github.com/user-attachments/assets/5ff56ea0-662b-4815-8701-9ff2e7408ab9)
+
+![air-aircraft-blue-sky-336232](https://github.com/user-attachments/assets/5fb03399-9dfd-4eea-8eb8-b4ace62d10c0)
+
+![travel-drones](https://github.com/user-attachments/assets/41cf6740-5195-4dd0-b195-767bd911011c)
+
+![WG4PDRB6z6mqfpyGyueH8Q](https://github.com/user-attachments/assets/b45f95d8-bc06-49a9-8259-17400a31bce7)
+
+
