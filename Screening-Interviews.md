@@ -31,8 +31,6 @@
 * [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst) [**`Hint`**](https://en.wikipedia.org/wiki/Systems_analysis)
   - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-Business-Analyst)
 * [Product Owner](https://en.wikipedia.org/wiki/Scrum_(software_development)#Product_owner) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point#demonstrations)
-* UI/UX Designer [**`Hint`**](https://en.wikipedia.org/wiki/User_experience_design)
-  - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-UI-UX-Designer)
 * [Scrum Master (Team Lead)](https://en.wikipedia.org/wiki/Scrum_(software_development)#Scrum_master) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Scrum-Master-(Team-Lead)-Screening)
 * [Project Manager](https://en.wikipedia.org/wiki/Project_manager) [**`Hint`**](https://en.wikipedia.org/wiki/Project_management)
 * Java Architect (highest and the most critical role in java backend development) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Java-Architect-Screening)
