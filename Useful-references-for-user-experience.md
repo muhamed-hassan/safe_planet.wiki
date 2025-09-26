@@ -61,8 +61,3 @@ Simply because we need to ease the usage of the systems that will be built by fi
 ![6580ac5c6ab4733f9f44c13a_F101_D6_01](https://github.com/user-attachments/assets/8064326c-874f-410d-b8e4-0832e98b1854)
 
 ![figma-alternatives-what-is](https://github.com/user-attachments/assets/9be4b151-b4e8-4cf3-9a91-8a062b701c1c)
-
-***
-***
-
-# This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/User-interface-design-theories) is recommended in action
