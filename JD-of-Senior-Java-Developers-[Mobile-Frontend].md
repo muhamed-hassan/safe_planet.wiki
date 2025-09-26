@@ -1,5 +1,7 @@
 ### [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
+* design web user interface with a proper user experience using wireframes 
+  - transform the paper based templates effectively into an electronic form
 * applying technical design tasks delivered to him/her via the `Java Architect` like connecting mobile-frontend-component to backend components
 * [structuring the mobile-frontend-component's layers](https://github.com/muhamed-hassan/safe_planet/wiki/Structuring-the-component's-layers) without mentioning details, also mention to him/her that this is a [presentation concern](https://en.wikipedia.org/wiki/User_interface) which means that raw data came from backend, then he/she has to sort it here upon need to distribute the CPU load
 * configuring the mobile-frontend-component
