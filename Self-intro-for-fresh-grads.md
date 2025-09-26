@@ -25,8 +25,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 
 * Business Analyst
 
-* UI/UX Designer
-
 ***
 
 ### List of possible `<minorOfComputerScience>`
@@ -54,9 +52,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 
 * Business Analyst
   - system analysis
-
-* UI/UX Designer
-  - User interface design
 
 ***
 ***
