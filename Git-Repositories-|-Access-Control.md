@@ -35,9 +35,11 @@
 
 ### (Junior | Senior) JavaScript Developers [Web-Frontend]: 
 * Access to web-frontend component made of JavaScript with React
+* Access to planned wireframes and other resources like used images in web-frontend upon completion so the frontend can be constructed effectively
 
 ### (Junior | Senior) Java Developers [Mobile-Frontend]: 
 * Access to mobile-frontend component made of Java with Android SDK
+* Access to planned wireframes and other resources like used images in mobile-frontend upon completion so the frontend can be constructed effectively
 
 ***
 
