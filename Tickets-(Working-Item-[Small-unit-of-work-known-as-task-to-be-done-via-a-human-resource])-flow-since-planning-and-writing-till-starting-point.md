@@ -62,7 +62,7 @@ v
 
 ## Then the `next state` can be started which is:
 
-* start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `UI/UX Designer`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+* start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 * adding [System Architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
@@ -188,7 +188,7 @@ When the ticket's state is **`Done`**, then a human resource can have a new tick
 
 ***
 
-Attach `UI/UX Designer` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
+Attach `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
 
 ***
 ***
