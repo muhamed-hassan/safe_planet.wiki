@@ -20,8 +20,6 @@
 
 * Business Analyst => `Business Analyst`
 
-* UI/UX Designer => `UI/UX Designer`
-
 * Product Owner => `Product Owner`
 
 * Scrum Master (Team Lead) => `Scrum Master`, `Team Lead`
@@ -53,8 +51,6 @@
 * Junior System Admin [Linux Based]
 
 * Business Analyst
-
-* UI/UX Designer
 
 * Product Owner
 
