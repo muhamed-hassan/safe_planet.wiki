@@ -6,7 +6,7 @@
 
 # `2-a User interface design:`
 
-![2-a User interface design](https://github.com/user-attachments/assets/758cc7fc-215f-4f29-bd42-5129cd92d663)
+![2-a User interface design](https://github.com/user-attachments/assets/9114e4fe-d281-49fa-ac77-7fb1bd852f3a)
 
 # `2-b System design:`
 
