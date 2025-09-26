@@ -17,11 +17,6 @@
 
 ***
 
-# UI/UX Designer:
-* Access to planned wireframes and other resources like used images in web-frontend or mobile-frontend upon completion so the frontend can be constructed effectively in a proper way once the work of UI/UX Designer is done
-
-***
-
 # Java Architect:
 * Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
 * Merge `feature-branch` to `master-branch` as a **2nd approver**
