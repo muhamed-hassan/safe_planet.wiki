@@ -57,14 +57,6 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td>UI/UX Designer</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
-
-  <tr>
     <td>Scrum Master (Team Lead)</td>
     <td>Board of Management</td>
     <td></td>
