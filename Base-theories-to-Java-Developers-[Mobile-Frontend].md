@@ -42,7 +42,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
   - [XML](https://en.wikipedia.org/wiki/XML)
-  - [Mobile elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-UI-UX-Designer#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
+  - [Mobile elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-references-for-user-experience#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
 
 * [Android development](https://github.com/muhamed-hassan/safe_planet/wiki/Android-Development-Basics)
 
