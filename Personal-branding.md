@@ -26,7 +26,6 @@
   - Linux servers administration
   - Windows servers administration
   - Software analysis
-  - User interface design
   - Network engineering 
 
 * YouTube channel to demonstrate your ability in explaining topics related to your specialization
@@ -38,7 +37,6 @@
   - Linux servers administration
   - Windows servers administration
   - Software analysis
-  - User interface design
   - Network engineering
 
 * Posting over [linkedIn](https://www.linkedin.com/) or [twitter](https://x.com/) things related to information technology industry.
@@ -50,7 +48,6 @@
   - Linux servers administration
   - Windows servers administration
   - Software analysis
-  - User interface design
   - Network engineering
 
 ***
