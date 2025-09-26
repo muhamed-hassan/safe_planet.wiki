@@ -4,7 +4,7 @@
 
 * [User experience design](https://en.wikipedia.org/wiki/User_experience_design)
 
-* [Digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing)
+* [User interface design](https://en.wikipedia.org/wiki/User_interface_design)
 
 * [Software localization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 
