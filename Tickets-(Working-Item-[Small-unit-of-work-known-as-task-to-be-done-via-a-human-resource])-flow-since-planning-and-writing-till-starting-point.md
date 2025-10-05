@@ -5,8 +5,8 @@
 ### The process can be enhanced further by extracting out some work to a more specialized corporates: 
 
 * System analysis
-* UI/UX design for web frontend => web-frontend development
-* UI/UX design for mobile frontend => mobile-frontend development
+* web-frontend development
+* mobile-frontend development
 
 ***
 ***
