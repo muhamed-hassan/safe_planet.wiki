@@ -25,6 +25,8 @@
 
 ***
 
+![Phases-of-sdlc](https://github.com/user-attachments/assets/3c3034a8-ecfb-4cf4-bcfc-a3a2accac2b7)
+
 Must to read: [SDLC](https://en.wikipedia.org/wiki/Systems_development_life_cycle)
 
 A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable unit` based on the **seniority level** of the human resource AKA [title](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters#title-mental-model).
