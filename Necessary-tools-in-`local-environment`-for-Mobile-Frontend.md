@@ -1,3 +1,5 @@
+![montanas-nevadas-en-el-bosque-9792](https://github.com/user-attachments/assets/18741afa-fb4a-46b1-92d5-62c510b8a23d)
+
 * [Android Studio IDE](https://github.com/muhamed-hassan/safe_planet/wiki/Download-android%E2%80%90studio-IDE)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
