@@ -68,3 +68,6 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/JavaScript-web-frontend-development-theories) is recommended in action
+
+![autumn-in-switzerland-uhd-4k-wallpaper](https://github.com/user-attachments/assets/35b3b8e3-6fb7-456c-955f-750d17a11838)
+
