@@ -30,3 +30,8 @@ Your title is Scrum Master (Team Lead)
 ***
 
 Another useful [reference](https://www.wikihow.com/Deal-with-Workplace-Bullying-and-Harassment) to handle mother fuckers properly.
+
+***
+
+![tim-stief-169209](https://github.com/user-attachments/assets/889464ee-f25f-4232-8b3c-82aab7bda731)
+
