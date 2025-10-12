@@ -1,3 +1,5 @@
+![switzerlands-mountains-zermatt](https://github.com/user-attachments/assets/c4b1785a-65d6-4b59-91b6-d14f6025be86)
+
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
 
 * What is a [file-system](https://en.wikipedia.org/wiki/File_system)?
