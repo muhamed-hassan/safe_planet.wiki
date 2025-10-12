@@ -1,3 +1,5 @@
+![montanas-llenas-de-nieve-bajo-las-estrellas-8591](https://github.com/user-attachments/assets/d492e589-790f-4245-8220-b90c44c52ee5)
+
 * [NodeJS](https://nodejs.org/en)
   - Download Node.js (LTS)
 
