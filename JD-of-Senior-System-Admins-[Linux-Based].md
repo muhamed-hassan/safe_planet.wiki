@@ -1,4 +1,6 @@
-### [Job Description](https://en.wikipedia.org/wiki/Job_description)
+![lauterbrunnen_valley_in_swiss_jungfrau_alps_switzerland_4k_8k_hd_travel](https://github.com/user-attachments/assets/f7615ea4-680e-4e8c-8e37-c3c3e552f128)
+
+# [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
 * construct the underlying infrastructure to host the platform/solution/system effectively on a [bare metal](https://en.wikipedia.org/wiki/Bare_machine) hardware upon finalizing the design given via the `Java Architect` and 
 * planning the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) and
