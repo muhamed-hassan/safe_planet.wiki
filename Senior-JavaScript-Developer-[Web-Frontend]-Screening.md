@@ -1,3 +1,5 @@
+![Ski-and-Smowboard-School-in-Zermatt](https://github.com/user-attachments/assets/d72eb225-45d5-41f7-a3d5-ae20f45ae9dc)
+
 * Re-iterate over [junior level questions](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
 
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
