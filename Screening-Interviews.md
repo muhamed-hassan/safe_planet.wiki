@@ -78,3 +78,6 @@ Not based on the fucken-ass 🤡 which is used via the [sick team](https://githu
 ***
 
 # [How to notify your network on linkedin that you're searching for a job as a fresh grad in a professional manner using various ways ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-notify-your-network-on-linkedin-that-you're-searching-for-a-job-as-a-fresh-grad-in-a-professional-manner-using-various-ways:)
+
+![photo-1530878902700-5ad4f9e4c318](https://github.com/user-attachments/assets/1559fa6a-ad63-48dc-ae9d-99d41673f548)
+
