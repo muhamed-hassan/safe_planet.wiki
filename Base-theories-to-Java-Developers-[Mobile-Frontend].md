@@ -109,3 +109,6 @@ Besides manufacturing small-[touch-screen](https://en.wikipedia.org/wiki/Touchsc
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-mobile-frontend-development-theories) is recommended in action
+
+![418459](https://github.com/user-attachments/assets/64ef4919-fd78-4dea-a03d-72b6308eb53b)
+
