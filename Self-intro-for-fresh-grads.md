@@ -56,8 +56,15 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 ***
 ***
 
-## Example:
+# Example:
 
 I'm a fresh graduate from faculty of engineering, oxford university, computer science major, class 2090.
 
-I'm a junior java developer specialised in java backend development.
+I'm a junior java developer specialized in java backend development.
+
+***
+
+![winter-snow-desktop-9r7xt2hg7jllihbh](https://github.com/user-attachments/assets/2ab30bbc-aada-48a5-9e0a-6f911f8c53fd)
+
+
+
