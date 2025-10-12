@@ -1,3 +1,5 @@
+![shveycariya-alpy-switzerland](https://github.com/user-attachments/assets/8da7b04b-2d57-44ac-a507-b7b6fa48de5f)
+
 * Re-iterate over [junior level questions](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BBackend%5D-Screening)
 
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
