@@ -9,3 +9,7 @@
 It's recommended to be **1 month (4 weeks)**
 
 Also, Take into consideration [Code-Freeze-Period](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment) if manual deployment is adopted
+
+***
+
+![pexels-eberhardgross-1004665](https://github.com/user-attachments/assets/637242c7-d304-4ff7-9d28-ffc16be84454)
