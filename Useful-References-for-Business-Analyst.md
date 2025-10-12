@@ -22,3 +22,6 @@
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/System-analysis-theories) is recommended in action
+
+![Shutterstock_376639162](https://github.com/user-attachments/assets/18a6da6a-d157-41f5-9327-120ec22eedfe)
+
