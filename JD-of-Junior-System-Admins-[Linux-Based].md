@@ -1,4 +1,6 @@
-### [Job Description](https://en.wikipedia.org/wiki/Job_description)
+![mountain-peak-snow-3440x1440-10988](https://github.com/user-attachments/assets/a51894b7-0300-4f50-873d-5c52aa9f2ab5)
+
+# [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
 * preparing VMs or containers with required software as installing the runtime of apps and
 * implementing the [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD) and
