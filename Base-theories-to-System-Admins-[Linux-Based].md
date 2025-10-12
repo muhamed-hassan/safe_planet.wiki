@@ -127,3 +127,6 @@ Please visit those links: [`link-1`](https://github.com/muhamed-hassan/internal-
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories) is recommended in action
+
+![mountain-range-switzerland-uhd-4k-wallpaper](https://github.com/user-attachments/assets/58fcb3fe-1540-44cc-9faa-4ba64ff5590c)
+
