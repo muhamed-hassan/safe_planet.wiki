@@ -22,3 +22,7 @@ Other stuff which didn't discussed shall be postponed to the next day.
 EOD to avoid draining their morning energy.
 
 Keep them muted unless there is a need to talk to avoid background noise and distraction.
+
+***
+
+![pexels-eberhardgross-858115](https://github.com/user-attachments/assets/fc74699f-78cf-416a-9f54-161df1a88024)
