@@ -63,6 +63,8 @@
 ***
 ***
 
-### Hiring system connected to university:
+# Hiring system connected to university:
 
 In action, when a **`hiring system`** is established, you will use a drop-down-list (menu) to select the required title that is get filled from the **`ministry of manpower`**.
+
+![thumb-1920-1271701](https://github.com/user-attachments/assets/4fdbf45e-fe37-428c-a81b-56b29f9a541c)
