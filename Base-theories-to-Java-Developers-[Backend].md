@@ -55,3 +55,6 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories) is recommended in action
+
+![27792_16x9](https://github.com/user-attachments/assets/79134173-2e0e-4f3e-83d0-a98ba06b3292)
+
