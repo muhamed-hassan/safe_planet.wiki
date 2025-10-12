@@ -1,4 +1,6 @@
-### [Job Description](https://en.wikipedia.org/wiki/Job_description)
+![1343531](https://github.com/user-attachments/assets/6ec3914c-f2cb-43fa-b758-d8503294de67)
+
+# [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
 * applying technical design tasks delivered to him/her via the `Java Architect` like connecting backend-components with DB and MB
 * [structuring the backend-component's layers](https://github.com/muhamed-hassan/safe_planet/wiki/Structuring-the-component's-layers)
