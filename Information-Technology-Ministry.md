@@ -22,3 +22,8 @@ Labor inside this ministry shall be an educated staff who having a legal PHD deg
 ***
 
 Working in `information-technology` field shall be based on science not a drag-drop profession based on toys came to light as a paranormal phenomena from the barbarians witchers who did not even attend the school and have fake money and can buy things that do not fit their social state which belongs to slaves uncontacted people. 
+
+***
+
+![vn2lRD](https://github.com/user-attachments/assets/918950d8-badb-43b1-953b-0d9b98e9000b)
+
