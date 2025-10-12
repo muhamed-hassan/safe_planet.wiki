@@ -1,4 +1,6 @@
-## [Notes regarding mandatory Code freeze stage.](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment)
+![norway-tromso-tos-snow-mountains-fjord-sas](https://github.com/user-attachments/assets/38904e33-c28e-4a13-a097-dc7b36457f48)
+
+# [Notes regarding mandatory Code freeze stage.](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment)
 
 ### Using one of them:
 
