@@ -1,3 +1,5 @@
+![snow-capped](https://github.com/user-attachments/assets/64b34e32-bc10-4485-b605-3b2ac4831209)
+
 * Re-iterate over [junior level questions](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
