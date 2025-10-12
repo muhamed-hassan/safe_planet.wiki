@@ -73,3 +73,7 @@
 So, why the fuck the **`ministry-of-emigration`** do exist ??? why those mercenaries bring thieves to a country while its own people still suffering from bad living circumstances !!!
 
 **`FYI:`** You can travel to another country ONLY through the legal channels in your home country for job purposes ONLY as working in governmental entities as dispatching [military](https://en.wikipedia.org/wiki/Military) units under the umbrella of [UN](https://en.wikipedia.org/wiki/United_Nations), or attending global conferences if you're working in any kind of ministries to be up to date of global changes. So do not mix the current shit that has been made via the fucken [**private-sector**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) with legal ones as the above case.
+
+***
+
+![1131780-amazing-switzerland-wallpaper-1920x1080-free-download](https://github.com/user-attachments/assets/e02ead94-610c-4b6e-8dbb-ea7cb5be03ac)
