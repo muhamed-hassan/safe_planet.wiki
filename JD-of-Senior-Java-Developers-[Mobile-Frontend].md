@@ -1,4 +1,6 @@
-### [Job Description](https://en.wikipedia.org/wiki/Job_description)
+![clear-sky-after-snow-wall-mural](https://github.com/user-attachments/assets/f3399bc1-2473-46c7-ad92-9286665eb89a)
+
+# [Job Description](https://en.wikipedia.org/wiki/Job_description)
 
 * design mobile user interface with a proper user experience using wireframes 
   - transform the paper based templates effectively into an electronic form
