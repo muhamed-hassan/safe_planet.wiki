@@ -4,6 +4,8 @@
 
 [Imperialism ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://en.wikipedia.org/wiki/Imperialism) is a bad word ⚠ that is considered a disgrace 💩 to both [united kingdom ✅](https://en.wikipedia.org/wiki/United_Kingdom) and [united states ✅](https://en.wikipedia.org/wiki/United_States), this fucken word shall not be tied to those countries because their name is clean ✅ 🌍 💯 from the doings of the gangs of imperialism. Just watch their contribution under the umbrella of [united nations 🌍](https://en.wikipedia.org/wiki/United_Nations) as any other country whether on civilian or military level.
 
+Terrorists of **IMPERIALISM ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are the root cause of hiding behind countries like USA, UK and others in Europe by misusing their currencies in global trade between countries as using USD, GBP and EUR - while they shall use something specific made by UN for global trade between countries as `currency X` for instance that doesn't belong to any country under the supervision of UN.
+
 * Sluts of imperialism that are living in a fantasy world that beaten up upon identification like crazy homeless gangs:
   - [Mother fuckers of MNC ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Mother-fuckers-of-mnc)
   - [Transgenders 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Transgenders)
