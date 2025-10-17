@@ -45,6 +45,12 @@ Simply because we need to ease the usage of the systems that will be built by fi
 
 ![basic-system-settings-ui-elements-kit-editable-isolated-components-navigation-web-design-widget-pack-for-mobile-app-software-with-light-theme-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/a47f2def-a870-4ead-9d44-02136b4d8f4f)
 
+![0_rLebG8BUuvvLomBx](https://github.com/user-attachments/assets/7a2b0e48-d1df-4589-8656-6dbc65f46453)
+
+![android-mockup-tool-hero-v2](https://github.com/user-attachments/assets/98a185d2-4164-4ba5-897f-906eafffc5be)
+
+![Paper-Mobile-App-Mockup](https://github.com/user-attachments/assets/63415104-9c95-4c1a-8777-2772415de01d)
+
 ***
 ***
 
