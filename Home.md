@@ -141,6 +141,12 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 **`Hint:`** Ministry of information technology should be accountable for this shit 💩 in front of [judicial system 👨‍⚖️ 📝 ⚖](https://en.wikipedia.org/wiki/Justice) where governmental entities are punished for this kind of terrorism because it should have fagot terrorists to give some sort of licenses for those fagot terrorists in the industry to cause a damage to the society in that way. 
 
 ***
+
+**Systems ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** that expose user's data should not be monitored ❌ from army and police as linkedin and facebook globally 🌍 or even be built ❌.
+
+Other bad examples ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌ of such fucken systems: Instagram, twitter, Snapchat, ..., etc.
+
+***
 ***
 
 استغلال القدرات العسكرية المتلقاة من قبل الأجهزة الأمنية للعسكريين يعد خرق للنظام وواجب اعدامهم من قبل اى فرد فى المجتمع حين التعرف عليه على حسب مرحلة خطورة الحيوان المنشق او إبلاغ الشرطة فورا.
