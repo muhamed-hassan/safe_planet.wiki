@@ -12,3 +12,7 @@ It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org
 * Display 🖥 (READ) data according to a certain authorization-level OR it's just belongs to the user itself.
 
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/229341053-35f823a6-1c6a-4081-9f4e-cd99fd9c6db7.jpg)
+
+***
+
+![782727-Lindeman-Lake-Chilliwack-Lake-Provincial-Park-British-Columbia](https://github.com/user-attachments/assets/7d811abb-d1bc-4a08-beec-eeca351edc32)
