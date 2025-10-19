@@ -7,3 +7,7 @@ It's recommended to install the Message-broker-App inside a Linux [VM](https://e
 It's recommended to use a disk storage from [**`SSD`**](https://en.wikipedia.org/wiki/Solid-state_drive) type.
 
 ![GVST2NgWkAAlTgG](https://github.com/user-attachments/assets/c0afefc7-06c6-4b5e-88ba-c29f930b507a)
+
+***
+
+![825987-large-island-wallpaper-1920x1080-meizu](https://github.com/user-attachments/assets/8592f1e6-ff43-4728-aa2d-812810c68b76)
