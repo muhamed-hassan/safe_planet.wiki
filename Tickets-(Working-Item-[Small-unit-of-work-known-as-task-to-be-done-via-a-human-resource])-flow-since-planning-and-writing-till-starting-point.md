@@ -38,6 +38,10 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 # [Project management in software manufacturing](https://github.com/muhamed-hassan/safe_planet/wiki/Project-management-in-software-manufacturing)
 
 ***
+
+# [Kanban board](https://github.com/muhamed-hassan/safe_planet/wiki/Kanban-board)
+
+***
 ***
 
 `Business Analyst:` Starting analysis and doing necessary diagrams ([use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [activity diagram](https://en.wikipedia.org/wiki/Activity_diagram), ..., etc), collected templates of used paper-forms, ..., etc.
