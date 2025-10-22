@@ -1,0 +1,1 @@
+# What is the [Kanban board](https://en.wikipedia.org/wiki/Kanban_board)?
