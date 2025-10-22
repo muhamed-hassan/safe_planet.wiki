@@ -52,7 +52,7 @@ A specialized software shall be made of [Microsoft technologies](https://en.wiki
 ***
 ***
 
-`Business Analyst:` Starting analysis and doing necessary diagrams ([Use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [Data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [Component diagram](https://en.wikipedia.org/wiki/Component_diagram), ...), then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).  
+`Business Analyst:` Starting analysis and doing necessary diagrams ([Use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [Data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), ..., etc), then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).  
 
 |
 
