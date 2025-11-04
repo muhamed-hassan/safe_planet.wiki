@@ -13,7 +13,6 @@
 * [Software architecture](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components)
 * [Legal and ethical development specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [System administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-* [Software deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 * [Tickets flow AKA industrial software manufacturing process](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point)
 * [Sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) 
 * [Human resources planning to the software-development-unit](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit))
