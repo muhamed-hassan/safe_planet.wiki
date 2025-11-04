@@ -18,7 +18,7 @@ Finally if you did not reach to a proper punishment to that person, then you hav
 
 ### Example that utilizes this [organization-chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#organization-chart)
 
-Your title is Scrum Master (Team Lead)
+Your title is **`Java architect (Team Lead)`**
 
 **Normal case:** report the complaint to CTO 
 
