@@ -39,4 +39,4 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 
 # [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
 
-![Unit Chart  Java backend - software development unit](https://github.com/user-attachments/assets/2b86bb9b-8af2-468f-bc69-dd430669adb9)
+![Unit Chart  Java backend - software development unit](https://github.com/user-attachments/assets/816a5d58-02a8-4adf-87e8-0c1f990dee9c)
