@@ -71,6 +71,10 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 * [Mobile-frontend-example-5](https://github.com/muhamed-hassan/Mobile-frontend-example-5)
 
 ***
+
+**`Application packaging format:`** [.apk](https://en.wikipedia.org/wiki/Apk_(file_format))
+
+***
 ***
 
 # Samples of usage to android technology:
