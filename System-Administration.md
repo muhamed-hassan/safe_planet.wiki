@@ -35,6 +35,10 @@ System administration tools ([VMware](https://www.vmware.com), [Docker](https://
 
 ***
 
+What is [software deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)?
+
+***
+
 Do not use all things in the world to make something up and running properly mate 😇, it's not a [fucken magical show](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents). Just do a plan with the available resources on the table, then start apply using science not a [fucken magical show](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents). Choose wisely 🧠. There is NO 1 magical solution which fits all world problems. The presentation which I just wrote depicts the evolvement of VMs into Containers but this doesn't less rate the value of VMs. Regardless of this evolvement, we still can have an added value using VMs. Always think wisely 🧠 and take enough time ⌛ to know the possible outcomes which results from your way of thinking. Which means don't be a [fucken sheep 🐑](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 It's recommended to read a bit about bash scripts, [YAML files](https://en.wikipedia.org/wiki/YAML) and [JSON files](https://en.wikipedia.org/wiki/JSON).
