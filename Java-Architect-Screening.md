@@ -15,3 +15,8 @@
 * What is the difference between [authentication](https://en.wikipedia.org/wiki/Authentication) and [authorization](https://en.wikipedia.org/wiki/Authorization)?
 
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
+
+***
+
+![970961-forest-trees-autumn-hd-wallpaper](https://github.com/user-attachments/assets/3f058ba0-9c79-4418-906c-a0c62e99fc06)
+
