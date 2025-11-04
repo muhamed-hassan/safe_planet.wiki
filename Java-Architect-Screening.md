@@ -1,3 +1,7 @@
+* What do you know about [management](https://en.wikipedia.org/wiki/Management)?
+
+* What do you know about [people's management](https://en.wikipedia.org/wiki/People_Management)?
+
 * Re-iterate over [senior level questions](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BBackend%5D-Screening)
 
 * What are the [architectural components](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#common-components) besides explaining each one of them?
