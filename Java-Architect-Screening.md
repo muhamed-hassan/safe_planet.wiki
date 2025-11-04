@@ -1,3 +1,5 @@
+* What do you know about [leadership](https://en.wikipedia.org/wiki/Leadership)
+
 * What do you know about [management](https://en.wikipedia.org/wiki/Management)?
 
 * What do you know about [people's management](https://en.wikipedia.org/wiki/People_Management)?
