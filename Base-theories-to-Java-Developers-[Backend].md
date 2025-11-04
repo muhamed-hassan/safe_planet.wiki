@@ -52,6 +52,10 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 * [RESTful API](https://github.com/muhamed-hassan/customer-service-api)
 
 ***
+
+**`Application packaging format:`** [.jar](https://en.wikipedia.org/wiki/JAR_(file_format)) and [.war](https://en.wikipedia.org/wiki/WAR_(file_format))
+
+***
 ***
 
 # This [`academic version`](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Java-backend-development-theories) is recommended in action
