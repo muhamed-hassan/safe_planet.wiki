@@ -2,23 +2,27 @@
 
 ***
 
-1. [Faculty of Commerce ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
+* [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
-2. [Useful references for commerce undergraduates ✅ 💯 🌍](https://github.com/muhamed-hassan/useful-references-for-commerce-undergraduates)
+* [Information technology ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
 
-3. [University scientific materials ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/University-Scientific-Materials)
+* [Faculty of Commerce ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
 
-4. [Annual announcements regarding housing ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing)
+* [Useful references for commerce undergraduates ✅ 💯 🌍](https://github.com/muhamed-hassan/useful-references-for-commerce-undergraduates)
 
-5. [syndicates love stories ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
+* [University scientific materials ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/University-Scientific-Materials)
 
-6. [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
+* [Annual announcements regarding housing ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing)
 
-7. [The Illegal existence of the surveillance cameras ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
+* [Syndicates love stories ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/syndicates-love-stories)
 
-8. [Public‐taxi‐service issue ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
+* [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
-9. [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
+* [The Illegal existence of the surveillance cameras ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/The-Illegal-existence-of-the-surveillance-cameras)
+
+* [Public‐taxi‐service issue ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
+
+* [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
 
 
 
