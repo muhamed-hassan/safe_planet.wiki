@@ -159,7 +159,11 @@ v   |
 
 ***
 
-At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Scrum Master (Team Lead)` found done tickets, then he/she has to transition it to **`Completed`** state.
+`Java architect` is responsible of following up with the work-buffer of the team members.
+
+He shall assign the **`Open`** tickets at the beginning of the sprint to team members, then following them up till the end of the sprint. And doing the same at each sprint.
+
+At the end of the [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint), when the `Java architect` found **`Done`** tickets, then he has to transition it to **`Completed`** state.
 
 Development work is stopped during the **week** of demonstrating periodical finished work to the client.
 
