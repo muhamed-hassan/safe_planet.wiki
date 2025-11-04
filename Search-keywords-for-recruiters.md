@@ -22,8 +22,6 @@
 
 * Product Owner => `Product Owner`
 
-* Scrum Master (Team Lead) => `Scrum Master`, `Team Lead`
-
 * Project Manager => `Project Manager`
 
 * CTO/Engineering Manager/Head Of Software Development => `CTO`
@@ -53,8 +51,6 @@
 * Business Analyst
 
 * Product Owner
-
-* Scrum Master (Team Lead)
 
 * Project Manager
 
