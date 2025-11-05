@@ -4,3 +4,16 @@
 
 # Duties:
 
+* Acts as a team leader
+
+* Implement the system architecture beside possible future integration plans with other systems
+
+* Filling the product's backlog of technical type
+
+* Responsible of following up with the work-buffer of the team members
+  - assigning **`Open`** tickets to them
+  - acts as a 2nd approver in code-review process 
+
+
+
+
