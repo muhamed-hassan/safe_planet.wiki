@@ -188,7 +188,7 @@ When the ticket's state is **`Done`**, then a human resource can have a new tick
 
 ***
 
-Attach `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]` output to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
+Attach `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]` output of **UI design phase** to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
 
 ***
 ***
