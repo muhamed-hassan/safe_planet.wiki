@@ -5,6 +5,10 @@
 [Mandatory prerequisites](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Architect) for effective `Java Architect`.
 
 ***
+
+[**`JD of Java Architect`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Java-Architect)
+
+***
 ***
 
 ## [`Desktop computer (Windows OS based) with 32 G RAM, i7 CPU and 250 G SSD`](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers#newcomers-shall-have)
