@@ -172,7 +172,7 @@ Development work is stopped during the **week** of demonstrating periodical fini
 
 ### `Demo`nstrations:
 
-Ticket state to mark it as **`Completed`** at the end of each sprint via the `Scrum Master (Team Lead)`, so the `Product Owner` can start periodical demos according to the completed tickets effectively. It is considered as an indicator of completion and delivery.
+`Product Owner` start periodical demos of the **`Completed`** tickets. It is considered an indicator of completion and delivery.
 
 Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
 
