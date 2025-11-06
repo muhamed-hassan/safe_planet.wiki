@@ -31,6 +31,7 @@
 * [Systems Design](https://en.wikipedia.org/wiki/Systems_design)
   - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
   - [Software architecture](https://en.wikipedia.org/wiki/Software_architecture)
+    - [C4 model](https://c4model.com/)
   - [Architectural Patterns](https://en.wikipedia.org/wiki/Architectural_pattern)
     - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
     - [Fundamentals of Software Architecture](https://drive.google.com/file/d/19_Qy0Kib2ILpgchnwY9nDmd5oNLTrQwC/view?usp=sharing)
