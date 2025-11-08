@@ -4,6 +4,8 @@
 
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
 
+* Why we might need to use inner-join in SQL?
+
 * What is [JSON](https://en.wikipedia.org/wiki/JSON)?
 
 * What is [regular expressions](https://en.wikipedia.org/wiki/Regular_expression)?
