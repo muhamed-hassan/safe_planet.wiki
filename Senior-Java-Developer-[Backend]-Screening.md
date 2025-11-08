@@ -4,8 +4,6 @@
 
 * What is the [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level?
 
-* What is the difference between [DDL](https://en.wikipedia.org/wiki/Data_definition_language) and [DML](https://en.wikipedia.org/wiki/Data_manipulation_language) in [SQL](https://en.wikipedia.org/wiki/SQL) with an example?
-
 * What is [JSON](https://en.wikipedia.org/wiki/JSON)?
 
 * What is [regular expressions](https://en.wikipedia.org/wiki/Regular_expression)?
