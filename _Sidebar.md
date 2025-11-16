@@ -1,3 +1,8 @@
+[Superheroes that protects the planet 🌍🌎🌏 in movies 😂 😉 😜 🥳 ✌️ 🧠 💪 🎉 🚀](https://github.com/muhamed-hassan/safe_planet/wiki/Superheroes-in-movies)
+
+***
+***
+
 # [Legal working conditions globally as a HUMAN ✅ 💯 🌍 💪 👌 😇 🎅 ✌](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)
 
 ***
