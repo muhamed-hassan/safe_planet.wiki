@@ -21,8 +21,7 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 ***
 
 * `CTO/Engineering Manager/Head Of Software Development` => 1
-* `Business Analyst` => 1
-* `Product Owner` => 1
+* `Business Analyst` => 5
 * `Project Manager` => 1
 * `Java Architect` => 1
 * `Junior Java Developer [Backend]` => 5
