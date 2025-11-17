@@ -61,8 +61,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
     - [Create a bootable USB stick with Rufus on Windows](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
     - [Install Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server#1-overview) => Select using a bootable USB stick one
 
-* Deployment automation:
-  - What is a [CI/CD pipeline](https://en.wikipedia.org/wiki/CI/CD)
+* [Deployment automation](https://github.com/muhamed-hassan/ci-cd-template)
 
 ***
 
@@ -85,8 +84,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * VMware
   - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
   - [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
-
-* [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
 
 ***
 
