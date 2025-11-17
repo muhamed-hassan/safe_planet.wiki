@@ -13,7 +13,8 @@
 ***
 
 # Business Analyst:
-* Access to all analysis and diagrams which have been done so far to be able to start filling the backlog with the Product Owner and the Java Architect
+
+* Access to all analysis and diagrams which have been done so far to be able to start filling the backlog via the `Java Architect`
 
 ***
 
