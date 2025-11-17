@@ -28,7 +28,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
-* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+* [Software development](https://en.wikipedia.org/wiki/Software_development)
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
