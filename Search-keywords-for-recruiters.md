@@ -20,8 +20,6 @@
 
 * Business Analyst => `Business Analyst`
 
-* Product Owner => `Product Owner`
-
 * Project Manager => `Project Manager`
 
 * CTO/Engineering Manager/Head Of Software Development => `CTO`
@@ -49,8 +47,6 @@
 * Junior System Admin [Linux Based]
 
 * Business Analyst
-
-* Product Owner
 
 * Project Manager
 
