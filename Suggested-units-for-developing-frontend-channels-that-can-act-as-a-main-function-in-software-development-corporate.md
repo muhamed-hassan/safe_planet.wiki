@@ -1,9 +1,9 @@
 # web-frontend development
 
-![Unit Chart  web-frontend - software development unit](https://github.com/user-attachments/assets/72dcbe8a-655d-4263-90e2-51ad5dcdaaaa)
+![Unit Chart  web-frontend - software development unit](https://github.com/user-attachments/assets/643ad45e-2798-4cea-8757-7918b2603f02)
 
 ***
 
 # mobile-frontend development
 
-![Unit Chart  mobile-frontend - software development unit](https://github.com/user-attachments/assets/74f5ceab-7392-49e1-aa47-81d1863ec3a4)
+![Unit Chart  mobile-frontend - software development unit](https://github.com/user-attachments/assets/a6cf5479-9643-46d4-af82-104a44326945)
