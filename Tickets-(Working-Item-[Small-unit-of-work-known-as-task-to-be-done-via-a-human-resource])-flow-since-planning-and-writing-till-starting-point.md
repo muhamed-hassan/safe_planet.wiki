@@ -74,7 +74,7 @@ v
 
 ## The ticket state is `OPEN`
 
-* `Product Owner`: 
+* `Business Analyst`: 
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details
 * `Java Architect`: Technical type tasks 
   - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
@@ -172,9 +172,9 @@ Development work is stopped during the **week** of demonstrating periodical fini
 
 ### `Demo`nstrations:
 
-`Product Owner` start periodical demos of the **`Completed`** tickets. It is considered an indicator of completion and delivery.
+`CTO` start periodical demos of the **`Completed`** tickets. It is considered an indicator of completion and delivery.
 
-Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `Product Owner` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
+Periodical demos to the client at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) via the `CTO` on the `testing environment` before moving to production upon completion and double checking the full demo on `production environment` as well with tea ☕ and biscuits 🍪.
 
 ![set-of-circle-percentage-diagrams-from-0-to-100-percent-infographic-colored-indicator-green-to-red-free-vector](https://github.com/muhamed-hassan/safe_planet/assets/17825804/773f6239-2395-429a-bcaf-d9d3fcd747ea)
 
