@@ -49,14 +49,6 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td>Product Owner</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
-
-  <tr>
     <td>Project Manager</td>
     <td>CTO</td>
     <td>Board of Management</td>
