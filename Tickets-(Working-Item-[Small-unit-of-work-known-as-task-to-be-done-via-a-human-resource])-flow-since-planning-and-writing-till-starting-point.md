@@ -4,7 +4,6 @@
 
 ### The process can be enhanced further by extracting out some work to a more specialized corporates: 
 
-* System analysis
 * [web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Suggested-units-for-developing-frontend-channels-that-can-act-as-a-main-function-in-software-development-corporate#web-frontend-development)
 * [mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Suggested-units-for-developing-frontend-channels-that-can-act-as-a-main-function-in-software-development-corporate#mobile-frontend-development)
 
