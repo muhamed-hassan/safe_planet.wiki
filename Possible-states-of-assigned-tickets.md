@@ -42,4 +42,4 @@
 
 # `6 - finalizing tickets that will be demonstrated to the client:`
 
-![6 finalizing tickets that will be demonstrated to the client](https://github.com/muhamed-hassan/safe_planet/assets/17825804/fc0ce0bf-b841-4734-a7ea-832892d35aad)
+![6 finalizing tickets that will be demonstrated to the client](https://github.com/user-attachments/assets/fdb6441f-21cc-41a1-8c04-dfe4e3dbb649)
