@@ -73,7 +73,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [Efficient Linux at the Command Line](https://github.com/muhamed-hassan/safe_planet/files/10715667/Efficient.Linux.at.the.Command.Line.pdf)
   - [Linux terminal tips](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-Terminal-Tips)
   - [Mastering Ubuntu Server](https://drive.google.com/file/d/128U_aNtVdFC59_BQ3D8ufThaewFpiIAo/view?usp=sharing)
-  - [Beginning Ubuntu LTS Server Administration.pdf](https://github.com/user-attachments/files/19587396/Beginning.Ubuntu.LTS.Server.Administration.pdf)
+  - [Beginning Ubuntu LTS Server Administration](https://github.com/user-attachments/files/19587396/Beginning.Ubuntu.LTS.Server.Administration.pdf)
 
 * [Information technology benefits and usages in our life - wiki](https://en.wikipedia.org/wiki/Information_technology)
 
