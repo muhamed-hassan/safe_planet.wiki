@@ -86,8 +86,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
   - [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
 
-* [Effective DevOps. Building a Culture of Collaboration, Affinity, and Tooling at Scale](https://github.com/muhamed-hassan/safe_planet/files/10715665/Effective.DevOps.Building.a.Culture.of.Collaboration.Affinity.and.Tooling.at.Scale.pdf)
-  - [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
+* [CI/CD Template](https://github.com/muhamed-hassan/ci-cd-template)
 
 ***
 
