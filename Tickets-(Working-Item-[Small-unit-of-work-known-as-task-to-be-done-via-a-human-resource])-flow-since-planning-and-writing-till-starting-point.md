@@ -1,6 +1,6 @@
 # Overview on software manufacturing process:
 
-![overview on software manufacturing process](https://github.com/user-attachments/assets/99cf557b-8177-4e1c-af23-058e4d711973)
+![overview on software manufacturing process](https://github.com/user-attachments/assets/9d176aa1-377a-4f56-9559-d298aef4f63a)
 
 ### The process can be enhanced further by extracting out some work to a more specialized corporates: 
 
