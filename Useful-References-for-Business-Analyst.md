@@ -1,8 +1,8 @@
 # Theories:
 
-* [Systems Analysis](https://en.wikipedia.org/wiki/Systems_analysis)
+* [Systems analysis](https://en.wikipedia.org/wiki/Systems_analysis)
 
-* [Software Engineering](https://en.wikipedia.org/wiki/Software_engineering)
+* [Software development](https://en.wikipedia.org/wiki/Software_development)
 
 * Considering [information privacy](https://en.wikipedia.org/wiki/Information_privacy) usage while collecting data
 
