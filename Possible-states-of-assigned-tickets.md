@@ -14,13 +14,13 @@
 
 ***
 
-# `3-a Product's backlog filling:`
+# `3-a Backlog filling:`
 
-![3-a Product's backlog filling](https://github.com/user-attachments/assets/ceb3ed3f-dfa0-48c7-9485-c66a86f8eeb4)
+![3-a Backlog filling](https://github.com/user-attachments/assets/ceb3ed3f-dfa0-48c7-9485-c66a86f8eeb4)
 
-# `3-b Product's backlog filling:`
+# `3-b Backlog filling:`
 
-![3-b Product's backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/901214fa-fcef-4eb3-b2f2-2f810b179642)
+![3-b Backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/901214fa-fcef-4eb3-b2f2-2f810b179642)
 
 ***
 
