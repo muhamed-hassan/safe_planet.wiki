@@ -75,7 +75,7 @@ v
 
 ## Those 2 points occurs in parallel
 
-## Then the `next state` can be started which is [Product's backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
+## Then the `next state` can be started which is [backlog](https://en.wikipedia.org/wiki/Product_backlog) filling via:
 
 ## The ticket state is `OPEN`
 
