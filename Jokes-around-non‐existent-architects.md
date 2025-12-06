@@ -8,6 +8,8 @@ Beware of the [bullshit 💩 of java architect roadmaps 🏳️‍🌈](https://
 
 Do you work in a [**legal-manner**](https://www.youtube.com/watch?v=mB1aKom35XI&pp=ygUYcHV0IHRoYXQgc2hpdCBzbG93bW90aW9u) or for the favor of terror groups?? Think well 😇.
 
+Why brining the shit 💩 to the system under development by choosing countryside savage dogs 🤪 🤡 🏳️‍🌈 as employees and stealing the money ❌ later under the term of ["PERFORMANCE TUNING ☠"](https://github.com/muhamed-hassan/safe_planet/wiki/Performance-tuning-bullshit)
+
 ***
 
 # Some of shitty 💩 🤪 🤡 🏳️‍🌈 samples:
