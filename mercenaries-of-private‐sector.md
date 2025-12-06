@@ -22,6 +22,31 @@ Terrorists of **IMPERIALISM ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are t
   - [Drug dealers 🚬 🏳️‍🌈](https://en.wikipedia.org/wiki/Illegal_drug_trade)
   - [Warlords ✡️ 💩 🤡 🏳️‍🌈](https://en.wikipedia.org/wiki/Warlord)
   - [Weapons of the thugs inside those fucken illegitimate corporates 💩 🤡 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Non%E2%80%90sense-bullshit-of-martial-arts)
+  - [GERMAN-NAZI-PARTY ✝ => (prostitution club)](https://en.wikipedia.org/wiki/Nazi_Party) 🏳️‍🌈 🏴‍☠️
+    - Tech corporations ✡️ 🏳️‍🌈 💩 which acts as a terror interface of re-cycling fake money into the local economy. Besides employing uneducated thugs that are used into protests.    
+  - [INDIAN-HINDUS => (primitive creatures)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india) 🏳️‍🌈 🏴‍☠️ 🐷 🍾 🍼 🎰 🎲
+  - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
+    - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
+  - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
+  - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧    
+    - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)   
+  - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
+    - [hackers 🤖](https://github.com/muhamed-hassan/one_system_security_poc/wiki/hackers-scandals) ❌
+    - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
+  - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
+    - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
+      - Why they use this [term ✡️ 🏳️‍🌈 🤡](https://en.wikipedia.org/wiki/Royal_family) to describe their slaves per country, the proper name is global terrorists !!!???
+        - Do they have a registration papers as citizen do !!!???
+    - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
+    - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
+      - [✡️ Islamic 🧿 📿 terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Islamic_terrorism)
+        - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) ✡️ 🏴‍☠️ ⚧
+      - [✡️ Christian ✝ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Christian_terrorism)
+        - [Knights ✝ templar 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Knights_Templar)
+        - [masons ✝ 🤡](https://en.wikipedia.org/wiki/Freemasonry)
+        - [la mafia ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Sicilian_Mafia)
+        - [Группа Вагнера ✝ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Wagner_Group)
+        - [CÁRTELES DE LA DROGA EN SUDAMÉRICA ✝](https://en.wikipedia.org/wiki/Drug_cartel) 🏴‍☠️ 🏩 🎠
 
 * [The mastermind of private corporations](https://github.com/muhamed-hassan/safe_planet/wiki/The-mastermind-of-private-corporations)
 
