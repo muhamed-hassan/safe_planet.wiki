@@ -70,16 +70,19 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 ***
 
-# [Notes regarding `Testing Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22)
+# [Software environment types](https://github.com/muhamed-hassan/safe_planet/wiki/Software-environment-types)
 
-***
+### Notes regarding different hosting environments:
 
-# [Notes regarding `Production Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
+* [`Testing Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22)
+
+* [`Production Environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
 
 ***
 ***
 
 # Below examples is segment based:
+
 * [Example 0](https://github.com/muhamed-hassan/customer-service-api)
 * [Example 1](https://github.com/muhamed-hassan/system_integration_poc)
 * [Example 2](https://github.com/muhamed-hassan/messaging-poc)
