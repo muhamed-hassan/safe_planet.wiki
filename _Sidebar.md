@@ -12,6 +12,8 @@
 
 ***
 
+### Software development plan:
+
 * [Overview](https://github.com/muhamed-hassan/safe_planet/wiki/Overview)
 * [Onboarding process upon hiring newcomers](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers)
 * [Git repositories | Access control](https://github.com/muhamed-hassan/safe_planet/wiki/Git-Repositories-%7C-Access-Control)
