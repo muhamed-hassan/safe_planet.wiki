@@ -31,13 +31,6 @@
 * Some [system administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration) tools depending on the [planned environment type](https://github.com/muhamed-hassan/profiling) and [deployment](https://en.wikipedia.org/wiki/Software_deployment) plan whether it'll be [manual](https://github.com/muhamed-hassan/safe_planet/wiki/Manual-Deployment) or [automated](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment) 
 
 ***
-
-# Bird's eye over software environment types:
-
-* [`LOCAL`](https://github.com/muhamed-hassan/profiling/wiki/Usage#local-profile): [Iterative development](https://en.wikipedia.org/wiki/Iterative_and_incremental_development) cycles to the next environment **=>** 
-* [`TESTING`](https://github.com/muhamed-hassan/profiling/wiki/Usage#testing-profile): One shot replicated to the next environment which is eagerly constructed at the beginning of the development, then deconstructed upon delivery to the next environment **=>** 
-* [`PRODUCTION`](https://github.com/muhamed-hassan/profiling/wiki/Usage#production-profile): Lazy constructed upon completion from the previous environment **/NULL**
-
 ***
 
 ### Warning ⚠:
