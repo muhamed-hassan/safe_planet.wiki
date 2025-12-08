@@ -6,8 +6,5 @@
 
 * (Junior | Senior) [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
 
-![dhztyjd-ce239247-1504-42e0-b697-5bf0b11ea032](https://github.com/user-attachments/assets/8121000d-1563-4cd5-a368-40c979bd8978)
-
-
 
 
