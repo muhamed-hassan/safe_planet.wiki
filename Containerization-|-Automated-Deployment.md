@@ -10,7 +10,8 @@
   - Which will contain the deployable package that will be executable later and will be able to serve requests upon being healthy available
 
 * **[Build Server](https://github.com/muhamed-hassan/ci-cd-template/wiki#build-server) with [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software)) installed:** 
-  - [CI/CD](https://en.wikipedia.org/wiki/CI/CD) periodical deployment delivery pipeline should be planned and built via a **Senior System Admin [Linux Based]** for effective stable delivery according to a certain plan to the `testing environment` upon merging with `master-branch` a verified stable `feature-branch`
+  - [CI/CD](https://en.wikipedia.org/wiki/CI/CD) periodical deployment delivery pipeline should be planned and built via a **Senior System Admin [Linux Based]** for effective stable delivery according to a certain plan to the `testing environment`
+    - Deployment occurs at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using the `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server
   - Using a [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/)
 
 ***
