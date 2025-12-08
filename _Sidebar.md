@@ -48,7 +48,7 @@
 
 ***
 
-### Faculty of commerce ✅ 💯 🌍
+### Faculty of commerce:
 
 * [New administrative roles](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Commerce)
 * [Useful references for undergraduates ✅ 💯 🌍](https://github.com/muhamed-hassan/useful-references-for-commerce-undergraduates)
