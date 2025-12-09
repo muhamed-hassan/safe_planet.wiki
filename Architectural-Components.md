@@ -83,13 +83,12 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 # Below examples is segment based:
 
-* [Example 0](https://github.com/muhamed-hassan/customer-service-api)
-* [Example 1](https://github.com/muhamed-hassan/system_integration_poc)
-* [Example 2](https://github.com/muhamed-hassan/messaging-poc)
-* [Example 3](https://github.com/muhamed-hassan/one_system_security_poc)
+* [Example 1](https://github.com/muhamed-hassan/customer-service-api)
+* [Example 2](https://github.com/muhamed-hassan/system_integration_poc)
+* [Example 3](https://github.com/muhamed-hassan/messaging-poc)
+* [Example 4](https://github.com/muhamed-hassan/one_system_security_poc)
 * [Example 5](https://github.com/muhamed-hassan/ci-cd-template)
-* [Example 6](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
-* [Example 8](https://github.com/muhamed-hassan/architecture-plan-of-CRUD-system)
+* [Example 6](https://github.com/muhamed-hassan/architecture-plan-of-CRUD-system)
 
 ***
 ***
