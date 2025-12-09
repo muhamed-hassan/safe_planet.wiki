@@ -8,7 +8,7 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 
 ### Draw connectors between those components according to your plan.
 
-* Frontend (WEB and MOBILE)
+* Frontend (WEB or MOBILE)
 * Proxy
 * RS_1, .., RS_n ; Where n is the number of business activities 
 * SJ_1, .., SJ_x ; Where x is the number of the scheduled jobs
