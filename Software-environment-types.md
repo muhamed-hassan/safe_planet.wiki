@@ -10,10 +10,6 @@
 
 * [Profiling with a java-backend [Spring framework (spring-boot)] component](https://github.com/muhamed-hassan/profiling)
 
-* [Profiling in vanilla javascript](https://github.com/muhamed-hassan/profiling-in-js)
-
-* TODO (add profiling in react and android later)
-
 ***
 
 ![art-landscape-prints-copyright-paul-reiffer-photographer-world](https://github.com/user-attachments/assets/3c7e0fe0-b2b4-4dde-b248-338029312c63)
