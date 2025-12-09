@@ -50,10 +50,6 @@
   - Java, 
   - with Spring-Boot as a development framework
 
-* `Web Frontend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Web-Frontend)
-  - JavaScript, 
-  - with React as a development framework
-
 * `Mobile Frontend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
   - Java, 
   - with Android as a development framework
