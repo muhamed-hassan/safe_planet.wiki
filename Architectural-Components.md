@@ -11,7 +11,9 @@
 ***
 ***
 
-## [`Desktop computer (Windows OS based) with 32 G RAM, i7 CPU and 250 G SSD`](https://github.com/muhamed-hassan/safe_planet/wiki/Onboarding-process-upon-hiring-newcomers#newcomers-shall-have)
+# Required machine:
+
+Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 ***
 ***
