@@ -8,13 +8,9 @@
 
 ### Search labels (mental model):
 
-* Java Architect => `Java`
+* Java Architect [Backend] => `Java`
 
 * (Junior | Senior) Java Developers [Backend] => `Java`
-
-* (Junior | Senior) JavaScript Developers [Web Frontend] => `JavaScript`, `Web`
-
-* (Junior | Senior) Java Developers [Mobile Frontend] => `Java`, `Mobile`
 
 * (Junior | Senior) System Admins [Linux Based] => `Linux`
 
@@ -33,14 +29,6 @@
 * Senior Java Developer [Backend]
 
 * Junior Java Developer [Backend]
-
-* Senior JavaScript Developer [Web Frontend]
-
-* Junior JavaScript Developer [Web Frontend]
-
-* Senior Java Developer [Mobile Frontend]
-
-* Junior Java Developer [Mobile Frontend]
 
 * Senior System Admin [Linux Based]
 
