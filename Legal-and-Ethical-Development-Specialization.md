@@ -20,19 +20,11 @@
 ***
 ***
 
-### `3 different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society`
-
-***
-
 # Roles:
 
 * `Senior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BBackend%5D)
 
 * `Junior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D)
-
-* `Senior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-JavaScript-Developers-%5BWeb-Frontend%5D)
-
-* `Junior JavaScript Developers [Web Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D)
 
 * `Senior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BMobile-Frontend%5D)
 
@@ -47,11 +39,7 @@
 
 * (Junior or Senior) Java Developer [Backend]
 
-* (Junior or Senior) JavaScript Developer [Web-Frontend]
-
 * (Junior or Senior) Java Developer [Mobile-Frontend]
-
-![Software_Development_Specialization.png](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
 
 ***
 ***
