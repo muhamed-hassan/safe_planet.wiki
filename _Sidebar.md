@@ -53,7 +53,7 @@
 
 ### Frontend development:
 
-* Web-frontend 🖥️
+* [Web-frontend 🖥️](https://github.com/muhamed-hassan/safe_planet/wiki/Web%E2%80%90frontend-development-plan)
 
 * Mobile-frontend 📱
 
