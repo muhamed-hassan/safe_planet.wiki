@@ -12,7 +12,7 @@
 
 ***
 
-### Software development plan:
+### Software development plan for java-backend systems:
 
 * [Overview](https://github.com/muhamed-hassan/safe_planet/wiki/Overview)
 
@@ -48,6 +48,14 @@
   - [Screening interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
   - [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
   - [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
+
+***
+
+### Frontend development:
+
+* Web-frontend 🖥️
+
+* Mobile-frontend 📱
 
 ***
 
