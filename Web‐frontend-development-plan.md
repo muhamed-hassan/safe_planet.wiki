@@ -56,3 +56,13 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 ### (Junior | Senior) System Admins [Linux Based]: `For deployment purposes`
 
 * Access to web-frontend component which are made of JavaScript with React
+
+***
+
+# Examples:
+
+* [Example 1](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
+
+* [Profiling in vanilla javascript](https://github.com/muhamed-hassan/profiling-in-js)
+
+* TODO (add profiling in react later)
