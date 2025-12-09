@@ -5,17 +5,6 @@
 [Mercenaries of private-sector ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector)
 
 ***
-
-# Plan:
-
-* Crazy Systems with high bloody hell fucken 🙂 😍 🥱 💪 loads are defined as `systems with fluctuated high traffic (multiple users to a service) in nature which increases proportional with time`
-
-* [Bare metal](https://en.wikipedia.org/wiki/Bare_machine) bloody hell strong 💪 hardware according to a [certain plan for software development construction purposes](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase) regarding the manual-enterprise-information-system (governmental services, banking, pos, ... [crazy high f* loads - WHERE !!!]) that will be developed AKA automated using information technology theories which are taught via universities worldwide not the bull shit 💩 made via [fagot licentious thieves terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) in the industry worldwide.
-
-* Due to their [ignorance](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) level they mix between 
-  - **client** (governmental or non like retails) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who got finished software as a black-box regarding the [executable](https://en.wikipedia.org/wiki/Executable) who runs over a [stable production hardware environment](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase) beside [future steady maintenance](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients) after delivery and 
-  - [**specialized software development company**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
-
 *** 
   
 # FUNNY REAL FACTS till a [bloody hell authentic strong real company](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) is made not a terror toy 👾 💩 🤖: 
