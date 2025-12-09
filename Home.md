@@ -107,19 +107,33 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 ***
 
 # Fighting terrorism plan: ✊️
+
+* [Bare metal](https://en.wikipedia.org/wiki/Bare_machine) bloody hell strong 💪 hardware according to a [certain plan for software development construction purposes](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase) regarding the manual-enterprise-information-system (governmental services, banking, pos, ... [crazy high f* loads - WHERE !!! - where java plays HERE]) that will be developed AKA automated using information technology theories which are taught via universities worldwide not the bull shit 💩 made via [fagot licentious thieves terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) in the industry worldwide.
+
+* Due to their [ignorance](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) level they mix between 
+  - **client** (governmental or non like retails) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who got finished software as a black-box regarding the [executable](https://en.wikipedia.org/wiki/Executable) who runs over a [stable production hardware environment](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase) beside [future steady maintenance](https://github.com/muhamed-hassan/safe_planet/wiki/Maintenance-deals-(new-contracts-after-delivery)-to-avoid-wasting-the-money-of-the-clients) after delivery and 
+  - [**specialized software development company**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) as a separate [legal entity](https://en.wikipedia.org/wiki/List_of_legal_entity_types_by_country) who have the plans, diagrams, source-code, human-tech-resources and necessary scientific theories from universities worldwide. 
+
 * Build, stabilize, then route the traffic to end users and cut the water.
   - [**SWAP Algorithm** 📚 🖊 📝 ✅ 💯 is used to fight those mother fuckers 🤐 🤓 🤖 👾 💩 😼 🙈 🙉 🙊 🤡 🤪 🐷 🦄 🐍 🐭 🎭 🎠 without a single drop of blood to avoid wasting our valuable time ⌛ on those 🛡 useless people 🚫 ⛔ ☣ ☢](https://en.wikipedia.org/wiki/Swap_(computer_programming))
+
 * **Stolen services** AKA a country's underlying infrastructure and their synonymous to stabilize our lives via those licentious thieves terrorists that they use to terrify the surrounding society by their doings. 
+
 * Finally those fagots will be vanished 🤜 🕳 WITHOUT a single drop of blood using the **eternal emptiness 😣 😖 👹 💉** methodology due to their savageness. 
   - Naughty corner punishment 😇 😉 🤭 👌.
   - [FYI:](https://en.wikipedia.org/wiki/FYI) Using `SCIENTIFIC-BRUTE-FORCE` as [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) left this to us in the past is allowed ONLY via the legal #security_authorities after justification using this formula: **Justice = Causality + Damage Effect** under the supervision of the [governing system](https://en.wikipedia.org/wiki/Government).
   - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 93 ) But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.` [Sura An-Nisaa - Aya 93]
   - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 151 ) Say, "Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason."` [Sura Al-An'aam - Aya 151]
   - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 32 ) Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely. And our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors.` [Sura Al-Maaida - Aya 32] 
+
 * Those mother fuckers are not mature yet and not raised well due to their [illegal families](https://en.wikipedia.org/wiki/Prostitution). 
+
 * Also they have a [`childish behavior`](https://en.wikipedia.org/wiki/Immature_personality_disorder) and they have no control over themselves => JAIL or DEATH is their punishment. 
+
 * I doubt if those fagot licentious thieves terrorists have **legal existence** like licenses or so. 
+
 * Also the paid [taxes](https://en.wikipedia.org/wiki/Tax) from them are dust which affects our society negatively. 
+
 * It doesn't make any sense. Just a waste of resources from all types. How the fuck they do their doings and still???
 
 ***
