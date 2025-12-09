@@ -19,7 +19,7 @@ Where RS is defined as a REST API service that represents some sort of business 
  
 Where SJ is defined as a Scheduled Job
 
-Where MB is defined as a message-broker that can hold n of queues
+Where MB is defined as a message-broker that can hold n queues or m topics
 
 Where DS is defined as a data storage that utilizes a relational-database
 
