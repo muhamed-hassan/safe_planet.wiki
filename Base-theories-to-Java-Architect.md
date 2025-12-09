@@ -14,7 +14,7 @@
 * [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
 
 * [Software development](https://en.wikipedia.org/wiki/Software_development)
-  - [Software quality](https://en.wikipedia.org/wiki/Software_quality)
+  - [Code review guideline](https://github.com/muhamed-hassan/code_review_guideline)
 
 * [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
 
