@@ -1,6 +1,6 @@
-Be aware that `production environment` shall be constructed upon finishing the development of the required software and verifying it via the Testers (QA Stuff). 
+Be aware that `production environment` shall be constructed upon finishing the development of the required software. 
 
-At this moment the successful developed verified software shall be **replicated** from `testing environment` to the newly constructed `production environment`, then the Testers (QA Stuff) have to do a [regression test](https://en.wikipedia.org/wiki/Regression_testing) round **`ticket by ticket`** to double check its usability and stability before declaring the end of the project and close the deal, then the final end users will be ready to use the service.
+At this moment the successful developed verified software shall be **replicated** from `testing environment` to the newly constructed `production environment`, then the final end users will be ready to use the service.
 
 ***
 
@@ -28,8 +28,7 @@ Where DS is defined as a data storage that utilizes a relational-database
 
 ***
 
-### **`Abstract Example:`**
+# Abstract example:
 
-![Production Environment](https://github.com/user-attachments/assets/5920e920-806d-46bf-8cf4-9d32337bf95c)
-
+![Production Environment](https://github.com/user-attachments/assets/8fac5885-e010-4676-b6d9-7c131bb4d60b)
 
