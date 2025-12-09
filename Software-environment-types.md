@@ -6,7 +6,7 @@
 
 ***
 
-# Profiling examples on backend and web-frontend:
+# Profiling examples on backend:
 
 * [Profiling with a java-backend [Spring framework (spring-boot)] component](https://github.com/muhamed-hassan/profiling)
 
