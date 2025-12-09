@@ -8,7 +8,7 @@ At this moment the successful developed verified software shall be **replicated*
 
 ### Draw connectors between those components according to your plan.
 
-* Frontend (WEB and MOBILE)
+* Frontend (WEB or MOBILE)
 * Proxy
 * LB_1, .., LB_a ; Where a is the total number of RS
 * RS_1-1, .., RS_1-r_1, .., RS_n-1, .., RS_n-r_n ; Where n is the number of business activities ; Where r is the number of replicas of a certain type of a service
