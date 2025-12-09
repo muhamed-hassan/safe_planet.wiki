@@ -35,7 +35,7 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 # Tiered SOA architecture:
 
-![Tiered SOA architecture](https://github.com/user-attachments/assets/da2301c4-241e-4edb-af67-0a36dcd5ffa8)
+![Tiered SOA architecture](https://github.com/user-attachments/assets/598f3c9f-ba03-436f-a558-acdefca3689a)
 
 # Used components: 
 
