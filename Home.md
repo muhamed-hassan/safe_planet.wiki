@@ -126,15 +126,9 @@ Fun little stories 🤣. Enjoy with this book: [The Art Of War "Sun Tzu"](https:
 
 # Enhancements:
 
-* Replace `payment_device_frontend` with a tech in [POS](https://en.wikipedia.org/wiki/Point_of_sale) frontend machine ([Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development)) with a [QR CODE](https://en.wikipedia.org/wiki/QR_code) to do the banking payment transaction directly between the shop and the customer
-
-* Feature in `banking_mobile_app` to scan the [QR CODE](https://en.wikipedia.org/wiki/QR_code) and do the payment transaction, then notify the [POS](https://en.wikipedia.org/wiki/Point_of_sale) ([Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development)) upon successful payment transaction
-
-  - [QR CODE](https://en.wikipedia.org/wiki/QR_code) Can embed info in it, then reading it later upon need in a certain use case, think of it as a Lego cube to solve a problem
-
 * Utilities bills ([Electricity](https://en.wikipedia.org/wiki/Electricity), [Water](https://en.wikipedia.org/wiki/Water), [Gas](https://en.wikipedia.org/wiki/Methane), [Internet](https://en.wikipedia.org/wiki/Internet), ...) life governmental services shall be paid via bank directly using either a [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or a [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development) instead of wasting human resources in collecting bills directly from homes or others like postal offices for instance.
 
-* Paying telecom fees (postpaid / prepaid) via governmental channels as [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development) or [Mobile-frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
+* Paying telecom fees (postpaid / prepaid) via governmental channels as [Web-frontend](https://en.wikipedia.org/wiki/Front-end_web_development)
 
 ***
 
