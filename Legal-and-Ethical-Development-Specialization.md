@@ -8,14 +8,14 @@
 
 * [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
 
-* [(Junior | Senior) JavaScript Developers [Web-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
-
 * [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
 ***
 
-# `Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD`
+# Required machine for development purposes:
+
+Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 ***
 ***
