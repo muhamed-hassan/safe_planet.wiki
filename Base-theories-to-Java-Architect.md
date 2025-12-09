@@ -24,10 +24,6 @@
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
-* [Essence of Computer Programming](https://en.wikipedia.org/wiki/Computer_programming)
-
-* [Essence of a Programming Language](https://en.wikipedia.org/wiki/Programming_language)
-
 * [Systems design](https://en.wikipedia.org/wiki/Systems_design)
   - [Software design](https://en.wikipedia.org/wiki/Software_design)
   - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
