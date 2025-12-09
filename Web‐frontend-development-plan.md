@@ -30,9 +30,29 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 
 ***
 
+# Notes:
+
 * Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency.
 
 * Too much unnecessary code and libraries affects the app stability.
   - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level.
 
+***
 
+# Git repositories access control:
+
+### JavaScript architect [Web-frontend]
+
+* Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
+
+* Merge `feature-branch` to `master-branch` as a **2nd approver**
+
+### (Junior | Senior) JavaScript Developers [Web-frontend]: 
+
+* Access to web-frontend component made of JavaScript with React
+
+* Access to planned wireframes and other resources like used images in web-frontend upon completion so the frontend can be constructed effectively
+
+### (Junior | Senior) System Admins [Linux Based]: `For deployment purposes`
+
+* Access to web-frontend component which are made of JavaScript with React
