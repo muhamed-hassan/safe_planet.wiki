@@ -15,13 +15,6 @@
   - Using a [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/)
 
 ***
-
-## Runtime of developed applications: 
-
-* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
-
-* Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
-
 ***
 
 ## Hints upon Docker usage in different environments:
