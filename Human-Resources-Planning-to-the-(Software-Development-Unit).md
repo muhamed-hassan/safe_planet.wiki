@@ -26,10 +26,6 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 * `Java Architect` => 5
 * `Junior Java Developer [Backend]` => 5
 * `Senior Java Developer [Backend]` => 5
-* `Junior JavaScript Developer [Web Frontend]` => 5
-* `Senior JavaScript Developer [Web Frontend]` => 5
-* `Junior Java Developer [Mobile Frontend]` => 5
-* `Senior Java Developer [Mobile Frontend]` => 5
 * `Junior System Admin [Linux Based]` => 10
 * `Senior System Admin [Linux Based]` => 10
 
