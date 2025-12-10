@@ -12,7 +12,7 @@
 
 ***
 
-### Software development plan for java-backend systems:
+### Software development plan for java backend systems:
 
 * [Overview](https://github.com/muhamed-hassan/safe_planet/wiki/Overview)
 
@@ -95,4 +95,4 @@
 
 * C++ hardware development plan
 
-* C#-backend development plan
+* Software development plan for C# backend systems
