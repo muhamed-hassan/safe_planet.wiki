@@ -43,8 +43,6 @@
 * [Legal and ethical aspects of contracts](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-aspects-of-contracts)
 
 * Recruitment
-  - [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
-  - [Self introduction for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
   - [Screening interviews](https://github.com/muhamed-hassan/safe_planet/wiki/Screening-Interviews)
   - [Search keywords for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Search-keywords-for-recruiters)
   - [Job advertising template for recruiters](https://github.com/muhamed-hassan/safe_planet/wiki/Job-advertising-template-for-recruiters)
@@ -84,6 +82,10 @@
 ***
 
 ### Miscellaneous topics:
+
+* [Self introduction for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
+
+* [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
 
 * [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
