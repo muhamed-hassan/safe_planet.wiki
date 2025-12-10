@@ -34,7 +34,7 @@
 
 * [Possible future moves of human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources)
 
-* [Notes to managerial positions](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-to-Managerial-Positions)
+* [Manager: Chief technical officer](https://github.com/muhamed-hassan/safe_planet/wiki/Manager:-Chief-technical-officer)
 
 * [How to do a complaint against someone in a safe way](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-do-a-complaint-against-someone-in-a-safe-way)
 
