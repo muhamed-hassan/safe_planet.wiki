@@ -115,7 +115,7 @@ v |
 
 ## `Java Architect` is responsible to assign tickets based on the seniority level
 
-### 1. adding features in **`backend-side`** via the `Developers`.
+### Adding features.
 
 * `(Junior | Senior) Java Developer [Backend]`
 
