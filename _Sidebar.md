@@ -92,3 +92,7 @@
 * [Public‐taxi‐service issue ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
 
 * [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
+
+* C++ hardware development plan
+
+* C# backend development plan
