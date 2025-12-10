@@ -38,3 +38,19 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
   - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level.
 
 * [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the **single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model** and know how to control it upon need.
+
+***
+
+# Git repositories access control:
+
+### Java architect [Mobile-frontend]:
+
+* Have full access to everything for auditing purposes and measuring the variance with the plan upon need
+
+* Merge `feature-branch` to `master-branch` as a **2nd approver**
+
+### (Junior | Senior) Java developers [Mobile-frontend]: 
+
+* Access to mobile-frontend component made of Java with Android SDK
+
+* Access to planned wireframes and other resources like used images in mobile-frontend upon completion so the frontend can be constructed effectively
