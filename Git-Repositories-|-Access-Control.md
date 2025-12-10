@@ -25,12 +25,6 @@
 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs made of Java with Spring-Boot
 
-### (Junior | Senior) Java Developers [Mobile-Frontend]: 
-
-* Access to mobile-frontend component made of Java with Android SDK
-
-* Access to planned wireframes and other resources like used images in mobile-frontend upon completion so the frontend can be constructed effectively
-
 ***
 
 # (Junior | Senior) System Admins [Linux Based]:
