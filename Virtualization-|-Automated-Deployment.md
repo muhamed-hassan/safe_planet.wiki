@@ -14,10 +14,3 @@
     - Deployment occurs at the end of each [sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) using the `master-branch` from [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server via a **Junior System Admin [Linux Based]**
   - Using a [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/)
 
-***
-
-## Runtime of developed applications: 
-
-* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
-
-* Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
