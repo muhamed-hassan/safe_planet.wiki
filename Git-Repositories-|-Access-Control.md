@@ -13,15 +13,9 @@
 ***
 ***
 
-# Business Analyst:
-
-* Access to all analysis and diagrams which have been done so far to be able to start filling the backlog via the `Java Architect`
-
-***
-
 # Java Architect:
 
-* Add architecture diagram here and have full access to everything for auditing purposes and measuring the variance with the plan upon need
+* Have full access to everything for auditing purposes and measuring the variance with the plan upon need
 
 * Merge `feature-branch` to `master-branch` as a **2nd approver**
 
