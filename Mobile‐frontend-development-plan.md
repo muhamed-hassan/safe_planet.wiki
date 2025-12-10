@@ -1,5 +1,7 @@
 # Training:
 
+Mobile‐frontend development consists of Java as a programming language with Android as a development framework.
+
 [Base theories to Java Developers [Mobile Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
@@ -19,3 +21,20 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 * [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BMobile-Frontend%5D) of a **Junior Java developer [Mobile-frontend]**.
 
 ***
+
+Necessary tools in [`local environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
+
+***
+
+It's nice to have a look on [code review](https://github.com/muhamed-hassan/code_review_guideline).
+
+***
+
+# Notes:
+
+* Reuse the built-in functionality within the programming language and the development framework, then if there is no such kind of built-in functionality, use a library attached to the developed app as an external dependency.
+
+* Too much unnecessary code and libraries affects the app stability.
+  - **app** is an up and running [process](https://en.wikipedia.org/wiki/Process_(computing)) at the [OS](https://en.wikipedia.org/wiki/Operating_system) level.
+
+* [Theory](https://en.wikipedia.org/wiki/Theory) is good to be reused wisely, however during development always follow the **single [thread](https://en.wikipedia.org/wiki/Thread_(computing)) model** and know how to control it upon need.
