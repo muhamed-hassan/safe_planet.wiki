@@ -12,9 +12,3 @@
 * **Deployable package:** `This part is variable over time`
   - the **Junior System admin [Linux Based]** will need to move this one from his/her local laptop after building the latest package locally from the [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server using specific commands, then 
   - moving it via [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) to the `testing environment` inside a certain [VM](https://en.wikipedia.org/wiki/Virtual_machine)
-
-***
-
-## Runtime of developed applications: 
-
-* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
