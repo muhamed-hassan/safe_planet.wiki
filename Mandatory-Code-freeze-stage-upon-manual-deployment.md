@@ -12,3 +12,9 @@ A `code freeze period` shall begin which means `merging PRs that passed the code
 * you do it via **`automated configuration`** and using a button to trigger that, or 
 * by agreement with the team to STOP 
   - **development** which is done via developers
+
+***
+***
+
+![1165785-1920x1080-desktop-full-hd-landscape-background](https://github.com/user-attachments/assets/6396130c-9bc4-4d54-bd8e-14b266c29ad4)
+
