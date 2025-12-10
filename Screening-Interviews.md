@@ -23,11 +23,13 @@
 ***
 
 `Board of Management` is responsible to interview the:
+
 * [Engineering Manager / Head of Software Department / CTO (Chief Technical Officer)](https://en.wikipedia.org/wiki/Chief_technology_officer) [**`Hint`**](https://en.wikipedia.org/wiki/Management)
 
 ***
 
 `CTO` is responsible to interview the:
+
 * [Business Analyst](https://en.wikipedia.org/wiki/Business_analyst) [**`Hint`**](https://en.wikipedia.org/wiki/Systems_analysis)
   - [Tutorials](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-References-for-Business-Analyst)
 
@@ -38,25 +40,15 @@
 ***
 
 `Java Architect` is responsible to interview the:
+
 * Senior Java Developer [Backend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BBackend%5D-Screening)
-* Senior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
-* Senior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-Java-Developer-%5BMobile-Frontend%5D-Screening)
+
 * [Senior System Admin [Linux Based]](https://en.wikipedia.org/wiki/System_administrator) [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Senior-System-Admin-%5BLinux-Based%5D-Screening)
 
 ***
 
 `Senior Java Developer [Backend]` is responsible to interview the:
 * Junior Java Developer [Backend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BBackend%5D-Screening)
-
-***
-
-`Senior JavaScript Developer [Web Frontend]` is responsible to interview the:
-* Junior JavaScript Developer [Web Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-JavaScript-Developer-%5BWeb-Frontend%5D-Screening)
-
-***
-
-`Senior Java Developer [Mobile Frontend]` is responsible to interview the:
-* Junior Java Developer [Mobile Frontend] [**`Hint`**](https://github.com/muhamed-hassan/safe_planet/wiki/Junior-Java-Developer-%5BMobile-Frontend%5D-Screening)
 
 ***
 
