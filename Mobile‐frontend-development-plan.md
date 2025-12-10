@@ -54,3 +54,16 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 * Access to mobile-frontend component made of Java with Android SDK
 
 * Access to planned wireframes and other resources like used images in mobile-frontend upon completion so the frontend can be constructed effectively
+
+***
+
+# Deployment:
+
+* Deployment is manual during the development on the local machine to a physical device.
+
+* You have to deploy the `versioned` [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over the [physical devices](https://github.com/muhamed-hassan/safe_planet/wiki/mobile-physical-devices).
+
+***
+
+[Software development unit of mobile‐frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-unit-of-mobile%E2%80%90frontend-development)
+
