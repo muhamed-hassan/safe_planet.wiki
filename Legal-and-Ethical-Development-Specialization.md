@@ -8,7 +8,6 @@
 
 * [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
 
-* [(Junior | Senior) Java Developers [Mobile-Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
 ***
@@ -22,13 +21,9 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 # Roles:
 
-* `Senior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BBackend%5D)
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BBackend%5D) of a `Senior Java developer [Backend]`.
 
-* `Junior Java Developers [Backend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D)
-
-* `Senior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-Java-Developers-%5BMobile-Frontend%5D)
-
-* `Junior Java Developers [Mobile Frontend]` are responsible of: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BMobile-Frontend%5D)
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-Java-Developers-%5BBackend%5D) of a `Junior Java developer [Backend]`.
 
 ***
 ***
@@ -39,8 +34,6 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 * (Junior or Senior) Java Developer [Backend]
 
-* (Junior or Senior) Java Developer [Mobile-Frontend]
-
 ***
 ***
 
@@ -49,10 +42,6 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 * `Backend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Backend)
   - Java, 
   - with Spring-Boot as a development framework
-
-* `Mobile Frontend` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
-  - Java, 
-  - with Android as a development framework
 
 ***
 
