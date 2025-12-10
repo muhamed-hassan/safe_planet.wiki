@@ -1,26 +1,14 @@
 # Useful references `upon need`:
 
-* [Java Programming Language](https://en.wikipedia.org/wiki/Java_(programming_language))
+* Java programming language
   - [Thread](https://en.wikibooks.org/wiki/Java_Programming/Threads_and_Runnables)
   - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety)
   - [Basic synchronization](https://en.wikibooks.org/wiki/Java_Programming/Basic_Synchronization)
 
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
+* Operating systems
   - [Thread](https://en.wikipedia.org/wiki/Thread_(computing))
   - [Linux](https://en.wikipedia.org/wiki/Linux)
 
-* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Data Structures and Algorithms](https://en.wikipedia.org/wiki/Algorithms_%2B_Data_Structures_%3D_Programs)
-
-* [Software development](https://en.wikipedia.org/wiki/Software_development)
-  - [Code review guideline](https://github.com/muhamed-hassan/code_review_guideline)
-
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Database Systems](https://en.wikipedia.org/wiki/Database)
-
-* [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
 * [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
 
