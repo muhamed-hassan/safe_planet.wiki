@@ -24,12 +24,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
-* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Software development](https://en.wikipedia.org/wiki/Software_development)
-
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
   - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
@@ -51,18 +45,6 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [React](https://reactjs.org/docs/getting-started.html)
-
-***
-
-# Examples:
-
-* [web-frontend-example-1](https://github.com/muhamed-hassan/web-frontend-example-1)
-
-* [web-frontend-example-2](https://github.com/muhamed-hassan/web-frontend-example-2)
-
-* [web-frontend-example-3](https://github.com/muhamed-hassan/web-frontend-example-3)
-
-* [web-frontend-poc-in-js](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
 
 ***
 ***
