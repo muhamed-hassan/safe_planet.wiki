@@ -16,9 +16,9 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 * JavaScript architect [Web-frontend]
 
-* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-JavaScript-Developers-%5BWeb-Frontend%5D) of a `Senior JavaScript Developers [Web-frontend]`.
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-JavaScript-Developers-%5BWeb-Frontend%5D) of a **Senior JavaScript developer [Web-frontend]**.
 
-* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D) of a `Junior JavaScript Developers [Web-frontend]`.
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-JavaScript-Developers-%5BWeb-Frontend%5D) of a **Junior JavaScript developer [Web-frontend]**.
 
 ***
 
