@@ -59,6 +59,12 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 
 ***
 
+# Runtime of the developed applications:
+
+Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
+
+***
+
 # Examples:
 
 * [Example 1](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
