@@ -58,7 +58,7 @@ v
 
 ## Then the `next state` can be started which is:
 
-* adding [system architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`.
+Adding [system architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`.
 
 |
 
@@ -74,6 +74,7 @@ v
 
 * `Business Analyst`: 
   - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details
+
 * `Java Architect`: Technical type tasks 
   - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
   - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior System Admins [Linux Based]**, 
@@ -115,7 +116,8 @@ v |
 ## `Java Architect` is responsible to assign tickets based on the seniority level
 
 ### 1. adding features in **`backend-side`** via the `Developers`.
-  * `(Junior | Senior) Java Developer [Backend]`
+
+* `(Junior | Senior) Java Developer [Backend]`
 
 The ticket state is **`TO DO`** upon assigning.
 
@@ -128,7 +130,6 @@ The ticket state is **`TO DO`** upon assigning.
 
 * **Negative Scenario:** 
   - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
-
 
 |   ^
 
