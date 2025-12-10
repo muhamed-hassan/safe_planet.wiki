@@ -72,3 +72,14 @@ Full corporate model
 ***
 
 # Examples:
+
+* [Mobile-frontend-example-1](https://github.com/muhamed-hassan/Mobile-frontend-example-1)
+* [Mobile-frontend-example-2](https://github.com/muhamed-hassan/Mobile-frontend-example-2)
+* [Mobile-frontend-example-3](https://github.com/muhamed-hassan/Mobile-frontend-example-3)
+* [Mobile-frontend-example-4](https://github.com/muhamed-hassan/Mobile-frontend-example-4)
+* [Mobile-frontend-example-5](https://github.com/muhamed-hassan/Mobile-frontend-example-5)
+
+***
+***
+
+![500238753-637242c7-d304-4ff7-9d28-ffc16be84454](https://github.com/user-attachments/assets/1c2a7d2a-2be0-47f5-9fc3-9894fba0b45b)
