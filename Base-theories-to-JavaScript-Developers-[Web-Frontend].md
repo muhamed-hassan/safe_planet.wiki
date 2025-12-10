@@ -18,12 +18,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
-# Useful references `upon need`:
-
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
-
-***
-
 Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-the-profession-of-JavaScript%E2%80%90web_frontend%E2%80%90development) for jokes 🤣 to avoid being a naive
 
 ***
