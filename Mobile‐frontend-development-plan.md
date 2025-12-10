@@ -67,3 +67,8 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 
 [Software development unit of mobile‐frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-unit-of-mobile%E2%80%90frontend-development)
 
+Full corporate model
+
+***
+
+# Examples:
