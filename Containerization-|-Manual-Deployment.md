@@ -15,11 +15,6 @@
   - run the [container](https://en.wikipedia.org/wiki/OS-level_virtualization) from this image in a healthy available state
 
 ***
-
-## Runtime of developed applications: 
-
-* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
-
 ***
 
 ## Hints upon Docker usage in different environments:
