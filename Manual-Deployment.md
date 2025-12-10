@@ -10,15 +10,6 @@
 
 ![1_LnOVwjRvYpC75s-2W8hPTQ](https://github.com/user-attachments/assets/c694c83b-4064-4623-8e1e-bf213057b0ed)
 
-***
-
-### Custom case regarding mobile-app deployment: 
-
-* Deployment is manual during the development on the local machine to a physical device.
-
-* You have to deploy the `versioned` [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over the [physical devices](https://github.com/muhamed-hassan/safe_planet/wiki/mobile-physical-devices).
-
-
 
 
 
