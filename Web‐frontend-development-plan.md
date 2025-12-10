@@ -67,12 +67,24 @@ Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js
 
 [Software development unit of web‐frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-unit-of-web%E2%80%90frontend-development)
 
+Full corporate model
+
 ***
 
 # Examples:
 
-* [Example 1](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
+* JavaScript
+- [web-frontend-poc-in-js](https://github.com/muhamed-hassan/web-frontend-poc-in-js)
+- [js-web-client](https://github.com/muhamed-hassan/js-web-client)
+- [profiling-in-js](https://github.com/muhamed-hassan/profiling-in-js)
 
-* [Profiling in vanilla javascript](https://github.com/muhamed-hassan/profiling-in-js)
+* React
+- [web-frontend-example-1](https://github.com/muhamed-hassan/web-frontend-example-1)
+- [web-frontend-example-2](https://github.com/muhamed-hassan/web-frontend-example-2)
+- [web-frontend-example-3](https://github.com/muhamed-hassan/web-frontend-example-3)
 
-* TODO (add profiling in react later)
+***
+***
+
+![1944173-canary-islands-wallpaper](https://github.com/user-attachments/assets/c5b4bede-008c-4307-8a20-a62def5c4dcb)
+
