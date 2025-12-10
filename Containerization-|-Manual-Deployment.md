@@ -18,9 +18,7 @@
 
 ## Runtime of developed applications: 
 
-* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) 
-
-* Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js)
+* Backend (Java, Spring-Boot): [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment)
 
 ***
 
