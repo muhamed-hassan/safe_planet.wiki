@@ -48,9 +48,7 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 ***
 ***
 
-`Business Analyst:` Starting analysis and doing necessary diagrams ([use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [activity diagram](https://en.wikipedia.org/wiki/Activity_diagram), ..., etc), collected templates of used paper-forms, ..., etc.
-
-Then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).  
+`Business Analyst:` Starting analysis and doing necessary diagrams ([use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [activity diagram](https://en.wikipedia.org/wiki/Activity_diagram), ..., etc), collected templates of used paper-forms, ..., etc. 
 
 |
 
