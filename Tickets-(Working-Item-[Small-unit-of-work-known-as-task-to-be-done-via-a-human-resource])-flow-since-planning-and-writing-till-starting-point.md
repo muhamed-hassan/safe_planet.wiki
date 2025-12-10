@@ -1,10 +1,9 @@
 # Overview on software manufacturing process:
 
-![overview on software manufacturing process](https://github.com/user-attachments/assets/9d176aa1-377a-4f56-9559-d298aef4f63a)
+![overview on software manufacturing process](https://github.com/user-attachments/assets/6fd830aa-281f-40d1-af55-e098406c99fd)
 
 ### The process can be enhanced further by extracting out some work to a more specialized corporates: 
 
-* [web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Suggested-units-for-developing-frontend-channels-that-can-act-as-a-main-function-in-software-development-corporate#web-frontend-development)
 * [mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Suggested-units-for-developing-frontend-channels-that-can-act-as-a-main-function-in-software-development-corporate#mobile-frontend-development)
 
 ***
@@ -59,13 +58,9 @@ v
 
 ***
 
-## Those 2 points occurs in parallel
-
 ## Then the `next state` can be started which is:
 
-* start making the [wireframes](https://en.wikipedia.org/wiki/Website_wireframe) and other related resources via `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
-
-* adding [System Architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`, then store the result periodically in a specific Git repository to maintain the project's history for future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+* adding [system architecture plan](https://en.wikipedia.org/wiki/Systems_architecture) via `Java Architect`.
 
 |
 
@@ -84,9 +79,7 @@ v
 * `Java Architect`: Technical type tasks 
   - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
   - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior System Admins [Linux Based]**, 
-  - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**, 
-  - filling the app's skeleton and connecting the web-frontend-component which are done via **Senior JavaScript Developers [Web-Frontend]**, 
-  - filling the app's skeleton and connecting the mobile-frontend-component which are done via **Senior Java Developers [Mobile-Frontend]**.
+  - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**.
 
 |
 
@@ -102,8 +95,6 @@ v
   - **Senior System Admins [Linux Based]**
   - `If automation model is applied:` **Senior System Admins [Linux Based]**
   - **Senior Java Developers [Backend]**
-  - **Senior JavaScript Developers [Web-Frontend]**
-  - **Senior Java Developers [Mobile-Frontend]**
 
 * **Happy Scenario:**
   - The ticket state is **`In Progress`** upon start working on it
@@ -113,7 +104,7 @@ v
   - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
 
 * **Negative Scenario:**
-  -  Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
+  -  Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history.
 
 | ^
 
@@ -125,7 +116,7 @@ v |
 
 ## `Java Architect` is responsible to assign tickets based on the seniority level
 
-### 1.  adding features in **`backend-side`** via the `Developers`.
+### 1. adding features in **`backend-side`** via the `Developers`.
   * `(Junior | Senior) Java Developer [Backend]`
 
 The ticket state is **`TO DO`** upon assigning.
@@ -140,23 +131,6 @@ The ticket state is **`TO DO`** upon assigning.
 * **Negative Scenario:** 
   - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
-### 2. adding features in **`frontend-side`** via the `Developers`.
-  * `(Junior | Senior) Java Developer [Mobile-Frontend]`
-  * `(Junior | Senior) JavaScript Developer [Web-Frontend]`
-
-Note that frontend-side tickets has dependency over backend-side ones.
-
-The ticket state is **`TO DO`** upon assigning.
-
-* **Happy Scenario:**
-  - The ticket state is **`In Progress`** upon start working on it
-  - The ticket state is **`In Review`** and assign it to a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` for reviewing
-  - The ticket state is **`Under Review`** upon starting the reviewing process via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]`
-  - The ticket state is **`Approved`** upon approval via a `Senior (Java | JavaScript) Developer [Web-Frontend | Mobile-Frontend]` according to his/her specialization
-  - The ticket state is **`Done`** upon completion and marked via the `Java Architect`
-
-* **Negative Scenario:** 
-  - Just use your brain to think about it, you have to move back the state to the implementer and other cases upon need to maintain good project's history for the future's live [documentation](https://en.wikipedia.org/wiki/Software_documentation).
 
 |   ^
 
@@ -175,7 +149,7 @@ Development work is stopped during the **week** of demonstrating periodical fini
 ***
 ***
 
-### `Demo`nstrations:
+### Demonstrations:
 
 `CTO` start periodical demos of the **`Completed`** tickets. It is considered an indicator of completion and delivery.
 
@@ -190,10 +164,6 @@ Periodical demos to the client at the end of each [sprint](https://github.com/mu
 Ticket by ticket to avoid [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) the human resource and be able to verify the quality and correctness at the end and be focused not energy drained.
 
 When the ticket's state is **`Done`**, then a human resource can have a new ticket.
-
-***
-
-Attach `Senior JavaScript Developers [Web-Frontend] / Senior Java Developers [Mobile-Frontend]` output of **UI design phase** to the frontend tickets to have usable effective visual on the implemented UI later via frontend channels.
 
 ***
 ***
