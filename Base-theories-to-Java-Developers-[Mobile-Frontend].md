@@ -27,12 +27,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * [Android OS](https://en.wikipedia.org/wiki/Android_(operating_system))
   - [Android SDK](https://en.wikipedia.org/wiki/Android_SDK)
 
-* [Enterprise Information Systems](https://en.wikipedia.org/wiki/Enterprise_information_system)
-
-* [Software development](https://en.wikipedia.org/wiki/Software_development)
-
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
   - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
@@ -55,20 +49,6 @@ Please visit this [`link`](https://github.com/muhamed-hassan/safe_planet/wiki/Jo
 # Useful [software documentation](https://en.wikipedia.org/wiki/Software_documentation):
 
 * [Android SDK](https://developer.android.com/docs)
-
-***
-
-# Examples:
-
-* [Mobile-frontend-example-1](https://github.com/muhamed-hassan/Mobile-frontend-example-1)
-
-* [Mobile-frontend-example-2](https://github.com/muhamed-hassan/Mobile-frontend-example-2)
-
-* [Mobile-frontend-example-3](https://github.com/muhamed-hassan/Mobile-frontend-example-3)
-
-* [Mobile-frontend-example-4](https://github.com/muhamed-hassan/Mobile-frontend-example-4)
-
-* [Mobile-frontend-example-5](https://github.com/muhamed-hassan/Mobile-frontend-example-5)
 
 ***
 
