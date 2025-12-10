@@ -11,23 +11,23 @@
 ***
 ***
 
-# `Desktop computer (Windows OS based) with 32 G RAM, i7 CPU and 250 G SSD`
+# Required machine:
+
+Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 ***
 ***
 
 # Roles:
 
-* `Senior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) 
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Senior-System-Admins-%5BLinux-Based%5D) of a `Senior System Admins [Linux Based]`.
 
-* `Junior System Admins [Linux Based]` are responsible for: [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-System-Admins-%5BLinux-Based%5D) 
+* [**`JD`**](https://github.com/muhamed-hassan/safe_planet/wiki/JD-of-Junior-System-Admins-%5BLinux-Based%5D) of a `Junior System Admins [Linux Based]`.
 
 ***
 ***
 
-# Necessary tools in `local environment`:
-
-* `Systems Admins [Linux Based]` [**`tools`**](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D)
+[Necessary tools in `local environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-%60System-Admins-%5BLinux-Based%5D)
 
 ***
 
