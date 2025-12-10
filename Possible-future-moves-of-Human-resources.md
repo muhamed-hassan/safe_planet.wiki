@@ -81,38 +81,6 @@ Why the hell a [governing system](https://en.wikipedia.org/wiki/Government) buil
   </tr>
 
   <tr>
-    <td>Junior JavaScript Developer [Web Frontend]</td>
-    <td>Senior JavaScript Developer [Web Frontend]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-  </tr>
-
-  <tr>    
-    <td>Senior JavaScript Developer [Web Frontend]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
-
-  <tr>
-    <td>Junior Java Developer [Mobile Frontend]</td>
-    <td>Senior Java Developer [Mobile Frontend]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-  </tr>
-
-  <tr>
-    <td>Senior Java Developer [Mobile Frontend]</td>
-    <td>CTO</td>
-    <td>Board of Management</td>
-    <td></td>
-    <td></td>
-  </tr>
-
-  <tr>
     <td>Junior System Admin [Linux Based]</td>
     <td>Senior System Admin [Linux Based]</td>
     <td>CTO</td>
