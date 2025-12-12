@@ -83,6 +83,8 @@
 
 ### Miscellaneous topics:
 
+* [Life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) ✅ 💯 🌍 🧠 💪
+
 * [Self introduction for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
 * [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
