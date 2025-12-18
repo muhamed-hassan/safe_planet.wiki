@@ -95,6 +95,6 @@
 
 * [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
 
-* C++ hardware development plan
+* [C++ hardware development plan](https://github.com/muhamed-hassan/safe_planet/wiki/CPP-hardware-development-plan)
 
 * Software development plan for C# backend systems
