@@ -67,8 +67,6 @@ Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js
 
 [Software development unit of web‐frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-unit-of-web%E2%80%90frontend-development)
 
-Full corporate model
-
 ***
 
 # Examples:
