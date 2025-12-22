@@ -1,1 +1,1 @@
-![Unit Chart  web-frontend - software development unit](https://github.com/user-attachments/assets/643ad45e-2798-4cea-8757-7918b2603f02)
+![Unit Chart  web-frontend - software development unit](https://github.com/user-attachments/assets/16b3d5b2-c298-42c5-a5e0-423bcb064d6e)
