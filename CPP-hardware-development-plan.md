@@ -1,6 +1,4 @@
-# Training:
-
-Check out this [tutorial](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation).
+[Self study training ✅ 💯 🌍](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation) to start your career as a **`Junior C++ Developer`**.
 
 ***
 
