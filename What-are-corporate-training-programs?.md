@@ -16,9 +16,9 @@ Those self-training programs shall be given in university as mentioned before in
 * Training programs in different software development specializations:
   - [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
   - [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-plan-for-C%23-backend-systems) 
-  - [Javascript web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
+  - [JavaScript web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
   - [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
-  - [C++ hardware development](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
+  - [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/CPP-hardware-development-plan)
 
 * Training programs in system administration
   - [Windows server administration](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
