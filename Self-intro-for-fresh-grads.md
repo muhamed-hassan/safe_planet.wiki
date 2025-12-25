@@ -40,9 +40,8 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
   - backend development
 
 * Junior System Admin
-  - linux-server administration
-    - CI/CD pipeline administration
-  - windows-server administration
+  - Linux-server administration
+  - Windows-server administration
 
 * Junior C++ Developer
   - hardware development
