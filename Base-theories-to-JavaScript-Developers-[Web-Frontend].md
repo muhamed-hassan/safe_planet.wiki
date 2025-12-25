@@ -9,9 +9,6 @@ Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wi
 Periodical practice is good to sharpen your skills along the time to avoid having a rusty hands.
 
 ***
-
-# > [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
-
 ***
 
 [Foundation of a `Junior Level` in web-frontend development.](https://github.com/muhamed-hassan/javascript-dev-foundation)
