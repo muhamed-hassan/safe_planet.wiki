@@ -81,6 +81,18 @@
 
 ***
 
+# References: ✅ 💯 🌍
+
+* [Mathematics](https://github.com/muhamed-hassan/references-in-mathematics)
+
+* [Physics](https://github.com/muhamed-hassan/references-in-physics)
+
+* [Chemistry](https://github.com/muhamed-hassan/reference-in-chemistry)
+
+* [Biology](https://github.com/muhamed-hassan/reference-in-biology)
+
+***
+
 ### Miscellaneous topics:
 
 * [Life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) ✅ 💯 🌍 🧠 💪
