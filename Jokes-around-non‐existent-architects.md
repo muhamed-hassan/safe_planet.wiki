@@ -38,11 +38,7 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 
 ![chaos-eng-steps-6c8183152a84dfdaa7d5199e1e39a8fd](https://github.com/user-attachments/assets/e521584c-d061-412a-a60c-6f9d895bc0a2)
 
-![consumer-group-kafka](https://github.com/user-attachments/assets/f5debd19-766f-4289-b2dc-67db1b7f5614)
-
 ![deploy_clsuterjsp_adminconsole](https://github.com/user-attachments/assets/d492dc7f-2918-441d-aa2b-460263a49ec1)
-
-![exchanges-topic-fanout-direct](https://github.com/user-attachments/assets/1dcc449d-7277-45d9-8417-7fd1265ee575)
 
 ![IBM-WebSphere-Application-Server-1](https://github.com/user-attachments/assets/66b00ea2-2568-4142-98f5-0f421dd413fe)
 
