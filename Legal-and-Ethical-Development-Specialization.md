@@ -45,6 +45,10 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 ***
 
+**`Application packaging format:`** [.jar](https://en.wikipedia.org/wiki/JAR_(file_format)) and [.war](https://en.wikipedia.org/wiki/WAR_(file_format))
+
+***
+
 It's nice to have a look on [code review](https://github.com/muhamed-hassan/code_review_guideline).
 
 ***
