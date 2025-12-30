@@ -58,10 +58,6 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 
 ![chaos-eng-steps-6c8183152a84dfdaa7d5199e1e39a8fd](https://github.com/user-attachments/assets/e521584c-d061-412a-a60c-6f9d895bc0a2)
 
-![grasp-patterns-general-responsibility-assignment-software-patterns-l](https://github.com/user-attachments/assets/946dbf91-003a-4443-9ddf-c3f1431c51e2)
-
-![GSc3lj7WoAA7hFo](https://github.com/user-attachments/assets/8c39974e-9238-4056-b33c-f123a1addbad)
-
 ![consumer-group-kafka](https://github.com/user-attachments/assets/f5debd19-766f-4289-b2dc-67db1b7f5614)
 
 ![deploy_clsuterjsp_adminconsole](https://github.com/user-attachments/assets/d492dc7f-2918-441d-aa2b-460263a49ec1)
