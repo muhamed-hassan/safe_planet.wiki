@@ -64,9 +64,6 @@ It's nice to have a look on [code review](https://github.com/muhamed-hassan/code
 * You have to deploy the `versioned` [.apk](https://en.wikipedia.org/wiki/Apk_(file_format)) over the [physical devices](https://github.com/muhamed-hassan/safe_planet/wiki/mobile-physical-devices).
 
 ***
-
-[Software development unit of mobile‐frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-unit-of-mobile%E2%80%90frontend-development)
-
 ***
 
 # Examples:
