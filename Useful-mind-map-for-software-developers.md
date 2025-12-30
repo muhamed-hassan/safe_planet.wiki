@@ -24,4 +24,4 @@ The main objective of this mind map is to qualify yourself by getting `hands-on-
 
 # [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science)
 
-TODO
+![SWD learning mind map](https://github.com/user-attachments/assets/a44569c1-ab6e-4889-b4ac-e116561c3fd2)
