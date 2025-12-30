@@ -8,6 +8,10 @@
 ***
 ***
 
+[Useful mind map for software developers ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-mind-map-for-software-developers)
+
+***
+
 ## [What are corporate training programs?](https://github.com/muhamed-hassan/safe_planet/wiki/What-are-corporate-training-programs%3F)
 
 ***
