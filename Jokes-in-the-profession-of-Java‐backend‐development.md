@@ -6,6 +6,12 @@ Full-stack developer word is coined to recycle fake money from it into the local
 
 # Check the below samples as a roadmap of failure:
 
+![77b2802c-f8de-458b-8de5-6485134d0adb_3474x1564](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cb7e25cc-c0b2-4091-a70e-71c0784227e8)
+
+![e4fbb07b8f2858e4f0b82a9f11f9ef21](https://github.com/muhamed-hassan/safe_planet/assets/17825804/83c748e7-d60c-42ca-882b-eb941a9272c9)
+
+![gof-design-patterns-l](https://github.com/muhamed-hassan/safe_planet/assets/17825804/ce9332dc-e862-4d5e-ab27-2a543f13a165)
+
 ![java_page-0001](https://github.com/user-attachments/assets/f9567ef3-7eea-4d22-a171-a98191118868)
 
 ![Java Developer-roadmap](https://github.com/user-attachments/assets/b39eae92-4f6b-44a3-bc66-1e3ad5800124)
