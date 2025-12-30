@@ -13,14 +13,9 @@ Corporate program can be called a scholarship.
 
 # Examples in this account:
 
-* [Training programs in soft skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
+* [Training program in soft skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* Training programs in different software development specializations:
-  - [Java backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
-  - [C# backend development](https://github.com/muhamed-hassan/safe_planet/wiki/Software-development-plan-for-C%23-backend-systems) 
-  - [JavaScript web-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
-  - [Java mobile-frontend development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
-  - [C++ hardware development](https://github.com/muhamed-hassan/safe_planet/wiki/CPP-hardware-development-plan)
+* [Training programs in different software development specializations](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-mind-map-for-software-developers)
 
 * Training programs in system administration
   - [Windows server administration](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
