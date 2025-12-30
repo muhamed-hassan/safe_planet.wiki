@@ -1,4 +1,4 @@
-# Training:
+# [Training:](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-mind-map-for-software-developers)
 
 `Web-frontend` development consists of JavaScript as a programming language with React as a development framework.
 
