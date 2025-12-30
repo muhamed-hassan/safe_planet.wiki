@@ -26,6 +26,10 @@ Necessary tools in [`local environment`](https://github.com/muhamed-hassan/safe_
 
 ***
 
+**`Application packaging format:`** [.apk](https://en.wikipedia.org/wiki/Apk_(file_format))
+
+***
+
 It's nice to have a look on [code review](https://github.com/muhamed-hassan/code_review_guideline).
 
 ***
