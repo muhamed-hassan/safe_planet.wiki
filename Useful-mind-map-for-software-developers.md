@@ -6,6 +6,22 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 ***
 
+# Warning ⚠️:
+
+The main objective of this mind map is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as one of the below:
+
+* Junior Java Developer [Backend] **`OR`**
+
+* Junior JavaScript Developer [Web-frontend] **`OR`**
+
+* Junior Java Developer [Mobile-frontend] **`OR`**
+
+* Junior C# Developer [Backend] **`OR`**
+
+* Junior C++ Developer
+
+***
+
 # [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science)
 
 TODO
