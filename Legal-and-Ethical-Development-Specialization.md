@@ -4,11 +4,6 @@
 
 ![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780690-64a389a7-9bae-4498-a318-058ddef8d9ec.jpg)
 
-# Base [theories](https://en.wikipedia.org/wiki/Theory) from universities worldwide regardless of suggested references: 
-
-* [(Junior | Senior) Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
-
-
 ***
 ***
 
