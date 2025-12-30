@@ -1,3 +1,7 @@
+**`FYI/FYA:`** A country is called by its name ✅ 🌍 💯 without using any prefixes 🏳️‍🌈 or strange names 🏳️‍🌈 as kingdom, republic, ..., etc. As saying Britain ✅ not united kingdom ❌, and saying Egypt ✅ not arab republic of egypt ❌, ..., etc.
+
+***
+
 # [private-military-contractors 🏳️‍🌈](https://en.wikipedia.org/wiki/List_of_private_military_contractors) = private-security-corporates 🏳️‍🌈 = corrupted officers of official military and police per country 🏳️‍🌈 = mercenaries of [private-sector ☠](https://en.wikipedia.org/wiki/Private_sector) (corporates) ✡️ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ### mercenary = fagot = thug = scumbag = asshole = homeless-poor-person = agent-with-suit 🤵🏻 👨🏻‍💼 👩‍💼 
