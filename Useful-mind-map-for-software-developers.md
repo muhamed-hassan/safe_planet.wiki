@@ -1,3 +1,7 @@
+![371610697-af830b02-c3fd-4a45-8010-392f28add96e](https://github.com/user-attachments/assets/56b7cf26-d9fa-4fd2-9e9e-6f5ac2dcfa9c)
+
+***
+
 **`Suggested duration:`** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
