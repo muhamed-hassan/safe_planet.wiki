@@ -1,8 +1,6 @@
-# Training:
+# [Training:](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-mind-map-for-software-developers)
 
 Mobile‐frontend development consists of Java as a programming language with Android as a development framework.
-
-[Base theories to Java Developers [Mobile Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BMobile-Frontend%5D)
 
 ***
 
