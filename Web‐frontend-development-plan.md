@@ -2,8 +2,6 @@
 
 `Web-frontend` development consists of JavaScript as a programming language with React as a development framework.
 
-[Base theories to JavaScript Developers [Web Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D)
-
 ***
 
 # Required machine for development purposes: 
