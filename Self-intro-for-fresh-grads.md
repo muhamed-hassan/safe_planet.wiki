@@ -23,8 +23,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 
 * Junior Network Engineer
 
-* Business Analyst
-
 ***
 
 ### List of possible `<minorOfComputerScience>`
@@ -48,9 +46,6 @@ I'm a `<starterPositionName>` specialized in `<minorOfComputerScience>`.
 
 * Junior Network Engineer
   - networks administration
-
-* Business Analyst
-  - system analysis
 
 ***
 ***
