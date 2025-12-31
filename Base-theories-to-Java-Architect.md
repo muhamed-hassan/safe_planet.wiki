@@ -1,4 +1,4 @@
-# Useful references `upon need`:
+# Useful references:
 
 * Java programming language
   - [Thread](https://en.wikibooks.org/wiki/Java_Programming/Threads_and_Runnables)
