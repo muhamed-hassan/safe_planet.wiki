@@ -1,6 +1,6 @@
-# 1 - System analysis phase:
+# 1 - System analysis:
 
-![1 System analysis phase](https://github.com/muhamed-hassan/safe_planet/assets/17825804/34bae92b-2f18-48fd-abfd-51822ddbe8c4)
+![1 - System analysis ](https://github.com/user-attachments/assets/f6fe88e6-8e7e-44b5-8b4e-1419fdd75223)
 
 ***
 
@@ -10,19 +10,15 @@
 
 ***
 
-# 3-a Backlog filling:
-
-![3-a Backlog filling](https://github.com/user-attachments/assets/ceb3ed3f-dfa0-48c7-9485-c66a86f8eeb4)
-
-# 3-b Backlog filling:
+# 3 - Backlog filling:
 
 ![3-b Backlog filling](https://github.com/muhamed-hassan/safe_planet/assets/17825804/901214fa-fcef-4eb3-b2f2-2f810b179642)
 
 ***
 
-# 4 - Applying technical design tasks:
+# 4 - Applying infrastructure tasks:
 
-![4 - Applying technical design tasks](https://github.com/user-attachments/assets/7ff7b9c9-5f69-43c3-87d9-2c9fc3fba252)
+![4 - Applying infrastructure tasks](https://github.com/user-attachments/assets/7ff7b9c9-5f69-43c3-87d9-2c9fc3fba252)
 
 ***
 
