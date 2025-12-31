@@ -14,8 +14,6 @@
 
 * (Junior | Senior) System Admins [Linux Based] => `Linux`
 
-* Business Analyst => `Business Analyst`
-
 * Project Manager => `Project Manager`
 
 * CTO/Engineering Manager/Head Of Software Development => `CTO`
@@ -33,8 +31,6 @@
 * Senior System Admin [Linux Based]
 
 * Junior System Admin [Linux Based]
-
-* Business Analyst
 
 * Project Manager
 
