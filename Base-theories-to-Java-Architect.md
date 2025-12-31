@@ -9,9 +9,6 @@
   - [Thread](https://en.wikipedia.org/wiki/Thread_(computing))
   - [Linux](https://en.wikipedia.org/wiki/Linux)
 
-
-* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
 * [Systems design](https://en.wikipedia.org/wiki/Systems_design)
   - [Software design](https://en.wikipedia.org/wiki/Software_design)
   - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing)
