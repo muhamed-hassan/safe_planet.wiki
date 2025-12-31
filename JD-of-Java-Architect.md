@@ -6,9 +6,11 @@
 
 * Acts as a team leader
 
+* Doing system analysis
+
 * Implement the system architecture beside possible future integration plans with other systems
 
-* Filling the product's backlog of technical type
+* Filling the [backlog](https://en.wikipedia.org/wiki/Product_backlog)
 
 * Responsible of following up with the work-buffer of the team members
   - assigning **`Open`** tickets to them
