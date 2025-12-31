@@ -94,7 +94,7 @@ Do not use [horizontal-scaling](https://en.wikipedia.org/wiki/Scalability#Horizo
 
 * [system_integration_poc](https://github.com/muhamed-hassan/system_integration_poc)
 
-* [messaging-poc](https://github.com/muhamed-hassan/messaging-poc)
+* [messaging-poc-using-a-queue](https://github.com/muhamed-hassan/messaging-poc-using-a-queue)
 
 * [one_system_security_poc](https://github.com/muhamed-hassan/one_system_security_poc)
 
