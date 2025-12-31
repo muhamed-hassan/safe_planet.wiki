@@ -21,17 +21,15 @@ Take care and [keep safe distance 🛡](https://en.wikipedia.org/wiki/Social_dis
 ***
 
 * `CTO/Engineering Manager/Head Of Software Development` => 1
-* `Business Analyst` => 5
+
 * `Project Manager` => 5
+
 * `Java Architect` => 5
+
 * `Junior Java Developer [Backend]` => 5
+
 * `Senior Java Developer [Backend]` => 5
+
 * `Junior System Admin [Linux Based]` => 10
+
 * `Senior System Admin [Linux Based]` => 10
-
-***
-***
-
-# [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
-
-![Unit Chart  Java backend - software development unit](https://github.com/user-attachments/assets/3920ebb4-c51d-482c-9544-36f06d7ea9c9)
