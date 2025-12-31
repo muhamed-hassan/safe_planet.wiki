@@ -2,6 +2,10 @@
 
 ***
 
+It's recommended to enroll in mathematics section in secondary school regardless of your country to make sure that you have learned mathematics and physics in depth. If not, you can check the references section on [mathematics](https://github.com/muhamed-hassan/references-in-mathematics) and [physics](https://github.com/muhamed-hassan/references-in-physics).
+
+***
+
 **`Suggested duration:`** 6 months
 
 Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
