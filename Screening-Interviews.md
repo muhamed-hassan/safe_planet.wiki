@@ -12,10 +12,6 @@
 ***
 ***
 
-![job-interview-illustration-concept-flat-illustration-isolated-on-white-background-vector](https://user-images.githubusercontent.com/17825804/230337323-8b149c83-cc33-4ca1-aa1b-ce3e51cb9df3.jpg)
-
-***
-
 [**`Professionalism tips`**](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) for both interviewees and interviewers.
 
 ***
