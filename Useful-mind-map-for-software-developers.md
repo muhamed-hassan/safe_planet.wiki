@@ -2,7 +2,7 @@
 
 ***
 
-It's recommended to enroll in mathematics section in secondary school regardless of your country to make sure that you have learned mathematics and physics in depth. If not, you can check the references section on [mathematics](https://github.com/muhamed-hassan/references-in-mathematics) and [physics](https://github.com/muhamed-hassan/references-in-physics).
+It's recommended to enroll in `mathematics section` in **secondary school** regardless of your country 🌍 ✅ to make sure that you have learned mathematics and physics in depth 🌍 ✅. If not, you can check the references section on [mathematics](https://github.com/muhamed-hassan/references-in-mathematics) and [physics](https://github.com/muhamed-hassan/references-in-physics).
 
 ***
 
