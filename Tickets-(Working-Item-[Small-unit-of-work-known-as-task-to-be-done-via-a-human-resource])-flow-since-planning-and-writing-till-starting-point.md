@@ -1,10 +1,6 @@
 # Overview on software manufacturing process:
 
-![overview on software manufacturing process](https://github.com/user-attachments/assets/6fd830aa-281f-40d1-af55-e098406c99fd)
-
-### The process can be enhanced further by extracting out some work to a more specialized corporates: 
-
-* system analysis that is done by business analysists
+![Overview on software manufacturing process](https://github.com/user-attachments/assets/64425511-a9ab-4dfc-9863-8785922f7ca3)
 
 ***
 ***
@@ -48,7 +44,7 @@ A `ticket` is a synonym to a `task (single feature)` AKA the `smallest workable 
 ***
 ***
 
-`Business Analyst:` Starting analysis and doing necessary diagrams ([use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [activity diagram](https://en.wikipedia.org/wiki/Activity_diagram), ..., etc), collected templates of used paper-forms, ..., etc. 
+`Java Architect:` Starting analysis and doing necessary diagrams ([use case diagram](https://en.wikipedia.org/wiki/Use_case_diagram), [data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram), [activity diagram](https://en.wikipedia.org/wiki/Activity_diagram), ..., etc), collected templates of used paper-forms, ..., etc. 
 
 |
 
@@ -72,13 +68,11 @@ v
 
 ## The ticket state is `OPEN`
 
-* `Business Analyst`: 
-  - Business requirements filling and breaking down to small workable units using finished work from previous state as an attachments in tickets for more details
-
-* `Java Architect`: Technical type tasks 
-  - for `testing environment` skeleton which will be done via the **Senior System Admins [Linux Based]**, 
-  - CI/CD pipeline if automated deployment is adopted which will be done via the **Senior System Admins [Linux Based]**, 
-  - filling the app's skeleton and connecting components which are done via **Senior Java Developers [Backend]**.
+* `Java Architect`:
+   - filling business requirements by breaking them down to workable units using finished work from previous state as attachments in the tickets for more details
+  - adding tickets to build the `testing environment` skeleton that will be done via the **Senior System Admins [Linux Based]**, 
+  - adding tickets to build the "AUTOMATION_DEPLOMENT server" **if automated deployment** is adopted which will be done via the **Senior System Admins [Linux Based]**, 
+  - adding tickets to fill the app's skeleton and connecting the components which are done via **Senior Java Developers [Backend]**.
 
 |
 
@@ -86,7 +80,7 @@ v
 
 ***
 
-## Then the `next state` can be started which is implementing the tickets from `technical type` which done previously via the `Java Architect`.
+## Then the `next state` can be started which is implementing the **infrastructure tickets**.
 
 ## The ticket state is `TO DO` upon assigning.
 
