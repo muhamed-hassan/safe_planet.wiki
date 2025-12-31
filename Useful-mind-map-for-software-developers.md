@@ -4,6 +4,8 @@
 
 It's recommended to enroll in `mathematics section` in **secondary school** regardless of your country 🌍 ✅ to make sure that you have learned mathematics and physics in depth 🌍 ✅. If not, you can check the references section on [mathematics](https://github.com/muhamed-hassan/references-in-mathematics) and [physics](https://github.com/muhamed-hassan/references-in-physics).
 
+You shall learn mathematics and physics in your `native language` 🌍 ✅ during the **secondary school** education phase.
+
 ***
 
 **`Suggested duration:`** 6 months
