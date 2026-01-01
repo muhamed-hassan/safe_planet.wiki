@@ -2,7 +2,9 @@ If you developed something, you do not need to corrupt its internals to claim la
 
 ***
 
-Storing data on the storage of the mobile device using a GREAT FUCKEN INVENTION 🤪 🤡 🏳️‍🌈 🍾 called SQLite, while the data shall be stored on the [**storage tier**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#tiered-soa-architecture) in one of those RDBMS as MySQL server or SQL server that get installed on a machine with high capabilities that fits that purposes not on the fucken storage of the mobile device.
+Storing data on the storage of the mobile device using a GREAT FUCKEN INVENTION 🤪 🤡 🏳️‍🌈 🍾 called SQLite 💩, while the data shall be stored on the [**storage tier**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#tiered-soa-architecture) in one of those RDBMS as MySQL server or SQL server that get installed on a machine with high capabilities that fits that purposes not on the fucken storage of the mobile device.
+
+![SQLite370](https://github.com/user-attachments/assets/b84d3c8a-fe59-481a-9b61-b7d5e6d475e0)
 
 ***
 
