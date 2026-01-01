@@ -87,19 +87,21 @@
 
 # References: ✅ 💯 🌍
 
-* [Mathematics](https://github.com/muhamed-hassan/references-in-mathematics)
+* [Mathematics 📏 📐](https://github.com/muhamed-hassan/references-in-mathematics)
 
-* [Physics](https://github.com/muhamed-hassan/references-in-physics)
+* [Physics 🔋](https://github.com/muhamed-hassan/references-in-physics)
 
-* [Chemistry](https://github.com/muhamed-hassan/reference-in-chemistry)
+* [Chemistry ⚡ ❄ 💧 🔥](https://github.com/muhamed-hassan/reference-in-chemistry)
 
-* [Biology](https://github.com/muhamed-hassan/reference-in-biology)
+* [Biology 🧫](https://github.com/muhamed-hassan/reference-in-biology)
 
-* [Geography](https://github.com/muhamed-hassan/references-in-geography)
+* [Geography 🗺️](https://github.com/muhamed-hassan/references-in-geography)
 
 * Languages:
   - [English](https://github.com/muhamed-hassan/references-in-english)
   - [Arabic](https://github.com/muhamed-hassan/references-in-arabic)
+
+* [Physical conditioning 🧠 💪](https://github.com/muhamed-hassan/reference-in-physical-conditioning)
 
 ***
 
