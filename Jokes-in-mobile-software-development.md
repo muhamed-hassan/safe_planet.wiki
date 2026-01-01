@@ -17,3 +17,10 @@ If you developed something, you do not need to corrupt its internals to claim la
 ![android_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/aa85388f-0801-4f74-bdfb-629b72a6de13)
 
 ![flutter_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c56235c9-5bde-470c-9850-4bd5bc81e69a)
+
+![1_UKE8X8BYfALlbVtB1X9V7Q](https://github.com/user-attachments/assets/6bfef6b8-16b7-46f2-921d-4fbdde519d6d)
+
+![2095d204-6dec-4a4f-8575-27371ebb7ac4_MVC_architecture](https://github.com/user-attachments/assets/7e8a1baa-c826-431b-90f9-b0f11c3f3776)
+
+![2339b663-715d-40bc-a767-a39b4a76bd51_MVVM_architecture](https://github.com/user-attachments/assets/f3f4fa0f-9c09-49e9-a500-1fd58b1cf53d)
+
