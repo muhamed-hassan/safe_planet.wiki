@@ -97,6 +97,10 @@
 
 * [Geography](https://github.com/muhamed-hassan/references-in-geography)
 
+* Languages:
+  - [English](https://github.com/muhamed-hassan/references-in-english)
+  - [Arabic](https://github.com/muhamed-hassan/references-in-arabic)
+
 ***
 
 ### Miscellaneous topics:
