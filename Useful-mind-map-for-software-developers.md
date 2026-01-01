@@ -36,11 +36,18 @@ The main objective of this mind map is to qualify yourself by getting `hands-on-
 
 ***
 
-![SWD learning mind map](https://github.com/user-attachments/assets/a44569c1-ab6e-4889-b4ac-e116561c3fd2)
+![SWD learning mind map](https://github.com/user-attachments/assets/c72d7173-4fed-41f7-a7bf-ecd1e2c04896)
 
 ***
 
 # Different learning paths of software development specialization: 
 
-* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Digital circuits](https://github.com/muhamed-hassan/digital-circuits/) **`->`** [Computer organization and architecture](https://github.com/muhamed-hassan/computer-organization-and-architecture) **`->`** <b>[C++ programming language](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)</b> 
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Digital circuits](https://github.com/muhamed-hassan/digital-circuits/) **`->`** [Computer organization and architecture](https://github.com/muhamed-hassan/computer-organization-and-architecture) **`->`** [C++ programming language](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation)
 
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [Java programming language](https://github.com/muhamed-hassan/java-dev-foundation) **`->`**
+
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [Java programming language](https://github.com/muhamed-hassan/java-dev-foundation) **`->`**
+
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [C# programming language](https://github.com/muhamed-hassan/c-sharp-dev-foundation) **`->`**
+
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [JavaScript programming language](https://github.com/muhamed-hassan/javascript-dev-foundation) **`->`**
