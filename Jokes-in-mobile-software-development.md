@@ -2,6 +2,10 @@ If you developed something, you do not need to corrupt its internals to claim la
 
 ***
 
+Storing data on the storage of the mobile device using a GREAT FUCKEN INVENTION 🤪 🤡 🏳️‍🌈 🍾 called SQLite, while the data shall be stored on the [**storage tier**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#tiered-soa-architecture) in one of those RDBMS as MySQL server or SQL server that get installed on a machine with high capabilities that fits that purposes not on the fucken storage of the mobile device.
+
+***
+
 ![1_weB7L-TSVVaOWhMZO9TMBw](https://github.com/muhamed-hassan/safe_planet/assets/17825804/0a216289-fadb-4558-bfe4-058a234da1af)
 
 ![2560px-Xamarin-logo svg](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1697d41a-90f9-4def-9353-d9fcd5eb4655)
