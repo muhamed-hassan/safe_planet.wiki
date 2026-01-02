@@ -18,6 +18,8 @@ Terrorists of **IMPERIALISM ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are t
     - [Political activists and parties ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/political-activists-and-parties)
     - [Concert dancers 💩 🤡](https://github.com/muhamed-hassan/safe_planet/wiki/Concert-dancers)
     - [Atheists ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Atheists)
+    - [Single mothers 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Single_parent) who are giving birth to the children of adultery ☠ that have no known father
+      - [Feminists ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
   - [Aristocrats 🏳️‍🌈](https://en.wikipedia.org/wiki/Aristocracy)
   - [Bourgeoisie people 🏳️‍🌈](https://en.wikipedia.org/wiki/Bourgeoisie)
   - [Homeless people 🏳️‍🌈](https://en.wikipedia.org/wiki/Homelessness)
