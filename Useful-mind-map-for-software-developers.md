@@ -51,3 +51,8 @@ The main objective of this mind map is to qualify yourself by getting `hands-on-
 * [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [C# programming language](https://github.com/muhamed-hassan/c-sharp-dev-foundation) **`->`** [C# backend program](https://github.com/muhamed-hassan/c-sharp-backend-program)
 
 * [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science) **`->`** [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics) **`->`** [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro) **`->`** [Operating systems](https://github.com/muhamed-hassan/operating-systems) **`->`** [Computer networks](https://github.com/muhamed-hassan/computer-networks) **`->`** [JavaScript programming language](https://github.com/muhamed-hassan/javascript-dev-foundation) **`->`** [JavaScript web-frontend program](https://github.com/muhamed-hassan/js-web-frontend-program)
+
+***
+***
+
+![404666207-8121000d-1563-4cd5-a368-40c979bd8978](https://github.com/user-attachments/assets/dd434673-fdcd-457b-b293-7e2bca7871c9)
