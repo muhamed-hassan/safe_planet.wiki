@@ -48,3 +48,8 @@ For green-non-sense-health avoid those illogical terms as [AI](https://github.co
 
 ![page-30--snapshot-1](https://github.com/user-attachments/assets/d0f9b4d6-b9d8-4ddb-8dc1-323d6c47aa71)
 
+![2021-04-19-img01](https://github.com/user-attachments/assets/c226b861-e044-4489-b3ac-672615b4222e)
+
+![github-cover](https://github.com/user-attachments/assets/18014262-a3c5-4b4f-b699-29ebe7e00626)
+
+![jhipster-console](https://github.com/user-attachments/assets/37c66192-bf5c-44d3-adf2-84fe711502c2)
