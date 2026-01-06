@@ -106,7 +106,7 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 
 **`FYA/FYI:`** Those [fake uncontacted stones](https://github.com/muhamed-hassan/safe_planet/wiki/samples-of-fake-uncontacted-stones) NOT made via creatures AKA humans. They're the result of god's anger (punishment) on disbelievers over the history. Hence no need for fucken shit **Ministry of Antiquities AKA old-monuments** which can be considered as a waste of money of useless dusty people who have no added value in exchange of their job.
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 49 ) And [recall] when We saved your forefathers from the people of `[**Pharaoh**](https://youtu.be/0KSOMA3QBU0)`, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord.` [Sura Al-Baqara - Aya 49]
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 49 ) And [recall] when We saved your forefathers from the people of Pharaoh, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord.` [Sura Al-Baqara - Aya 49]
 
 [`Invitation to peace. ✌`](https://youtu.be/e0MsGWmpswg)
 * [Ceasefire](https://www.youtube.com/watch?v=qWr7o65yBOc)
