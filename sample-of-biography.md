@@ -68,8 +68,6 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 * [Sample 9](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 * [Sample 10](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
 
-[**Lovely 😍 Till I Collapse.**](https://www.youtube.com/watch?v=MFzYXid7tUk)
-
 [UK style 😎](https://www.youtube.com/watch?v=uvtq5J_hUuc) AND [EG style 😉](https://www.youtube.com/watch?v=kxxPLiTjU-U)
 
 ***
