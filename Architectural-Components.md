@@ -55,6 +55,18 @@ You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a c
 
 ***
 
+# `APP` is a generic name of any of the below: 
+
+* RESTful API service
+
+* Scheduled jobs
+
+* Message producers / consumers
+
+* Message publishers / subscribers 
+
+***
+
 # [Architecture per application](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
 
 ***
