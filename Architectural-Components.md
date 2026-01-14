@@ -76,7 +76,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * [customer-service-api](https://github.com/muhamed-hassan/customer-service-api)
 
-* [system_integration_poc](https://github.com/muhamed-hassan/system_integration_poc)
+* [systems_integration_poc_in_spring-boot](https://github.com/muhamed-hassan/systems_integration_poc_in_spring-boot)
 
 * [messaging-poc-using-a-queue](https://github.com/muhamed-hassan/messaging-poc-using-a-queue)
 
