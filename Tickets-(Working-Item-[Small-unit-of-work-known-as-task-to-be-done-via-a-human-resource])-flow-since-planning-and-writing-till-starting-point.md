@@ -12,12 +12,6 @@
 # [Ticket template example](https://github.com/muhamed-hassan/safe_planet/wiki/PM-Ticket_Template_Example)
 
 ***
-
-# Java architect (Team leader):
-
-[Software manufacturing dashboard for the Java architect](https://github.com/muhamed-hassan/safe_planet/wiki/Software-manufacturing-dashboard-for-the-Java-Architect)
-
-***
 ***
 ***
 
