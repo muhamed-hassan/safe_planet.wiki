@@ -21,6 +21,7 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 Think about architectural components as **lego cubes 🏗 ⚙** whether they're within the same network range (1 system boundary) or between multiple networks (multiple cooperated systems boundaries).
 
 1. Internal System for employees [Microsoft technologies plays here].
+
 2. External System which externalize services for end users [Sun technologies plays here].
 
 Finally there an integration between those 2 systems to consider an entity is full automated, then there an integration between multiple entities.
@@ -28,11 +29,6 @@ Finally there an integration between those 2 systems to consider an entity is fu
 Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 ***
-
-## To students for playing:
-
-You can draw it on [papers](https://en.wikipedia.org/wiki/Graph_paper) using a clean strong papers [(A0 size)](https://en.wikipedia.org/wiki/ISO_216#Dimensions_of_A,_B_and_C_series) and [pencils](https://www.rotring.com/pens-pencils/pencils/) with high quality [rubbers](https://www.faber-castell.com/products). 
-
 ***
 
 # Tiered SOA architecture:
