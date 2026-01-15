@@ -68,6 +68,10 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 * [Production environment](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
 
 ***
+
+[Template of integration contract](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-contract)
+
+***
 ***
 
 # Examples:
