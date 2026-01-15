@@ -78,13 +78,13 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * [design-plan-of-java-backend-system](https://github.com/muhamed-hassan/design-plan-of-java-backend-system)
 
-* [restful_api_service_poc](https://github.com/muhamed-hassan/restful_api_service_poc_in_spring-boot)
+* [restful_api_service](https://github.com/muhamed-hassan/restful_api_service)
 
-* [systems_integration_poc](https://github.com/muhamed-hassan/systems_integration_poc_in_spring-boot)
+* [systems_integration](https://github.com/muhamed-hassan/systems_integration)
 
-* [messaging-poc-using-a-queue](https://github.com/muhamed-hassan/messaging-poc-using-a-queue)
+* [messaging](https://github.com/muhamed-hassan/messaging)
 
-* [one_system_security_poc](https://github.com/muhamed-hassan/one_system_security_poc)
+* [one_system_security](https://github.com/muhamed-hassan/one_system_security)
 
 * [deployment-automation](https://github.com/muhamed-hassan/deployment-automation)
 
