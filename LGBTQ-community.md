@@ -4,6 +4,10 @@
 
 ![CFR_Terrorism_Image01_0](https://github.com/user-attachments/assets/059322af-d244-4c11-8685-f630106b9b14)
 
+![gay-wedding-suits-21587531497668](https://github.com/user-attachments/assets/14e83448-29f5-4fb7-ae72-a188fae5684b)
+
+![Wedding-Suits-Tuxedos-For-LGBTQ-Women](https://github.com/user-attachments/assets/8b203431-067d-4785-884c-efe8d750574e)
+
 ![inflation_FINAL-07c9440bae2741efa403550ec6041987](https://github.com/user-attachments/assets/d8803d02-1808-4d57-9063-1a2e8671986f)
 
 ![deadline-management](https://github.com/user-attachments/assets/8e0e8f97-c282-4f46-a430-f0622dfe3446)
