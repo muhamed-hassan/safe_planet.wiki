@@ -24,8 +24,9 @@
   - [HttpStatus:](https://en.wikipedia.org/wiki/HTTP#Status_code) [`Hint`](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
 - **Data storage READ/ WRITE[[TX](https://en.wikipedia.org/wiki/Database_transaction)]** [`Hint`](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
   - Details about required operations over the [data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline)
-    - READ => No need to use DB transactions 
-    - WRITE => You have to use a DB transaction. [`Hint`](https://github.com/muhamed-hassan/system_integration_poc/wiki/DB-WRITE%5BTX%5D)
+    - READ => No need to use DB transactions
+    - WRITE => You have to use a DB transaction. [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/transaction/annotation/Transactional.html)
+      - It's recommended to use `optimistic locking mechanism` during **data-write(update)** process
 - **Semi data storage WRITE using [message brokers](https://en.wikipedia.org/wiki/Message_broker) => Used for asynchronous processing purposes AKA unblocking behavior to avoid holding end-user that uses frontend-channels 📱 💻 for a long time**
   - WRITE => You have to produce a message to a [message broker](https://en.wikipedia.org/wiki/Message_broker) to be processed later (Request/Reply Pattern).
 
