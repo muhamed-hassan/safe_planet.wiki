@@ -17,3 +17,7 @@ Explaining the phenomena of [waves](https://en.wikipedia.org/wiki/Wave) in [phys
 ***
 
 **`FYI:`** you can flow the Internet in multiple buildings within the boundary of a single organization using router-per-building besides multiple [access points](https://en.wikipedia.org/wiki/Wireless_access_point) and [vpns](https://en.wikipedia.org/wiki/Virtual_private_network) to expand the network coverage in a controlled area. This router will be registered from the ISP side for organizations usage to consider the overhead of network coverage from their end as well. 
+
+***
+
+![geologypima](https://github.com/user-attachments/assets/6a96ac77-6b9f-462b-8419-74f57acdaf82)
