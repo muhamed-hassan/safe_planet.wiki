@@ -1,4 +1,4 @@
-# Guide to local data centers per country across the globe instead of using the fucken nasty cloud ☁️ ☠️ 😻 🖕 ❌ 👎 🦄 💋 🤠 🤓 🤡 💩 💌 🐷 
+# Guide to local data centers per country across the globe instead of using the fucken nasty [cloud ☁️ ☠️ 😻 🖕 ❌ 👎 🦄 💋 🤠 🤓 🤡 💩 💌 🐷](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-data-centers) 
 
 ![equinix-am4-data-center-benthem-crouwel-architects_dezeen_2364_hero-2-1704x959](https://github.com/user-attachments/assets/4c74b27a-1f3e-4b57-9a21-7e2fcade9978)
 
