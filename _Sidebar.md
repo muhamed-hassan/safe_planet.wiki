@@ -34,6 +34,8 @@
 
 * [Sprint](https://github.com/muhamed-hassan/safe_planet/wiki/Sprint) 
 
+* [Software hosting](https://github.com/muhamed-hassan/safe_planet/wiki/Software-hosting)
+
 * [Human resources planning to the software-development-unit](https://github.com/muhamed-hassan/safe_planet/wiki/Human-Resources-Planning-to-the-(Software-Development-Unit))
 
 * [Possible future moves of human resources](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources)
