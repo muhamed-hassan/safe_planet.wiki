@@ -105,7 +105,7 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 ***
 ***
 
-# [Samples of fucken cloud providers globally](https://github.com/muhamed-hassan/internal-it-unit/wiki/Samples-of-fucken-cloud-providers-globally)
+# [Samples of fucken cloud providers globally](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-fucken-cloud-providers-globally)
 
 ***
 ***
