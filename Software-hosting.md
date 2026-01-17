@@ -1,3 +1,13 @@
+# Guide to local data centers per country across the globe instead of using the fucken nasty cloud ☁️ ☠️ 😻 🖕 ❌ 👎 🦄 💋 🤠 🤓 🤡 💩 💌 🐷 
+
+![equinix-am4-data-center-benthem-crouwel-architects_dezeen_2364_hero-2-1704x959](https://github.com/user-attachments/assets/4c74b27a-1f3e-4b57-9a21-7e2fcade9978)
+
+![Singapore](https://github.com/user-attachments/assets/d92d71d3-2585-49a2-a70a-0a0a38c2dfc6)
+
+![image4-2](https://github.com/user-attachments/assets/b063a5b9-fb42-4e76-a3d4-2679107b703e)
+
+***
+
 ![shutterstock_495697993-1920x1080](https://github.com/user-attachments/assets/4095cd37-5922-4729-a741-6aeef419e10d)
 
 ![what-is-in-a-data-center-body-1920x1080](https://github.com/user-attachments/assets/73e331f4-48be-4649-a97b-bc45c3b7774b)
