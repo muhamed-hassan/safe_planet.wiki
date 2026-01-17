@@ -110,5 +110,5 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 ***
 ***
 
-# [Cloud jokes](https://github.com/muhamed-hassan/internal-it-unit/wiki/Cloud-jokes)
+# [Cloud jokes](https://github.com/muhamed-hassan/safe_planet/wiki/Cloud-jokes)
 
