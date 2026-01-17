@@ -34,16 +34,14 @@ Terrorists of **IMPERIALISM ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are t
   - [JAPANESE-YAKOZA](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🐲 🧘‍♀️ 🧘 ☯️ 🏮
     - [やくざ](https://en.wikipedia.org/wiki/Yakuza)
   - [MAD-SCIENTIST (like North Korea unstable nuclear program)](https://en.wikipedia.org/wiki/Uncontacted_peoples) 🤓 🧐 🤥 👽 🛸 💩 🤡 👾 🤖 🐷 🙈 🙉 🙊 🦚 🎭
-  - [LESBIANS](https://en.wikipedia.org/wiki/Lesbian) 🏳️‍🌈 👩‍❤️‍👩 ⚧    
-    - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)   
-  - [GAYS](https://en.wikipedia.org/wiki/Gay) 🏳️‍🌈 👨‍❤️‍💋‍👨 ⚧
     - [hackers 🤖](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/hackers-scandals) ❌
-    - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
+  - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)       
   - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
     - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
       - Why they use this [term ✡️ 🏳️‍🌈 🤡](https://en.wikipedia.org/wiki/Royal_family) to describe their slaves per country, the proper name is global terrorists !!!???
         - Do they have a registration papers as citizen do !!!???
     - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
+      - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
       - [✡️ Islamic 🧿 📿 terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Islamic_terrorism)
         - [GLOBAL-ISIS-MOTHER-FUCKERS](https://github.com/muhamed-hassan/safe_planet/wiki/The-most-dangerous-tribes-on-the-earth) ✡️ 🏴‍☠️ ⚧
