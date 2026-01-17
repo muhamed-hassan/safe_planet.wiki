@@ -1,5 +1,7 @@
 # Guide to local data centers per country across the globe instead of using the fucken nasty [cloud ☁️ ☠️ 😻 🖕 ❌ 👎 🦄 💋 🤠 🤓 🤡 💩 💌 🐷](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-data-centers) 
 
+![Copy_of_Copy_of_GRQ-APW-092417-7](https://github.com/user-attachments/assets/10a6dfdd-ba8f-4559-8d33-c4e89367213d)
+
 ![equinix-am4-data-center-benthem-crouwel-architects_dezeen_2364_hero-2-1704x959](https://github.com/user-attachments/assets/4c74b27a-1f3e-4b57-9a21-7e2fcade9978)
 
 ![Singapore](https://github.com/user-attachments/assets/d92d71d3-2585-49a2-a70a-0a0a38c2dfc6)
