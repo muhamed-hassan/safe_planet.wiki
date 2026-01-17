@@ -1,6 +1,14 @@
-![cloud-internet-services-app-protection-video](https://user-images.githubusercontent.com/17825804/219930788-0b66f96a-f65b-4b9c-a9f9-2208ef1cd27e.jpg)
+![shutterstock_495697993-1920x1080](https://github.com/user-attachments/assets/4095cd37-5922-4729-a741-6aeef419e10d)
+
+![what-is-in-a-data-center-body-1920x1080](https://github.com/user-attachments/assets/73e331f4-48be-4649-a97b-bc45c3b7774b)
 
 ![shutterstock_2306905653-scaled](https://github.com/user-attachments/assets/775e4f64-610b-4f43-9047-9c1693381293)
+
+***
+
+![cloud-internet-services-app-protection-video](https://user-images.githubusercontent.com/17825804/219930788-0b66f96a-f65b-4b9c-a9f9-2208ef1cd27e.jpg)
+
+***
 
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
