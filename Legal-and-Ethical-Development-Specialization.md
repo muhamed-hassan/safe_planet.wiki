@@ -1,5 +1,3 @@
-![iy90yds5do76kzb2lc24](https://user-images.githubusercontent.com/17825804/220938295-940fbe1b-87c9-4978-9966-225af15367be.png)
-
 ![FinTech_report](https://user-images.githubusercontent.com/17825804/220938329-123e7d19-d1ba-4302-b862-4e287eedd9a4.png)
 
 ![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780690-64a389a7-9bae-4498-a318-058ddef8d9ec.jpg)
