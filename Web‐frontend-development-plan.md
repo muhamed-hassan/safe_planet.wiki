@@ -72,7 +72,6 @@ Web Frontend (JavaScript, React): [Nodejs](https://en.wikipedia.org/wiki/Node.js
 - [profiling-in-js](https://github.com/muhamed-hassan/profiling-in-js)
 
 * React
-- [web-frontend-example-1](https://github.com/muhamed-hassan/web-frontend-example-1)
 - [web-frontend-example-2](https://github.com/muhamed-hassan/web-frontend-example-2)
 - [web-frontend-example-3](https://github.com/muhamed-hassan/web-frontend-example-3)
 
