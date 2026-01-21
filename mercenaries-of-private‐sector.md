@@ -90,6 +90,8 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 
 ![1800x1201xxx](https://github.com/user-attachments/assets/64498d91-d191-4438-8adb-0712f64e427c)
 
+![71x3LTLsD4L _AC_SL1500_](https://github.com/user-attachments/assets/40bfa8d6-92a5-4159-ace6-f2b9a5da37e2)
+
 ***
 
 # Those mother fuckers ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ need immediate disinfection ✅ 🌍 
