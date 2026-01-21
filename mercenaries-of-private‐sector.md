@@ -88,7 +88,7 @@ Uncontacted uneducated isolated nomadic people considered terrorists without cit
 
 ![Worms-1](https://github.com/user-attachments/assets/1c892352-4dbd-4c02-bd7b-1093c4813081)
 
-![91zRe4HJr0S](https://github.com/user-attachments/assets/134ea0f3-5ee3-4e10-8026-1d91b272d509)
+![1800x1201xxx](https://github.com/user-attachments/assets/64498d91-d191-4438-8adb-0712f64e427c)
 
 ***
 
