@@ -35,3 +35,9 @@ Since first year of primary school, the kid shall receive a [tablet ✅](https:/
 No need for fucken kindergarten 🌍, you need to enroll the kid when it reaches 6 years in 1st primary level of school that teaches kids in their native language not a wrong foreign language as the global misery now.
 
 Prior that age, the parents have to raise their kid well to avoid turning it to a countryside savage dogs as the case globally 🌍, unfortunately. 
+
+***
+***
+
+![369681461-5ac67f64-ae28-43b8-a301-a52906a2a02f](https://github.com/user-attachments/assets/add4b66c-2fd8-4e4a-8dda-215a50c615e5)
+
