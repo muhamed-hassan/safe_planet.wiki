@@ -68,7 +68,7 @@ We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get tau
 * [Sample 9](https://www.youtube.com/watch?v=KYhJZu_dcVE)
 * [Sample 10](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
 
-[UK style 😎](https://www.youtube.com/watch?v=uvtq5J_hUuc) AND [EG style 😉](https://www.youtube.com/watch?v=kxxPLiTjU-U)
+[Britain style 😎](https://www.youtube.com/watch?v=uvtq5J_hUuc) AND [Egypt style 😉](https://www.youtube.com/watch?v=kxxPLiTjU-U)
 
 ***
 
