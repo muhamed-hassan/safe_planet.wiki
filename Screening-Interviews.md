@@ -59,6 +59,8 @@ Not based on the fucken-ass 🤡 which is used via the [sick team](https://githu
 
 [Reacting in Arabic.](https://youtu.be/CYsdFUlLVas)
 
+Some bullshit 💩 of [interviews preparation 🥳 😻 🙈 🙉 🙊](https://github.com/muhamed-hassan/safe_planet/wiki/Cracking-the-coding-interview-bullshit) as a rocket 🚀 fucken scientist 🤫 🤓.
+
 ***
 ***
 
