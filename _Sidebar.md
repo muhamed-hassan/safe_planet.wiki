@@ -89,6 +89,10 @@
 
 # References: ✅ 💯 🌍
 
+* [Physical conditioning 🧠 💪](https://github.com/muhamed-hassan/reference-in-physical-conditioning)
+
+* [Cooking 🍞 🥖 🍟 🥩 🍗 🍳 🥘 🧆 🍽️](https://github.com/muhamed-hassan/reference-in-cooking)
+
 * [Mathematics 📏 📐](https://github.com/muhamed-hassan/references-in-mathematics)
 
 * [Physics 🔋](https://github.com/muhamed-hassan/references-in-physics)
@@ -102,8 +106,6 @@
 * Languages:
   - [English](https://github.com/muhamed-hassan/references-in-english)
   - [Arabic](https://github.com/muhamed-hassan/references-in-arabic)
-
-* [Physical conditioning 🧠 💪](https://github.com/muhamed-hassan/reference-in-physical-conditioning)
 
 ***
 
