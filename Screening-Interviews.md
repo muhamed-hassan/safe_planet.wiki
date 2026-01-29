@@ -61,7 +61,7 @@ Not based on the fucken-ass 🤡 which is used via the [sick team](https://githu
 
 Some bullshit 💩 of [interviews preparation 🥳 😻 🙈 🙉 🙊](https://github.com/muhamed-hassan/safe_planet/wiki/Cracking-the-coding-interview-bullshit) as a rocket 🚀 fucken scientist 🤫 🤓.
 
-The terrorist 🙈 🙉 🙊 (recruiters 🥳 😻 / hr 🤡) ask this [question 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Expected-package-comics).
+The terrorists 🙈 🙉 🙊 (recruiters 🥳 😻 / hr 🤡) ask this [question 💩](https://github.com/muhamed-hassan/safe_planet/wiki/Expected-package-comics).
 
 ***
 ***
