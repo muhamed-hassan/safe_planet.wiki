@@ -124,3 +124,5 @@
 * [Food supply chain](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
 
 * [Reporting incidents to the nearest police station 🚓 🚨 👮](https://github.com/muhamed-hassan/safe_planet/wiki/Reporting-incidents-to-the-nearest-police-station)
+
+* [How to use postal office services? 📮 📫 ✉️ 📦](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-send-or-receive-a-parcel-using-postal-office)
