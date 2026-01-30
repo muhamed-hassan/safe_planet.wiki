@@ -10,6 +10,7 @@
 
 * [Communication skills](https://en.wikipedia.org/wiki/Communication) 
   - Textual and Verbal => Choosing WORDS wisely which have effective positive impact unlike ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+    - [Human communication via messaging ✅ 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Human-communication-via-messaging)
     - Be cautious 🛡 from this [shit 💩](https://github.com/muhamed-hassan/safe_planet/wiki/unusual-vocabularies)
   - [Effective usage of body language](https://en.wikipedia.org/wiki/Body_language) to avoid being a pitch as ignorant savage [uneducated people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
     - Eye contact notes:
