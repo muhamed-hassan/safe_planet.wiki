@@ -109,16 +109,18 @@
 
 ***
 
-### Miscellaneous topics:
+### Miscellaneous topics ✅ 💯 🌍:
 
-* [Life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) ✅ 💯 🌍 🧠 💪
+* [Life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) 🧠 💪
 
 * [Self introduction for fresh grads](https://github.com/muhamed-hassan/safe_planet/wiki/Self-intro-for-fresh-grads)
 
 * [Personal branding](https://github.com/muhamed-hassan/safe_planet/wiki/Personal-branding)
 
-* [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
+* [How to be an effective academic demonstrator after passing the master degree as teaching assistants and professors](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors)
 
 * [Public‐taxi‐service issue ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Public%E2%80%90taxi%E2%80%90service-issue)
 
-* [Food supply chain ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
+* [Food supply chain](https://github.com/muhamed-hassan/safe_planet/wiki/Food-supply-chain)
+
+* [Reporting incidents to the nearest police station 🚓 🚨 👮](https://github.com/muhamed-hassan/safe_planet/wiki/Reporting-incidents-to-the-nearest-police-station)
