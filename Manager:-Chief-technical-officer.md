@@ -44,7 +44,7 @@ You have to take care of the employees who violates the work ethics/rules upon i
 ### Rules:
 
 * Three sequential warning letters AKA one per violation beside a proper incremental discount from the salary also you have to face that employee about the situation trying to limit such incidents next time AKA behave it as much as you can and try to deep dive into its personality to know what is the reason of such doing because it might need health support as mental treatment
-* [Reporting the incident to the police](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station) after immediate termination due to the severity of such employee on the fourth violation.
+* Reporting the incident to the police after immediate termination due to the severity of such employee on the fourth violation.
 
 ***
 ***
