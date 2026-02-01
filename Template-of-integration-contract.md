@@ -1,9 +1,9 @@
 # Can be applied when designing: 
 
-* RESTful service providers
+* RESTful web service (providers)
   - Implemented as a set of RESTful endpoints
 
-* RESTful service consumers
+* RESTful web service (consumers)
   - Implemented as a set of RESTful clients
 
 ***
