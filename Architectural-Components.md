@@ -78,7 +78,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * [design-plan-of-java-backend-system](https://github.com/muhamed-hassan/design-plan-of-java-backend-system)
 
-* [restful_web_service](https://github.com/muhamed-hassan/restful_api_service)
+* [restful_web_service](https://github.com/muhamed-hassan/restful_web_service)
 
 * [systems_integration](https://github.com/muhamed-hassan/systems_integration)
 
