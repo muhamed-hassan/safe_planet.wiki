@@ -15,7 +15,7 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 * MB
 * DS
 
-Where RS is defined as a REST API service that represents some sort of business activity
+Where RS is defined as a REST web service that represents some sort of business activity
  
 Where SJ is defined as a Scheduled Job
 
