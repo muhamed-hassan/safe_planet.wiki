@@ -43,7 +43,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * [Load balancer](https://github.com/muhamed-hassan/safe_planet/wiki/Load-Balancer-Guideline)
 
-* [RESTful API service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(REST-API-service)) 
+* [RESTful web service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(RESTful-web-service)) 
 
 * [Scheduled Job](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 
