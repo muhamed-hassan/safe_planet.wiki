@@ -53,7 +53,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 ## `APP` is a generic name of any of the below: 
 
-* RESTful API service
+* RESTful web service
 
 * Scheduled jobs
 
