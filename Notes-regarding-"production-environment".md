@@ -18,7 +18,7 @@ At this moment the successful developed verified software shall be **replicated*
 
 Where LB is defined as Load balancer
 
-Where RS is defined as a REST web service that represents some sort of business activity => ( [2 - N] Replicas )
+Where RS is defined as a RESTful web service that represents some sort of business activity => ( [2 - N] Replicas )
 
 Where SJ is defined as a Scheduled Job => ( 1 Replica )
 
