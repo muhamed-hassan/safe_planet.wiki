@@ -11,6 +11,7 @@
     - Has a custom accumulated validation exception that is translated later as a bad-request-400.
       - Works with form submission.
     - TODO
+  - Responsible of transforming the web-model into db-entity and vice versa.
 
 * Domain:
   - Where business logic of the app resides which might be:
@@ -36,3 +37,5 @@
 ![App layers with web-interface](https://github.com/user-attachments/assets/802d28af-903e-4753-b943-f7370e4eb81b)
 
 ## Without web-interface:
+
+![App layers without web-interface](https://github.com/user-attachments/assets/37744fc3-e7a3-4c86-9adb-5024fe9e8a5d)
