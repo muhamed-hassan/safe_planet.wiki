@@ -31,6 +31,8 @@
 
 # Forms of application layers:
 
-## With web-interface
+## With web-interface:
 
-## Without web-interface
+![App layers with web-interface](https://github.com/user-attachments/assets/802d28af-903e-4753-b943-f7370e4eb81b)
+
+## Without web-interface:
