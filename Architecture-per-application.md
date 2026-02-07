@@ -1,3 +1,31 @@
 # [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns), [modularity](https://en.wikipedia.org/wiki/Modularity), [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle), [KISS](https://en.wikipedia.org/wiki/KISS_principle) design principles are followed HERE.
 
-![App skeleton diagram](https://github.com/user-attachments/assets/455371d4-7326-4b62-b240-c96f411f556b)
+## Application layers:
+
+* Web:
+  - Where REST APIs reside along with validations to any inputs to this app.
+    - API is responsible to handle business operations over a certain resource (DB primary entity).
+    - API contains a set of endpoints that applies the [level 2 of rmm](https://en.wikipedia.org/wiki/Richardson_Maturity_Model#Level_2:_HTTP_verbs).
+  - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
+    - Has a custom error response class.
+    - Has a custom accumulated validation exception that is translated later as a bad-request-400.
+      - Works with form submission.
+    - TODO
+
+* Domain:
+  - Where business logic of the app resides which might be:
+    - **simple** as doing business transactions with DB or 
+    - **complex** as including messaging or scheduled-jobs as well.
+  - Contains a package for custom unchecked exceptions or other unchecked exceptions that might be thrown based on the business need to be handled later in the next layer (WEB layer).
+    - Translated as Data-not-found or Bad-request.
+
+* Persistence:
+  - Where CRUD-control-files of primary entities reside as below:
+    - a directory holds primary entities along with their supporting secondary entities and
+    - a directory holds a repository to each primary entity.
+
+* Infrastructure:
+  - Holds extra java configuration files as JmsConfig that are not fully or partially present in application[-<activeProfile>]?.properties
+
+***
+
