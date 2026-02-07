@@ -61,7 +61,9 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * Message publishers / subscribers 
 
-## [Software environment types](https://github.com/muhamed-hassan/safe_planet/wiki/Software-environment-types)
+## [Architecture per application (`APP`)](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
+
+## [Software environment types:](https://github.com/muhamed-hassan/safe_planet/wiki/Software-environment-types)
 
 * [Testing environment](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22testing-environment%22)
 
@@ -87,10 +89,6 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 * [one_system_security](https://github.com/muhamed-hassan/one_system_security)
 
 * [deployment-automation](https://github.com/muhamed-hassan/deployment-automation)
-
-***
-
-[Architecture per application](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
 
 ***
 
