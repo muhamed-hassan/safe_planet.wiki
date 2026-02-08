@@ -10,7 +10,6 @@
     - Has a custom error response class.
     - Has a custom accumulated validation exception that is translated later as a bad-request-400.
       - Works with form submission.
-    - TODO
   - Responsible of transforming the web-model into db-entity and vice versa.
 
 * Domain:
