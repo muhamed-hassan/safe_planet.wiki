@@ -10,7 +10,7 @@
     - Has a custom error response class.
     - Has a custom accumulated validation exception that is translated later as a bad-request-400.
       - Works with form submission.
-  - Responsible of transforming the model into db-entity and vice versa.
+  - Responsible of transforming the data-transfer-model into a db-entity and vice versa.
 
 * Domain:
   - Where business logic of the app resides which might be:
