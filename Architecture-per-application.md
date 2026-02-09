@@ -2,6 +2,8 @@
 
 ## Application layers:
 
+### Base package is "app"
+
 * Web:
   - Where REST APIs reside along with validations to any inputs to this app.
     - API is responsible to handle business operations over a certain resource (DB primary entity).
@@ -11,6 +13,12 @@
     - Has a custom accumulated validation exception that is translated later as a bad-request-400.
       - Works with form submission.
   - Responsible of transforming the data-transfer-model into a db-entity and vice versa.
+  - package layout:
+    - web
+      - controllers
+      - error_handler
+      - models
+      - validators
 
 * Domain:
   - Where business logic of the app resides which might be:
@@ -18,14 +26,27 @@
     - **complex** as including messaging or scheduled-jobs as well.
   - Contains a package for custom unchecked exceptions or other unchecked exceptions that might be thrown based on the business need to be handled later in the next layer (WEB layer).
     - Translated as Data-not-found or Bad-request.
+  - package layout:
+    - domain
+      - exceptions
+      - messaging
+          - consumers
+          - producers
 
 * Persistence:
   - Where CRUD-control-files of primary entities reside as below:
     - a directory holds primary entities along with their supporting secondary entities and
     - a directory holds a repository to each primary entity.
+  - package layout:
+    - persistence
+      - entities
+      - repositories
 
 * Infrastructure:
   - Holds extra java configuration files as JmsConfig that are not fully or partially present in application[-<activeProfile>]?.properties
+  - package layout:
+    - infrastructure
+      - configurations (it contains a sub-package for each configurations type as security, messaging, ..., etc)
 
 ***
 
