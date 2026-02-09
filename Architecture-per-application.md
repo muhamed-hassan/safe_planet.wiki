@@ -6,12 +6,17 @@
 
 * Web:
   - Where REST APIs reside along with validations to any inputs to this app.
-    - API is responsible to handle business operations over a certain resource (DB primary entity).
-    - API contains a set of endpoints that applies the [level 2 of rmm](https://en.wikipedia.org/wiki/Richardson_Maturity_Model#Level_2:_HTTP_verbs).
+    - API:
+      - is responsible to handle business operations over a certain resource (DB primary entity).
+      - contains a set of endpoints that applies the [level 2 of rmm](https://en.wikipedia.org/wiki/Richardson_Maturity_Model#Level_2:_HTTP_verbs).
+      - named as `<DbEntityName>Controller`
+      - a class is made for each API
   - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
-    - Has a custom error response class.
-    - Has a custom accumulated validation exception that is translated later as a bad-request-400.
-      - Works with form submission.
+    - has a custom error response class.
+    - has a custom accumulated validation exception that is translated later as a bad-request-400.
+      - works with form submission.
+      - named as `<DbEntityName>Validator`
+      - a class is made for each API-Validator
   - Responsible of transforming the data-transfer-model into a db-entity and vice versa.
   - package layout:
     - web
