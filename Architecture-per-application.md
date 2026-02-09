@@ -29,6 +29,7 @@
   - package layout:
     - domain
       - exceptions
+      - jobs
       - messaging
           - consumers
           - producers
