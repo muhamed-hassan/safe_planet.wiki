@@ -7,7 +7,7 @@
 * Web:
   - Where REST APIs reside along with validations to any inputs to this app.
     - API:
-      - is responsible to handle business operations over a certain resource (DB primary entity).
+      - is responsible to handle business operations over a certain resource (primary-db-entity).
       - contains a set of endpoints that applies the [level 2 of rmm](https://en.wikipedia.org/wiki/Richardson_Maturity_Model#Level_2:_HTTP_verbs).
       - named as `<DbEntityName>Controller`
       - a class is made for each API
@@ -17,7 +17,7 @@
       - works with form submission.
       - named as `<DbEntityName>Validator`
       - a class is made for each API-Validator
-  - Responsible of transforming the data-transfer-model into a db-entity and vice versa.
+  - Responsible of transforming the data-transfer-model into a primary-db-entity and vice versa.
   - package layout:
     - web
       - controllers
@@ -29,6 +29,8 @@
   - Where business logic of the app resides which might be:
     - **simple** as doing business transactions with DB or 
     - **complex** as including messaging or scheduled-jobs as well.
+  - A class is made to handle business operations per primary-db-entity
+    - named as `<DbEntityName>Service`
   - Contains a package for custom unchecked exceptions or other unchecked exceptions that might be thrown based on the business need to be handled later in the next layer (WEB layer).
     - Translated as Data-not-found or Bad-request.
   - package layout:
