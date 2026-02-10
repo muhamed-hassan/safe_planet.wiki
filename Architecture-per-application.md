@@ -47,6 +47,7 @@
     - persistence
       - entities
       - repositories
+        - exceptions
 
 * Infrastructure:
   - Holds extra java configuration files as JmsConfig that are not fully or partially present in application[-<activeProfile>]?.properties
