@@ -16,9 +16,9 @@
   - [Body](https://en.wikipedia.org/wiki/HTTP#Body) as a [JSON](https://en.wikipedia.org/wiki/JSON) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}`
   - [HttpStatus:](https://en.wikipedia.org/wiki/HTTP#Status_code) [`Hint`](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
 
-> Endpoint request example: ...
+> Endpoint request example: `curl is used`
 
-> Endpoint response example: ...
+> Endpoint response example: `curl is used`
 
 ***
 
