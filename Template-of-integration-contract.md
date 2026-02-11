@@ -30,9 +30,9 @@
 - **Semi data storage WRITE using [message brokers](https://en.wikipedia.org/wiki/Message_broker) => Used for asynchronous processing purposes AKA unblocking behavior to avoid holding end-user that uses frontend-channels 📱 💻 for a long time**
   - WRITE => You have to produce a message to a [message broker](https://en.wikipedia.org/wiki/Message_broker) to be processed later (Request/Reply Pattern).
 
-> Endpoint request example: ...
+> Endpoint request example: `curl is used`
 
-> Endpoint response example: ...
+> Endpoint response example: `curl is used`
 
 ***
 
