@@ -30,7 +30,7 @@
     - **simple** as doing business transactions with DB or 
       - A class is made to handle business operations per primary-db-entity
         - named as `<DbEntityName>Service`
-        - it [composes](https://en.wikipedia.org/wiki/Object_composition) n repositories and acts as a [facade](https://en.wikipedia.org/wiki/Facade_pattern) over other repositories 
+        - it [composes](https://en.wikipedia.org/wiki/Object_composition) n repositories that acts as a [facade](https://en.wikipedia.org/wiki/Facade_pattern) in front of other repositories 
           - 1 repository that interacts with the primary-db-entity
           - the other repositories interacts with other non-primary-db-entities or secondary-db-entities (the ones that belongs to the primary ones)
     - **complex** as including messaging or scheduled-jobs as well.
