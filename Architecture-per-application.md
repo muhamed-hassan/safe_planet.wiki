@@ -4,7 +4,7 @@
 
 ### Base package is "app"
 
-* Web:
+* Web layer:
   - Where REST APIs reside along with validations to any inputs to this app.
     - API:
       - is responsible to handle business operations over a certain resource (primary-db-entity).
@@ -25,7 +25,7 @@
       - models
       - validators
 
-* Domain:
+* Domain layer:
   - Where business logic of the app resides which might be:
     - **simple** as doing business transactions with DB or 
       - A class is made to handle business operations per primary-db-entity
@@ -44,17 +44,18 @@
           - consumers
           - producers
 
-* Persistence:
+* Persistence layer:
   - Where CRUD-control-files of primary entities reside as below:
     - a directory holds primary entities along with their supporting secondary entities and
     - a directory holds a repository to each primary entity.
+  - [DAO pattern used in repositories for each DB table](https://en.wikipedia.org/wiki/Data_access_object)
   - package layout:
     - persistence
       - entities
       - repositories
         - exceptions
 
-* Infrastructure:
+* Infrastructure layer:
   - Holds extra java configuration files as JmsConfig that are not fully or partially present in application[-<activeProfile>]?.properties
   - package layout:
     - infrastructure
