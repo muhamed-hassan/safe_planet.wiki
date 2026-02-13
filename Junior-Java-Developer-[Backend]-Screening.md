@@ -2,6 +2,8 @@
 
 * What is [code-reuse](https://en.wikipedia.org/wiki/Code_reuse) with an example? 
 
+* What is the difference between `class` and `object` with an example?
+
 * What are the difference between [lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)), [sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type)), [maps](https://en.wikipedia.org/wiki/Associative_array) with an example? 
 
 * What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases? 
