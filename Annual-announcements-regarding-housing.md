@@ -36,7 +36,7 @@ A city consists of a set of neighborhoods.
 
 * Postal office
 
-* Multiple stations of [public transportation](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone#public-transport)
+* Multiple stations of [public transportation](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone#public-transport)
 
 * A building shall 
   - be consisted of **5 floors** without the ground one that is not suitable for living and shall be used for operations purposes of the building   
