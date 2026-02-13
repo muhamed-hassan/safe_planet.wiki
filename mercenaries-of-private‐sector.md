@@ -37,6 +37,7 @@ Terrorists of **IMPERIALISM ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are t
     - [hackers 🤖](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/hackers-scandals) ❌
   - [uneducated thugs of ULTRAS ⚽ 🏟 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Ultras)       
   - [Jewish ✡️ terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Jewish_terrorism)
+    - [Mother fuckers inside information technology across the globe ✡️ 🏳️‍🌈 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Mother-fuckers-inside-information-technology-across-the-globe)
     - [The rothschild ✡️ 💩](https://en.wikipedia.org/wiki/Rothschild_family)
       - Why they use this [term ✡️ 🏳️‍🌈 🤡](https://en.wikipedia.org/wiki/Royal_family) to describe their slaves per country, the proper name is global terrorists !!!???
         - Do they have a registration papers as citizen do !!!???
