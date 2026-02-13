@@ -10,6 +10,4 @@
 
 * What is [virtualization](https://en.wikipedia.org/wiki/Virtualization)?
 
-* What is [CI/CD delivery pipeline](https://en.wikipedia.org/wiki/CI/CD)?
-
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
