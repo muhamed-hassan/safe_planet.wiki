@@ -23,6 +23,7 @@
       - controllers
       - error_handler
       - models
+      - transformers
       - validators
 
 * Domain layer:
