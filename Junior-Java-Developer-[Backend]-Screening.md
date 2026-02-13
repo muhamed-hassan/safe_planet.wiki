@@ -6,6 +6,4 @@
 
 * What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases? 
 
-* What is [object–relational mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)?
-
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
