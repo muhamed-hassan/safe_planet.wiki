@@ -6,12 +6,6 @@
 
 * What is [JSON](https://en.wikipedia.org/wiki/JSON)?
 
-* What is [regular expressions](https://en.wikipedia.org/wiki/Regular_expression)?
-
-* What is a [file-system](https://en.wikipedia.org/wiki/File_system)?
-
-* What is a [directory (folder)](https://en.wikipedia.org/wiki/Directory_(computing))?
-
-* What is [object-relational-mapping](https://github.com/muhamed-hassan/orm-using-jpa)?
+* What is [object-relational-mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)?
 
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
