@@ -17,7 +17,8 @@
       - works with form submission.
       - named as `<DbEntityName>Validator`
       - a class is made for each API-Validator
-  - Responsible of transforming the data-transfer-model into a primary-db-entity and vice versa.
+  - It contains a transformer of data-transfer-model to a primary-db-entity and vice versa.
+    - named as `<DbEntityName>Transformer`
   - package layout:
     - web
       - controllers
