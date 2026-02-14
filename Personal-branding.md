@@ -39,7 +39,7 @@
   - Software analysis
   - Network engineering
 
-* Posting over [linkedIn](https://www.linkedin.com/) or [twitter](https://x.com/) things related to information technology industry.
+* Posting over [linkedIn](https://www.linkedin.com/) things related to information technology industry.
   - Java backend development
   - C# backend development
   - JavaScript web-frontend development
@@ -57,7 +57,11 @@
 * Lab tasks/exercises during university education if you're enrolled in technology colleges as [Engineering](https://github.com/muhamed-hassan/faculty_of_engineering).
 
 * Self study concepts in your specialization you have acquired along the time.
-  - OOP -> Object Oriented Programming Concepts
+  - How to work with the commonly used data structures in programming language as using [lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)), [sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type)), [associative arrays](https://en.wikipedia.org/wiki/Associative_array)
+    - add a new element
+    - update an existing element
+    - remove an existing element
+    - get an existing element
   - CRUD -> Operations with data storage as **C**reate, **R**ead, **U**pdate, **D**elete
   - How to work with directories (folders) using the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe) or the [terminal](https://en.wikipedia.org/wiki/GNOME_Terminal)
   - How to validate the correctness of a feature under test
