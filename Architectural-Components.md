@@ -83,6 +83,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 * [restful_web_service](https://github.com/muhamed-hassan/restful_web_service)
   - [rmm](https://github.com/muhamed-hassan/rmm)
   - [web-layer-validation](https://github.com/muhamed-hassan/web-layer-validation)
+  - [model-entity-transformation-in-web-layer](https://github.com/muhamed-hassan/model-entity-transformation-in-web-layer)
 
 * [systems_integration](https://github.com/muhamed-hassan/systems_integration)
 
