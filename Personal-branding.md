@@ -62,6 +62,7 @@
     - update an existing element
     - remove an existing element
     - get an existing element
+  - Demonstrate the usage of `generics` in programming languages as "before and after form"
   - CRUD -> Operations with data storage as **C**reate, **R**ead, **U**pdate, **D**elete
   - How to work with directories (folders) using the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe) or the [terminal](https://en.wikipedia.org/wiki/GNOME_Terminal)
   - How to validate the correctness of a feature under test
