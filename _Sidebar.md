@@ -12,6 +12,10 @@
 
 ***
 
+[Verified programming languages over the planet ✅ 💯 🌍](https://github.com/muhamed-hassan/safe_planet/wiki/Verified-programming-languages-over-the-planet)
+
+***
+
 ## [What are corporate training programs?](https://github.com/muhamed-hassan/safe_planet/wiki/What-are-corporate-training-programs%3F)
 
 ***
