@@ -12,6 +12,13 @@
 
 # [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) 
 
+![Logo_C_sharp svg](https://github.com/user-attachments/assets/e0598528-ce71-4d57-973c-4926ad17712c)
+
 ***
 
 # [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
+
+![JavaScript-Symbol](https://github.com/user-attachments/assets/98420a97-05ff-4bca-a736-3822be037023)
+
+***
+***
