@@ -1,3 +1,7 @@
+![Aldi-Grocery-Store-Canton-Ohio-Retail-Construction-outside](https://github.com/user-attachments/assets/64d6ceb3-0ca4-407a-8acc-54e1bfbf65db)
+
+![Loblaws](https://github.com/user-attachments/assets/8a435e37-ec4e-432f-aa61-a373d5476204)
+
 ![aldi-produce-section-1-1200](https://github.com/user-attachments/assets/43657250-5865-4d58-ac91-cfa57464dd4d)
 
 ![GettyImages-2003724854-2aff2851bdba49d3aa4d53a8323cadf8](https://github.com/user-attachments/assets/f8be0c88-2fbb-44fb-97a0-2c9450991d23)
