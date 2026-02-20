@@ -19,8 +19,6 @@
 
 ![ferrari9](https://github.com/user-attachments/assets/9c0f936d-09d5-4d4a-9d6b-7c7373a04370)
 
-![KAVEYA-scaled](https://github.com/user-attachments/assets/f32b1f30-3913-431d-a484-d0dd3747da37)
-
 ![lux-car](https://github.com/user-attachments/assets/05f596b7-3edf-43e1-980c-2124e2f4fb08)
 
 ![mercedes-benz-amg-gt-coupe-front-view](https://github.com/user-attachments/assets/6bfb88b2-23e3-4506-a326-5705dcf3d989)
