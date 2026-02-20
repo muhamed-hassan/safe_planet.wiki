@@ -32,7 +32,7 @@ A city consists of a set of neighborhoods.
 
 * School
 
-* Equipped public gardens to do [a basic kind of sport](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program#samples-of-free-outdoor-gyms-globally)
+* [Equipped public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Equipped-public-gardens) to do a basic kind of sport
 
 * Postal office
 
