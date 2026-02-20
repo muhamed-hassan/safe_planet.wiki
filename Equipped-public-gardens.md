@@ -1,3 +1,5 @@
+# After applying this kind of free gyms and roads in the public globally by coverage 100%, then there is no need for the ministry-of-sports which will be an effective cost reduction in a country's money to be distributed over something else useful.
+
 ![Tir-na-Nog-1-min](https://user-images.githubusercontent.com/17825804/234859543-0785e7dd-66a1-4080-8b26-dce87b8f091d.png)
 
 ![0_JS262843459](https://user-images.githubusercontent.com/17825804/234859592-cef4fced-c314-4e01-81f5-9f0a0dc4a0a1.jpg)
