@@ -15,7 +15,7 @@
 
 ![2022-Chevrolet-Corvette-C8-Stingray-11-scaled](https://github.com/user-attachments/assets/e2a860bd-624c-4403-9955-ab4d783d90e9)
 
-![80387978](https://github.com/user-attachments/assets/71034a28-6ffe-472a-9c3f-7a8b26cf300a)
+![bugatti-chiron-super-sport](https://github.com/user-attachments/assets/7554cc6f-fda3-41ec-84c0-b26575e8d4fe)
 
 ![ferrari9](https://github.com/user-attachments/assets/9c0f936d-09d5-4d4a-9d6b-7c7373a04370)
 
@@ -26,3 +26,10 @@
 ![mercedes-benz-amg-gt-coupe-front-view](https://github.com/user-attachments/assets/6bfb88b2-23e3-4506-a326-5705dcf3d989)
 
 ![n6sfmtro_car_625x300_11_January_22](https://github.com/user-attachments/assets/b044977f-fd09-4892-aa4f-ce26f8a8c4e1)
+
+![2020-bugatti-chiron-sport](https://github.com/user-attachments/assets/26d1ec09-2c52-47c7-b917-01d97636b909)
+
+***
+
+![photo-1480497490787-505ec076689f](https://github.com/user-attachments/assets/45e2b946-7b5c-4338-9fc7-b0ce718cb51e)
+
