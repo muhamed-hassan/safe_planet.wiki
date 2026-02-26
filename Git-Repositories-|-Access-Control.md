@@ -29,7 +29,8 @@
 
 # (Junior | Senior) System Admins [Linux Based]:
 
-* Access to data-storage deployment scripts (schema initialization and structure filling periodically) if exists 
+* Access to data-storage deployment scripts (schema initialization and structure filling periodically)
+  - has it own repository
 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
 
