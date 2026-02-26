@@ -4,11 +4,13 @@
 
 [Salary 💶 💳](https://en.wikipedia.org/wiki/Salary) is determined as the minimum wage that is announced via the [government](https://en.wikipedia.org/wiki/Government) periodically plus ➕ the amount of the added value from the employee which is measured by its skills, knowledge and expertise per [country](https://en.wikipedia.org/wiki/Country).
 
+**Monthly-salary** ✅ 🌍 is not measured by its amount 💶 💰 as countryside savage dogs 🤥 🤡 ☠️ do, but it is measured by its [purchasing power](https://en.wikipedia.org/wiki/Purchasing_power) using the local currency per country. You should be able to obtain goods and services with a reasonable level of quality ✅ not a fucken piece of shit 💩. Just check the presentations in my github account about that kind of reasonable level of quality ✅ as a standard of living per country ✅ 🌍.
+
 **`Note to self:`** [Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills), knowledge and expertise are increased gradually as a result of self-study and getting-hands-on-experience on your own pace whether you get it on the [workplace](https://en.wikipedia.org/wiki/Workplace) or on your own personal laptop. You're a fucken mature person 🤬, so no one is going to put it on your mouth. This is life mate 😇.
 
 You earned it 👍. No one is eligible to ask you [what is your expected salary 🤪](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Expected-Package-comics).
 
-Salary is paid in **local currency per country**, if other that is found, then you can consider it as [prostitution](https://en.wikipedia.org/wiki/Prostitution).
+Salary is paid in **local currency per country**, if other that is found, then you can consider it as prostitution 🤬.
 
 Also, check the section of [compensation and benefits](https://en.wikipedia.org/wiki/Compensation_and_benefits).
 
