@@ -31,7 +31,9 @@
 
 ![RE3etS7](https://github.com/user-attachments/assets/016194ee-ad59-42bf-a2d0-a70f578c547d)
 
-![zoom-app](https://github.com/user-attachments/assets/c6c39953-da0f-4d49-b9d0-edab22fed37a)
+![heres-what-a-zoom-call-looks-like-on-apples-vision-pro_ssaw](https://github.com/user-attachments/assets/3bcbfdba-8109-4697-bc3a-12c86bf80c1d)
+
+![5f10383ca6e7c71b5b786624_Screenshot 9 July 2020](https://github.com/user-attachments/assets/a171cbc0-e88c-4eed-b28a-7c78c33b8800)
 
 ***
 ***
