@@ -6,6 +6,12 @@
 
 ![collaboration-endpoints-unified-ip-phone-8800-series-alternate0](https://github.com/user-attachments/assets/e8befd82-78c1-485f-9d67-854ba6a93fa2)
 
+![iStock-1325899588-scaled-1-1200x800](https://github.com/user-attachments/assets/f0d37ada-3f02-4190-b39c-d67d416ac9df)
+
+![web-calling-header-1](https://github.com/user-attachments/assets/fb0935e8-24f7-42b9-9d22-4f0cddce2a2c)
+
+![home-devices2-1](https://github.com/user-attachments/assets/6d238a25-e504-410d-ac82-59b9becaee25)
+
 ![7961g](https://github.com/user-attachments/assets/0f187308-7fcb-4f90-a9b2-5748af33bdd7)
 
 ![Cisco_SPA502G_SPA502G_1_Line_IP_Phone_815215](https://github.com/user-attachments/assets/33eb584e-e7e3-492d-b9b2-96eaee071cd1)
