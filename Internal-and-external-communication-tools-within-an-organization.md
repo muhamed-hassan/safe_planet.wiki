@@ -13,9 +13,7 @@
 ***
 ***
 
-# Apps that utilizes internet connection (emails, audio calls, video calls, group meetings, messaging, ..., etc):
-
-![skypeforbizteamsdeadline](https://github.com/user-attachments/assets/1a9d7faf-eea4-4dbb-8221-9a775647b4af)
+# Applications that utilizes internet connection (emails, audio calls, video calls, group meetings, messaging, ..., etc):
 
 ![07td46ju7p6lLVb0QGwc5VF-19](https://github.com/user-attachments/assets/8add55b6-d799-46c1-a641-1e5077adb4a7)
 
