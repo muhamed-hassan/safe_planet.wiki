@@ -23,7 +23,11 @@
 
 ![07td46ju7p6lLVb0QGwc5VF-19](https://github.com/user-attachments/assets/8add55b6-d799-46c1-a641-1e5077adb4a7)
 
-![class-built-on-microsoft-teams-gallery-view-mobile](https://github.com/user-attachments/assets/860b8121-bbf5-4d4c-a44e-708ebac9d102)
+![5e80e50e9d75514afecbb9df](https://github.com/user-attachments/assets/b62668e5-7b23-44f0-a1ec-273a69c80695)
+
+![how-to-create-breakout-rooms-in-microsoft-teams](https://github.com/user-attachments/assets/d84a7002-8062-4033-9c7c-7bba11c29027)
+
+![technology-design-group-images9-scaled](https://github.com/user-attachments/assets/85b09966-79a5-476e-8da7-2306258809ee)
 
 ![RE3etS7](https://github.com/user-attachments/assets/016194ee-ad59-42bf-a2d0-a70f578c547d)
 
