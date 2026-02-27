@@ -19,8 +19,6 @@
 
 # Applications that utilizes internet connection (emails, audio calls, video calls, group meetings, messaging, ..., etc):
 
-![Slack-Community](https://github.com/user-attachments/assets/3dc31eb6-2f7f-4da3-ac89-f2f24ff44ad7)
-
 ![5e80e50e9d75514afecbb9df](https://github.com/user-attachments/assets/b62668e5-7b23-44f0-a1ec-273a69c80695)
 
 ![how-to-create-breakout-rooms-in-microsoft-teams](https://github.com/user-attachments/assets/d84a7002-8062-4033-9c7c-7bba11c29027)
