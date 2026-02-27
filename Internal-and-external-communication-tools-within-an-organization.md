@@ -19,10 +19,6 @@
 
 # Applications that utilizes internet connection (emails, audio calls, video calls, group meetings, messaging, ..., etc):
 
-![07td46ju7p6lLVb0QGwc5VF-19](https://github.com/user-attachments/assets/8add55b6-d799-46c1-a641-1e5077adb4a7)
-
-![unnamed](https://github.com/user-attachments/assets/e54c4c14-8084-4415-a98b-890a923ce553)
-
 ![Slack-Community](https://github.com/user-attachments/assets/3dc31eb6-2f7f-4da3-ac89-f2f24ff44ad7)
 
 ![5e80e50e9d75514afecbb9df](https://github.com/user-attachments/assets/b62668e5-7b23-44f0-a1ec-273a69c80695)
