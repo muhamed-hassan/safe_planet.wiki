@@ -6,6 +6,8 @@ What is a [lecture](https://en.wikipedia.org/wiki/Lecture)?
 
 Having a clear vision over the contents AKA the bird's eye.
 
+You have to learn [how to speak well in front of an audience](https://en.wikipedia.org/wiki/Public_speaking) beside your other skills.
+
 Using wise communication skills to deliver the contents that will be developed later via the students subconsciously without putting them under stress as proper voice tone and the smooth flow of points under demonstration AKA the logical connections between points otherwise you can consider the demonstrator as a thief which does not belong to the place.
 
 Always be to the point to avoid distracting your audience, unlike countryside savage dogs who get in to the organization using a bribe, so you can find them storytelling personal things as their last time they had sex on streets with their thugs.
