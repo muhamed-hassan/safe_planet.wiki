@@ -101,3 +101,15 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 ![C542DAEB-EE36-4DF5-9C6F-D7D3DD2FC79D](https://github.com/user-attachments/assets/85a5e760-a1b7-4112-9987-fefdce9692c6)
 
 ![GettyImages-544033910](https://github.com/user-attachments/assets/f164d27b-f96f-487e-9e23-cc0ce750f25a)
+
+![0-modelinfo-saskia-us2_48f4c3a2-999e-44b6-aa8e-4b6fdc52007e](https://github.com/user-attachments/assets/8d2e67e1-e87f-49d6-be4e-0191d1eb213b)
+
+![Artboard8_5b323cf7-0e6a-41c1-8b48-32fc0068bc11](https://github.com/user-attachments/assets/aa6d841c-ddf8-4d50-a258-c992285b369e)
+
+![aspyn-stone-gray-off-the-shoulder-longsleeve-bodycon-sweater-mini-dress-2](https://github.com/user-attachments/assets/f28650cb-6b53-4f59-b923-448bead7ea9e)
+
+![JillMaxiBlue2_800x](https://github.com/user-attachments/assets/8d660fc8-239e-4d69-9358-790ef35af5a2)
+
+![jill-ribbed-midi-dress-spice-347381](https://github.com/user-attachments/assets/a6ff7a4b-0f93-4d64-8891-490d0c2ad83a)
+
+
