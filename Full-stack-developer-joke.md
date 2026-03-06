@@ -4,7 +4,7 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ***
 
-# Logical and fair job titles can be:
+# Logical and fair job titles can be: ✅ 💯 🌍 👌
 
 * Java-backend-development corporates:
   - (Junior | Senior) Java-backend developer
