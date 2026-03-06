@@ -39,3 +39,22 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 ![Full Stack NetCore Mastery-roadmap](https://github.com/user-attachments/assets/4b64df30-dd1d-4a79-a556-5467587647b9)
 
 ![full-stack_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/2e65b9b8-8402-4ef7-bab0-c86164763b4f)
+
+![Full-Stack-Web-Developer-Course-required-PPT-2-2048](https://github.com/user-attachments/assets/b54dab72-e634-4228-b582-f43e7b19af6f)
+
+![Hire Full Stack Developer -  Full stack developer skills](https://github.com/user-attachments/assets/cc5ba261-ab1c-4e1c-a945-28c8aee8c655)
+
+![img7C9ODMJ](https://github.com/user-attachments/assets/48cdc316-8f16-46a8-806d-57b31db379d1)
+
+![NET_Full_Stack_Developer_Skills_Top_12_Must_Have_Skills_for_Career_Growth_visual_selection](https://github.com/user-attachments/assets/4571abd6-61f2-4714-a61b-bd17e8911096)
+
+![visual_selection_2025_06_12T141729_757IOMKA0](https://github.com/user-attachments/assets/f3afd1c5-c5c2-4adb-ad7d-cfe25f74c9c4)
+
+![what-is-a-full-stack-developer](https://github.com/user-attachments/assets/31358079-b4fa-45b7-9b9a-eeabf00df8db")
+
+![ChatGPT-Image-Oct-27-2025-10_48_20-AM](https://github.com/user-attachments/assets/24003c23-0de0-4437-b726-3a179a02728f)
+
+***
+
+# 🚨 AI revolution era (can machines write programs on its own ⁉️, do we fucken have another creatures called machines that can do that beside humans ⁉️) 
+
