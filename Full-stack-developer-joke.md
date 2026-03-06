@@ -88,3 +88,16 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 # Creative scientists behind this bullshit whether as a caring single mothers for her children or her children themselves:
 
+![IMG_1163](https://github.com/user-attachments/assets/f187aad9-8e84-4b25-afae-b1de73f5bc3e)
+
+![L4A8576_1699314250](https://github.com/user-attachments/assets/23b4691f-4bc6-459a-adc0-df6931b9b53d)
+
+![valentines1559_1_feed](https://github.com/user-attachments/assets/b9bf6cfa-77a4-4575-9a81-b0ee0543a9ed)
+
+![WB_A7520-0001_GLO_CM_DA](https://github.com/user-attachments/assets/970830a2-4cb8-432e-84b3-85c1f76f3c3e)
+
+![230722_LUCYPARIS_0581_4b65fb8e-474b-4212-96fc-209c6b751e2d](https://github.com/user-attachments/assets/d2342c27-55b1-47df-bfc8-5ccc7de0be4f)
+
+![C542DAEB-EE36-4DF5-9C6F-D7D3DD2FC79D](https://github.com/user-attachments/assets/85a5e760-a1b7-4112-9987-fefdce9692c6)
+
+![GettyImages-544033910](https://github.com/user-attachments/assets/f164d27b-f96f-487e-9e23-cc0ce750f25a)
