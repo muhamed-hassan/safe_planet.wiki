@@ -66,6 +66,14 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ![a-picture-of-ai-agents-orchestrating-applications](https://github.com/user-attachments/assets/4f32431f-cd69-4675-9c21-b5a42a1fcc5e)
 
+![1536x864_cmsv2_66ab3dc8-a4dc-5f97-8441-79a39379144e-9176578](https://github.com/user-attachments/assets/e614fcfe-5067-402e-a937-735f461c3a90)
+
+![1709567509276](https://github.com/user-attachments/assets/4c63066e-2d55-420a-8b5d-52fc6c24472f)
+
+![AI-and-robots-functions](https://github.com/user-attachments/assets/485b47f8-84b2-419a-97e9-2c33e5dcec6f)
+
+![ai-image-3df43798-c93c-4464-b84e-e738566202ae](https://github.com/user-attachments/assets/b3e7556f-d460-4b53-be19-0f67674b9858)
+
 ![crop_bots-landscape-1400-](https://github.com/user-attachments/assets/dba1fa3a-55f0-4ed1-8ec6-4c373897e759)
 
 
