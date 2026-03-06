@@ -1,3 +1,7 @@
+![java_page-0001](https://github.com/user-attachments/assets/f9567ef3-7eea-4d22-a171-a98191118868)
+
+![Java Developer-roadmap](https://github.com/user-attachments/assets/b39eae92-4f6b-44a3-bc66-1e3ad5800124)
+
 ![backend_page-0001](https://github.com/muhamed-hassan/safe_planet/assets/17825804/d954c548-8c46-4e7d-af38-19e344c59a77)
 
 ![spring-boot_page-0001](https://github.com/user-attachments/assets/01f45f15-35ee-4704-a7ab-a507a6e91c35)
