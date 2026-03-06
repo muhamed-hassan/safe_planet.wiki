@@ -76,5 +76,17 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ![crop_bots-landscape-1400-](https://github.com/user-attachments/assets/dba1fa3a-55f0-4ed1-8ec6-4c373897e759)
 
+<img width="2000" height="588" alt="ChatGpt-logo" src="https://github.com/user-attachments/assets/a5877590-deeb-433e-9482-226bb08841d4" />
+![]()
 
+<img width="2500" height="1734" alt="how-to-use-chatgpt" src="https://github.com/user-attachments/assets/79c7c19e-b000-4ae7-a34f-cdb1fda0ad30" />
+![]()
+
+![robot-hand-using-chatgpt-interface-scaled](https://github.com/user-attachments/assets/53d690ce-ee70-428f-af52-5c2d2d7e6147)
+
+![untitled-design](https://github.com/user-attachments/assets/76914afa-fa17-4f5d-9e71-5381e213d6ce)
+
+***
+
+# Creative scientists behind this bullshit whether as a caring single mothers for her children or her children themselves:
 
