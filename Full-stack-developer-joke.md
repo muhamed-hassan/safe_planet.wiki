@@ -58,3 +58,12 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 # 🚨 [AI revolution era](https://en.wikipedia.org/wiki/Homosexuality) ✡️ 💩 🏳️‍🌈 (can machines write programs on its own ⁉️, do we fucken have another creatures called machines that can do that beside humans ⁉️) 
 
+![01-3-2-definitions](https://github.com/user-attachments/assets/4334ea74-6e69-449a-97e0-8e8f6876c016)
+
+![AI_programming_solutions_tailored_for_companies_featuring_a_sleek_robotic_figure_interacting](https://github.com/user-attachments/assets/de5b898f-b906-4fc7-894a-09c335ce0915)
+
+![ai-jobs](https://github.com/user-attachments/assets/dfb71693-7968-493a-b54b-aaa1c079431d)
+
+
+
+
