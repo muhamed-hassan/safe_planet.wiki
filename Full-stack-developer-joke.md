@@ -1,3 +1,5 @@
+![402325788-02c12a6e-14e0-4921-bd7b-7a6781006e65](https://github.com/user-attachments/assets/8101a8be-abd3-43d1-9645-b186ca326adb)
+
 🚨 How the fuck a developer can be both frontend and backend developer at the same time with the same amount of salary with the same fake mind that can not follow up on the [career path](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources) as monkeys 🙈 🙉 🙊 globally.
 
 Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 🤓 😻 😈 🤥 from it into the local economy per country.
