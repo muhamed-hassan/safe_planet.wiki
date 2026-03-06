@@ -69,6 +69,8 @@
 
 ### Information technology:
 
+* [Full stack 😂 🌍 developer joke ☠ 🏳️‍🌈 ❌](https://github.com/muhamed-hassan/safe_planet/wiki/Full-stack-developer-joke)
+
 * [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
 * [Information technology ministry](https://github.com/muhamed-hassan/safe_planet/wiki/Information-Technology-Ministry)
