@@ -6,7 +6,7 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ***
 
-# Logical and fair job titles with a legal unified job description can be: ✅ 💯 🌍 👌
+# Logical and fair job titles with a legal unified [job description](https://en.wikipedia.org/wiki/Job_description) can be: ✅ 💯 🌍 👌
 
 * Java-backend-development corporates:
   - (Junior | Senior) Java-backend developer
