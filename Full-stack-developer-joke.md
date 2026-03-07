@@ -56,8 +56,6 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ![visual_selection_2025_06_12T141729_757IOMKA0](https://github.com/user-attachments/assets/f3afd1c5-c5c2-4adb-ad7d-cfe25f74c9c4)
 
-![what-is-a-full-stack-developer](https://github.com/user-attachments/assets/31358079-b4fa-45b7-9b9a-eeabf00df8db")
-
 ![ChatGPT-Image-Oct-27-2025-10_48_20-AM](https://github.com/user-attachments/assets/24003c23-0de0-4437-b726-3a179a02728f)
 
 ![heath-ledger-s-creepy-joker-performance-was-also-practical](https://github.com/user-attachments/assets/25f69916-64df-48b6-acfe-9875ec7b750f)
