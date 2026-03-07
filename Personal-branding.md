@@ -25,7 +25,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Software analysis
   - Network engineering 
 
 * YouTube channel to demonstrate your ability in explaining topics related to your specialization
@@ -36,7 +35,6 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Software analysis
   - Network engineering
 
 * Posting over [linkedIn](https://www.linkedin.com/) things related to information technology industry.
@@ -47,14 +45,13 @@
   - C++ hardware development
   - Linux servers administration
   - Windows servers administration
-  - Software analysis
   - Network engineering
 
 ***
 
 ## What to demonstrate:
 
-* Lab tasks/exercises during university education if you're enrolled in technology colleges as [Engineering](https://github.com/muhamed-hassan/faculty_of_engineering).
+* Tasks / exercises / assignments during your [university education](https://github.com/muhamed-hassan/faculty_of_engineering).
 
 * Self study concepts in your specialization you have acquired along the time.
   - How to work with the commonly used data structures in programming language as using [lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)), [sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type)), [associative arrays](https://en.wikipedia.org/wiki/Associative_array)
