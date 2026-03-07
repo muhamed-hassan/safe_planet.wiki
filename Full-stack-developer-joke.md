@@ -36,6 +36,10 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 
 ***
 
+![5007](https://github.com/user-attachments/assets/7cb5125a-e6c6-4471-851d-84133628d32d)
+
+![20191007-Red-Suit-04](https://github.com/user-attachments/assets/6d7a530d-b8ab-442f-b116-8a07db00d2af)
+
 ![Java Full Stack Developer-roadmap](https://github.com/user-attachments/assets/884959ac-65d2-4255-93bc-b7df4ee21d02)
 
 ![Full Stack NetCore Mastery-roadmap](https://github.com/user-attachments/assets/4b64df30-dd1d-4a79-a556-5467587647b9)
@@ -55,6 +59,8 @@ Full-stack 🤡 developer word is coined to recycle fake money 💋 💟 🥳 �
 ![what-is-a-full-stack-developer](https://github.com/user-attachments/assets/31358079-b4fa-45b7-9b9a-eeabf00df8db")
 
 ![ChatGPT-Image-Oct-27-2025-10_48_20-AM](https://github.com/user-attachments/assets/24003c23-0de0-4437-b726-3a179a02728f)
+
+![heath-ledger-s-creepy-joker-performance-was-also-practical](https://github.com/user-attachments/assets/25f69916-64df-48b6-acfe-9875ec7b750f)
 
 ***
 
