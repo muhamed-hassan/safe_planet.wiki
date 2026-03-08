@@ -25,6 +25,8 @@
 
 ![heres-what-a-zoom-call-looks-like-on-apples-vision-pro_ssaw](https://github.com/user-attachments/assets/3bcbfdba-8109-4697-bc3a-12c86bf80c1d)
 
+![1728632240622 687~tplv-6rr7idwo9f-image](https://github.com/user-attachments/assets/593061b3-9627-4f51-a900-37997781ce34)
+
 ![hero-image-616x368-370473](https://github.com/user-attachments/assets/f5099c7b-918b-4b86-a45f-8c2a09c1db47)
 
 ![outlook-calendar-refresh](https://github.com/user-attachments/assets/a5199156-51a9-4f3d-b891-c10c36b34e50)
