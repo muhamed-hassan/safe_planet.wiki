@@ -10,8 +10,6 @@
 
 ![web-calling-header-1](https://github.com/user-attachments/assets/fb0935e8-24f7-42b9-9d22-4f0cddce2a2c)
 
-![home-devices2-1](https://github.com/user-attachments/assets/6d238a25-e504-410d-ac82-59b9becaee25)
-
 ![7961g](https://github.com/user-attachments/assets/0f187308-7fcb-4f90-a9b2-5748af33bdd7)
 
 ***
@@ -26,8 +24,6 @@
 ![technology-design-group-images9-scaled](https://github.com/user-attachments/assets/85b09966-79a5-476e-8da7-2306258809ee)
 
 ![heres-what-a-zoom-call-looks-like-on-apples-vision-pro_ssaw](https://github.com/user-attachments/assets/3bcbfdba-8109-4697-bc3a-12c86bf80c1d)
-
-![5f10383ca6e7c71b5b786624_Screenshot 9 July 2020](https://github.com/user-attachments/assets/a171cbc0-e88c-4eed-b28a-7c78c33b8800)
 
 ![hero-image-616x368-370473](https://github.com/user-attachments/assets/f5099c7b-918b-4b86-a45f-8c2a09c1db47)
 
