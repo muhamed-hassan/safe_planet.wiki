@@ -1,4 +1,8 @@
-Programmer (coder) is a name of a fake profession that is used to recycle the fake money by terrorists into the economy of each country. Programmer term itself is a wrong name in computing field. The terrorists promote to work in information technology industry without having a computer science degree or an equivalent education as having a computer science degree from a recognized institution after having the bachelor degree which is known as career shifters path because of the shortage in the industry.
+![406003152-2eb5ad63-86da-4d19-883e-e22e66a985e7](https://github.com/user-attachments/assets/bcd88e83-0ce5-4d7b-bf90-0cba765243e5)
+
+***
+
+Programmer (coder) 🙊 🙉 🙈 😻 🥳 🤡 💩 😈 🌍 is a name of a fake profession ☠️ that is used to recycle the fake money ☠️ by terrorists ☠️ into the economy of each country 🌍. Programmer term ☠️ itself is a wrong name in computing field. The terrorists ☠️ promote to work in information technology industry 🌍 without having a computer science degree or an equivalent education as having a computer science degree from a recognized institution 🌍 after having the bachelor degree which is known as career shifters path because of the shortage in the industry 🌍.
 
 ***
 
