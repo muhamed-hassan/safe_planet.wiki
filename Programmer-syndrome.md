@@ -4,6 +4,8 @@
 
 Programmer (coder) 🙊 🙉 🙈 😻 🥳 🤡 💩 😈 🌍 is a name of a fake profession ☠️ that is used to recycle the fake money ☠️ by terrorists ☠️ into the economy of each country 🌍. Programmer 💘 💌 💋 term ☠️ itself is a wrong name in computing field. The terrorists ☠️ promote to work in information technology industry 🌍 without having a computer science degree or an equivalent education as having a computer science degree from a recognized institution 🌍 after having the bachelor degree which is known as career shifters path because of the shortage in the industry 🌍.
 
+Programmers gangs 🏳️‍🌈 claim introversion 🤡 to avoid interacting with people and to look clever 🥳 as fucken rumors say. 
+
 ***
 
 ![AI_Won_t_Replace_Programmers_But_It_Will_Redefine_Their_Roles](https://github.com/user-attachments/assets/dc036700-bbf4-4c33-af4c-a89769f7edfc)
