@@ -46,42 +46,58 @@
 
 ***
 
-# [Martials Arts Section](https://youtu.be/WnuCCT1k7lc):
-* [Authentic Oriental Belly Dancing 💃](https://youtu.be/SkKylSHfSPM)  
-* [Oriental fine arts](https://youtu.be/OCq9sSrJ5EM)
-* [Brazilian Jiu-Jitsu 🤼‍♀️](https://youtu.be/PfQXzqE2tHw)
+# [Martials arts section](https://youtu.be/WnuCCT1k7lc):
+
+* [Brazilian Jiu-Jitsu 🤼‍♀️](https://www.youtube.com/watch?v=Ljt_wonnsyA)
+
 * [The art of mysterious japanese aikido dancing 🎨 💃](https://youtu.be/jw_O6N8eLe8)
-* [Korean Taekwondo 🎽](https://youtu.be/gnO-1I4oes0)
-* [Japanese Karate 🥋](https://youtu.be/R_ivManmNFg)
-* [Ninja Warriors part 1](https://youtu.be/OMVHFduY_Eo)
-* [Ninja Warriors part 2](https://youtu.be/7A9hFQzlK4U)
-* [Ninja Warriors part 3](https://youtu.be/sehCPeKNGNk)
+
+* [Korean Taekwondo 🎽](https://www.youtube.com/watch?v=4sRTEMAkO7o)
+
+* [Japanese Karate 🥋](https://www.youtube.com/watch?v=fTWciJZw6rI)
+
+* [Ninja Warriors part 1](https://www.youtube.com/watch?v=rZgFGgmRX20)
+
 * [Chinese Kung-Fu 🥊](https://youtu.be/D2W605JFCTU)
-* [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
+
+* [Xtreme Martial Arts 😣](https://www.youtube.com/watch?v=IRfBVbhfoLo)
+
 * [psychopaths part 1](https://youtu.be/P6VSVitHhpY)
+
 * [psychopaths part 2](https://youtu.be/P66GgswsvCc)
+
 * [psychopaths part 3](https://youtu.be/ACGovXCAcaM)
+
 * [psychopaths part 4](https://youtu.be/dtsz8mAk0jQ)
+
 * [psychopaths part 5](https://youtu.be/fSp_oemHRqw)
+
 * [psychopaths part 6](https://youtu.be/yvwZf_xjiUE)
+
 * [psychopaths part 7](https://youtu.be/jgSkyggtTmo)
-* [psychopaths part 8](https://www.youtube.com/watch?v=6cBrKlVvCnM)
-* [psychopaths part 9](https://youtu.be/wLXYC2FFcqM)
-* [psychopaths part 10](https://youtu.be/HXHdvON20Lc)
-* [psychopaths part 11](https://www.youtube.com/watch?v=CUKrxK3WH-A)
-* [Born as a psychopath by inheritance 💩](https://www.youtube.com/watch?v=l-dku7laBIE)
+
+* [psychopaths part 8](https://www.youtube.com/watch?v=I76NfA91OpI)
+
+* [psychopaths part 9](https://www.youtube.com/watch?v=6cBrKlVvCnM)
+
+* [psychopaths part 10](https://www.youtube.com/watch?v=CUKrxK3WH-A)
+
 * [Land thieves and alikes](https://www.youtube.com/watch?v=0NpcFGcqen8)
+
 * [Jumping 🙈 🙉 🙊 a lot 💩 and leaving the school will make you sick 🤢 🤮 and homeless in the future](https://youtu.be/4DfQ67E74fU)
   - [Future of crazy naked monkeys 🐵](https://youtu.be/4ic7RNS4Dfo)
-  - [Why they jump using cheap underwear ???](https://youtu.be/OC0Vzf3ZPuM)
   - [Do we need such kind of bullshit ???](https://www.youtube.com/watch?v=-35qxelMt6E)
-* [Japanese Judo 🙄](https://youtu.be/Ovk5ewEzZvw)
-* [WTF](https://www.youtube.com/watch?v=KEWUDWYDdYs)
-* [transgender](https://youtu.be/qbyrWVhDePA)
-  - [Why bad smell while sweating heavily in non-sense part 1](https://youtu.be/FEGY09iZQuQ)
-  - [Why bad smell while sweating heavily in non-sense part 2](https://youtu.be/c7tNeHGd3s0)
-  - [why running after a piece of plastic to sweat heavily in non-sense](https://youtu.be/KxllkdTTs1M)
-  - [fagots](https://youtu.be/kpl439Tg_Ng)
+
+* [StreetWorkout](https://www.youtube.com/watch?v=dEHgb0bPHzw)
+
+* [Crossfit](https://www.youtube.com/watch?v=bOYjaRGc7kE)
+
+* [Japanese Judo 🙄](https://www.youtube.com/watch?v=HviksTeAFvw)
+
+* [transgender](https://www.youtube.com/watch?v=Pv-876qpvCg)
+  - [Why bad smell while sweating heavily in non-sense bullshit](https://youtu.be/FEGY09iZQuQ)
+  - [why running after a piece of plastic to sweat heavily in non-sense bullshit](https://youtu.be/KxllkdTTs1M)
+  - [Zumba](https://www.youtube.com/watch?v=T3xn_sMxB0M)
   - [Dating TYPE](https://youtu.be/UcGqWaQSvZo)
 
 **Their tournaments are interfaces of** [`GAMBLING`](https://youtu.be/W6FO1fIP6eE)
@@ -91,13 +107,6 @@
 ***
 
 [Sample of basics of Martial-Arts to kids as cartoon](https://youtu.be/BUeL3EMPd6I), but not everyone can use it's real brute-force in reality unless it's under the umbrella of a governing system, little sluts 😇.
-
-* [Item 0](https://youtu.be/fOteuyPSBmU)
-* [Item 1](https://youtu.be/slQ1vvnX9ZI)
-* [Item 2](https://youtu.be/Sf1wz9JBwwU)
-* [Item 3](https://youtu.be/IRHrytBtPDA)
-* [Item 4](https://youtu.be/5e2S3xXzSUg)
-* [Item 5](https://youtu.be/MVy5Xnb0OYs)
 
 ***
 ***
