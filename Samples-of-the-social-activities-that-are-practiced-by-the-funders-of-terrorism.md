@@ -4,6 +4,10 @@
 
 ![image-upscaled_3](https://github.com/user-attachments/assets/3133b8e0-97b7-44aa-9133-ade6e6a9f9bd)
 
+![Adora-Swim-main-pic-scaled](https://github.com/user-attachments/assets/3f903c01-bef1-45a4-a272-251a4be3b1b5)
+
+![Yacht-Parties-that-Are-Worth-Every-Penny-scaled](https://github.com/user-attachments/assets/b325fec4-7144-49f8-bb19-bf786810260d)
+
 ![maldives](https://github.com/user-attachments/assets/24ee2b59-3901-4ba5-a557-1278f674570b)
 
 ![Nautilus-26-Website-Hero](https://github.com/user-attachments/assets/00cc30ec-3d5a-46cf-bfcf-c70332241515)
