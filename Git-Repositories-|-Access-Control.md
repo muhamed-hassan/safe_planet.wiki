@@ -31,7 +31,7 @@
 
 * Access to data-storage deployment scripts that has it own repository
   - data definition script
-  - initialization of system settings scripts
+  - initialization of system settings script
 
 * Access to backend components whether it has interface for integration (REST-API) or not as scheduled jobs which are made of Java with Spring-Boot
 
