@@ -97,7 +97,7 @@
 
 # References: ✅ 💯 🌍
 
-* [Physical conditioning 🧠 💪](https://github.com/muhamed-hassan/reference-in-physical-conditioning)
+* [Physical conditioning 🧠 💪 ♂️](https://github.com/muhamed-hassan/reference-in-physical-conditioning)
 
 * [Cooking 🍞 🥖 🍟 🥩 🍗 🍳 🥘 🧆 🍽️](https://github.com/muhamed-hassan/reference-in-cooking)
 
