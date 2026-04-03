@@ -38,6 +38,9 @@ A city consists of a set of neighborhoods.
 
 * Multiple stations of [public transportation](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone#public-transport)
 
+* [Samples of public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-public-gardens)
+  - Gardens are not a public bathroom ⚠ or for having a meal ⚠ as countryside savage dogs do.
+
 * A building shall 
   - be consisted of **5 floors** without the ground one that is not suitable for living and shall be used for operations purposes of the building   
     - each floor consists of 2 flats
