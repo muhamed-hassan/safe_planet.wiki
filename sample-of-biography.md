@@ -1,10 +1,4 @@
-# [`In the future`](https://youtu.be/koBQJhu-A8k)
-
-***
-
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/7ad3e299-3cbb-486b-a4d1-54fd6013acfb)
-
-[**`WARRIORS-SEAL - en`**](https://www.youtube.com/watch?v=oPA0z4W-kcU) => [END OF SHIT - ar](https://youtu.be/fOfAVvJ6r7k)
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1029d640-1318-464c-b950-aee35172df84)
 
@@ -34,46 +28,20 @@ Securing 🛡 cities across the globe 🗺 using the scientific-brute-force 🧠
 
 # [Biography](https://en.wikipedia.org/wiki/Biography) => "KING MAHDI 🧠 ⚡ 💪"
 
-We do not [hide as kids](https://www.youtube.com/shorts/QFYcXJLONJY) who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
+We do not hide as kids who get taught by us, but we identify, seek and vanish to keep the planet safe 😉.
 
 * Known as an elite of the [special forces](https://en.wikipedia.org/wiki/Special_forces) 🦇 😇 as [commando](https://en.wikipedia.org/wiki/Commando) or [black-ops](https://simple.wikipedia.org/wiki/Black_operation) in video games because its skills can not be measured on human scale 😊.
 
 * Real personality will be known after your death (hell or heaven) because it can not 🤔 be measured 📏 via any scale on the universe between different ALLAH's creatures 😇 during the life before wiping out the entire universe.
-  - [Have fun 😉](https://www.youtube.com/watch?v=mT9RgRXpcmM), little sluts before doing the first stone in stabilization plans that will provide stable jobs to university grads by 100 % which will prevent declaring a nuclear war 💥 ☢ on the [illegal families 🥋 🥊 🎳 ⚽ 🏈 🏓](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 * My skills in [martial arts](https://en.wikipedia.org/wiki/Martial_arts) ([Hand to Hand Combat](https://en.wikipedia.org/wiki/Combatives)) can be defined simply as below:
   - **Free fighting specialist 🦇** within confined spaces and open ones. Using various striking techniques as [punching](https://en.wikipedia.org/wiki/Punch_(combat)), [kicking](https://en.wikipedia.org/wiki/Kick) and fighting with [elbows](https://en.wikipedia.org/wiki/Elbow_(strike)) and [knees](https://en.wikipedia.org/wiki/Knee_(strike)). Besides i have a not bad knowledge in [throwing techniques and ground fighting](https://en.wikipedia.org/wiki/Grappling). Last but not least i can disarm the mother fuckers of countryside dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ if they have white weapons ❌ (knives, batons, ..., etc). Also I can turn the fighting-area into a weapon that can be used against the mother fuckers of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌, I do not hold weapons as mother fuckers do, they're made for weak thugs 🏳️‍🌈. I can use the [human-anatomy](https://en.wikipedia.org/wiki/Human_anatomy) to destroy the bodies of the opponents inside the fighting-area as well in a clean way 😇 without wasting my energy in non-sense way as countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌. I trained to fight multiple opponents alone.
-  - **Hand to Hand Combat 🧠 💪** is a mixture ➕ of [mechanics](https://en.wikipedia.org/wiki/Mechanics) and [physics](https://en.wikipedia.org/wiki/Physics) to get the maximum of each hit 🤜 🕳 to vanish the targets effectively ✅ 💯 not as [gays 🥋 🎠 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section).
+  - **Hand to Hand Combat 🧠 💪** is a mixture ➕ of [mechanics](https://en.wikipedia.org/wiki/Mechanics) and [physics](https://en.wikipedia.org/wiki/Physics) to get the maximum of each hit 🤜 🕳 to vanish the targets effectively ✅ 💯 not as gays 🥋 🎠 🤡.
   - I apply [mechanics 💪](https://en.wikipedia.org/wiki/Mechanics) in fighting mother fuckers 🏳️‍🌈 to benefit from controlling the force direction of each hit of the opponents to destroy them using the least amount of energy.
 
-[**`Hobbies:`**](https://youtu.be/SYiJgZe8Xnw) hunting down [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) since [childhood](https://en.wikipedia.org/wiki/Childhood_(disambiguation)) 😍 AKA المعيز السايبة
-
-## Samples videos 🎥 🎞 🎬 📽 📺 📼:
-
-* [Intro 😊](https://www.youtube.com/watch?v=zA9UhAr17aw)
-  - [MADARA the dead body revived 😉](https://www.youtube.com/watch?v=zp6xM6Aezmg)
-  - [THE ACCOUNTANT 💰 💳](https://www.youtube.com/watch?v=0KHOVlEpMyY)
-  - [Good seed, remains as that till the death.](https://youtu.be/wf16WUYLfpQ)
-  - [Legal BAD-BOY 🦇 😇](https://youtu.be/OxjKx0Vojy4), mother fuckers.
-  - [Legends Never Die](https://youtu.be/0P3d7-mHCbg)
-  - [Born as warriors (Gift from GOD)](https://www.youtube.com/watch?v=Lw8U3CZKJdU)
-* [Sample 1](https://www.youtube.com/watch?v=xbqNb2PFKKA)
-* [Sample 2](https://www.youtube.com/watch?v=SZcQOKE3k8I)
-* [Sample 3](https://www.youtube.com/watch?v=pXwaKB7YOjw)
-* [Sample 4](https://www.youtube.com/watch?v=uL2EJwOlVDc)
-* [Sample 5](https://www.youtube.com/watch?v=Y274jZs5s7s)
-* [Sample 6](https://www.youtube.com/watch?v=7-wAzlqzXH0)
-* [Sample 7](https://www.youtube.com/watch?v=EJQPFtTUqJY)
-* [Sample 8](https://www.youtube.com/watch?v=DZ7m6KLcuWU)
-* [Sample 9](https://www.youtube.com/watch?v=KYhJZu_dcVE)
-* [Sample 10](https://www.youtube.com/watch?v=6ZfuNTqbHE8)
-
-[Britain style 😎](https://www.youtube.com/watch?v=uvtq5J_hUuc) AND [Egypt style 😉](https://www.youtube.com/watch?v=kxxPLiTjU-U)
+**`Hobbies:`** hunting down [countryside savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) since childhood 😍 AKA المعيز السايبة
 
 ***
-
-### [Sample songs in ARAB-LAND 🎵 🎤 🎷 🎸 🎹 🎧](https://github.com/muhamed-hassan/safe_planet/wiki/sample-songs-in-arab-land)
-
 ***
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 23 ) Indeed, those who [falsely] accuse chaste, unaware and believing women are cursed in this world and the Hereafter; and they will have a great punishment ( 24 ) On a Day when their tongues, their hands and their feet will bear witness against them as to what they used to do.` [Sura An-Noor - Aya 23 to Aya 24]
@@ -87,10 +55,10 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 49 ) And [recall] when We saved your forefathers from the people of Pharaoh, who afflicted you with the worst torment, slaughtering your [newborn] sons and keeping your females alive. And in that was a great trial from your Lord.` [Sura Al-Baqara - Aya 49]
 
 [`Invitation to peace. ✌`](https://youtu.be/e0MsGWmpswg)
-* [Ceasefire](https://www.youtube.com/watch?v=qWr7o65yBOc)
-* [Greetings from aliens](https://www.youtube.com/watch?v=t5Sd5c4o9UM)
 
-[I'm only human after all 👋](https://youtu.be/L3wKzyIN1yk)
+***
+
+![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b964f280-08ec-4218-8b3a-531e000ebc87)
 
 ***
 ***
@@ -128,5 +96,3 @@ Also stones will not feed you as legal jobs. Just imagine the savageness 💩 of
 ***
 
 ![thumb-1920-362738](https://github.com/user-attachments/assets/39e594af-d6ad-44a9-b098-7774052bfe03)
-
-
