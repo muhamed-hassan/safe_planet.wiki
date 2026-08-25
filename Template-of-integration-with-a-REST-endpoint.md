@@ -1,6 +1,4 @@
-![australia-background-yxbkn5jind8focce](https://github.com/user-attachments/assets/de7aee67-a29d-4c07-9622-0af5d005b1c6)
-
-***
+# Can be applied when designing RESTful web service(s) (consumers) that are implemented as a set of RESTful clients:
 
 - **Client:** `ClientName`
 - **[HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)** Endpoint-URI
@@ -23,3 +21,8 @@
 ***
 
 Nice to check [this](https://en.wikipedia.org/wiki/Data_type) regarding data types.
+
+***
+***
+
+![australia-background-yxbkn5jind8focce](https://github.com/user-attachments/assets/de7aee67-a29d-4c07-9622-0af5d005b1c6)
