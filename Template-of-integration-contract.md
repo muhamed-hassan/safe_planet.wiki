@@ -1,14 +1,6 @@
-# Can be applied when designing: 
+# Can be applied when designing RESTful web service(s) (providers) that are implemented as a set of RESTful endpoints:
 
-* RESTful web service(s) (providers)
-  - Implemented as a set of RESTful endpoints
-
-* RESTful web service(s) (consumers)
-  - Implemented as a set of RESTful clients
-
-***
-
-- **Controller / Client:** `ControllerName / ClientName` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html)
+- **Controller:** `ControllerName` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html)
 - **[HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)** Endpoint-URI [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html)
 - **[Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)**
   - [Query string](https://en.wikipedia.org/wiki/Query_string) if any: `key_1=value_1& ..& key_N=value_N` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestParam.html)
