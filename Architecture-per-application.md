@@ -8,7 +8,7 @@
   - Where REST APIs reside along with validations to any inputs to this app.
     - API:
       - is responsible to handle business operations over a certain resource (primary-db-entity).
-      - contains a set of endpoints that applies the [level 2 of rmm](https://en.wikipedia.org/wiki/Richardson_Maturity_Model#Level_2:_HTTP_verbs).
+      - contains a set of RESTful endpoints.
       - named as `<DbEntityName>Controller`
       - a class is made for each API
   - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
