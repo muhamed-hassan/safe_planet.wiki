@@ -71,7 +71,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 ***
 
-[Template of integration contract](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-contract)
+[Template of a RESTful interface of a web service](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-a-RESTful-interface-of-a-web-service)
 
 ***
 ***
@@ -79,9 +79,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 # Examples:
 
 * [restful_web_service](https://github.com/muhamed-hassan/restful_web_service)
-  - [rmm](https://github.com/muhamed-hassan/rmm)
-  - [web-layer-validation](https://github.com/muhamed-hassan/web-layer-validation)
-  - [model-entity-transformation-in-web-layer](https://github.com/muhamed-hassan/model-entity-transformation-in-web-layer)
+  - [restful_web-service_design](https://github.com/muhamed-hassan/restful_web-service_design)
 
 * [systems_integration](https://github.com/muhamed-hassan/systems_integration)
 
