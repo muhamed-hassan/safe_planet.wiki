@@ -42,6 +42,7 @@ Terrorists of **IMPERIALISM ✡️ ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** are t
       - Why they use this [term ✡️ 🏳️‍🌈 🤡](https://en.wikipedia.org/wiki/Royal_family) to describe their slaves per country, the proper name is global terrorists !!!???
         - Do they have a registration papers as citizen do !!!???
     - [Zionism ✡️ 🏳️‍🌈](https://en.wikipedia.org/wiki/Zionism)
+      - [Israel ✡️](https://en.wikipedia.org/wiki/Israel)
       - [Hungary 🏳️‍🌈](https://github.com/muhamed-hassan/safe_planet/wiki/Scumbag-of-Europe)
     - Terrorism ❌ under a religious cover by misusing the books of god (quran, bible, torah)
       - [✡️ Islamic 🧿 📿 terrorism ❌ 🤡 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Islamic_terrorism)
