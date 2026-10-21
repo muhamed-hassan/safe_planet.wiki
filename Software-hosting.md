@@ -1,3 +1,8 @@
+![photo-1498429089284-41f8cf3ffd39](https://github.com/user-attachments/assets/3bccb84d-3596-462c-babc-ea405950b222)
+
+***
+***
+
 # Guide to local data centers per country across the globe instead of using the fucken nasty [cloud ☁️ ☠️ 😻 🖕 ❌ 👎 🦄 💋 🤠 🤓 🤡 💩 💌 🐷](https://github.com/muhamed-hassan/safe_planet/wiki/Jokes-in-data-centers) 
 
 ![Copy_of_Copy_of_GRQ-APW-092417-7](https://github.com/user-attachments/assets/10a6dfdd-ba8f-4559-8d33-c4e89367213d)
