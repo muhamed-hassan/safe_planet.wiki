@@ -31,3 +31,8 @@
 
 ![photo-1480497490787-505ec076689f](https://github.com/user-attachments/assets/45e2b946-7b5c-4338-9fc7-b0ce718cb51e)
 
+***
+***
+
+# [Green alternative to public taxi](https://github.com/muhamed-hassan/safe_planet/wiki/Green-alternative-to-public-taxi)
+
