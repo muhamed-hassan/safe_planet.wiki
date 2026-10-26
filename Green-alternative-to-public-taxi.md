@@ -24,3 +24,4 @@
 ***
 ***
 
+![rock_mountains_slope_sunset_view_silhouette](https://github.com/user-attachments/assets/c559473b-47a1-4cd7-88e6-5cda9e75138d)
