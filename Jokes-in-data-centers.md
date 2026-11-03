@@ -112,3 +112,32 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 
 # [Cloud jokes](https://github.com/muhamed-hassan/safe_planet/wiki/Cloud-jokes)
 
+***
+***
+
+# Bullshit 💩 of pair programming ☠ instead of working in a an [organized standalone manner ✅ within a team](https://github.com/muhamed-hassan/code_review_guideline):
+
+## The doings of homosexual 🏳️‍🌈 employees at workplace:
+
+![Pair-Programming](https://github.com/user-attachments/assets/a823c0b1-c330-4341-b739-3661a143b510)
+
+![superb-software](https://github.com/user-attachments/assets/728672bf-cb18-4ca0-ad8e-
+58db8c116e40)
+
+!["What-is-Pair-Programming](https://github.com/user-attachments/assets/2e0ecb1b-8dd3-4a26-a434-d6ca64c60b39)
+
+![1_lmJTuCNphbrNher4uuZb5A](https://github.com/user-attachments/assets/22413c0f-9671-4871-8cac-c09a4b57f988)
+
+![Accelerator](https://github.com/user-attachments/assets/b3b35cf8-dbf3-4449-96c1-3edf09738350)
+
+![AdobeStock_326779185](https://github.com/user-attachments/assets/b7ebb10c-e62b-4db4-9a57-5fbf0ca5cd90)
+
+![DkB6z8pSGODIxb6Ixagf_effective](https://github.com/user-attachments/assets/fca92726-4e15-4e5e-b43e-3dd34a554b4e)
+
+![IMG_3612](https://github.com/user-attachments/assets/d68129a6-22e7-454a-b23b-f56bf57ea299)
+
+![pairing1](https://github.com/user-attachments/assets/485b38df-ccfb-45c2-a683-27e2ea418a95)
+
+![files_2024_01_playboypam1](https://github.com/user-attachments/assets/49e97838-9281-4545-a254-d598f9d950f9)
+
+
