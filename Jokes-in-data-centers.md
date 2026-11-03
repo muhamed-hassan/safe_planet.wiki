@@ -121,10 +121,9 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 
 ![Pair-Programming](https://github.com/user-attachments/assets/a823c0b1-c330-4341-b739-3661a143b510)
 
-![superb-software](https://github.com/user-attachments/assets/728672bf-cb18-4ca0-ad8e-
-58db8c116e40)
+![superb-software](https://github.com/user-attachments/assets/728672bf-cb18-4ca0-ad8e-58db8c116e40)
 
-!["What-is-Pair-Programming](https://github.com/user-attachments/assets/2e0ecb1b-8dd3-4a26-a434-d6ca64c60b39)
+![What-is-Pair-Programming](https://github.com/user-attachments/assets/2e0ecb1b-8dd3-4a26-a434-d6ca64c60b39)
 
 ![1_lmJTuCNphbrNher4uuZb5A](https://github.com/user-attachments/assets/22413c0f-9671-4871-8cac-c09a4b57f988)
 
