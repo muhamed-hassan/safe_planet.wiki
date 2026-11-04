@@ -36,7 +36,7 @@ A city consists of a set of neighborhoods.
 
 * Postal office
 
-* Multiple stations of [public transportation](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-from-cell-phone#public-transport)
+* Multiple stations of [public transportation](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-use-navigation-of-google-maps%3F#public-transport)
 
 * [Samples of public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-public-gardens)
   - Gardens are not a public bathroom ⚠ or for having a meal ⚠ as countryside savage dogs do.
