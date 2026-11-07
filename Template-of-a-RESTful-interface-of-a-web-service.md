@@ -11,6 +11,7 @@
     - Validation requirements per field if any: as a list
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields): as a list
   - [Media type](https://en.wikipedia.org/wiki/Media_type)
+- **Transformer**
 - **[Response:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Response_syntax)**
   - [Body](https://en.wikipedia.org/wiki/HTTP#Body) as a [JSON](https://en.wikipedia.org/wiki/JSON) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html)
   - [HttpStatus:](https://en.wikipedia.org/wiki/HTTP#Status_code) [`Hint`](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
