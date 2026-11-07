@@ -13,8 +13,6 @@
 
 ![photo-1704990095512-12ac5ba73d17](https://github.com/user-attachments/assets/af3afbea-54ee-4c2c-875c-643401984e6d)
 
-![Rub_al_Khali_002](https://github.com/user-attachments/assets/f644e559-334c-45d0-aefe-17f4aa6a1422)
-
 ![sharm-el-sheikh-colored-canyon-blue-hole-and-camel-ride-2849852](https://github.com/user-attachments/assets/cf09c24f-ab5e-4792-a497-330643d46818)
 
 ![shutterstock_2484205491](https://github.com/user-attachments/assets/d9dd02ee-cddd-4ab1-812b-90e5f832eb77)
