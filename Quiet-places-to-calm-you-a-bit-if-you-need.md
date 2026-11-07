@@ -26,8 +26,6 @@
 ***
 ***
 
-![848bc2ef14167aadb80a8d9cacec2eed](https://github.com/user-attachments/assets/b64b897b-debc-449e-b763-a2b1d5c89ea8)
-
 ![wp11955855](https://github.com/user-attachments/assets/f12d0509-1bbb-483a-ae46-f7d8562055ec)
 
 ![wallpaper2you_252722](https://github.com/user-attachments/assets/a46760f0-9e5f-41eb-b222-fcf00b76d6a0)
