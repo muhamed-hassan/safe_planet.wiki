@@ -78,13 +78,6 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 # Examples:
 
-* [restful_web-service_design](https://github.com/muhamed-hassan/restful_web-service_design)
-  - [Example 1 on a RESTful web-service](https://github.com/muhamed-hassan/ex01_restful_web-service)
-
-* [systems_integration](https://github.com/muhamed-hassan/systems_integration)
-
-* [messaging](https://github.com/muhamed-hassan/messaging)
-
 * [one_system_security](https://github.com/muhamed-hassan/one_system_security)
 
 * [deployment-automation](https://github.com/muhamed-hassan/deployment-automation)
