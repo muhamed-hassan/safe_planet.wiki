@@ -1,7 +1,5 @@
 # [Web service](https://en.wikipedia.org/wiki/Web_service)
 
-* [RMM](https://en.wikipedia.org/wiki/Richardson_Maturity_Model)
-
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 * [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
@@ -11,6 +9,8 @@
 * [JSON](https://en.wikipedia.org/wiki/JSON)
 
 * [URL](https://en.wikipedia.org/wiki/URL)
+
+* [RESTful web service design](https://github.com/muhamed-hassan/restful_web-service_design)
 
 ***
 
