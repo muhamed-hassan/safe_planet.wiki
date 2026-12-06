@@ -58,7 +58,7 @@
         - exceptions
 
 * Infrastructure layer:
-  - Holds extra java configuration files as JmsConfig that are not fully or partially present in application[-<activeProfile>]?.properties
+  - Holds java configuration files as JmsConfigurations
   - package layout:
     - infrastructure
       - configurations (it contains a sub-package for each configurations type as security, messaging, ..., etc)
