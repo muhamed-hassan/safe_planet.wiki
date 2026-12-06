@@ -23,10 +23,10 @@
   - package layout:
     - web
       - controllers
-        - error_handler
         - models
         - transformers
         - validators
+        - error_handler
 
 * Domain layer:
   - Where business logic of the app resides which might be:
