@@ -19,7 +19,6 @@
       - named as `<DbEntityName>Transformer`
     - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
       - has a custom accumulated validation exception that is translated later as a bad-request-400.
-      - works with form submission as well.
   - package layout:
     - web
       - controllers
