@@ -58,7 +58,7 @@
         - exceptions
 
 * Infrastructure layer:
-  - Holds java configuration files as JmsConfigurations
+  - Holds configurations as SecurityConfigurations, JmsConfigurations, ..., etc.
   - package layout:
     - infrastructure
       - configurations (it contains a sub-package for each configurations type as security, messaging, ..., etc)
