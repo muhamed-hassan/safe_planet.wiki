@@ -21,6 +21,8 @@
 
 ![thumb-1920-1062408](https://github.com/user-attachments/assets/00a3387e-f7b6-48bc-866f-815fcb1d2314)
 
+![Ducati_V4_SP_Full_titanium](https://github.com/user-attachments/assets/99e3957f-4df2-4a78-b369-7612e8d6ce96)
+
 ***
 ***
 
