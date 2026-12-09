@@ -14,7 +14,7 @@ Salary is paid in **local currency per country**, if other that is found, then y
 
 Also, check the section of [compensation and benefits](https://en.wikipedia.org/wiki/Compensation_and_benefits).
 
-**Transportation** SHOULD be provided by the corporate as a part of his \ her package because corporates are in the move to relocate to new cities that are too far a bit and lacks public transportation. Terrorists globally ( fake employees 🤬 who are known by countryside savage dogs [lesbians 💩 and gays 💩] ) use private cars 🤡 that are given to them by the terror groups ☠️ as ISIS, WAGENER-GROUP, BLACK-WATER, ..., etc. Those countryside savage dogs misuse those private cars 🤡 to corrupt a country by excluding real employees ✅ 👍 🌍 who do not have ones claiming that those real employees are living too far from the places of corporates. 
+**Transportation** SHOULD be provided by the corporate as a part of his \ her package because corporates are in the move to relocate to new cities that are too far a bit and lacks public transportation. Terrorists globally ( [fake employees 🤬](https://github.com/muhamed-hassan/hiring-system-example/wiki/Cars-that-are-brought-to-terrorists-who-act-as-employees-in-any-country-across-the-globe-whether-they're-military-or-civilian-employees) who are known by countryside savage dogs [lesbians 💩 and gays 💩] ) use private cars 🤡 that are given to them by the terror groups ☠️ as ISIS, WAGENER-GROUP, BLACK-WATER, ..., etc. Those countryside savage dogs misuse those private cars 🤡 to corrupt a country by excluding real employees ✅ 👍 🌍 who do not have ones claiming that those real employees are living too far from the places of corporates. 
 
 [List of currencies worldwide.](https://en.wikipedia.org/wiki/List_of_currencies)
 
