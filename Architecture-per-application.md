@@ -15,6 +15,7 @@
       - named as `<DbEntityName> + [CreateModel | ReadModel | ( UpdateModel | ReadModelForUpdate ) ]`
     - It contains a validator for each controller
       - named as `<DbEntityName>Validator`
+      - accumulates the errors of validating the web-model
     - It contains a transformer of data-transfer-model to a primary-db-entity and vice versa.
       - named as `<DbEntityName>Transformer`
     - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
