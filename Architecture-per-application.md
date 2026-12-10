@@ -55,7 +55,6 @@
     - persistence
       - entities
       - repositories
-        - exceptions
 
 * Infrastructure layer:
   - Holds configurations as SecurityConfigurations, JmsConfigurations, ..., etc.
