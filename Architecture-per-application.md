@@ -50,6 +50,8 @@
   - Where CRUD-control-files of primary entities reside as below:
     - a directory holds primary entities along with their supporting secondary entities and
     - a directory holds a repository to each primary entity.
+      - named as `<DbEntityName>Repository`
+        - a function is named as `(find | update | delete) <WHAT_THE_FUNCTION_DO>`
   - [DAO pattern used in repositories for each DB table](https://en.wikipedia.org/wiki/Data_access_object)
   - package layout:
     - persistence
