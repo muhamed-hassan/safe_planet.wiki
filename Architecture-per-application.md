@@ -33,9 +33,9 @@
     - **simple** as doing business transactions with DB or 
       - A class is made to handle business operations per primary-db-entity
         - named as `<DbEntityName>Service`
-        - it [composes](https://en.wikipedia.org/wiki/Object_composition) n repositories that acts as a [facade](https://en.wikipedia.org/wiki/Facade_pattern) in front of other repositories 
-          - 1 repository that interacts with the primary-db-entity
-          - the other repositories interacts with other non-primary-db-entities or secondary-db-entities (the ones that belongs to the primary ones)
+        - acts as a [facade](https://en.wikipedia.org/wiki/Facade_pattern) in front of the used repositories
+          - MANDATORY: has 1 repository that interacts with the primary-db-entity
+          - OPTIONAL: might have other repositories that interacts with other non-primary-db-entities ( secondary-db-entities )
     - **complex** as including messaging or scheduled-jobs as well.
   - Contains a package for custom unchecked exceptions or other unchecked exceptions that might be thrown based on the business need to be handled later in the next layer (WEB layer).
     - Translated as Data-not-found or Bad-request.
