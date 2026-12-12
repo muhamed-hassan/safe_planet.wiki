@@ -38,7 +38,7 @@
           - OPTIONAL: might have other repositories that interacts with other non-primary-db-entities ( secondary-db-entities )
     - **complex** as including messaging or scheduled-jobs as well.
   - Contains a package for custom unchecked exceptions or other unchecked exceptions that might be thrown based on the business need to be handled later in the next layer (WEB layer).
-    - Translated as Data-not-found or Bad-request.
+    - Translated as [BAD-REQUEST 400].
   - package layout:
     - domain
       - exceptions
