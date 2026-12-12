@@ -19,7 +19,7 @@
     - It contains a transformer of data-transfer-model to a primary-db-entity and vice versa.
       - named as `<DbEntityName>Transformer`
     - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
-      - has a custom accumulated validation exception that is translated later as a bad-request-400.
+      - has a custom accumulated validation exception that is translated later as a [BAD-REQUEST 400].
   - package layout:
     - web
       - controllers
