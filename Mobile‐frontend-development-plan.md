@@ -20,7 +20,7 @@ Desktop computer (Windows OS based) with 16 G RAM, i7 CPU and 250 G SSD
 
 ***
 
-Necessary tools in [`local environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
+[Necessary tools in `local environment`](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-tools-in-%60local-environment%60-for-Mobile-Frontend)
 
 ***
 
