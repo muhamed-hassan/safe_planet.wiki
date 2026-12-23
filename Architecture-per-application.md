@@ -12,11 +12,11 @@
       - named as `<DbEntityName>Controller`
       - a class is made for each API
     - A web-model wraps the body of http-request.
-      - named as `<DbEntityName> + [CreateModel | ReadModel | ( UpdateModel | ReadModelForUpdate ) ]`
+      - named as `<DbEntityName> + [CreateModel | ( ReadModel | ReadModelForUpdate ) | UpdateModel ]`
     - It contains a validator for each controller
       - named as `<DbEntityName>Validator`
       - accumulates the errors of validating the web-model
-    - It contains a transformer of data-transfer-model to a primary-db-entity and vice versa.
+    - It contains a transformer of a web-model to a db-entity and vice versa.
       - named as `<DbEntityName>Transformer`
     - It contains an error handler that handles any unchecked exception that might occur through the request / response journey as moving through the application layers to do the business operation.
       - has a custom accumulated validation exception that is translated later as a [BAD-REQUEST 400].
@@ -25,7 +25,7 @@
       - controllers
         - models
         - transformers
-        - validators
+        - web_validators
         - error_handler
 
 * Domain layer:
