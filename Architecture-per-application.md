@@ -24,8 +24,8 @@
     - web
       - controllers
         - models
+        - validators
         - transformers
-        - web_validators
         - error_handler
 
 * Domain layer:
