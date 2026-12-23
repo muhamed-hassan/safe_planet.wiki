@@ -74,7 +74,8 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 # Deployment:
 
-* Manual
+* [Manual](https://github.com/muhamed-hassan/safe_planet/wiki/Linux-system-admin-task-before-introducing-Spring-Boot)
+  - Work with the generated package `.jar` from spring-boot as the old technologies.
 
 * [Automated](https://github.com/muhamed-hassan/deployment-automation)
 
