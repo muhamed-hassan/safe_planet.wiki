@@ -12,4 +12,8 @@
 
 ***
 
+Please visit this [link](https://github.com/muhamed-hassan/java-backend-program/wiki/Jokes-in-web-services-realm) for jokes 🤣 to avoid being a naive.
+
+***
+
 ![500238935-18a6da6a-d157-41f5-9327-120ec22eedfe](https://github.com/user-attachments/assets/9629912c-e5fb-49e3-bc55-306295f2253e)
