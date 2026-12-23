@@ -12,7 +12,7 @@
 
 * [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
-* Connectors with backend apps shall be with an http-client that is built locally based on the [interface integration contract](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/Template-of-integration-contract) made of [JSON](https://en.wikipedia.org/wiki/JSON) 
+* Connectors with backend apps shall be made with an http-client that is built locally based on the interface integration contract that is made of [JSON](https://en.wikipedia.org/wiki/JSON) 
   - JSON file represents a data exchange model. 
   - Besides [data types](https://en.wikipedia.org/wiki/Data_type) per language in bits representation shall be known in advance to do the proper mapping upon implementation.
 
