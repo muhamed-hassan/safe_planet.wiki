@@ -70,17 +70,13 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 * [Production environment](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-regarding-%22production-environment%22)
 
 ***
-
-[Template of a RESTful interface of a web service](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-a-RESTful-interface-of-a-web-service)
-
-***
 ***
 
-# Examples:
+# Deployment:
 
-* [one_system_security](https://github.com/muhamed-hassan/one_system_security)
+* Manual
 
-* [deployment-automation](https://github.com/muhamed-hassan/deployment-automation)
+* [Automated](https://github.com/muhamed-hassan/deployment-automation)
 
 ***
 
