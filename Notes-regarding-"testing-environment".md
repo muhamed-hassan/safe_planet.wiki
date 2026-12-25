@@ -4,7 +4,7 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 
 ***
 
-# Mathematical definition of microservices architecture in `testing environment`:
+# Mathematical definition of tiered SOA architecture in `testing environment`:
 
 ### Draw connectors between those components according to your plan.
 
@@ -27,7 +27,7 @@ Where DS is defined as a data storage that utilizes a relational-database.
 
 ***
 
-![Testing environment](https://github.com/user-attachments/assets/50c2faf6-dafa-4a11-aa69-0a9d07040cd7)
+![Testing environment](https://github.com/user-attachments/assets/f40b95c7-0aa2-4332-a445-fa3f53d0150d)
 
 
 
