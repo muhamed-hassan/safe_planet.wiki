@@ -4,7 +4,7 @@ At this moment the successful developed verified software shall be **replicated*
 
 ***
 
-# Mathematical definition of microservices architecture in `production environment`:
+# Mathematical definition of tiered SOA architecture in `production environment`:
 
 ### Draw connectors between those components according to your plan.
 
@@ -16,7 +16,7 @@ At this moment the successful developed verified software shall be **replicated*
   - Where n is the number of RESTful web services ; 
   - Where r is the number of replicas of a certain type of a service.
 * SJ_1, .., SJ_x ; 
-  - Where x is the number of the scheduled jobs apps.
+  - Where x is the number of the scheduled jobs.
 * MB
 * DS
 
@@ -24,7 +24,7 @@ Where LB is defined as load balancer.
 
 Where RS is defined as a RESTful web service. => ( [2 - N] Replicas )
 
-Where SJ is defined as a scheduled job app. => ( 1 Replica )
+Where SJ is defined as a scheduled job. => ( 1 Replica )
 
 Where MB is defined as a message-broker that can hold n queues or m topics.
 
@@ -32,6 +32,6 @@ Where DS is defined as a data storage that utilizes a relational-database.
 
 ***
 
-![Production environment](https://github.com/user-attachments/assets/67c1d910-fa23-46d7-9c3b-4a1f9e7c7e7b)
+![Production environment](https://github.com/user-attachments/assets/88451ac0-0146-4fdd-b95b-d408c465f56d)
 
 
