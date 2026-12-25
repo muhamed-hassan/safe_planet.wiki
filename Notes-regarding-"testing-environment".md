@@ -12,16 +12,12 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 * Proxy
 * RS_1, .., RS_n ; 
   - Where n is the number of RESTful web services.
-* M_1, .., M_i ; 
-  - Where i is the number of the messaging apps.
 * SJ_1, .., SJ_x ; 
   - Where x is the number of the scheduled job apps.
 * MB
 * DS
 
 Where RS is defined as a RESTful web service.
-
-Where M is defined as a messaging app.
 
 Where SJ is defined as a scheduled job app.
 
