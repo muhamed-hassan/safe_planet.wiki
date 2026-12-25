@@ -13,13 +13,13 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 * RS_1, .., RS_n ; 
   - Where n is the number of RESTful web services.
 * SJ_1, .., SJ_x ; 
-  - Where x is the number of the scheduled job apps.
+  - Where x is the number of the scheduled job.
 * MB
 * DS
 
 Where RS is defined as a RESTful web service.
 
-Where SJ is defined as a scheduled job app.
+Where SJ is defined as a scheduled job.
 
 Where MB is defined as a message-broker that can hold n queues or m topics.
 
