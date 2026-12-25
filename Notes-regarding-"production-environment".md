@@ -15,8 +15,6 @@ At this moment the successful developed verified software shall be **replicated*
 * RS_1-1, .., RS_1-r_1, .., RS_n-1, .., RS_n-r_n ; 
   - Where n is the number of RESTful web services ; 
   - Where r is the number of replicas of a certain type of a service.
-* M_1, .., M_i ; 
-  - Where i is the number of the messaging apps.
 * SJ_1, .., SJ_x ; 
   - Where x is the number of the scheduled jobs apps.
 * MB
@@ -25,8 +23,6 @@ At this moment the successful developed verified software shall be **replicated*
 Where LB is defined as load balancer.
 
 Where RS is defined as a RESTful web service. => ( [2 - N] Replicas )
-
-Where M is defined as a messaging app. => ( 1 Replica )
 
 Where SJ is defined as a scheduled job app. => ( 1 Replica )
 
