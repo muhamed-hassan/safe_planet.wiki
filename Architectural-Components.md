@@ -45,8 +45,6 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * [RESTful web service](https://github.com/muhamed-hassan/safe_planet/wiki/App-(RESTful-web-service)) 
 
-* Messaging app
-
 * [Scheduled job app](https://github.com/muhamed-hassan/safe_planet/wiki/App-(Scheduled-Job))
 
 * [Data storage](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline)
@@ -57,9 +55,11 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 * RESTful web service
 
-* Messaging app
+* RESTful web service with messaging capability
 
 * Scheduled job app
+
+* Scheduled job app with messaging capability
 
 ## [Architecture per application (`APP`)](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application)
 
