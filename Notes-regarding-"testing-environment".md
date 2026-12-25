@@ -19,11 +19,11 @@ The bare metal of `testing environment` should be cleaned and maintained for fut
 * MB
 * DS
 
-Where RS is defined as a RESTful web service that represents some sort of business activity.
+Where RS is defined as a RESTful web service.
 
-Where M is defined as a messaging app that represents some sort of business activity.
+Where M is defined as a messaging app.
 
-Where SJ is defined as a scheduled job app that represents some sort of business activity.
+Where SJ is defined as a scheduled job app.
 
 Where MB is defined as a message-broker that can hold n queues or m topics.
 
