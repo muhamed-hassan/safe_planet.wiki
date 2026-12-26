@@ -35,7 +35,7 @@ Think about **lego cubes 🏗 ⚙** for a sec mate 😇.
 
 ## Tiered SOA architecture:
 
-![Tiered SOA architecture](https://github.com/user-attachments/assets/598f3c9f-ba03-436f-a558-acdefca3689a)
+![Tiered SOA architecture](https://github.com/user-attachments/assets/e059cd4d-23d0-494a-a780-260b0876ae49)
 
 ## Used components: 
 
